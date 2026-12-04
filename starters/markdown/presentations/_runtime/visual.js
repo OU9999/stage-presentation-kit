@@ -136,8 +136,8 @@
           var mark = element("i", "q-bar");
           mark.style.left = ((Math.min(0, value) - lower) / range * 100) + "%";
           mark.style.width = (Math.abs(value) / range * 100) + "%";
-          mark.style.background = palette(seriesIndex, series.length - 1);
-          mark.style.opacity = index === focus ? "1" : seriesIndex === series.length - 1 ? ".55" : ".8";
+          mark.style.setProperty("--bar-fill", palette(seriesIndex, series.length - 1));
+          mark.style.setProperty("--bar-opacity", index === focus ? "1" : seriesIndex === series.length - 1 ? ".55" : ".8");
           track.append(mark);
         }
         tracks.append(track);
@@ -154,15 +154,16 @@
     var plot = element("div", "q-plot q-composition"), stack = element("div", "q-stack"), legend = element("div", "q-composition-legend");
     var fallback = values.indexOf(Math.max.apply(null, values)), focus = focusFor(visual, values.length, fallback);
     if (total > 0) values.forEach(function (value, index) {
-      var share = value / total * 100, segment = element("div", "q-segment");
-      segment.style.width = share + "%"; segment.style.background = shades[index % shades.length];
+      var share = value / total * 100, segment = element("div", "q-segment" + (index === focus ? " is-focus" : ""));
+      segment.style.width = share + "%";
+      segment.style.setProperty("--composition-fill", shades[index % shades.length]);
       if (share >= 13) segment.append(element("span", "", format(share, "%")));
       stack.append(segment);
     });
     else plot.append(element("p", "q-empty", "합계가 0이어서 구성비를 계산할 수 없습니다."));
     values.forEach(function (value, index) {
       var item = element("div", "q-composition-item" + (index === focus ? " is-focus" : "")), dot = element("i", "q-dot");
-      dot.style.background = shades[index % shades.length];
+      dot.style.setProperty("--composition-fill", shades[index % shades.length]);
       var copy = element("div", "q-composition-copy");
       copy.append(element("span", "q-label", labels[index]));
       copy.append(element("span", "q-share", format(value, visual.unit) + (total > 0 ? " · " + format(value / total * 100, "%") : "")));
@@ -333,9 +334,12 @@
       columns.forEach(function (column, columnIndex) {
         var value = values[rowIndex] && values[rowIndex][columnIndex], cell = D.el("div", "heat-cell");
         if (typeof value === "number" && isFinite(value)) {
-          var strength = 15 + 85 * Math.abs(value) / maximum;
-          cell.style.backgroundColor = "color-mix(in srgb, " + (value < 0 ? D.colors.orange : D.colors.blue) + " " + strength + "%, var(--slide-bg))";
-          cell.style.color = strength > 60 ? "var(--visual-cell-ink, #080808)" : D.colors.text;
+          var magnitude = Math.abs(value) / maximum * 100;
+          var strength = 15 + .85 * magnitude;
+          cell.style.setProperty("--heat-fill", "color-mix(in srgb, " + (value < 0 ? D.colors.orange : D.colors.blue) + " " + strength + "%, var(--slide-bg))");
+          cell.style.setProperty("--heat-ink", strength > 60 ? "var(--visual-cell-ink, #080808)" : D.colors.text);
+          cell.style.setProperty("--heat-strength", magnitude + "%");
+          cell.style.setProperty("--heat-value", value < 0 ? "var(--personal-action)" : "var(--personal-link)");
           cell.textContent = D.format(value);
         } else { cell.textContent = "—"; cell.classList.add("is-missing"); }
         cell.setAttribute("aria-label", label(row) + ", " + label(column) + ": " + (value === null || value === undefined ? "관측값 없음" : D.format(value, visual.unit || "")));

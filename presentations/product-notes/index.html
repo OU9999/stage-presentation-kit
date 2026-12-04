@@ -7,17 +7,19 @@
     <meta name="color-scheme" content="dark light" />
     <meta name="description" content="설치 없이 열고, 내용을 바꿔 다시 사용하는 웹 발표 템플릿." />
     <title>작은 제품을 함께 개선하기 — Stage</title>
-    <link rel="stylesheet" href="../_runtime/styles.css?v=97b65af85ace" />
-    <link rel="stylesheet" href="../_runtime/visual.css?v=8d3411ddc36d" />
-    <link rel="stylesheet" href="../_runtime/blocks.css?v=b4b5ee4ac280" />
+    <link rel="stylesheet" href="../_runtime/styles.css?v=fcc73456b7bb" />
+    <link rel="stylesheet" href="../_runtime/visual.css?v=a5c43cb2ed5c" />
+    <link rel="stylesheet" href="../_runtime/blocks.css?v=d161ab96aa36" />
     <style>@media (max-width: 740px) { .app-header .brand { font-size: 14px; white-space: nowrap; } }</style>
-    <script src="content.js?v=eb9a7cd2ece3" defer></script>
+    <script src="content.js?v=c07525a3bbf6" defer></script>
     <script src="../_runtime/deck-model.js?v=47839080d1a8" defer></script>
-    <script src="../_runtime/visual.js?v=02e26db1c3cc" defer></script>
-    <script src="../_runtime/blocks.js?v=1d49586a5c53" defer></script>
-    <script src="../_runtime/app.js?v=fcc13e94b3b6" defer></script>
+    <script src="../_runtime/visual.js?v=d4a672b89563" defer></script>
+    <script src="../_runtime/blocks.js?v=83881f8b89e3" defer></script>
+    <script src="../_runtime/app.js?v=8e97c3723203" defer></script>
+  <style>img[src="assets/765aa82ffcf3-report.stage.svg"],img[src^="assets/765aa82ffcf3-report.stage.svg?"],img[src^="assets/765aa82ffcf3-report.stage.svg#"],video[poster="assets/765aa82ffcf3-report.stage.svg"],video[poster^="assets/765aa82ffcf3-report.stage.svg?"],video[poster^="assets/765aa82ffcf3-report.stage.svg#"]{object-fit:contain!important;transform:none!important}</style>
+<link rel="stylesheet" href="../_runtime/personal.css?v=dc575f6f5f6b" />
   </head>
-  <body data-theme="stage" data-mode="present" data-presenter="false" data-editing="false" data-view="present">
+  <body data-style="personal" data-theme="stage" data-mode="present" data-presenter="false" data-editing="false" data-view="present">
     <a class="skip-link" href="#slideStage">슬라이드로 이동</a>
     <header class="app-header">
       <a class="brand" href="#1" aria-label="첫 슬라이드">ou-presentation <span>발표 템플릿</span></a>
@@ -42,7 +44,7 @@
       <div class="utility-controls"><span class="save-status" id="saveStatus" role="status">원본 템플릿</span><button type="button" data-action="overview" title="전체 보기 (O)">전체 보기</button><button type="button" data-action="presenter" title="발표자 창 (P)">발표자</button><button type="button" data-action="fullscreen" title="전체 화면 (F)">전체 화면</button><button type="button" data-action="help" aria-label="사용법 및 단축키">?</button></div>
     </footer>
     <div class="dialog-backdrop" id="overviewDialog" hidden><section class="dialog dialog-overview" role="dialog" aria-modal="true" aria-labelledby="overviewTitle" tabindex="-1"><header class="dialog-header"><div><span class="dialog-eyebrow">YOUR DECK</span><h2 id="overviewTitle">슬라이드 전체 보기</h2></div><button type="button" data-action="close" aria-label="전체 보기 닫기">닫기 ×</button></header><div class="dialog-body"><div class="overview-grid" id="overviewGrid"></div></div></section></div>
-    <div class="dialog-backdrop" id="helpDialog" hidden><section class="dialog dialog-help" role="dialog" aria-modal="true" aria-labelledby="helpTitle" tabindex="-1"><header class="dialog-header"><div><span class="dialog-eyebrow">A LITTLE GUIDANCE</span><h2 id="helpTitle">말할 내용에 집중하세요.</h2></div><button type="button" data-action="close" aria-label="사용법 닫기">닫기 ×</button></header><div class="dialog-body"><p>Markdown 원고를 수정하고 미리보기에서 확인하세요. 이 화면은 읽기 전용이며 원고를 자동 수정하지 않습니다. <a href="../index.html">발표 모음</a> · <a href="read.html">청중 읽기</a></p><p>방향키·Space·Page Up/Down으로 이동하고 Home/End로 첫 장과 마지막 장을 엽니다. O는 전체 보기, F는 전체 화면, P는 발표자 화면입니다. Esc로 열린 창을 닫습니다.</p><p>공유하려면 생성한 발표 모음 폴더 전체를 전달하세요. 원본 Markdown은 자동 공유하지 않으며 노트 역할은 아직 지원하지 않습니다.</p></div></section></div>
+    <div class="dialog-backdrop" id="helpDialog" hidden><section class="dialog dialog-help" role="dialog" aria-modal="true" aria-labelledby="helpTitle" tabindex="-1"><header class="dialog-header"><div><span class="dialog-eyebrow">A LITTLE GUIDANCE</span><h2 id="helpTitle">말할 내용에 집중하세요.</h2></div><button type="button" data-action="close" aria-label="사용법 닫기">닫기 ×</button></header><div class="dialog-body"><p>Markdown 원고를 수정하고 미리보기에서 확인하세요. 이 화면은 읽기 전용이며 원고를 자동 수정하지 않습니다. <a href="../index.html">발표 모음</a> · <a href="read.html">청중 읽기</a></p><p>방향키·Space·Page Up/Down으로 이동하고 Home/End로 첫 장과 마지막 장을 엽니다. O는 전체 보기, F는 전체 화면, P는 발표자 화면입니다. 설명이 있는 이미지 모음에서 그림을 누르거나 1–6으로 선택하면 원고의 설명이 나타납니다. 0 또는 Esc로 강조를 풉니다. Esc로 열린 창을 닫습니다.</p><p>공유하려면 생성한 발표 모음 폴더 전체를 전달하세요. 원본 Markdown은 자동 공유하지 않으며 노트 역할은 아직 지원하지 않습니다.</p></div></section></div>
     <div class="toast" id="toast" role="status" hidden></div>
     <div id="announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
     <noscript>이 발표 템플릿을 보려면 브라우저에서 JavaScript를 사용해야 합니다.</noscript>

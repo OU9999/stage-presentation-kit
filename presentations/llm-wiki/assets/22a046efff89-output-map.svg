@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" data-material-kind="editorial-adaptation" data-source="expanded-study.txt:wiki/index.md" role="img" aria-labelledby="title desc" id="stage-illustration-output-map" data-stage-theme="stage" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <title id="title">스터디 위키의 입구</title>
+  <desc id="desc">팩 목차와 실제 참조를 발췌한 지도다. 활동에서 고른 목적과 맥락, 지식의 활용 두 메모는 주황 책갈피로 표시했다. 세 주제 메모와 LLM Wiki, RAG와 위키, 현재 계획에서 질문 노트와 15분 활동안으로 이어지는 실제 문서 링크의 일부를 파랑 선으로 나타냈다.</desc>
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <g data-observe-id="map-connections" fill="none" stroke="var(--stage-link)" stroke-width="3.6" stroke-linejoin="round">
+    <path d="M295 239H396M295 389H396M295 538H396"/>
+    <path d="M648 239H662L684 261V367L662 389H648M684 308H715M648 538H659L696 484H715"/>
+    <path d="M715 308V484"/>
+  </g>
+  <g data-observe-id="map-network" fill="var(--stage-panel)" stroke="var(--stage-link)" stroke-width="4">
+    <circle cx="295" cy="239" r="6.5"/><circle cx="295" cy="389" r="6.5"/><circle cx="295" cy="538" r="6.5"/>
+    <circle cx="396" cy="239" r="6.5"/><circle cx="396" cy="389" r="6.5"/><circle cx="396" cy="538" r="6.5"/>
+    <circle cx="648" cy="239" r="6.5"/><circle cx="648" cy="389" r="6.5"/><circle cx="648" cy="538" r="6.5"/>
+    <circle cx="715" cy="308" r="6.5"/><circle cx="715" cy="484" r="6.5"/>
+    <g fill="none" stroke="var(--stage-action)" stroke-width="5">
+      <path d="M51 181H96"/><path d="M51 480H96"/>
+    </g>
+  </g>
+  <g data-observe-id="map-labels" fill="var(--stage-ink)">
+    <text x="47" y="103" font-size="72" font-weight="550" letter-spacing="-2.5">스터디 위키의 입구</text>
+    <path d="M51 139H949" fill="none" stroke="var(--stage-rule)" stroke-width="2"/>
+    <g fill="var(--stage-muted)" font-size="50" font-weight="500" letter-spacing="-2">
+      <text x="49" y="255">목적과 맥락</text>
+      <text x="49" y="405">검색과 비교</text>
+      <text x="49" y="554">지식의 활용</text>
+    </g>
+    <g font-size="48" font-weight="500" letter-spacing="-1.6">
+      <text x="413" y="256">LLM Wiki</text>
+      <text x="413" y="406">RAG와 위키</text>
+      <text x="413" y="555">현재 계획</text>
+    </g>
+    <g font-size="48" font-weight="600" letter-spacing="-1.6">
+      <text x="732" y="325">질문 노트</text>
+      <text x="732" y="502">15분 활동안</text>
+    </g>
+  </g>
+</svg>

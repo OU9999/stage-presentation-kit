@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" data-stage-theme="stage">
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <path d="M14 9h36a5 5 0 0 1 5 5v29a5 5 0 0 1-5 5H29L15 57v-9h-1a5 5 0 0 1-5-5V14a5 5 0 0 1 5-5Z" stroke="var(--stage-muted)" stroke-width="2.5" stroke-miterlimit="1" stroke-linejoin="round" />
+  <path d="M25 23a7 7 0 1 1 11 5.7c-3 1.5-4 2.5-4 5.3" stroke="var(--stage-muted)" stroke-width="2.5" stroke-miterlimit="1" stroke-linecap="round" />
+  <circle cx="32" cy="41" r="2.5" fill="var(--stage-muted)" />
+</svg>

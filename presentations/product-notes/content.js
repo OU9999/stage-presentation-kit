@@ -496,7 +496,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/1c6df0654172-report.svg",
+                "src": "assets/765aa82ffcf3-report.stage.svg",
                 "alt": "관찰과 다음 행동을 정리한 자체 제작 가상 보고서",
                 "title": "한 장에 묶은 관찰 · 자체 제작 가상 문서"
               },

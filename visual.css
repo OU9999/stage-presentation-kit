@@ -82,6 +82,10 @@ body[data-mode="read"] #slideStage .layout-visual .q-line-svg { height:350px; }
  .visual-json-input { min-height:240px;font-size:13px; }
 }
 
+.q-bar { background: var(--bar-fill); opacity: var(--bar-opacity); }
+.q-segment, .q-dot { background: var(--composition-fill); }
+.heat-cell { background: var(--heat-fill); color: var(--heat-ink); }
+
 .q-line-mobile { display:none!important; }
 @media(max-width:740px) {
  body[data-mode="read"] #slideStage .layout-visual .slide-body { flex:none;height:auto; }

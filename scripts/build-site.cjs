@@ -31,7 +31,7 @@ function runSite(repoRoot, check) {
   const projects = [
     { name: 'presentations', configPath: findConfig(repoRoot, { searchParents: false }) },
     { name: 'markdown-starter', configPath: findConfig(path.join(repoRoot, 'starters/markdown'), { searchParents: false }) }
-  ].map(project => ({ name: project.name, ...buildProject({ repoRoot, configPath: project.configPath, check }) }));
+  ].map(project => ({ name: project.name, ...buildProject({ repoRoot, configPath: project.configPath, check, requiredStyle: 'personal' }) }));
   if (!check) writeFiles(expectedRoot);
   const differences = [...rootDifferences, ...examples.flatMap(item => item.differences), ...projects.flatMap(item => item.differences)]
     .sort((a, b) => a.file.localeCompare(b.file));

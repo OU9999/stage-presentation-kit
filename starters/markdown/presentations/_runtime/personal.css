@@ -1,0 +1,355 @@
+/* Personal Stage paint roles for the canvas, chrome and reading materials. */
+:root:has(> body[data-style="personal"]) {
+  --personal-canvas: #080808;
+  --personal-panel: #1b1b1b;
+  --personal-rule: #353535;
+  --personal-muted: #a4a4a1;
+  --personal-ink: #f6f6f4;
+  --personal-action: #ff7a3d;
+  --personal-link: #24a8ff;
+  color-scheme: only dark;
+}
+
+body[data-style="personal"] {
+  --chrome-bg: var(--personal-canvas);
+  --chrome-panel: var(--personal-panel);
+  --chrome-hover: var(--personal-panel);
+  --chrome-border: var(--personal-rule);
+  --chrome-text: var(--personal-ink);
+  --chrome-muted: var(--personal-muted);
+  color-scheme: only dark;
+}
+
+body[data-style="personal"],
+body[data-style="personal"] .slide {
+  --slide-bg: var(--personal-canvas);
+  --slide-text: var(--personal-ink);
+  --slide-muted: var(--personal-muted);
+  --slide-accent: var(--personal-ink);
+  --slide-accent-two: var(--personal-muted);
+  --slide-line: var(--personal-rule);
+  --slide-wash: var(--personal-panel);
+}
+
+body[data-style="personal"] .slide[data-tone] { --slide-accent: var(--tone-color); }
+body[data-style="personal"] .slide:is([data-tone="orange"], [data-tone="yellow"]),
+body[data-style="personal"] .slide :is([data-tone="orange"], [data-tone="yellow"]) { --tone-color: var(--personal-action); }
+body[data-style="personal"] .slide[data-tone="blue"],
+body[data-style="personal"] .slide [data-tone="blue"] { --tone-color: var(--personal-link); }
+body[data-style="personal"] .slide[data-tone="purple"],
+body[data-style="personal"] .slide [data-tone="purple"] { --tone-color: var(--personal-muted); }
+body[data-style="personal"] .slide:is([data-tone="green"], [data-tone="white"], [data-tone="neutral"]),
+body[data-style="personal"] .slide :is([data-tone="green"], [data-tone="white"], [data-tone="neutral"]) { --tone-color: var(--personal-ink); }
+
+body[data-style="personal"] :is(.theme-control, #themeSelect) { display: none; }
+body[data-style="personal"] ::selection { background: var(--personal-link); color: var(--personal-canvas); }
+body[data-style="personal"] :focus-visible { outline-color: var(--personal-action); }
+body[data-style="personal"] :is(.slide a, .layout-blocks .markdown-body a, .layout-blocks .slide-title a),
+body[data-style="personal"].stage-collection a { color: var(--personal-link); }
+body[data-style="personal"] .layout-blocks .markdown-body a :is(strong, em) { color: inherit; }
+
+body[data-style="personal"] :is(.skip-link, .edit-banner, .edit-notice, .toast, .notification, .dialog, .dialog-editor textarea, .diagnostic-item) {
+  background: var(--personal-panel);
+  border-color: var(--personal-rule);
+  color: var(--personal-ink);
+}
+body[data-style="personal"] :is(.brand-mark, .presenter-timer time, .timer-value, #presenterTimer, .presenter-notes p, .presenter-notes-content, #presenterNotes, .overview-card.is-current .overview-label, .help-section h3, .shortcut-list dt) { color: var(--personal-ink); }
+body[data-style="personal"] :is(.save-status, .dialog-eyebrow, .overview-label) { color: var(--personal-muted); }
+body[data-style="personal"] :is(.mode-switch, .segmented-control) button:is([aria-pressed="true"], .is-active),
+body[data-style="personal"] .utility-controls button[aria-pressed="true"] { background: var(--personal-panel); border-color: var(--personal-action); color: var(--personal-action); }
+body[data-style="personal"] :is(.button-primary, button.primary, .button.primary, .button-danger) { background: var(--personal-panel); border-color: var(--personal-rule); color: var(--personal-action); }
+body[data-style="personal"] :is(.button-primary, button.primary, .button.primary, .button-danger, .button, .icon-button, .text-button, .header-actions > button, .nav-controls > button, .utility-controls > button, .dialog-header > button):hover { background: var(--personal-panel); border-color: var(--personal-action); }
+body[data-style="personal"] :is(.toast[role="alert"], .overflow-warning, .diagnostic-severity, .visual-json-errors) { color: var(--personal-action); }
+body[data-style="personal"] .diagnostics-badge { color: var(--personal-action) !important; border-color: var(--personal-rule) !important; background: var(--personal-panel) !important; }
+body[data-style="personal"] :is(.shortcut-row kbd, .help-row kbd, .dialog-help code) { background: var(--personal-panel); color: var(--personal-ink); }
+body[data-style="personal"] .progress-track { background: var(--personal-rule); }
+body[data-style="personal"] #slideProgress { background: var(--personal-action); }
+body[data-style="personal"] :is(.slide-stage, .overview-thumb) { box-shadow: 0 0 0 1px var(--personal-rule); }
+body[data-style="personal"][data-mode="read"] #slideStage > .slide { box-shadow: 0 0 0 1px var(--personal-rule); }
+body[data-style="personal"] .overview-card:hover .overview-thumb { box-shadow: 0 0 0 2px var(--personal-muted); }
+body[data-style="personal"] .overview-card:is(.is-current, [aria-current="true"]) .overview-thumb { box-shadow: 0 0 0 2px var(--personal-action); }
+body[data-style="personal"] .dialog-backdrop { background: var(--personal-canvas); }
+body[data-style="personal"] .dialog { box-shadow: 0 24px 100px var(--personal-canvas); }
+body[data-style="personal"] :is(.edit-notice, .toast, .notification) { box-shadow: 0 5px 30px var(--personal-canvas); }
+body[data-style="personal"] .evidence-pick[aria-pressed="true"] { outline-color: var(--personal-action); }
+body[data-style="personal"] .evidence-description[data-single-character-last-line] { text-wrap: balance; word-break: keep-all; }
+body[data-style="personal"].material-page .material-intro { border-bottom-color: var(--personal-rule); }
+
+/* Inverted cards, illustrative artifacts and icon tiles use a dark surface. */
+body[data-style="personal"] .slide {
+  --quote-card-bg: var(--personal-panel);
+  --quote-card-ink: var(--personal-ink);
+  --quote-card-mark: var(--personal-muted);
+  --tile-emphasis-bg: var(--personal-panel);
+  --tile-emphasis-ink: var(--personal-ink);
+  --tile-emphasis-icon: var(--personal-muted);
+  --tile-list-bg: var(--personal-panel);
+  --tile-rule: var(--personal-rule);
+  --wall-icon-bg: var(--personal-panel);
+  --slide-caption-bg: var(--personal-canvas);
+}
+body[data-style="personal"] .md-wall-icon { --wall-icon-ink: var(--md-accent); }
+body[data-style="personal"] .category-icon { background: var(--personal-panel); color: var(--tone-color, var(--personal-ink)); }
+body[data-style="personal"] .icon-wall-icon { background: var(--personal-panel); color: var(--tone-color, var(--personal-ink)); }
+body[data-style="personal"] .layout-bento[data-variant="editorial"] .bento-item:not([data-type="media"], [data-type="artifact"]),
+body[data-style="personal"] .layout-bento[data-variant="editorial"] .bento-item[data-kind="process"] { background: var(--personal-panel); border-color: var(--personal-rule); }
+body[data-style="personal"] .layout-bento[data-variant="editorial"] .bento-media-caption { background: var(--personal-canvas); }
+body[data-style="personal"] .layout-bento[data-variant="editorial"] .bento-media-caption :is(.bento-text, .bento-label) { color: var(--personal-ink); }
+body[data-style="personal"] :is(.artifact, .artifact-task-surface, .artifact-tool, .artifact-concept) { background: var(--personal-panel); color: var(--personal-ink); }
+body[data-style="personal"] .artifact-concept { background: var(--personal-canvas); }
+body[data-style="personal"] .artifact-action::before { color: var(--personal-muted); }
+body[data-style="personal"] :is(.artifact-quote > svg, .artifact-waveform > svg, .artifact-actions-header > svg, .artifact-tool > svg, .artifact-check) { color: var(--personal-action); }
+body[data-style="personal"] :is(.artifact-kicker, .artifact-caption, .artifact-task-progress, .artifact-concepts-map > svg, .artifact-tool-label) { color: var(--personal-muted); }
+body[data-style="personal"] :is(.artifact-check, .artifact-report-mark, .artifact-process-number) { border-color: var(--personal-rule); }
+body[data-style="personal"] .artifact-process-steps::before { background: var(--personal-rule); }
+
+/* Chart selection uses a line or label. Each plotted value keeps its original geometry. */
+body[data-style="personal"] .layout-visual {
+  --visual-blue: var(--personal-link);
+  --visual-green: var(--personal-ink);
+  --visual-purple: var(--personal-muted);
+  --visual-orange: var(--personal-action);
+  --visual-cell-ink: var(--personal-ink);
+}
+body[data-style="personal"] .layout-visual:not([data-tone]) { --slide-accent: var(--personal-action); }
+body[data-style="personal"] .chart-bar { background: var(--personal-muted); opacity: 1; }
+body[data-style="personal"] .chart-row.is-highlighted .chart-bar { background: var(--personal-action); }
+body[data-style="personal"] .layout-blocks .md-measure-bar { background: var(--personal-muted); }
+body[data-style="personal"] .layout-blocks .md-measure-bar[data-selected] { background: var(--personal-action); }
+body[data-style="personal"] .q-track { height: 6px; }
+body[data-style="personal"] .q-bar { opacity: 1; }
+body[data-style="personal"] .q-segment { background: var(--personal-panel); border-inline-end: 1px solid var(--personal-rule); }
+body[data-style="personal"] .q-segment:nth-child(even) { background: var(--personal-canvas); }
+body[data-style="personal"] .q-segment.is-focus { box-shadow: inset 0 -3px var(--personal-action); color: var(--personal-action); }
+body[data-style="personal"] .q-dot { background: var(--personal-panel); border: 1px solid var(--personal-muted); }
+body[data-style="personal"] .q-composition-item:nth-child(even) .q-dot { background: var(--personal-canvas); }
+body[data-style="personal"] .q-composition-item.is-focus .q-dot { border-color: var(--personal-action); }
+body[data-style="personal"] .heat-cell:not(.is-missing) { position: relative; background: var(--personal-panel); color: var(--personal-ink); }
+body[data-style="personal"] .heat-cell:not(.is-missing)::after {
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: 0;
+  width: var(--heat-strength);
+  height: 2px;
+  background: var(--heat-value);
+  content: "";
+}
+
+
+@media screen {
+  body[data-style="personal"][data-mode="present"] .has-source-label[data-variant="quote-card"] .markdown-body[data-quote-first="true"] {
+    max-width: 1400px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+    gap: 62px;
+  }
+  body[data-style="personal"][data-mode="present"] .has-source-label[data-variant="quote-card"] .markdown-body[data-quote-first="true"] .md-copy {
+    gap: 8px;
+  }
+  body[data-style="personal"][data-mode="present"] .has-source-label[data-variant="quote-card"] .markdown-body[data-quote-first="true"] .stage-source-label {
+    font-size: 30px;
+  }
+  body[data-style="personal"][data-mode="present"] .has-source-label[data-variant="quote-card"] .stage-source-role {
+    color: var(--personal-ink);
+    font-size: 52px;
+    font-weight: 650;
+  }
+  body[data-style="personal"][data-mode="present"] .has-source-label[data-variant="quote-card"] .md-copy > blockquote {
+    font-size: 58px;
+    font-weight: 440;
+    line-height: 1.26;
+    letter-spacing: -.029em;
+  }
+}
+
+@media screen {
+  body[data-style="personal"][data-mode="present"] .layout-results[data-variant="unframed"]:not([data-evidence-layout="detail"]) .evidence-pick[aria-pressed="true"]:not(:focus-visible) {
+    outline: 0;
+    border-block-end: 3px solid var(--personal-action);
+  }
+  body[data-style="personal"][data-mode="present"] .layout-results[data-variant="unframed"]:not([data-evidence-layout="detail"]) .evidence-anchor .evidence-description {
+    width: calc(100% - 24px);
+    word-break: keep-all;
+  }
+}
+
+@media print {
+  html:has(> body[data-style="personal"]) { background: var(--personal-canvas) !important; }
+  body[data-style="personal"][data-mode] { background: var(--personal-canvas) !important; }
+}
+
+/* Personal typography for automatically composed Markdown slides. */
+:root { --group-image-slides: 1; }
+.layout-blocks.is-auto-composed {
+  --personal-copy: var(--slide-text);
+}
+
+.layout-blocks.is-auto-composed .markdown-body > .blocks-scroll:has(> table) {
+  border: 0;
+  border-radius: 0;
+}
+
+.layout-blocks.is-auto-composed .markdown-body table :is(th, td) {
+  border-bottom-color: var(--slide-line);
+}
+
+.layout-blocks.is-auto-composed .markdown-body table th {
+  background: transparent;
+  color: var(--personal-copy);
+}
+
+/* The same canvas rules apply to presentation, overview, presenter previews and print. */
+body[data-mode="present"] .layout-blocks.is-auto-composed .md-heading {
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not(.is-quiet) .slide-footer {
+  font-size: 15px;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual]):is([data-composition="message"], [data-composition="closing"]) .markdown-composition {
+  gap: 28px;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual])[data-composition="message"]:not([data-variant]) .md-heading {
+  font-size: 106px;
+  line-height: 1.15;
+  max-width: 13em;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual]):is([data-composition="message"], [data-composition="closing"]) .markdown-body {
+  font-size: 36px;
+  line-height: 1.5;
+  color: var(--personal-copy);
+}
+
+/* Give a message and its follow-up paragraphs one reading edge in every view. */
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual])[data-composition="message"]:not([data-variant]) .markdown-composition:has(> .markdown-body > p + p) {
+  align-items: flex-start;
+  text-align: left;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual])[data-composition="message"]:not([data-variant]) .markdown-composition:has(> .markdown-body > p + p) > .md-heading {
+  font-size: 92px;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual])[data-composition="message"]:not([data-variant]) .markdown-composition:has(> .markdown-body > p + p) > .markdown-body > p {
+  margin-inline: 0;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="media"] .markdown-composition:has(> .md-heading + .markdown-body > figure:only-child) {
+  gap: var(--series-gap, 24px);
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="media"] .markdown-composition:has(> .md-heading + .markdown-body > figure:only-child) > .md-heading {
+  text-align: var(--series-title-align, center);
+  font-size: var(--series-title-size, 58px);
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="media"] .markdown-body > .md-media:only-child figcaption {
+  font-size: 22px;
+  text-align: center;
+}
+
+@media screen {
+  body[data-mode="present"] .slide[data-image-series] {
+    --series-gap: var(--md-gap);
+    --series-title-align: left;
+    --series-title-size: 64px;
+  }
+  body[data-mode="present"] .slide[data-image-series] .md-heading {
+    min-height: min(var(--series-title-height, 0px), 2lh);
+  }
+  /* Keep the authored credit against the painted image when aspect ratios differ. */
+  body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="gallery"]:not([data-variant]) .md-grid:has(figcaption) > .md-media[data-fit="contain"] {
+    align-self: start;
+    height: fit-content;
+    max-height: 100%;
+  }
+  body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="gallery"]:not([data-variant]) .md-grid:has(figcaption) > .md-media[data-fit="contain"] > img {
+    flex: 0 1 auto;
+    height: auto;
+  }
+  /* Measure existing titles in their normal canvas without opening another slide to the audience. */
+  .measuring-image-titles[hidden],
+  .measuring-image-titles #slideStage > .slide[data-image-series][hidden] { display: block !important; }
+  body[data-mode="present"] .measuring-image-titles .slide[data-image-series] .md-heading { min-height: 0; }
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .md-heading {
+  font-size: 76px;
+  line-height: 1.18;
+}
+
+/* Keep document order and let tall content start at the top of its canvas. */
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-composition:has(> .md-heading + .markdown-body > :is(ul, ol, .blocks-scroll):first-child) {
+  grid-template-rows: auto auto;
+  align-content: safe center;
+  gap: 52px;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body > :is(ul, ol):only-child {
+  padding-inline-start: 1.1em;
+  color: var(--personal-copy);
+  font-size: 43px;
+  line-height: 1.45;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body > :is(ul, ol):only-child:has(> :nth-child(5), li li) {
+  font-size: 1em;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body > ul:only-child > li::marker {
+  color: var(--slide-muted);
+  font-size: .65em;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body > .blocks-scroll:has(> table) {
+  margin: 0 0 .65em;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body table :is(th, td) {
+  padding: .55em .75em .55em 0;
+  line-height: 1.35;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body table th {
+  font-weight: 600;
+  font-size: .93em;
+  padding-top: 0;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body .blocks-scroll + p {
+  color: var(--personal-copy);
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body > .blocks-scroll:has(> pre) {
+  width: fit-content;
+  margin: 0 0 .65em;
+  border-color: var(--slide-line);
+  border-radius: 12px;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed:not([data-auto-visual="sequence"])[data-composition="document"] .markdown-body pre {
+  padding: 28px 34px;
+  color: var(--slide-text);
+  font-size: 36px;
+  line-height: 1.55;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="quote"]:not([data-variant]) .markdown-body > blockquote {
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 1.34;
+  letter-spacing: -.026em;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="quote"]:not([data-variant]) .markdown-body {
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+}
+
+body[data-mode="present"] .layout-blocks.is-auto-composed[data-composition="quote"] .markdown-body > p {
+  color: var(--personal-copy);
+}

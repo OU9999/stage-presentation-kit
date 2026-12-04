@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960" role="img" aria-labelledby="title desc" data-stage-theme="stage" fill="none">
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <title id="title">Shape study — original sample artwork</title>
+  <desc id="desc">Geometric solids with distinct tones above a dark surface. An independent illustration for a fictional presentation.</desc>
+  <rect x="0" y="0" width="720" height="960" fill="var(--stage-canvas)" />
+  <ellipse cx="363" cy="770" rx="252" ry="42" fill="var(--stage-panel)" />
+  <polygon points="102.41,370.84 283.64,279.27 350.80,317.15 170.05,410.66" fill="var(--stage-rule)" />
+  <polygon points="170.05,410.66 350.80,317.15 411.52,560.70 230.53,653.23" fill="var(--stage-panel)" stroke="var(--stage-rule)" stroke-width="2" />
+  <polygon points="102.41,370.84 170.05,410.66 230.53,653.23 163.37,615.35" fill="var(--stage-rule)" />
+  <circle cx="469" cy="543" r="146" fill="var(--stage-panel)" stroke="var(--stage-muted)" stroke-width="2" />
+  <ellipse cx="429" cy="458" rx="51" ry="25" fill="var(--stage-rule)" />
+  <polygon points="418.86,198.22 567.22,246.43 586.22,291.50 538.02,439.87 389.65,391.66 370.65,346.58" fill="var(--stage-rule)" />
+  <polygon points="418.86,198.22 567.22,246.43 519.02,394.79 370.65,346.58" fill="var(--stage-panel)" stroke="var(--stage-muted)" stroke-width="2" />
+  <path d="M252.71,694.01 L477.16,621.08 Q499.98,613.66 508.02,638.39 L523.47,685.94 Q531.50,710.67 508.68,718.09 L284.23,791.02 Q261.40,798.43 253.98,775.61 L237.30,724.25 Q229.88,701.43 252.71,694.01 Z" fill="var(--stage-rule)" />
+  <path d="M255.18,701.62 L479.63,628.69" stroke="var(--stage-muted)" stroke-width="2" />
+  <g font-family="Arial, sans-serif">
+    <text x="48" y="76" font-size="16" letter-spacing="3" fill="var(--stage-muted)">STUDIO / SHAPE STUDIES</text>
+    <text x="48" y="891" font-size="17" fill="var(--stage-ink)">Different forms. One space.</text>
+    <text x="48" y="921" font-size="12" letter-spacing="1" fill="var(--stage-muted)">ORIGINAL ILLUSTRATION · FICTIONAL EXAMPLE</text>
+  </g>
+</svg>

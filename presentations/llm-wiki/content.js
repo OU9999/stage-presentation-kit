@@ -88,7 +88,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/029e64d0c262-answer-window.svg",
+                "src": "assets/338f4c466ed3-answer-window.svg",
                 "alt": "한 번의 질문에서 독립된 답 하나가 남는 설명용 작업창",
                 "title": "이번 답"
               },
@@ -112,7 +112,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/11c0efa5df6c-wiki-window.svg",
+                "src": "assets/ba0ab3c77095-wiki-window.svg",
                 "alt": "메모·개념·비교·계획 문서가 서로 연결된 설명용 작업창",
                 "title": "다시 쓸 지식"
               },
@@ -210,8 +210,8 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/f256a72a8789-condition-article.svg",
-                "alt": "가상 모임 사례를 편집한 기사 ‘다음 모임의 출발점’"
+                "src": "assets/d82f625387ff-condition-excerpt.stage.svg",
+                "alt": "가상 스터디의 「다음 모임의 조건 메모」 원문. 도구 설치보다 목차와 연결을 따라 다음 질문의 근거를 찾는 경험을 먼저 하고 싶다. 출처 raw/study-retro.md."
               },
               "children": [],
               "position": {
@@ -237,14 +237,15 @@ window.PRESENTATION = {
         "fit": "contain",
         "quiet": true,
         "support": {
-          "label": "가상 사례 기사와 예제 팩 원문",
+          "label": "조건 메모 원문과 예제 팩",
           "href": "materials/keynote-notes.html#다음-모임의-출발점",
           "origin": {
             "line": 37,
             "endLine": 46
           }
         }
-      }
+      },
+      "sourceLabel": "발표자 요약 · 가상 진행자의 요청"
     },
     {
       "layout": "results",
@@ -253,24 +254,27 @@ window.PRESENTATION = {
       "title": "읽은 자료가\n다음 작업으로",
       "items": [
         {
-          "src": "assets/e91eecd83e76-output-plan.svg",
+          "src": "assets/4b9010567403-output-plan.svg",
           "alt": "입문자 활동안의 시간과 할 일이 행으로 나뉜 일정표",
-          "fit": "contain"
+          "fit": "contain",
+          "evidenceExcerpt": "한 연결의 근거 찾기"
         },
         {
-          "src": "assets/9486bec52448-output-map.svg",
+          "src": "assets/22a046efff89-output-map.svg",
           "alt": "주제 메모와 개념·비교, 질문 노트와 활동안을 연결한 지도",
           "fit": "contain"
         },
         {
-          "src": "assets/7803208f6b2c-output-question.svg",
+          "src": "assets/42eb82e92c0b-output-question.svg",
           "alt": "입문자가 무엇부터 할지 정리한 질문과 답",
-          "fit": "contain"
+          "fit": "contain",
+          "evidenceExcerpt": "무엇부터 시작할까, 질문 노트"
         },
         {
-          "src": "assets/206a4c7d7345-output-brief.svg",
+          "src": "assets/7be8461206ae-output-brief.svg",
           "alt": "모임 전 할 일과 근거를 찾을 경로, 다음 질문을 적은 안내 예",
-          "fit": "contain"
+          "fit": "contain",
+          "evidenceExcerpt": "30분이라면 무엇을 더 읽고 확인할까?"
         }
       ],
       "origin": {
@@ -286,7 +290,8 @@ window.PRESENTATION = {
             "endLine": 59
           }
         }
-      }
+      },
+      "sourceLabel": "가상 스터디 · 15분 읽기 활동"
     },
     {
       "layout": "blocks",
@@ -452,7 +457,8 @@ window.PRESENTATION = {
             }
           }
         ]
-      }
+      },
+      "sourceLabel": "가상 스터디 · 진행안 작성 예시"
     },
     {
       "layout": "blocks",
@@ -480,7 +486,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/9767e6aad90d-connected-knowledge.svg",
+                "src": "assets/67ce472bc1a7-connected-knowledge.svg",
                 "alt": "자료 요약과 개념·비교, 현재 계획 세 문서가 서로 연결된 설명용 관계도"
               },
               "children": [],
@@ -513,7 +519,8 @@ window.PRESENTATION = {
             "endLine": 131
           }
         }
-      }
+      },
+      "readingNote": "‘목적과 맥락’은 개념·비교 문서의 근거이며, 현재 계획에서 고른 읽기 메모입니다. 개념·비교 문서에는 입문자와 함께 무엇을 읽을지 정하는 선택 기준이 있습니다."
     },
     {
       "layout": "blocks",
@@ -645,7 +652,8 @@ window.PRESENTATION = {
             }
           }
         ]
-      }
+      },
+      "sourceLabel": "같은 진행안 · 준비된 세 메모 중 두 개 선택"
     },
     {
       "layout": "blocks",

@@ -91,11 +91,58 @@ test('invalid source preflight preserves every previous site output including ro
   assert.deepEqual(published(root), before);
 });
 
+test('site preflight refuses missing or stale Excalidraw for the retained LLM Wiki SVG', t => {
+  const root = fixture(t);
+  const slides = path.join(root, 'talks/llm-wiki/slides.md');
+  const assetPath = path.join(root, 'talks/llm-wiki/assets/devday-current/connected-knowledge');
+  const source = assetPath + '.excalidraw';
+  const exported = fs.readFileSync(assetPath + '.svg');
+  const revision = hash(fs.readFileSync(slides));
+  const scene = fs.readFileSync(source);
+  buildSite({ repoRoot: root });
+  assert.deepEqual(buildSite({ repoRoot: root, check: true }).differences, []);
+  const presentation = path.join(root, 'presentations/llm-wiki');
+  const deck = readDeck(path.join(presentation, 'content.js'));
+  const [reference] = collectReferences({ slides: [deck.slides[6]] }).filter(ref => ref.kind === 'image');
+  assert.deepEqual(fs.readFileSync(path.join(presentation, reference.owner[reference.key])), exported);
+  assert.equal(hash(fs.readFileSync(slides)), revision);
+  const before = published(root);
+
+  fs.rmSync(source);
+  for (const check of [false, true]) {
+    assert.throws(() => buildSite({ repoRoot: root, check }), /talks\/llm-wiki\/slides\.md:134:.*\.excalidraw/);
+  }
+  const edited = JSON.parse(scene);
+  edited.elements.find(element => element.customData?.stage?.canvas).customData.stage.title += ' 편집';
+  fs.writeFileSync(source, JSON.stringify(edited));
+  for (const check of [false, true]) {
+    assert.throws(() => buildSite({ repoRoot: root, check }), /talks\/llm-wiki\/slides\.md:134:.*SVG가.*\.excalidraw.*다릅니다/);
+  }
+  assert.deepEqual(published(root), before);
+  assert.equal(hash(fs.readFileSync(slides)), revision);
+});
+
 test('missing starter configuration fails preflight without falling back to the parent project', t => {
   const root = fixture(t); buildSite({ repoRoot: root }); const before = published(root);
   fs.rmSync(path.join(root, 'starters/markdown/ou.config.json'));
   assert.throws(() => buildSite({ repoRoot: root }), /ou.config.json을 찾을 수 없습니다/);
   assert.deepEqual(published(root), before);
+});
+
+test('mandatory personal style cannot be downgraded in either published project', t => {
+  const root = fixture(t);
+  for (const name of ['ou.config.json', 'starters/markdown/ou.config.json']) {
+    const file = path.join(root, name);
+    const original = fs.readFileSync(file, 'utf8');
+    for (const style of [undefined, 'stage']) {
+      fs.writeFileSync(file, JSON.stringify({ ...JSON.parse(original), style }));
+      for (const check of [false, true]) {
+        assert.throws(() => buildSite({ repoRoot: root, check }), error =>
+          error.message.startsWith(file + ':') && error.message.includes('style: personal'));
+      }
+    }
+    fs.writeFileSync(file, original);
+  }
 });
 
 test('the Markdown starter copies and moves independently with source-owned assets and complete read output', t => {

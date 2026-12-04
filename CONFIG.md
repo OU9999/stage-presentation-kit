@@ -19,6 +19,8 @@ window.PRESENTATION = {
 };
 ```
 
+Markdown 프로젝트에서 개인 조판은 `ou.config.json`의 `"style": "personal"`로 선택합니다. `"style": "stage"` 또는 기존 설정의 생략값은 일반 Stage 조판입니다. 개인 조판은 Stage 고정 팔레트를 사용합니다. 개인 발표의 관계도·과정도는 Markdown 이미지나 이미지 타일에 편집 가능한 `.excalidraw`를 연결합니다. `visual.kind: flow`, Bento의 `process` 및 여러 `concepts`를 잇는 타일은 이때 빌드에서 거부됩니다. [도식 작성 안내](MARKDOWN-FIRST.md#개인-발표의-자작-도식과-원본) [Markdown 프로젝트 설정](MARKDOWN-FIRST.md#한-번-정하는-프로젝트-설정)
+
 ## 공통 필드
 
 | 필드 | 입력과 기본 동작 |
@@ -120,7 +122,11 @@ Markdown `stage-slide`의 명시 `compose: split` + `variant: evidence`는 이�
 
 `wide`는 제목과300px 강조값 열 아래로 차트를 전폭 배치합니다. `split`은 왼쪽 주장/설명과 오른쪽 강조값/차트를 같은 시작선에 묶습니다. 값+단위의 실제 폭이 열을 넘으면 전폭의 독립 행으로 옮기며 원본 값을 바꾸지 않습니다. [글 배치8장](examples/text-layout/index.html)에서 긴 한국어·다른7주 자료·긴 숫자로 바꿔 볼 수 있습니다. 정의와 긴 본문은 기존 `statement`의 `title`→`support`→`subtitle` 순서로 구성합니다.
 
-명시 Markdown `compose: split` + `variant: quote-card`는 자료의 가장자리에 반전색 native 인용 카드를 얕게 겹칩니다. 이미지부터 쓰는 `evidence`의 구조 또는 단일 인용과 이미지 순서를 지원합니다. 인용을 먼저 쓰면 읽기에서도 인용과 인접 링크에 이어 이미지가 표시됩니다. `tone`은 작은 인용부호의 색이며 읽기·원문 AST·일반 split/auto는 바꾸지 않습니다. `compose: gallery` + `variant: comparison`은 독립된 이미지 문단 정확 두 개를 같은 열에 놓고 title을 native 비교 라벨로 표시합니다. 이 라벨은 `figure-label` 역할이며 발표26논리px·읽기18CSSpx로 시작합니다. 읽기에서는 넓은 화면에서 같은 폭의 두 열, 좁은 화면에서 한 열로 배치합니다. 다른 이미지 수·앞뒤 본문·혼합 문단은 document와 경고로 보존합니다. 명시 `compose: message` + `variant: declaration`은 큰 H1과 강조어를 같은 획 무게로 표시합니다. `compose: quote` + `variant: spacious`는 발표 인용의 자간을 넓히고 strong과 본문의 획 무게를 맞춥니다. [Markdown 예](MARKDOWN-FIRST.md#자료와-선택-구절)를 참고하세요.
+명시 Markdown `compose: split` + `variant: quote-card`는 자료와 인용을 묶습니다. 개인 스타일은 어두운 자료 면을, 기존 Stage 스타일은 반전색 인용 카드를 사용합니다. 이미지부터 쓰는 `evidence`의 구조 또는 단일 인용과 이미지 순서를 지원합니다. 인용을 먼저 쓰면 읽기에서도 인용과 인접 링크에 이어 이미지가 표시됩니다. `tone`은 작은 인용부호의 색이며 읽기·원문 AST·일반 split/auto는 바꾸지 않습니다.
+
+`compose: gallery` + `variant: comparison`은 독립 이미지 문단 두 개를 같은 폭의 두 열에 놓습니다. 각 title은 그림의 `figcaption`이고 `figure-label` 역할을 갖습니다. 발표에서는 그림 위 시작선에 48논리px로 놓고, 읽기에서는 그림 아래에 18CSSpx로 표시합니다. 좁은 읽기 화면에서는 한 열입니다. 자동 조판은 본문에 두 독립 이미지 문단만 있고 양쪽의 한 줄 title이 1–16자일 때 같은 조판을 고릅니다. 명시 `comparison`에서 다른 이미지 수·앞뒤 본문·혼합 문단은 document와 경고로 보존합니다.
+
+명시 `compose: message` + `variant: declaration`은 큰 H1과 강조어를 같은 획 무게로 표시합니다. H1 뒤에 본문 한 문단이 있을 때는 발표면에서 두 텍스트를 가까이 놓고 본문을 48논리px로 표시합니다. `compose: quote` + `variant: spacious`는 발표 인용의 자간을 넓히고 strong과 본문의 획 무게를 맞춥니다. [Markdown 예](MARKDOWN-FIRST.md#자료와-선택-구절)를 참고하세요.
 
 `compose: editorial`의 `record`는 한 기록면의 두 항목에, `revision`은 같은 문서에서 바뀐 두 행에 씁니다. H1과 H2·짧은 문단의 묶음 두 개를 작성합니다.
 

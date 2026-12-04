@@ -117,3 +117,19 @@ test('TC-NV10 focused table and horizontal plot regions retain native scroll key
  listener({key:'ArrowRight',target:{closest:()=>null},preventDefault(){prevented++;}});
  assert.equal(navigated,1);assert.equal(prevented,1,'normal stage navigation stays intact');
 });
+
+test('native chart paint can switch from filled fields to small marks without changing values or focus', () => {
+  const heatmap = visual.render({ kind: 'heatmap', rows: ['A'], columns: ['음수', '양수', '영', '누락'], values: [[-8, 4, 0, null]] });
+  const cells = nodes(heatmap.plot).filter(node => node.className.startsWith('heat-cell'));
+  assert.deepEqual(cells.map(node => node.style['--heat-strength']), ['100%', '50%', '0%', undefined]);
+  assert.deepEqual(cells.map(node => node.style['--heat-value']), ['var(--personal-action)', 'var(--personal-link)', 'var(--personal-link)', undefined]);
+  assert.ok(cells.every(node => node.style.backgroundColor === undefined && node.style.color === undefined));
+  assert.deepEqual(plain(heatmap.table.rows), [['A', -8, 4, 0, '관측값 없음']]);
+
+  const composition = visual.render({ kind: 'composition', labels: ['A', 'B'], values: [80, 20], focus: 1 });
+  const segments = nodes(composition.plot).filter(node => node.className.startsWith('q-segment'));
+  assert.deepEqual(segments.map(node => node.style.width), ['80%', '20%']);
+  assert.deepEqual(segments.map(node => node.className), ['q-segment', 'q-segment is-focus']);
+  assert.ok(segments.every(node => node.style['--composition-fill'] && node.style.background === undefined));
+  assert.deepEqual(plain(composition.table.rows), [['A', '80', '80%'], ['B', '20', '20%']]);
+});

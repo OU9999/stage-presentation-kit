@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" data-material-kind="editorial-adaptation" data-source="expanded-study.txt:wiki/questions/first-study.md" role="img" aria-labelledby="title desc" id="stage-illustration-output-question" data-stage-theme="stage">
+  <title id="title">무엇부터 시작할까, 질문 노트</title>
+  <desc id="desc">발표팀의 질문 예와 근거 문서를 마크다운 편집 면처럼 다시 조판했다. 질문, 발췌한 답, 다시 읽을 문서가 위에서 아래로 이어진다.</desc>
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <rect width="1000" height="640" fill="var(--stage-panel)"/>
+  <g data-observe-id="question-editor">
+    <path d="M0 0H1000V74H0Z" fill="var(--stage-panel)"/>
+    <path d="M0 74H101V640H0Z" fill="var(--stage-panel)"/>
+    <path fill="none" d="M0 74H1000M101 74V640" stroke="var(--stage-rule)" stroke-width="2"/>
+    <path d="M101 212H1000V309H101Z" fill="var(--stage-panel)"/>
+    <path fill="none" d="M101 215v91" stroke="var(--stage-link)" stroke-width="6"/>
+    <path d="M26 25H42L51 34V50H26Z" fill="none" stroke="var(--stage-muted)" stroke-width="2"/>
+    <text x="67" y="49" fill="var(--stage-ink)" font-family="ui-monospace,Menlo,monospace" font-size="32">first-study.md · 가상 질문 노트 발췌</text>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+    <text data-observe-id="question-heading" x="133" y="157" font-size="54" font-weight="660" letter-spacing="-1.6" fill="var(--stage-ink)"><tspan fill="var(--stage-muted)"># </tspan>무엇부터 시작할까?</text>
+    <g data-observe-id="candidate-answer" font-size="38" font-weight="500" fill="var(--stage-ink)">
+      <text x="139" y="252"><tspan fill="var(--stage-muted)">&gt; </tspan>새 도구 설치보다 기존 목차와</text>
+      <text x="139" y="292"><tspan fill="var(--stage-muted)">&gt; </tspan>문서 연결을 읽는 것부터 시작한다.</text>
+    </g>
+    <text x="138" y="384" font-size="33" font-weight="650" fill="var(--stage-ink)"><tspan fill="var(--stage-muted)">## </tspan>다시 읽을 근거</text>
+    <g data-observe-id="source-links" font-size="32" font-weight="520" fill="var(--stage-link)">
+      <text x="139" y="431">- [[목적과 맥락]]</text>
+      <text x="139" y="477">- [[현재 스터디 계획]]</text>
+      <text x="139" y="523">- [[개념과 비교]]</text>
+    </g>
+  </g>
+</svg>

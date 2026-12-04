@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" data-material-kind="explanatory-reconstruction" role="img" aria-labelledby="title desc" id="stage-illustration-wiki-window" data-stage-theme="stage" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <title id="title">다음 스터디의 첫 시도와 그 근거 문서</title>
+  <desc id="desc">같은 첫 질문에서 남긴 스터디 계획의 편집 예다. 처음에는 참여자와 시간이 미정이다. 계획에서 목적과 맥락, LLM Wiki 개념, RAG와 위키 비교 문서를 다시 읽는다.</desc>
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <g data-observe-id="window">
+    <path d="M12 12H708V408H12Z" fill="var(--stage-panel)" stroke="var(--stage-rule)" stroke-width="1.5"/>
+    <path d="M46 207H674" fill="none" stroke="var(--stage-rule)" stroke-width="2"/>
+  </g>
+  <g data-observe-id="plan-page">
+    <text x="45" y="68" fill="var(--stage-muted)" font-size="44" font-weight="560">처음 계획</text>
+    <text x="44" y="135" fill="var(--stage-ink)" font-size="55" font-weight="630" letter-spacing="-2">다음 스터디의 첫 시도</text>
+  </g>
+  <g data-observe-id="question-page">
+    <text x="46" y="182" fill="var(--stage-muted)" font-size="44" font-weight="460" letter-spacing="-.7">참여자와 시간은 아직 미정.</text>
+  </g>
+  <g data-observe-id="document-connections" fill="none" stroke="var(--stage-link)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M283 311H316L348 271H373M316 311L348 352H373"/>
+    <g fill="var(--stage-panel)">
+      <circle cx="283" cy="311" r="5"/><circle cx="373" cy="271" r="5"/><circle cx="373" cy="352" r="5"/>
+    </g>
+  </g>
+  <g data-observe-id="source-note">
+    <path d="M46 255H103" fill="none" stroke="var(--stage-action)" stroke-width="5"/>
+    <text x="44" y="327" fill="var(--stage-ink)" font-size="47" font-weight="600" letter-spacing="-1.3">목적과 맥락</text>
+  </g>
+  <g data-observe-id="concept-page">
+    <text x="393" y="286" fill="var(--stage-link)" font-size="46" font-weight="520" letter-spacing="-.9">LLM Wiki 개념</text>
+  </g>
+  <g data-observe-id="comparison-page">
+    <text x="393" y="367" fill="var(--stage-link)" font-size="46" font-weight="520" letter-spacing="-.9">RAG와 위키</text>
+  </g>
+</svg>

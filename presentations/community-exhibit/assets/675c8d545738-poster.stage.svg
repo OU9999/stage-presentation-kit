@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="960" viewBox="0 0 1280 960" data-stage-theme="stage" fill="none">
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <rect width="1280" height="960" fill="var(--stage-panel)" />
+  <g font-family="Arial,Helvetica,sans-serif">
+    <circle cx="1090" cy="180" r="270" fill="var(--stage-rule)" />
+    <text x="74" y="94" font-size="22" fill="var(--stage-muted)" letter-spacing="4">STUDIO / FIELD NOTES</text>
+    <g fill="var(--stage-ink)" font-size="173" font-weight="700" letter-spacing="-10">
+      <text x="64" y="332">MAKE</text>
+      <text x="64" y="511">ROOM</text>
+      <text x="64" y="690">FOR IDEAS.</text>
+    </g>
+    <path d="M80 805H1200" stroke="var(--stage-rule)" stroke-width="2" />
+    <text x="80" y="862" font-size="23" fill="var(--stage-ink)">A new perspective begins with a small moment.</text>
+  </g>
+</svg>

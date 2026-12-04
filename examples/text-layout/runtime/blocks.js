@@ -20,6 +20,7 @@
     if (node.type === "text" && typeof node.value === "string") return document.createTextNode(node.value);
     if (node.type !== "element" || tags.indexOf(node.tag) < 0 || !Array.isArray(node.children)) throw new Error("지원하지 않는 Markdown 노드입니다.");
     var el = document.createElement(options.preview && node.tag === "a" ? "span" : node.tag);
+    if (node === options.emphasisNode) el.dataset.tone = options.emphasisTone;
     if (blockTags.indexOf(node.tag) >= 0) el.classList.add("block-node");
     if (node.position) {
       el.dataset.sourceLine = String(node.position.line);
@@ -35,7 +36,14 @@
       else if (key === "align" && /^(th|td)$/.test(node.tag) && /^(left|center|right)$/.test(value)) el.style.textAlign = value;
       else if (key === "class" && node.tag === "code" && /^language-[a-z0-9_+-]+$/i.test(value)) el.classList.add(value);
     });
-    node.children.forEach(function (child) { el.append(renderNode(child, options, depth + 1)); });
+    var visual = options.autoVisual;
+    if (visual && node === visual.block && visual.kind === "chain") appendChain(el, visual, options, depth);
+    else if (visual && visual.cells && visual.cells.has(node)) appendMeasure(el, node, visual.cells.get(node), options, depth);
+    else node.children.forEach(function (child) { el.append(renderNode(child, options, depth + 1)); });
+    if (visual && node === visual.block && visual.kind === "sequence") {
+      el.classList.add("md-sequence");
+      el.style.setProperty("--md-steps", String(node.children.length));
+    }
     if (node.tag === "img") {
       if (options.onMediaChange) el.addEventListener("load", options.onMediaChange);
       el.addEventListener("error", function () {
@@ -51,6 +59,7 @@
       scroll.setAttribute("role", "region");
       scroll.setAttribute("aria-label", node.tag === "pre" ? "코드 · 방향키로 스크롤" : "표 · 방향키로 스크롤");
       if (node.position) scroll.dataset.sourceLine = String(node.position.line);
+      if (visual && node === visual.block && visual.kind === "comparison") scroll.classList.add("md-comparison");
       scroll.append(el);
       return scroll;
     }
@@ -68,6 +77,215 @@
     return node.type === "text" ? node.value : (node.children || []).map(nodeText).join("");
   }
   function contains(node, tag) { return isElement(node, tag) || (node.children || []).some(function (child) { return contains(child, tag); }); }
+
+  // A nested strong/em pair is one authored emphasis. Links, code and deletions
+  // keep their own semantics even when the author wraps them in emphasis.
+  function emphasisMarks(nodes) {
+    var marks = [];
+    function inlineText(node) {
+      return node.type === "text" || node.tag === "br" ||
+        (["strong", "em"].includes(node.tag) && node.children.every(inlineText));
+    }
+    function visit(node) {
+      if (!isElement(node) || ["a", "code", "pre", "s", "img"].includes(node.tag)) return;
+      if (node.tag === "strong" || node.tag === "em") {
+        if (inlineText(node) && nodeText(node).trim()) marks.push(node);
+        return;
+      }
+      node.children.forEach(visit);
+    }
+    nodes.forEach(visit);
+    return marks;
+  }
+
+  function comparisonMark(table) {
+    var body = table.children.find(function (node) { return isElement(node, "tbody"); });
+    if (!body || body.children.length < 2) return;
+    var marks = emphasisMarks(body.children);
+    if (marks.length !== 1) return;
+    var mark = marks[0];
+    var row = body.children.find(function (row) {
+      return row.children.some(function (cell) { return cell.children.includes(mark); });
+    });
+    if (!row) return;
+    var column = row.children.findIndex(function (cell) { return cell.children.includes(mark); });
+    // Only compare whole numeric cells with the same unit. Never infer a winner.
+    var cell = row.children[column];
+    var selected = quantity(cell);
+    if (!selected || ![selected[0], selected[1]].includes(nodeText(mark).trim())) return;
+    if (body.children.every(function (other) {
+      var otherValue = quantity(other.children[column]);
+      return otherValue && otherValue[2] === selected[2];
+    })) return mark;
+  }
+
+  function quantity(cell) {
+    return cell && /^([-+−]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?)\s*([%\p{L}°/µ]*)$/u.exec(nodeText(cell).trim());
+  }
+
+  function flowInline(node) {
+    if (node.type === "text") return !/[\r\n]/.test(node.value);
+    return ["strong", "em", "a"].includes(node.tag) && node.children.every(flowInline);
+  }
+
+  function shortLabel(nodes, max) {
+    var text = nodes.map(nodeText).join("").trim();
+    return text.length <= max && /[\p{L}\p{N}]/u.test(text) && nodes.every(flowInline);
+  }
+
+  function sequenceVisual(block, heading) {
+    var title = nodeText(heading).trim();
+    if (!isElement(block, "ol") || block.children.length < 2 || block.children.length > 4 ||
+        (block.attrs && Number(block.attrs.start || 1) !== 1) ||
+        /순위|서열|우선순위|목록|추천|순번|번호|\b(?:rank|priority|top|index)\b/i.test(title) ||
+        !/(?:순서|절차|단계|흐름)[.!。]?$|\b(?:workflow|procedure|process|steps)\b/i.test(title)) return;
+    if (block.children.every(function (item) {
+      var children = item.children;
+      if (children.length === 1 && isElement(children[0], "p")) children = children[0].children;
+      return isElement(item, "li") && shortLabel(children, 24);
+    })) return { kind: "sequence", block: block };
+  }
+
+  function chainVisual(block) {
+    if (!paragraph(block) || !block.children.every(flowInline)) return;
+    var text = nodeText(block);
+    var authored = text.includes("→");
+    if (!authored && !/^먼저\s+[^,]+,\s+다음으로\s+[^,]+,\s+마지막으로\s+[^,]+$/u.test(text)) return;
+    var separators = Array.from(text.matchAll(authored ? /[ \t]*→[ \t]*/gu : /(?<=,)\s+(?=(?:다음으로|마지막으로)\s)/gu));
+    if (separators.length < 1 || separators.length > 3) return;
+
+    // Only split separators in top-level text. Keep inline nodes, punctuation,
+    // source locations and whitespace in their original order.
+    var parts = [{ children: [] }];
+    var offset = 0, separator = 0;
+    for (var child of block.children) {
+      var value = nodeText(child), cursor = 0, match;
+      while ((match = separators[separator]) && match.index < offset + value.length) {
+        if (child.type !== "text" || match.index + match[0].length > offset + value.length) return;
+        var start = match.index - offset;
+        if (start > cursor) parts[parts.length - 1].children.push({ type: "text", value: value.slice(cursor, start) });
+        parts.push({ children: [], separator: match[0] });
+        cursor = start + match[0].length;
+        separator += 1;
+      }
+      if (child.type !== "text") parts[parts.length - 1].children.push(child);
+      else if (cursor < value.length) parts[parts.length - 1].children.push({ type: "text", value: value.slice(cursor) });
+      offset += value.length;
+    }
+    if (separator === separators.length && parts.every(function (part) { return shortLabel(part.children, 28); })) {
+      return { kind: "chain", block: block, parts: parts, authored: authored };
+    }
+  }
+
+  var comparisonUnits = new Set("% %p 퍼센트 초 분 시간 일 주 개 건 명 회 배 점 ms s sec min h KB MB GB TB KiB MiB GiB kg g km cm mm m km/h W kW Wh kWh Hz kHz MHz".split(" "));
+  var identityLabel = /(?:번호|식별자|순위|순번|등수|코드|날짜|일자|\b(?:id|code|rank|index|serial|zip|no\.?|date))(?:\s*[(（].*)?\s*$/i;
+  var rankingLabel = /순위|등수|\brank\b/i;
+
+  function comparisonVisual(table) {
+    if (!isElement(table, "table")) return;
+    var head = table.children.find(function (node) { return isElement(node, "thead"); });
+    var body = table.children.find(function (node) { return isElement(node, "tbody"); });
+    var headers = head && head.children.length === 1 && head.children[0].children;
+    if (!headers || headers.length !== 2 || !body || body.children.length < 2 || body.children.length > 4 ||
+        !headers.every(function (cell) { return shortLabel(cell.children, 24); }) ||
+        rankingLabel.test(nodeText(headers[0])) || identityLabel.test(nodeText(headers[1]))) return;
+    var suffix = /[（(]\s*([^()（）]+?)\s*[)）]\s*$/u.exec(nodeText(headers[1]));
+    var headerUnit = suffix && comparisonUnits.has(suffix[1]) ? suffix[1] : "";
+    var values = [], unit;
+    for (var row of body.children) {
+      var label = row.children[0], cell = row.children[1];
+      if (row.children.length !== 2 || !shortLabel(label.children, 24) ||
+          !/^\D/u.test(nodeText(label).trim()) || contains(cell, "a") || !shortLabel(cell.children, 14)) return;
+      var parsed = quantity(cell);
+      if (!parsed) return;
+      var value = Number(parsed[1].replace(/,/g, "").replace(/^−/, "-"));
+      var rowUnit = parsed[2] || headerUnit;
+      if (!Number.isFinite(value) || value < 0 || !comparisonUnits.has(rowUnit) ||
+          (headerUnit && rowUnit !== headerUnit) || (unit && rowUnit !== unit)) return;
+      unit = rowUnit;
+      values.push({ cell: cell, value: value, explicitUnit: !!parsed[2] });
+    }
+    if (values.some(function (entry) { return entry.explicitUnit !== values[0].explicitUnit; })) return;
+    var maximum = Math.max.apply(null, values.map(function (entry) { return entry.value; }));
+    if (maximum === 0) return;
+    var mark = comparisonMark(table);
+    var cells = new Map(values.map(function (entry) {
+      return [entry.cell, { ratio: entry.value / maximum, mark: entry.cell.children.includes(mark) ? mark : null }];
+    }));
+    return { kind: "comparison", block: table, cells: cells };
+  }
+
+  function automaticVisual(slide, plan) {
+    if (plan.requested !== "auto" || plan.variant || plan.groups.length || plan.warnings.length ||
+        !["document", "message"].includes(plan.composition) || nodeText(slide.heading).length > 52 || slide.blocks.length > 3 ||
+        !slide.blocks.slice(1).every(paragraph) ||
+        slide.blocks.slice(1).map(nodeText).join("").length > 100) return;
+    var first = slide.blocks[0];
+    return sequenceVisual(first, slide.heading) || chainVisual(first) || comparisonVisual(first);
+  }
+
+  function appendChain(element, visual, options, depth) {
+    element.classList.add("md-chain");
+    element.dataset.connectors = visual.authored ? "authored" : "derived";
+    visual.parts.forEach(function (part) {
+      if (part.separator !== undefined) {
+        var divider = document.createElement("span");
+        divider.className = "md-flow-divider";
+        divider.textContent = part.separator;
+        element.append(divider);
+      }
+      var step = document.createElement("span");
+      step.className = "md-flow-step";
+      part.children.forEach(function (child) { step.append(renderNode(child, options, depth + 1)); });
+      element.append(step);
+    });
+  }
+
+  function appendMeasure(element, node, measure, options, depth) {
+    var visual = document.createElement("span");
+    visual.className = "md-measure";
+    var track = document.createElement("span");
+    track.className = "md-measure-track";
+    track.setAttribute("aria-hidden", "true");
+    var bar = document.createElement("span");
+    bar.className = "md-measure-bar";
+    bar.style.setProperty("--md-share", String(100 * measure.ratio) + "%");
+    if (measure.mark) {
+      bar.dataset.selected = "true";
+      if (measure.mark === options.emphasisNode) bar.dataset.tone = options.emphasisTone;
+    }
+    var value = document.createElement("span");
+    value.className = "md-measure-value";
+    node.children.forEach(function (child) { value.append(renderNode(child, options, depth + 1)); });
+    track.append(bar);
+    visual.append(track, value);
+    element.append(visual);
+  }
+
+  function contextualEmphasis(slide, plan, options) {
+    if (slide.tone || plan.groups.length || plan.warnings.length) return;
+    var marks, tone;
+    if (plan.composition === "quote") {
+      marks = emphasisMarks(slide.blocks.filter(function (node) { return isElement(node, "blockquote"); }));
+      tone = "blue";
+    } else if (plan.composition === "message" || plan.composition === "closing") {
+      // A title slide's subtitle stays secondary. A standalone message, including
+      // a one-slide deck, can carry its focal phrase in the main paragraph.
+      var opening = plan.composition === "message" && options.index === 0 && options.total > 1;
+      marks = emphasisMarks([slide.heading, opening ? null : slide.blocks[0]]);
+      tone = "orange";
+    } else if (plan.composition === "document" && !slide.heading && slide.blocks.length === 1 &&
+        paragraph(slide.blocks[0]) && nodeText(slide.blocks[0]).length <= 200 && !contains(slide.blocks[0], "img")) {
+      marks = emphasisMarks(slide.blocks);
+      tone = "orange";
+    } else if (plan.composition === "document") {
+      var tables = slide.blocks.filter(function (node) { return isElement(node, "table"); });
+      if (tables.length !== 1 || !slide.blocks.every(function (node) { return node === tables[0] || paragraph(node); })) return;
+      var selected = comparisonMark(tables[0]);
+      if (selected) return { emphasisNode: selected, emphasisTone: "blue" };
+    }
+    if (marks && marks.length === 1) return { emphasisNode: marks[0], emphasisTone: tone };
+  }
   function pureImages(node) {
     if (isElement(node, "img")) return [node];
     if (!isElement(node, "p")) return [];
@@ -188,8 +406,16 @@
     var quoteFirst = requested === "split" && view.variant === "quote-card" && nodes.length === 2 && quoteFits(nodes[0]) && pureImages(nodes[1]).length === 1;
     if (quoteFirst) images.push({ block: 1, node: pureImages(nodes[1])[0] });
     var split = selectedPassage ? evidenceSplit || quoteFirst : ordinarySplit;
-    var comparisonGallery = requested === "gallery" && images.length === 2 && trailing.length === 0 &&
-      nodes.length === 2 && nodes.every(function (node) { return pureImages(node).length === 1; });
+    var comparisonImages = images.length === 2 && trailing.length === 0 && nodes.length === 2 && images[0].block !== images[1].block;
+    // Two independently named figures can carry the visual comparison without authored layout hints.
+    var autoComparison = requested === "auto" && !view.variant && comparisonImages && nodes.every(function (node) {
+      return isElement(node, "p");
+    }) && images.every(function (image) {
+      var title = image.node.attrs && image.node.attrs.title;
+      if (typeof title !== "string") return false;
+      var length = title.trim().length;
+      return length > 0 && length <= 16 && !/[\r\n]/.test(title);
+    });
     var quoteIndex = nodes.findIndex(function (node) { return isElement(node, "blockquote"); });
     var quoteSupport = nodes.filter(function (_, index) { return index !== quoteIndex; });
     // Explicit quote composition may frame its one quotation with short prose in authored order.
@@ -202,7 +428,7 @@
       quote: quote,
       media: images.length === 1 && imageTail,
       split: split,
-      gallery: view.variant === "comparison" ? comparisonGallery : images.length >= 2 && images.length <= 6 && imageTail,
+      gallery: view.variant === "comparison" ? requested === "gallery" && comparisonImages : images.length >= 2 && images.length <= 6 && imageTail,
       mosaic: images.length >= 2 && images.length <= 6 && imageTail,
       editorial: groups.length > 0,
       bento: groups.length > 0 && groups[0].start === 0,
@@ -222,7 +448,7 @@
       composition = "document";
       warnings.push({ message: "선택한 " + requested + " 구도에 맞지 않는 원고 형태입니다. 내용을 모두 유지한 기본 문서로 표시합니다.", line: slide.origin && slide.origin.line || 1, path: options.sourcePath || "" });
     }
-    var geometry = null, variant = view.variant || (composition === "bento" ? "balanced" : "");
+    var geometry = null, variant = view.variant || (autoComparison ? "comparison" : composition === "bento" ? "balanced" : "");
     var variants = { portraits: "gallery", strip: "gallery", staggered: "mosaic", balanced: "bento", seoul: "bento", recap: "bento", centered: "editorial", record: "editorial", revision: "editorial", evidence: "split", "quote-card": "split", comparison: "gallery", declaration: "message", spacious: "quote" };
     function fallback(message) {
       composition = "document";
@@ -307,8 +533,12 @@
   function renderSlide(slide, options) {
     options = options || {};
     var plan = planSlide(slide, options), view = slide.view || {};
+    if (options.contextualEmphasis) options = Object.assign({}, options, contextualEmphasis(slide, plan, options));
+    var visual = automaticVisual(slide, plan);
+    if (visual) options = Object.assign({}, options, { autoVisual: visual });
     var defaultMedia = plan.mediaFallback ? { fit: "contain" } : view;
     var root = document.createElement("div"); root.className = "markdown-composition";
+    if (visual) root.dataset.autoVisual = visual.kind;
     var supportOwner = root;
     if (plan.warnings.length) {
       root.dataset.compositionWarning = plan.warnings.map(function (warning) { return warning.message; }).join("\n");
@@ -407,7 +637,7 @@
       }
     }
     if (view.support) supportOwner.append(renderSupport(view.support, options.preview));
-    return { body: root, variant: plan.variant, composition: plan.composition, quiet: plan.quiet, warnings: plan.warnings };
+    return { body: root, variant: plan.variant, composition: plan.composition, autoVisual: visual ? visual.kind : "", quiet: plan.quiet, warnings: plan.warnings };
   }
   function renderSupport(settings, preview) {
     var support = document.createElement("p"); support.className = "markdown-support"; support.dataset.copyRole = "support";

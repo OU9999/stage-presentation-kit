@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" data-material-kind="explanatory-reconstruction" data-stage-source="excalidraw" role="img" aria-labelledby="title desc" data-stage-theme="stage">
+<title id="title">자료 요약과 개념·비교에서 현재 계획으로</title>
+<desc id="desc">자료 요약과 개념·비교는 개념의 근거로 연결된다. 현재 계획에서 함께 읽을 메모와 선택 기준을 각각 확인한다. 세 선은 방향을 지정하지 않는다.</desc>
+<style>:root { --stage-canvas: #080808; --stage-panel: #1b1b1b; --stage-rule: #353535; --stage-muted: #a4a4a1; --stage-ink: #f6f6f4; --stage-action: #ff7a3d; --stage-link: #24a8ff; }</style>
+<rect x="0" y="0" width="1200" height="500" fill="var(--stage-canvas)" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<g data-observe-id="relation-lines">
+<path data-edge-id="source-concepts" data-from="source" data-to="concepts" data-from-port="east" data-to-port="west" d="M363 92L711 92" fill="none" stroke="var(--stage-link)" stroke-width="2" stroke-linejoin="round"/>
+<path data-edge-id="source-plan" data-from="source" data-to="plan" data-from-port="south" data-to-port="west" d="M234.5 154L234.5 221L373 371.5L408 371.5" fill="none" stroke="var(--stage-link)" stroke-width="2" stroke-linejoin="round"/>
+<path data-edge-id="concepts-plan" data-from="concepts" data-to="plan" data-from-port="south" data-to-port="east" d="M911 154L911 221L827 371.5L792 371.5" fill="none" stroke="var(--stage-link)" stroke-width="2" stroke-linejoin="round"/>
+</g>
+<text x="450" y="64.32568359375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="35" text-anchor="start" fill="var(--stage-muted)">개념의 근거</text>
+<text x="279" y="233.32568359375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="35" text-anchor="start" fill="var(--stage-muted)">읽을 메모</text>
+<text x="761" y="233.32568359375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="35" text-anchor="start" fill="var(--stage-muted)">선택 기준</text>
+<g data-node-id="source" data-observe-id="source-summary">
+<rect x="106" y="30" width="257" height="124" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="124" y="75.80615234375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="59" text-anchor="start" fill="var(--stage-ink)">자료 요약</text>
+<text x="127" y="134.0107421875" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="38" text-anchor="start" fill="var(--stage-muted)">목적과 맥락</text>
+<ellipse cx="234.5" cy="154" rx="3" ry="3" fill="var(--stage-canvas)" stroke="var(--stage-link)" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="363" cy="92" rx="3" ry="3" fill="var(--stage-canvas)" stroke="var(--stage-link)" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<g data-node-id="concepts" data-observe-id="concept-documents">
+<rect x="711" y="30" width="400" height="124" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="734" y="75.80615234375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="59" text-anchor="start" fill="var(--stage-ink)">개념·비교</text>
+<text x="735" y="132.32568359375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="35" text-anchor="start" fill="var(--stage-muted)">LLM Wiki / RAG와 위키</text>
+<ellipse cx="911" cy="154" rx="3" ry="3" fill="var(--stage-canvas)" stroke="var(--stage-link)" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="711" cy="92" rx="3" ry="3" fill="var(--stage-canvas)" stroke="var(--stage-link)" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+<g data-node-id="plan" data-observe-id="current-plan">
+<rect x="408" y="299" width="384" height="145" fill="var(--stage-panel)" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="429" y="357.861328125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="68" text-anchor="start" fill="var(--stage-ink)">현재 계획</text>
+<text x="431" y="419.5908203125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="42" text-anchor="start" fill="var(--stage-ink)">입문자와 15분 읽기</text>
+<ellipse cx="792" cy="371.5" rx="3" ry="3" fill="var(--stage-canvas)" stroke="var(--stage-link)" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="408" cy="371.5" rx="3" ry="3" fill="var(--stage-canvas)" stroke="var(--stage-link)" stroke-width="1.5" stroke-linejoin="round"/>
+</g>
+</svg>

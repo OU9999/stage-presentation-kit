@@ -240,7 +240,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/7425a10ee3a3-poster.svg",
+                "src": "assets/675c8d545738-poster.stage.svg",
                 "alt": "아이디어를 위한 공간이라는 문구가 있는 자체 제작 포스터",
                 "title": "가상 전시의 표지로 빌려 쓴 자체 제작 포스터"
               },
@@ -500,7 +500,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/7425a10ee3a3-poster.svg",
+                "src": "assets/675c8d545738-poster.stage.svg",
                 "alt": "아이디어를 위한 공간이라는 문구가 있는 자체 제작 포스터",
                 "title": "자체 제작 가상 표지"
               },
@@ -576,7 +576,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/81cd1d19bbb8-shape-study.svg",
+                "src": "assets/47582c08f1cb-shape-study.stage.svg",
                 "alt": "색이 다른 입체 도형을 담은 자체 제작 그림",
                 "title": "자체 제작 도형"
               },
@@ -738,7 +738,7 @@ window.PRESENTATION = {
               "type": "element",
               "tag": "img",
               "attrs": {
-                "src": "assets/1c6df0654172-report.svg",
+                "src": "assets/765aa82ffcf3-report.stage.svg",
                 "alt": "관찰 순서를 정리한 자체 제작 가상 문서",
                 "title": "자체 제작 가상 문서"
               },
@@ -1666,7 +1666,7 @@ window.PRESENTATION = {
                       "type": "element",
                       "tag": "img",
                       "attrs": {
-                        "src": "assets/d23fdf84d59d-look.svg",
+                        "src": "assets/7d92689a910c-look.stage.svg",
                         "alt": "파란색 눈 모양의 자체 제작 아이콘"
                       },
                       "children": [],
@@ -1703,8 +1703,8 @@ window.PRESENTATION = {
                       "type": "element",
                       "tag": "img",
                       "attrs": {
-                        "src": "assets/82e2325989f1-ask.svg",
-                        "alt": "보라색 질문 말풍선 모양의 자체 제작 아이콘"
+                        "src": "assets/660379ef0f2e-ask.stage.svg",
+                        "alt": "질문 말풍선 모양의 자체 제작 아이콘"
                       },
                       "children": [],
                       "position": {
@@ -1740,7 +1740,7 @@ window.PRESENTATION = {
                       "type": "element",
                       "tag": "img",
                       "attrs": {
-                        "src": "assets/e871188865e2-leave-note.svg",
+                        "src": "assets/5404010b59ae-leave-note.stage.svg",
                         "alt": "주황색 메모지 모양의 자체 제작 아이콘"
                       },
                       "children": [],

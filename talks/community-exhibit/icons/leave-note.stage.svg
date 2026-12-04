@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" data-stage-theme="stage">
+  <style>
+    :root {
+      --stage-canvas: #080808;
+      --stage-panel: #1b1b1b;
+      --stage-rule: #353535;
+      --stage-muted: #a4a4a1;
+      --stage-ink: #f6f6f4;
+      --stage-action: #ff7a3d;
+      --stage-link: #24a8ff;
+    }
+  </style>
+  <path d="M15 8h25l11 11v37H15V8Z" stroke="var(--stage-action)" stroke-width="3" stroke-miterlimit="1" stroke-linejoin="round" />
+  <path d="M40 8v12h11M24 30h18M24 39h18M24 48h11" stroke="var(--stage-action)" stroke-width="3" stroke-miterlimit="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

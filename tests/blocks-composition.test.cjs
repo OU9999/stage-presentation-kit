@@ -40,6 +40,139 @@ const control = settings => '<!-- stage-slide\n' + settings + '\n-->\n';
 const group = settings => '<!-- stage-group\n' + settings + '\n-->\n';
 function slide(source) { return parseDocument(source, { sourcePath: 'talks/example/slides.md', id: 'example' }).slides[0]; }
 function freeze(value) { if (value && typeof value === 'object') { Object.freeze(value); Object.values(value).forEach(freeze); } return value; }
+
+test('plain Markdown emphasis uses the role of its passage and preserves the source in previews', () => {
+  function accents(source, options = {}) {
+    const { body } = preserved(source, { contextualEmphasis: true, index: 2, total: 5, ...options });
+    return nodes(body).filter(node => ['strong', 'em'].includes(node.tagName) && node.dataset.tone)
+      .map(node => [node.textContent, node.dataset.tone]);
+  }
+  const question = '# 질문\n\n어떤 관찰이 **실제 결정**을 바꿨나요?\n\n[자료](https://example.com)';
+  assert.deepEqual(accents(question), [['실제 결정','orange']]);
+  assert.deepEqual(accents(question, { preview: true }), accents(question));
+  assert.deepEqual(accents(question, { index: 0 }), []);
+  assert.deepEqual(accents(question, { index: 0, total: 1 }), accents(question));
+  assert.deepEqual(accents(control('tone: neutral') + question), []);
+  assert.deepEqual(accents(control('tone: purple') + question), []);
+  assert.deepEqual(accents(question, { contextualEmphasis: false }), []);
+  assert.deepEqual(accents('# 결정\n\n- **실제 결정**\n- 질문'), []);
+  assert.deepEqual(accents('다음은 *다른 관점*이다.'), [['다른 관점','orange']]);
+  assert.deepEqual(accents('# **둘**\n\n**셋**을 설명한다.'), []);
+  assert.deepEqual(accents('> 기억할 ***한 구절***.\n\n*출처*'), [['한 구절','blue']]);
+  assert.deepEqual(accents('> **하나**, **둘**'), []);
+  assert.deepEqual(accents('> [**링크**](https://example.com) / **`코드`** / ~~**취소**~~'), []);
+
+  const table = (one, two) => '| 조건 | 값 |\n| --- | --- |\n| 처음 | ' + one + ' |\n| 갱신 | ' + two + ' |';
+  assert.deepEqual(accents(table('9.5%', '**2.4**%')), [['2.4','blue']]);
+  assert.deepEqual(accents(table('9.5 ms', '**2.4 ms**')), [['2.4 ms','blue']]);
+  assert.deepEqual(accents(table('9.5초', '**2.4시간**')), []);
+  assert.deepEqual(accents(table('**9.5%**', '**2.4%**')), []);
+  assert.deepEqual(accents(table('9.5%', '**2**.4%')), []);
+  assert.deepEqual(accents(table('메뉴', '**완료**')), []);
+});
+
+test('short explicit processes keep ordered list, literal arrow and natural language semantics', () => {
+  const list = '# 기록을 갱신하는 순서\n\n1. 질문을 모은다\n2. [사례](https://example.com)를 대조한다\n3. **안내문**을 고친다';
+  const result = preserved(list);
+  const sequence = findClass(result.body, 'md-sequence')[0];
+  assert.equal(result.autoVisual, 'sequence');
+  assert.equal(result.body.dataset.autoVisual, 'sequence');
+  assert.equal(sequence.tagName, 'ol');
+  assert.deepEqual(sequence.children.map(li => [li.tagName, li.textContent]), [
+    ['li', '질문을 모은다'], ['li', '사례를 대조한다'], ['li', '안내문을 고친다']
+  ]);
+  assert.equal(nodes(sequence).find(node => node.tagName === 'a').attrs.href, 'https://example.com');
+
+  const chain = '# 기록의 흐름\n\n**질문 수집** → [사례 대조](https://example.com) → 안내 갱신\n\n출처: 회고 기록.';
+  const chainSlide = preserved(chain);
+  const chainParagraph = findClass(chainSlide.body, 'md-chain')[0];
+  assert.equal(chainSlide.autoVisual, 'chain');
+  assert.equal(chainParagraph.tagName, 'p');
+  assert.equal(chainParagraph.dataset.connectors, 'authored');
+  assert.equal(chainParagraph.textContent, '질문 수집 → 사례 대조 → 안내 갱신');
+  assert.deepEqual(findClass(chainParagraph, 'md-flow-divider').map(node => node.textContent), [' → ', ' → ']);
+  assert.equal(findClass(chainSlide.body, 'markdown-body')[0].children[1].textContent, '출처: 회고 기록.');
+  const preview = findClass(preserved(chain, { preview: true }).body, 'md-chain')[0];
+  assert.equal(preview.textContent, chainParagraph.textContent);
+  assert.ok(!nodes(preview).some(node => node.tagName === 'a'));
+  assert.equal(nodes(preview).find(node => node.tagName === 'strong').textContent, '질문 수집');
+
+  const prose = '먼저 **질문**을 모은다, 다음으로 사례를 대조한다, 마지막으로 안내문을 고친다.';
+  const natural = findClass(preserved(prose).body, 'md-chain')[0];
+  assert.equal(natural.dataset.connectors, 'derived');
+  assert.equal(natural.textContent, prose.replaceAll('**', ''));
+  assert.deepEqual(findClass(natural, 'md-flow-step').map(node => node.textContent), [
+    '먼저 질문을 모은다,', '다음으로 사례를 대조한다,', '마지막으로 안내문을 고친다.'
+  ]);
+
+  for (const source of [
+    control('compose: document') + list,
+    control('compose: message') + chain,
+    '# 인기 순위\n\n1. 질문\n2. 사례',
+    '# 확인할 것\n\n1. 질문\n2. 사례',
+    '# 단계\n\n3. 질문\n4. 사례',
+    '# 단계\n\n1. 질문\n   - 하위 질문\n2. 사례',
+    '# 단계\n\n1. 질문\n2. ' + '긴'.repeat(25),
+    '먼저 질문을 모은다, 마지막으로 안내문을 고친다.',
+    '먼저 질문을 모은다. 다음으로 사례를 대조한다. 마지막으로 안내문을 고친다.',
+    '입구 → → 출구',
+    '기록 **질문 → 사례**를 적는다.',
+    '입구 → 출구\n\n- 예시'
+  ]) assert.equal(preserved(source).autoVisual, '');
+});
+
+test('positive same-unit comparison adds scaled bars to native table cells and leaves uncertain inputs native', () => {
+  function table(rows, first = '시작점', second = '소요 시간') {
+    return '| ' + first + ' | ' + second + ' |\n| --- | ---: |\n' +
+      rows.map(row => '| ' + row[0] + ' | ' + row[1] + ' |').join('\n');
+  }
+  const source = table([['직접 검색', '42.5초'], ['[색인](https://example.com)', '**0.5**초'], ['폴더', '0초']]) + '\n\n출처: 예시.';
+  const result = preserved(source, { contextualEmphasis: true });
+  assert.equal(result.autoVisual, 'comparison');
+  const wrapper = findClass(result.body, 'md-comparison')[0];
+  assert.equal(wrapper.tagName, 'div');
+  assert.equal(wrapper.tabIndex, 0);
+  const native = wrapper.children[0];
+  assert.equal(native.tagName, 'table');
+  assert.deepEqual(native.children.map(node => node.tagName), ['thead', 'tbody']);
+  assert.deepEqual(native.children[1].children.map(row => row.children.map(cell => cell.textContent)), [
+    ['직접 검색', '42.5초'], ['색인', '0.5초'], ['폴더', '0초']
+  ]);
+  assert.equal(nodes(native).find(node => node.tagName === 'a').attrs.href, 'https://example.com');
+  const bars = findClass(native, 'md-measure-bar');
+  assert.equal(bars[0].style['--md-share'], '100%');
+  assert.equal(parseFloat(bars[1].style['--md-share']), 100 * (0.5 / 42.5));
+  assert.equal(bars[2].style['--md-share'], '0%');
+  assert.equal(bars[1].dataset.tone, 'blue');
+  assert.ok(findClass(native, 'md-measure-track').every(node => node.attrs['aria-hidden'] === 'true'));
+  const explicit = findClass(preserved(control('tone: orange') + source, { contextualEmphasis: true, preview: true }).body, 'md-measure-bar');
+  assert.equal(explicit[1].dataset.selected, 'true');
+  assert.equal(explicit[1].dataset.tone, undefined);
+  assert.equal(preserved(table([['전', '5'], ['후', '**2**']], '조건', '시간 (ms)')).autoVisual, 'comparison');
+  assert.equal(preserved(table([['초안', '5초'], ['수정', '2초']], '코드 종류', '코드 표시 시간')).autoVisual, 'comparison');
+
+  const invalid = [
+    table([['전', '5'], ['후', '2']], '문서', '문서 번호'),
+    table([['발표', '5일'], ['수정', '2일']], '조건', '날짜'),
+    table([['전', '5'], ['후', '2']], '조건', '값'),
+    table([['1위', '5초'], ['2위', '2초']], '순위', '시간'),
+    table([['전', '5초'], ['후', '2분']]),
+    table([['전', '5초'], ['후', '2']], '조건', '시간 (초)'),
+    table([['전', '5초'], ['후', '2초']], '조건', '시간 (ms)'),
+    table([['전', '-5초'], ['후', '2초']]),
+    table([['전', '0초'], ['후', '0초']]),
+    table([['전', '999,999,999,999ms'], ['후', '2ms']]),
+    table([['전', '[5초](https://example.com)'], ['후', '2초']]),
+    control('compose: document') + source,
+    '| 비교 | 전 | 후 |\n| --- | ---: | ---: |\n| A | 9초 | 8초 |\n| B | 5초 | 4초 |'
+  ];
+  for (const input of invalid) {
+    const fallback = preserved(input, { contextualEmphasis: true });
+    assert.equal(fallback.autoVisual, '');
+    assert.equal(findClass(fallback.body, 'md-measure-bar').length, 0);
+  }
+});
+
 function preserved(source, options = {}) {
   const parsed = slide(source), before = structuredClone(parsed);
   freeze(parsed);
@@ -188,10 +321,33 @@ test('comparison gallery keeps two independent images and native labels in sourc
     assert.ok(figures.every(figure => figure.tagName === 'figure' && figure.children.find(node => node.tagName === 'figcaption').dataset.copyRole === 'figure-label'));
     assert.deepEqual(figures.map(figure => nodes(figure).find(node => node.tagName === 'figcaption').dataset.sourceLine), canonical.blocks.map(block => String(block.position.line)));
   }
-  assert.equal(preserved(content).composition, 'gallery', 'ordinary auto gallery still works');
   assert.equal(preserved(control('compose: gallery\nvariant: strip') + content).variant, 'strip');
   const ordinary = preserved(control('compose: gallery') + content);
   assert.ok(nodes(ordinary.body).filter(node => node.tagName === 'figcaption').every(node => node.dataset.copyRole === undefined), 'ordinary provenance captions do not acquire comparison-label semantics');
+});
+
+test('ordinary Markdown plans a comparison only for two separately captioned short figures', () => {
+  const first = '![첫 작업](first.svg "이번 답")';
+  const second = '![둘째 작업](second.svg "다시 쓸 지식")';
+  const result = preserved(first + '\n\n' + second);
+  assert.deepEqual([result.composition, result.variant, result.warnings.length], ['gallery', 'comparison', 0]);
+  assert.deepEqual(findClass(result.body, 'md-media').map(figure => {
+    const [image, caption] = figure.children;
+    return [image.attrs.src, caption.tagName, caption.dataset.copyRole, caption.textContent];
+  }), [
+    ['first.svg', 'figcaption', 'figure-label', '이번 답'],
+    ['second.svg', 'figcaption', 'figure-label', '다시 쓸 지식']
+  ]);
+  for (const content of [
+    first + '\n\n![둘째 작업](second.svg)',
+    first + '\n\n![둘째 작업](second.svg "   ")',
+    first + '\n\n![둘째 작업](second.svg "12345678901234567")',
+    first + ' ' + second,
+    first + '\n\n' + second + '\n\n관련 설명',
+    first + '\n\n' + second + '\n\n![셋째 작업](third.svg "자료 셋")'
+  ]) {
+    assert.notEqual(preserved(content).variant, 'comparison');
+  }
 });
 
 test('comparison rejects extra prose, mixed image paragraphs, wrong counts and non-gallery requests without loss', () => {

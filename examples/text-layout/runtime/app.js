@@ -3,6 +3,8 @@
   "use strict";
 
   var stage = document.getElementById("slideStage");
+  var imageSeries = [];
+  var imageTitlesMeasured = false;
   var model = window.STAGE_MODEL;
   if (!model) {
     stage.textContent = "deck-model.js를 불러오지 못했습니다. index.html의 스크립트 경로를 확인하세요.";
@@ -24,7 +26,11 @@
   var markdownSource = record(original) && original.format === "markdown-v1";
   var params = new URLSearchParams(location.search);
   var isPresenter = params.get("presenter") === "1";
+  var personalStyle = document.body.dataset.style === "personal";
   var themes = ["stage", "paper", "midnight"];
+  function pageTheme(theme) {
+    return !personalStyle && themes.indexOf(theme) >= 0 ? theme : "stage";
+  }
   var names = { blocks: "Markdown", cover: "표지", statement: "큰 문장", section: "섹션", compare: "비교", metric: "숫자", image: "이미지", demo: "데모", quote: "인용", steps: "단계", closing: "마무리", chart: "메시지와 차트", media: "전체 화면 시연", gallery: "이미지 갤러리", mosaic: "이미지 모자이크", results: "메시지와 결과", categories: "분류와 역할", bento: "혼합 결과 타일", "icon-wall": "아이콘월", "metric-pair": "두 수치 비교", visual: "데이터 시각화" };
   var tones = ["orange", "purple", "blue", "green", "yellow"];
   var itemTones = tones.concat("white");
@@ -51,8 +57,9 @@
   } catch (_) { /* Local storage can be unavailable for local files. */ }
   refreshValidation();
   var state = {
+    evidence: -1,
     index: Math.max(0, Math.min(deck.slides.length - 1, (parseInt(location.hash.slice(1), 10) || 1) - 1)),
-    mode: !isPresenter && document.body.dataset.view === "read" ? "read" : "present", editing: false, theme: themes.indexOf(deck.theme) >= 0 ? deck.theme : "stage"
+    mode: !isPresenter && document.body.dataset.view === "read" ? "read" : "present", editing: false, theme: pageTheme(deck.theme), themeLocked: personalStyle
   };
   var revision = Date.now();
   var saveTimer;
@@ -63,6 +70,7 @@
   var startedAt = Date.now();
   var lastRemoteState = null;
   var remoteConnected = false;
+  var remoteAllowsEvidence = false;
   var lastRemoteSeen = 0;
   var token = params.get("session") || "";
   if (!isPresenter) {
@@ -223,6 +231,145 @@
     return figure;
   }
 
+  // Selection is presentation state. Descriptions come from the authored media.
+  function installEvidence(article, slide) {
+    var nativeGroup = ["results", "gallery", "mosaic"].includes(article.dataset.layout);
+    if (!nativeGroup && !["gallery", "mosaic"].includes(article.dataset.composition)) return;
+    var figures = Array.from(article.querySelectorAll(nativeGroup
+      ? ".result-item, .gallery-item, .mosaic-item" : ".md-grid > .md-media"));
+    if (figures.length < 2 || figures.length > 6) return;
+    var descriptions = figures.map(function (figure) {
+      var img = figure.querySelector("img");
+      if (!img || figure.querySelector("video, a")) return "";
+      var caption = figure.querySelector("figcaption");
+      var alt = nativeGroup ? slide.items[Number(figure.dataset.itemIndex)].alt : img.alt;
+      return (alt || (caption && caption.textContent) || "").trim();
+    });
+    if (!descriptions.every(Boolean)) return;
+    var hasFeaturedDetail = state.themeLocked && article.dataset.layout === "results" && article.dataset.variant === "unframed";
+    if (hasFeaturedDetail) article.dataset.evidenceLayout = "detail";
+    figures.forEach(function (figure, index) {
+      figure.classList.add("evidence-item");
+      var button = element("button", "evidence-pick");
+      button.type = "button";
+      button.dataset.action = "evidence";
+      button.dataset.evidenceIndex = String(index);
+      button.dataset.description = descriptions[index];
+      button.setAttribute("aria-label", (index + 1) + ". " + descriptions[index]);
+      button.setAttribute("aria-pressed", "false");
+      button.title = "자료 강조 (" + (index + 1) + ")";
+      figure.append(button);
+      if (hasFeaturedDetail) {
+        var excerpt = slide.items[Number(figure.dataset.itemIndex)].evidenceExcerpt;
+        if (typeof excerpt === "string" && excerpt.trim()) button.dataset.excerpt = excerpt;
+      }
+    });
+    var note = element("div", hasFeaturedDetail ? "evidence-announcement sr-only" : "evidence-description");
+    note.setAttribute("role", "status");
+    note.setAttribute("aria-atomic", "true");
+    var copy = article.querySelector(".results-copy");
+    if (hasFeaturedDetail) {
+      var featuredCopy = element("div", "evidence-featured-copy");
+      featuredCopy.hidden = true;
+      featuredCopy.append(element("p", "evidence-detail-excerpt"), element("p", "evidence-detail-copy"));
+      copy.append(featuredCopy);
+      var featuredMedia = element("div", "evidence-featured-media");
+      featuredMedia.hidden = true;
+      featuredMedia.setAttribute("aria-hidden", "true");
+      article.querySelector(".results-grid").append(featuredMedia);
+      article.querySelector(".slide-inner").append(note);
+    } else if (copy && !slide.subtitle && !slide.source) {
+      var anchor = element("div", "evidence-anchor");
+      anchor.append(note);
+      copy.append(anchor);
+    } else article.querySelector(".slide-inner").append(note);
+  }
+
+  function paintFeaturedEvidence(article, button) {
+    var index = button?.dataset.evidenceIndex;
+    if (article.dataset.evidenceActive === index) return;
+    var media = article.querySelector(".evidence-featured-media");
+    var copy = article.querySelector(".evidence-featured-copy");
+    media.hidden = copy.hidden = !button;
+    if (!button) {
+      delete article.dataset.evidenceActive;
+      media.replaceChildren();
+      return;
+    }
+    article.dataset.evidenceActive = index;
+    var image = button.closest("figure").querySelector("img").cloneNode(false);
+    image.classList.add("evidence-featured-image");
+    image.alt = "";
+    image.style.transform = "none";
+    image.style.objectFit = "contain";
+    image.style.objectPosition = "center";
+    media.replaceChildren(image);
+    var excerpt = copy.querySelector(".evidence-detail-excerpt");
+    excerpt.textContent = button.dataset.excerpt || button.dataset.description;
+    var detail = copy.querySelector(".evidence-detail-copy");
+    detail.textContent = button.dataset.excerpt ? button.dataset.description : "";
+    detail.hidden = !detail.textContent;
+  }
+
+  function evidenceSlide() {
+    return isPresenter ? document.querySelector("#presenterCurrent .slide") : stage.children[state.index];
+  }
+
+  function protectEvidenceLastLine(note) {
+    if (!state.themeLocked || !note) return;
+    delete note.dataset.singleCharacterLastLine;
+    var text = note.firstChild;
+    if (!text || !text.data) return;
+    var characters = Array.from(text.data.matchAll(/[\p{L}\p{N}]/gu)).slice(-2);
+    if (characters.length !== 2) return;
+    var range = document.createRange();
+    var lines = characters.map(function (character) {
+      range.setStart(text, character.index);
+      range.setEnd(text, character.index + character[0].length);
+      return range.getClientRects()[0]?.top;
+    });
+    if (Number.isFinite(lines[0]) && Number.isFinite(lines[1]) && Math.abs(lines[1] - lines[0]) >= 1) {
+      note.dataset.singleCharacterLastLine = "true";
+    }
+  }
+
+  function paintEvidence(article, selected) {
+    if (!article) return;
+    var hasFeaturedDetail = article.dataset?.evidenceLayout === "detail";
+    var note = article.querySelector(hasFeaturedDetail ? ".evidence-announcement" : ".evidence-description");
+    if (!note) return;
+    var description = "";
+    var activeButton;
+    article.querySelectorAll(".evidence-pick").forEach(function (button, index) {
+      var active = index === selected;
+      button.setAttribute("aria-pressed", String(active));
+      if (active) {
+        activeButton = button;
+        description = button.dataset.description;
+        if (button.dataset.excerpt) description += " " + button.dataset.excerpt;
+      }
+    });
+    if (hasFeaturedDetail) paintFeaturedEvidence(article, activeButton);
+    if (note.textContent !== description) {
+      note.textContent = description;
+      if (state.themeLocked && !hasFeaturedDetail) requestAnimationFrame(function () { protectEvidenceLastLine(note); });
+    }
+  }
+
+  function chooseEvidence(selected) {
+    var article = evidenceSlide();
+    if (!article || state.mode !== "present" || state.editing || (isPresenter && !remoteAllowsEvidence)) return false;
+    var count = article.querySelectorAll(".evidence-pick").length;
+    if (!count || !Number.isInteger(selected) || selected < -1 || selected >= count) return false;
+    if (isPresenter) sendToAudience("evidence", { index: state.index, selected: selected });
+    else {
+      state.evidence = selected;
+      paintEvidence(article, selected);
+      syncPresenter();
+    }
+    return true;
+  }
+
   // Artwork is decorative geometry. All author-supplied words remain editable DOM fields.
   function artifactArt(kind) {
     var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -235,20 +382,20 @@
       svg.append(node);
     }
     if (kind === "cover") {
-      shape("rect", { width: 280, height: 180, fill: "#d8dee1" });
-      shape("circle", { cx: 60, cy: 100, r: 105, fill: "#80a9de" });
-      shape("circle", { cx: 205, cy: 180, r: 107, fill: "#e9b17c" });
-      shape("circle", { cx: 233, cy: -10, r: 43, fill: "#b6a4cd" });
-      shape("path", { d: "M-10 172C40 75 90 13 137 53S208 172 290 50", fill: "none", stroke: "#244b76", "stroke-width": 8 });
-      [[70, 62], [160, 79], [238, 115]].forEach(function (point) { shape("circle", { cx: point[0], cy: point[1], r: 8, fill: "#eeede5" }); });
+      shape("rect", { width: 280, height: 180, fill: "var(--personal-canvas, #d8dee1)" });
+      shape("circle", { cx: 60, cy: 100, r: 105, fill: "var(--personal-panel, #80a9de)" });
+      shape("circle", { cx: 205, cy: 180, r: 107, fill: "var(--personal-rule, #e9b17c)" });
+      shape("circle", { cx: 233, cy: -10, r: 43, fill: "var(--personal-panel, #b6a4cd)" });
+      shape("path", { d: "M-10 172C40 75 90 13 137 53S208 172 290 50", fill: "none", stroke: "var(--personal-muted, #244b76)", "stroke-width": 8 });
+      [[70, 62], [160, 79], [238, 115]].forEach(function (point) { shape("circle", { cx: point[0], cy: point[1], r: 8, fill: "var(--personal-action, #eeede5)" }); });
     } else if (kind === "waveform") {
       shape("path", { d: "M5 31V39M16 24V46M27 29V41M38 15V55M49 22V48M60 6V64M71 17V53M82 24V46M93 11V59M104 19V51M115 28V42M126 18V52M137 25V45M148 31V39M159 29V41", fill: "none", stroke: "currentColor", "stroke-width": 5, "stroke-linecap": "round" });
     } else if (kind === "quote") {
       shape("path", { d: "M0 32Q14 10 27 30T54 25", fill: "none", stroke: "currentColor", "stroke-width": 3 });
     } else {
-      shape("circle", { cx: 23, cy: 29, r: 22, fill: "#86a8d0" });
-      shape("circle", { cx: 37, cy: 19, r: 14, fill: "#e8ad7a" });
-      shape("path", { d: "M2 49Q27 1 52 49", fill: "none", stroke: "#2f557f", "stroke-width": 4 });
+      shape("circle", { cx: 23, cy: 29, r: 22, fill: "var(--personal-rule, #86a8d0)" });
+      shape("circle", { cx: 37, cy: 19, r: 14, fill: "var(--personal-canvas, #e8ad7a)" });
+      shape("path", { d: "M2 49Q27 1 52 49", fill: "none", stroke: "var(--personal-muted, #2f557f)", "stroke-width": 4 });
     }
     return svg;
   }
@@ -390,11 +537,11 @@
     article.dataset.layout = layout;
     article.dataset.hasTitle = slide.title ? "true" : "false";
     article.dataset.index = String(index);
-    article.dataset.theme = slide.theme || state.theme;
+    article.dataset.theme = state.themeLocked ? state.theme : slide.theme || state.theme;
     article.dataset.motion = motions.indexOf(slide.motion) >= 0 ? slide.motion : "fade";
     if (tones.indexOf(slide.tone) >= 0 || (layout === "blocks" && slide.tone === "neutral")) article.dataset.tone = slide.tone;
-    else if (layout === "blocks") article.dataset.tone = "blue";
-    if (slide.surface === "butter") article.dataset.surface = "butter";
+    else if (layout === "blocks" && !markdownSource) article.dataset.tone = "blue";
+    if (!state.themeLocked && slide.surface === "butter") article.dataset.surface = "butter";
     if (slide.align === "center") {
       article.dataset.align = "center";
       if (["cover", "statement", "section", "closing"].indexOf(layout) >= 0) article.classList.add("is-message");
@@ -408,12 +555,18 @@
     if (layout === "blocks") {
       if (!window.StageBlocks) body.append(element("p", "error-message", "blocks.js 경로를 확인하세요."));
       else {
-        var blockOptions = {preview: !!preview, sourcePath: deck.document && deck.document.sourcePath, onMediaChange: preview ? null : scheduleDiagnostics};
+        var blockOptions = {preview: !!preview, contextualEmphasis: markdownSource, sourcePath: deck.document && deck.document.sourcePath, onMediaChange: preview ? null : scheduleDiagnostics};
         blockOptions.index = index;
         blockOptions.total = deck.slides.length;
         if (window.StageBlocks.renderSlide) {
           var renderedBlocks = window.StageBlocks.renderSlide(slide, blockOptions);
           article.dataset.composition = renderedBlocks.composition;
+          if (preview && stage.children[index] && stage.children[index].hasAttribute("data-image-series")) {
+            article.dataset.imageSeries = stage.children[index].dataset.imageSeries;
+            article.style.setProperty("--series-title-height", stage.children[index].style.getPropertyValue("--series-title-height"));
+          }
+          if (markdownSource && (!slide.view || !slide.view.compose || slide.view.compose === "auto")) article.classList.add("is-auto-composed");
+          if (renderedBlocks.autoVisual) article.dataset.autoVisual = renderedBlocks.autoVisual;
           if (renderedBlocks.variant) article.dataset.variant = renderedBlocks.variant;
           if (renderedBlocks.quiet) article.classList.add("is-quiet");
           body.append(renderedBlocks.body);
@@ -743,12 +896,71 @@
       if (layout === "results" && slide.variant === "unframed") supportOwner.prepend(support);
       else supportOwner.append(support);
     }
+    if (slide.readingNote) {
+      var readingNote = element("aside", "stage-reading-note", slide.readingNote);
+      var materialLink = body.querySelector(".markdown-support");
+      if (materialLink) materialLink.before(readingNote);
+      else body.append(readingNote);
+    }
+    if (slide.sourceLabel) {
+      var labelTarget = body.querySelector(".md-copy > blockquote, .slide-title") || body.firstElementChild || body;
+      var sourceLabel = element("span", "stage-source-label", slide.sourceLabel);
+      if (slide.view && slide.view.variant === "quote-card") {
+        var separator = slide.sourceLabel.indexOf(" · ");
+        var lead = separator < 0 ? slide.sourceLabel : slide.sourceLabel.slice(0, separator);
+        var context = slide.sourceLabel.slice(lead.length);
+        sourceLabel.replaceChildren(element("strong", "stage-source-role", lead), document.createTextNode(context));
+      }
+      article.classList.add("has-source-label");
+      if (labelTarget === body) body.prepend(sourceLabel);
+      else labelTarget.before(sourceLabel);
+    }
     inner.append(body);
     var footer = element("footer", "slide-footer");
     footer.append(element("span", "slide-footer-label", deck.footer || deck.title), element("span", "slide-page", String(index + 1).padStart(2, "0")));
     inner.append(footer);
     article.append(inner);
     return article;
+  }
+
+  // Use the rendered composition so invalid slides, links and explicit layouts keep their own treatment.
+  function groupImageSlides() {
+    imageSeries = [];
+    imageTitlesMeasured = false;
+    if (!markdownSource || !getComputedStyle(stage).getPropertyValue("--group-image-slides").trim()) return;
+    var run = [];
+    Array.from(stage.children).forEach(function (slide) {
+      if (slide.matches('.is-auto-composed:is([data-composition="media"], [data-composition="gallery"]):not([data-variant])') &&
+          slide.querySelector(".markdown-composition:not([data-composition-warning]) > .md-heading") &&
+          slide.querySelector(".markdown-body > :is(.md-media, .md-grid):only-child")) {
+        run.push(slide);
+        if (run.length === 2) imageSeries.push(run);
+      } else run = [];
+    });
+    imageSeries.forEach(function (group) {
+      group.forEach(function (slide) { slide.dataset.imageSeries = group[0].dataset.index; });
+    });
+  }
+
+  function measureImageTitles() {
+    if (!imageSeries.length || state.mode !== "present") return;
+    var workspace = document.getElementById("workspace");
+    var heights = new Map();
+    workspace.classList.add("measuring-image-titles");
+    try {
+      // Read natural line boxes on the full-size canvas, including slides currently hidden for navigation.
+      imageSeries.forEach(function (group) {
+        var height = Math.max.apply(null, group.map(function (slide) {
+          return parseFloat(getComputedStyle(slide.querySelector(".md-heading")).height);
+        }));
+        heights.set(group[0].dataset.index, height);
+      });
+    } finally { workspace.classList.remove("measuring-image-titles"); }
+    document.querySelectorAll(".slide[data-image-series]").forEach(function (slide) {
+      var height = heights.get(slide.dataset.imageSeries);
+      if (height > 0) slide.style.setProperty("--series-title-height", height + "px");
+    });
+    imageTitlesMeasured = true;
   }
 
   function render() {
@@ -767,9 +979,14 @@
     }
     document.getElementById("themeSelect").value = state.theme;
     stage.replaceChildren();
-    deck.slides.forEach(function (slide, index) { stage.append(renderSlide(slide, index, false)); });
+    deck.slides.forEach(function (slide, index) {
+      var article = renderSlide(slide, index, false);
+      if (!isPresenter) installEvidence(article, slide);
+      stage.append(article);
+    });
     document.getElementById("workspace").hidden = isPresenter;
     document.getElementById("presenterWorkspace").hidden = !isPresenter;
+    groupImageSlides();
     if (isPresenter) {
       document.querySelector(".app-header").hidden = true;
       document.querySelectorAll('[data-action="export"], [data-action="presenter"]').forEach(function (button) { button.hidden = true; });
@@ -780,6 +997,8 @@
   }
 
   function updateActive(scroll) {
+    if (!imageTitlesMeasured) measureImageTitles();
+    if (!isPresenter && (state.mode !== "present" || state.editing)) state.evidence = -1;
     Array.from(stage.children).forEach(function (slide, index) {
       var active = index === state.index;
       slide.classList.toggle("is-active", active);
@@ -806,6 +1025,10 @@
     document.getElementById("modeButton").textContent = state.mode === "read" ? "발표 모드" : "읽기 모드";
     document.getElementById("announcer").textContent = (state.index + 1) + " / " + deck.slides.length + ", " + slideName(state.index);
     if (isPresenter) renderPresenter();
+    else {
+      paintEvidence(evidenceSlide(), state.evidence);
+      syncPresenter();
+    }
     requestAnimationFrame(fitTextLayouts);
     if (scroll && state.mode === "read") stage.children[state.index].scrollIntoView({ behavior: motionPreference && motionPreference.matches ? "instant" : "smooth", block: "start" });
     scheduleDiagnostics();
@@ -841,6 +1064,7 @@
       if (width && height) viewport.style.setProperty("--stage-scale", String(Math.max(0.05, Math.min((width - 24) / 1600, (height - 24) / 900))));
     });
     fitTextLayouts();
+    if (state.themeLocked) protectEvidenceLastLine(evidenceSlide()?.querySelector(".evidence-description"));
     scheduleDiagnostics();
   }
 
@@ -1059,13 +1283,16 @@
       sendToAudience("navigate", { index: index });
       return;
     }
+    if (state.index !== index) {
+      if (!isPresenter && state.evidence !== -1) paintEvidence(evidenceSlide(), -1);
+      state.evidence = -1;
+    }
     state.index = index;
     if (!isPresenter) {
       try { history.replaceState(null, "", "#" + (index + 1)); } catch (_) { location.hash = String(index + 1); }
       revision = Date.now();
     }
     updateActive(true);
-    syncPresenter();
   }
 
   function finiteJson(key, value) {
@@ -1182,7 +1409,8 @@
 
   function syncPresenter() {
     if (isPresenter || !presenterWindow || presenterWindow.closed) return;
-    post(presenterWindow, "state", { deck: rawDeck, index: state.index, theme: state.theme, revision: revision, startedAt: startedAt });
+    post(presenterWindow, "state", { deck: rawDeck, index: state.index, theme: state.theme, revision: revision, startedAt: startedAt,
+      evidence: state.evidence, allowsEvidence: state.mode === "present" && !state.editing });
   }
 
   function renderPresenter() {
@@ -1192,6 +1420,10 @@
     next.replaceChildren();
     var currentStage = element("div", "slide-stage");
     var currentSlide = renderSlide(deck.slides[state.index], state.index, true);
+    if (remoteAllowsEvidence) {
+      installEvidence(currentSlide, deck.slides[state.index]);
+      paintEvidence(currentSlide, state.evidence);
+    }
     currentSlide.classList.add("is-active");
     currentStage.append(currentSlide);
     current.append(currentStage);
@@ -1215,8 +1447,10 @@
       if (event.source !== window.opener || message.kind !== "state") return;
       if (!owns(message, "deck")) return;
       var remoteIndex = Math.max(0, Number(message.index) || 0);
-      var remoteTheme = themes.indexOf(message.theme) >= 0 ? message.theme : "stage";
-      var changed = lastRemoteState !== message.revision || state.index !== remoteIndex || state.theme !== remoteTheme;
+      var remoteTheme = pageTheme(message.theme);
+      var changed = lastRemoteState !== message.revision || state.index !== remoteIndex || state.theme !== remoteTheme || remoteAllowsEvidence !== message.allowsEvidence;
+      remoteAllowsEvidence = message.allowsEvidence === true;
+      state.evidence = Number.isInteger(message.evidence) ? message.evidence : -1;
       if (changed) {
         rawDeck = clone(message.deck);
         refreshValidation();
@@ -1229,11 +1463,13 @@
       lastRemoteSeen = Date.now();
       document.getElementById("presenterConnection").textContent = "발표 화면과 연결됨";
       if (changed) render();
+      else paintEvidence(evidenceSlide(), state.evidence);
     } else {
       if (message.kind === "hello" && (!presenterWindow || presenterWindow.closed)) presenterWindow = event.source;
       if (event.source !== presenterWindow) return;
       if (message.kind === "hello") syncPresenter();
       if (message.kind === "navigate" && Number.isInteger(message.index)) goTo(message.index, true);
+      if (message.kind === "evidence" && message.index === state.index) chooseEvidence(message.selected);
       if (message.kind === "timer") { startedAt = Date.now(); syncPresenter(); }
     }
   });
@@ -1246,6 +1482,13 @@
     var button = event.target.closest("[data-action]");
     if (!button || button.disabled) return;
     var action = button.dataset.action;
+    if (action === "evidence") {
+      var selection = Number(button.dataset.evidenceIndex);
+      chooseEvidence(selection === state.evidence ? -1 : selection);
+      // A pointer cue should leave Space available to advance the talk.
+      if (event.detail > 0) button.blur();
+      return;
+    }
     if (action === "current-data") { event.preventDefault(); showCurrentData(); return; }
     if (action === "previous") goTo(state.index - 1);
     if (action === "next") goTo(state.index + 1);
@@ -1276,7 +1519,7 @@
       try { localStorage.removeItem(storageKey); } catch (_) { /* Optional storage. */ }
       rawDeck = clone(original);
       refreshValidation();
-      state.theme = themes.indexOf(deck.theme) >= 0 ? deck.theme : "stage";
+      state.theme = pageTheme(deck.theme);
       state.index = Math.min(state.index, deck.slides.length - 1);
       state.editing = false;
       revision = Date.now();
@@ -1289,7 +1532,8 @@
   });
 
   document.getElementById("themeSelect").addEventListener("change", function (event) {
-    state.theme = event.target.value;
+    if (personalStyle) return;
+    state.theme = pageTheme(event.target.value);
     deck.theme = state.theme;
     render();
     persist();
@@ -1318,7 +1562,7 @@
     // Native media controls own arrows, Home/End, Space, and other shortcuts.
     if (event.target.closest("video, audio")) return;
     // Focused readable-data regions own native scrolling; the slide must not navigate.
-    if (event.target.closest(".visual-table-scroll, .visual-plot[tabindex='0'], .blocks-scroll") && ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End", "PageUp", "PageDown", " "].indexOf(event.key) >= 0) return;
+    if (event.target.closest(".visual-table-scroll, .visual-plot[tabindex='0'], .blocks-scroll, .evidence-description") && ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End", "PageUp", "PageDown", " "].indexOf(event.key) >= 0) return;
     var editing = event.target.closest("[contenteditable=plaintext-only], [contenteditable=true], input, textarea, select");
     if (editing && !currentDialog) {
       if (event.key === "Escape" && state.editing) { event.preventDefault(); toggleEdit(); document.getElementById("editButton").focus(); }
@@ -1343,6 +1587,8 @@
       }
       return;
     }
+    if (/^[1-6]$/.test(event.key) && chooseEvidence(Number(event.key) - 1)) { event.preventDefault(); return; }
+    if ((event.key === "0" || event.key === "Escape") && state.evidence !== -1 && chooseEvidence(-1)) { event.preventDefault(); return; }
     if (["ArrowRight", "ArrowDown", "PageDown", " "].indexOf(event.key) >= 0) {
       if (event.key === " " && event.target.closest("button,a,video")) return;
       event.preventDefault(); goTo(state.index + 1);
@@ -1392,6 +1638,10 @@
   createDiagnostics();
   createVisualEditor();
   render();
+  if (document.fonts) document.fonts.ready.then(function () {
+    measureImageTitles();
+    if (state.themeLocked) protectEvidenceLastLine(evidenceSlide()?.querySelector(".evidence-description"));
+  });
   if (!isPresenter && state.mode === "read" && location.hash) requestAnimationFrame(function () {
     stage.children[state.index].scrollIntoView({behavior: "instant", block: "start"});
   });
