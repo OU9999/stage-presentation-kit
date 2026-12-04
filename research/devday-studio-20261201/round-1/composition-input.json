@@ -1,0 +1,126 @@
+{
+  "reviewer": "/root/jury/composition",
+  "lens": "composition",
+  "reviewedAt": "2026-12-01T07:22:26.743Z",
+  "references": [
+    {
+      "url": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=90s",
+      "frame": "research/devday-fidelity-20261116/evidence/official-XkKdbPhIvbY-90.png",
+      "observation": "검은 무대에서 축과 창 크기를 맞춘 두 자료에 시선이 먼저 가고, 창 안의 한두 아이콘 대 여러 평행 칸에서 비교가 시작된다. 아래 짧은 캡션이 그 차이를 이름 붙인다. LLM Wiki는 각 안의 문서가 글로 조밀해 비교 이름이 앞에 있을 때 훑기 쉽다."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1440s",
+      "frame": "research/devday-fidelity-20261116/evidence/official-Fls_onRviPM-1440.png",
+      "observation": "왼쪽 큰 연구 문서가 출처 자리를 차지하고 오른쪽 밝은 인용면은 그 역을 따옴표와 별도 면으로 즉시 알린다. 현재 오른쪽은 발표 요약이어서 기존 ‘발표자 요약’의 활자 위계로 지위를 먼저 밝혀야 한다. 원본의 밝은 자료 표면은 이 장면의 원자료에 속한다."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1500s",
+      "frame": "research/devday-fidelity-20261116/evidence/official-Fls_onRviPM-1500.png",
+      "observation": "왼쪽 주장과 오른쪽 작업 화면 네 개가 함께 보이고 한 번에 둘러볼 수 있다. 오른쪽 각 면의 모양과 콘텐츠가 근거의 종류를 다르게 읽힌다. LLM Wiki는 가상의 네 자료를 가리켜 세부 내용도 읽게 하므로 기본 모음 뒤에 선택 확대 단계가 성립한다."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1260s",
+      "frame": "research/devday-fidelity-20261116/evidence/official-Fls_onRviPM-1260.png",
+      "observation": "중앙의 아주 큰 Ultrafast와 바로 아래 읽히는 사용 영역이 같은 축 안에서 두 계층을 이룬다. 가장 옅은 수치 행은 뒤따른다. 4장처럼 여러 자료에서 한 이름으로 넘어갈 때 큰 여백과 한 보조행으로 밀도를 바꾸는 근거다."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=210s",
+      "frame": "research/devday-fidelity-20261116/evidence/official-XkKdbPhIvbY-210.png",
+      "observation": "중앙 Codex, 한 가는 원 위의 둥근 표식, 각 표식 옆 항목 이름을 같은 시선으로 이어 읽는다. 화살촉 없이 연결의 소속을 보이는 힘은 짧은 이름–표식 거리에서 나온다. LLM Wiki는 고리에 한 범주를 놓는 대신 세 문서 사이의 서로 다른 관계를 읽혀야 한다."
+    }
+  ],
+  "calibration": {
+    "candidates": [
+      "research/devday-studio-20261201/trials/K.png",
+      "research/devday-studio-20261201/trials/M.png",
+      "research/devday-studio-20261201/trials/T.png"
+    ],
+    "finding": "K의 왼쪽 ‘30분이라면 무엇을 더 읽고 확인할까?’가 먼저 잡히고, 오른쪽으로 한 번 가면 같은 질문이 안내문에서 어느 항목에 속하는지 실제 글자와 맥락을 확인할 수 있다. 아래의 네 그림은 짧은 주황선으로 자료 선택이 이어지는 자리처럼 보인다. 한 화면에 같은 질문이 두 번 있어 시선이 갈릴 여지는 있지만 발표 큰 인용→자료 관계를 받아들일 수 있다. M은 오른쪽 아래 질문을 주황 ㄴ자와 자료 하단에 붙여 출처를 찾기 쉽지만, 본 모음에서 자료 글자는 여전히 작고 추가 설명이 아래 여백을 압박해 첫눈에는 왼쪽 제목에서 한참 내려가야 한다. T의 흰 두 행은 먼저 들어오지만 하단이 장의 두 번째 큰 제목처럼 보이고, 오른쪽 아래 자료 안에서 실제 문장이 있는 지점을 다시 찾게 한다. 구성은 K의 선택된 자료 확대와 아래 네 자리 보존을 우선한다. 처음부터 모음을 다 보는 장면에서 선택 장면으로 갈 때 제목과 양쪽 축이 어떻게 이어지는지 확인이 필요하다. K 1280×720, M/T 1287×724의 미세한 픽셀 차이는 비교 조건에 남겼고 이번 선택은 진입 위치와 읽는 순서에 근거했다."
+  },
+  "rows": [
+    {
+      "slide": 2,
+      "status": "approved",
+      "reason": "‘이번 답’과 ‘다시 쓸 지식’을 자료 면보다 위에 같은 축으로 읽고 왼쪽 한 번의 질문·답과 오른쪽 남는 계획·연결을 비교한다. 두 자료의 본문도 발표 크기로 읽을 만하다.",
+      "visualObservation": "1장의 중앙 주장에서 2장의 두 면으로 보는 대상이 바뀌고 두 위쪽 이름이 같은 높이로 이를 안내한다. 왼쪽 주황 ‘질문’과 오른쪽 파란 개념명이 각 영역의 둘째 초점에 머문다. 3장으로 가면 방금 읽은 문제와 관련된 조건 메모 및 발표자 요약으로 비교가 좁아진다. Codex 01:30도 두 근거 면을 같은 크기로 보여 주고, 배치를 훑은 뒤 서로 다른 작동을 대조한다.",
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4d7elb#2",
+      "referenceUrl": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=90s",
+      "action": "스튜디오에서 현재 장 1을 선택하고 Next로 1→2→3을 넘겼다. Codex 01:30 프레임과 현재 1280×720 파일을 각각 열었다.",
+      "rechecks": {
+        "A02-1": {
+          "outcome": "corrected",
+          "observation": "두 대조 이름은 각각 자료 왼쪽 기준선 바로 위에 같은 높이로 있다. ‘질문’과 ‘처음 계획’ 본문을 읽기 전에 대조 항목을 알 수 있다."
+        }
+      }
+    },
+    {
+      "slide": 3,
+      "status": "needs-changes",
+      "reason": "원문이 커졌고 요약 표시와 본문 사이 간격도 좁아졌다. 그래도 첫눈에 밝고 큰 오른쪽 1인칭 문장만 발언처럼 읽혀, 텍스트의 지위를 알아보려면 작은 회색 행 끝의 ‘발표자 요약’으로 눈을 되돌려야 한다.",
+      "visualObservation": "2장의 같은 높이 제목 둘에서 3장으로 넘어갈 때 왼쪽 원문의 표지는 먼저 나타나는 높이에 있고 본문 세 행과 파일명이 한 묶음이다. 오른쪽은 시선이 x≈659의 첫 흰 줄부터 세 줄로 내려간다. 이때 회색 ‘가상 진행자의 요청 · 발표자 요약’ 뒤의 역할은 별도 확인을 요구한다. Keynote 24:00은 인용 대상의 소속과 지위를 표면 및 따옴표가 먼저 알린다. 현재의 검은 무대와 두 텍스트를 살리면서 요약 역할도 첫 구절과 같은 읽기 영역에 들어와야 한다.",
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4d7elb#3",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1440s",
+      "action": "스튜디오 2→3과 1280×720 단독 Stage에서 Next 2→3을 각각 조작했다. 단독 전환이 끝난 캡처와 Keynote 24:00 프레임을 열어 첫 시선을 대조했다.",
+      "rechecks": {
+        "A03-1": {
+          "outcome": "retained",
+          "observation": "이전보다 왼쪽 원문이 커지고 오른쪽 라벨과 본문 간격이 일부 줄었다. 실제 전환에서 큰 1인칭 요약을 먼저 발언으로 읽는 순서는 남아 있다. 오른쪽 회색 줄 끝에서만 발표자 요약임을 확인한다."
+        }
+      },
+      "nextAction": "기존 ‘발표자 요약’ 부분의 굵기와 대비를 높이고 첫 행 가까이 두는 국소 시안을 비교한다. 원문 세 줄·파일명, 오른쪽 문구와 세 줄의 호흡을 유지한 채 2→3 도착에서 두 지위를 각자 첫 읽기에 알아볼 수 있는지 다시 판정한다."
+    },
+    {
+      "slide": 4,
+      "status": "approved",
+      "reason": "기본에서 네 작업의 종류를 모두 보고, 첫 선택에서는 큰 핵심 문장과 확대된 자료 한 점을 함께 읽는다. 이후 1~4의 자료 띠와 확대 자리 좌표가 그대로여서 한 번에 하나를 짚고, 0은 원래 모음으로 돌아온다.",
+      "visualObservation": "기본은 왼쪽 두 행과 오른쪽 2×2, 선택 후에는 같은 왼쪽 시작선의 제목이 작아져 핵심 문장을 내주고 오른쪽 넓은 자리에 대응 자료가 온다. 하단 짧은 ㄴ자와 활성 타일의 소속이 같은 위치의 네 선택에서 이어진다. 1에서 ‘6–11분’과 ‘한 연결의 근거 찾기’를 읽었다. 2에서 파란 관계와 목적지, 3에서 노트 본문과 파란 링크, 4에서 ‘남길 기록’ 아래 다음 질문을 큰 문장과 확대된 안내 양쪽으로 읽었다. DevDay 25:00이 기본 네 자료의 다른 표면을 한 장에서 펼치고, 제니퍼 5장의 실제 QA 기록은 고정 자리에 자동으로 들어온다. 현재는 준비된 가상 자료를 임의 선택해 한 작업의 문장까지 읽히므로 확대와 초기 모음이 모두 역할을 갖는다.",
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4d7elb#4",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1500s",
+      "action": "스튜디오 DevDay·제니퍼·작업 전후를 전환했다. 내장 현재 발표에서 기본→일정표→지도→질문→안내→전체를 실제 버튼으로 조작했다. 축소 iframe에서 지도 자체를 포인터로 찍고 숫자 0으로 다시 해제했다. 네 선택과 기본·해제의 표준 1280×720 PNG 및 제니퍼 5장 첫 요청·완료를 직접 열었다.",
+      "rechecks": {
+        "A04-1": {
+          "outcome": "corrected",
+          "observation": "선택 설명 밑의 큰 핵심 문구와 같은 내용을 확인할 확대 자료가 한 화면의 주 초점을 이룬다. 기본→첫 선택에서 2×2가 하단 띠로 재조판되지만 선택 1~4에서는 각 타일 좌표가 고정되고 전체로 돌아가면 원래 모음이 열린다."
+        },
+        "A04-2": {
+          "outcome": "corrected",
+          "observation": "각 선택의 표시가 현재 하단 타일 왼쪽 아래에 붙는 짧은 ㄴ자라, 모두 열린 지도·안내에도 밑줄을 별도 구획으로 읽지 않는다. 타일 내부의 기존 주황 강조와 바깥 ㄴ자는 위치·모양이 다르고, 확대된 본자료도 함께 바뀐다."
+        },
+        "A04-3": {
+          "outcome": "corrected",
+          "observation": "1의 실제 확대 표에서 시간과 해당 할 일을 같은 행으로 읽었고 4의 실제 확대 안내에서 ‘다음 질문’ 아래 ‘30분이라면 무엇을 더 읽고 확인할까?’를 확인했다. 2·3의 글자에도 확대가 적용되며, 원래 네 타일 탐색을 계속 사용할 수 있다."
+        }
+      }
+    },
+    {
+      "slide": 5,
+      "status": "approved",
+      "reason": "4장의 자료에서 중앙 이름으로 시선이 모이고 ‘마크다운 위키’까지 같은 줄에서 이어 읽힌다. 늘어난 정의의 무게가 이름을 중심으로 둔다.",
+      "visualObservation": "DevDay 21:00의 크고 좁은 이름 아래 한 설명 행처럼 이름과 정의가 가운데 한 덩어리를 이룬다. 4장에서 실제 예시를 본 뒤 5장에서 그 방법의 이름을 붙이고 6장에서 가상의 준비 역할 두 행으로 전환한다. 새 정의 행은 짧고 간격이 줄어 중심에서 눈을 많이 내리지 않아도 들어온다.",
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4d7elb#5",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1260s",
+      "action": "스튜디오 Next로 4→5→6을 진행하고 Keynote 21:00 원본과 5장 표준 화면을 잘라 열어 정의의 읽는 순서를 확인했다.",
+      "rechecks": {
+        "A05-1": {
+          "outcome": "corrected",
+          "observation": "제목과 같은 가운데 축에서 한 줄 정의가 커지고 가까워져 ‘AI와 함께 자료를 엮는 마크다운 위키’를 이어 읽는다. 여전히 이름이 가장 크고 다른 내용이 없어 한 번 쉬어가는 장이다."
+        }
+      }
+    },
+    {
+      "slide": 7,
+      "status": "approved",
+      "reason": "아래 ‘현재 계획’이 주역인 채 세 쌍을 더 짧게 따라갈 수 있다. 여섯 끝점과 관계명이 각 대상 가까이에서 갈라져 있고 8장의 ‘입문자와 15분 동안’으로 계획이 이어진다.",
+      "visualObservation": "6장 아래 AI 행의 비교와 계획이 상단 우측 문서와 아래 중앙 계획으로 이동한다. 현재 화면의 위 가로선은 약 330px로 짧아지고 아래 계획 면은 이전보다 올라와, ‘개념의 근거’를 확인하고 양쪽의 ‘읽을 메모’, ‘선택 기준’이 있는 변을 한 번에 훑을 수 있었다. 아래 두 사선은 짧은 수평선으로 카드 좌우 서로 다른 점에서 끝난다. Codex 03:30처럼 가까운 이름과 둥근 끝점이 시선을 안내하되 현재 세 관계에는 화살촉이 없다. 8장은 역할 기록과 같은 왼쪽 기준선으로 돌아가고 주황 갱신 행이 같은 계획을 다시 구체화한다.",
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4d7elb#7",
+      "referenceUrl": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=210s",
+      "action": "스튜디오 Next로 6→7→8을 진행해 새 관계도 자산이 열린 것을 확인했다. Codex 03:30 및 현재 6·7·8의 표준 1280×720 장을 각각 열어 연결과 흐름을 대조했다.",
+      "rechecks": {
+        "A07-1": {
+          "outcome": "corrected",
+          "observation": "상변의 양 끝을 중앙으로 당기고 계획 면을 올려 빈 중앙의 이동 거리를 줄였다. 양옆 단서와 선은 닿지 않으며 여섯 원과 계획 면의 서로 다른 두 접점, 세 무방향 연결을 그대로 읽는다."
+        }
+      }
+    }
+  ]
+}

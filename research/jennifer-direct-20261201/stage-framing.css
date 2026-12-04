@@ -1,0 +1,4 @@
+/* Present the native 1600 × 900 Stage at the comparison viewport's 1280 × 720.
+   The underlying slide, fonts, interactions and layout rules are the running deck. */
+body[data-mode="present"] .workspace{position:fixed;inset:0;padding:0;width:100vw;height:100vh;z-index:100;background:#080808}
+#slideStage.slide-stage{transform:translate(-50%,-50%) scale(.8);box-shadow:none}

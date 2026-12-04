@@ -1,0 +1,76 @@
+{
+  "reviewer": "/root/jury/art",
+  "source": "talks/llm-wiki/slides.md",
+  "scenes": [
+    {
+      "slide": 2,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4di78f#2",
+      "referenceUrl": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=90s",
+      "frameSha256": "6f3f9476e24b1c804d58c08a2f3f0417f63bdb838e81e124b075f1b309ce800b",
+      "observation": "1장의 중앙 큰 주황 선언에서 왼쪽과 오른쪽으로 시야가 열리면서, 자료 앞의 두 흰 캡션이 함께 보인다. 왼쪽 주황 ‘질문’이 더 눈에 걸려도 이미 그 위에서 ‘이번 답’을 읽을 수 있고, 오른쪽 파란 문서명과 세부 선은 자신의 차콜 면 안에 묶인다.",
+      "action": "현재 전체 발표에서 1장을 열고 실제 다음 장 버튼으로 2장에 도착했다. Studio DevDay 모드의 평행 비교를 조작한 뒤 표준 1280×720 slide-02.png를 직접 열었다. 수정판에서 실제 1→2를 다시 넘겼고 1차·2차 표준 slide-02.png의 동일 SHA를 대조했다."
+    },
+    {
+      "slide": 3,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4di78f#3",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1440s",
+      "frameSha256": "a0ebac13cdbb6f1e533b3325767aeeec0832996ceff231e2567beae1a28b6217",
+      "observation": "오른쪽의 흰 역할명이 세 행의 첫 획 바로 위 정렬선에서 먼저 잡혔다. 같은 행 오른쪽의 회색 ‘가상 진행자의 요청’이 역할보다 뒤로 물러나고, 아래 세 행은 한 호흡으로 이어진다. 왼쪽은 회색 원문 라벨에서 본문 세 행, 같은 시작선의 파일명으로 내려가 이름과 표기가 자료에 속한다.",
+      "action": "새 Studio 3장을 열고 다음 버튼을 눌렀다. 같은 빌드의 본편 1→2→3으로 직접 넘긴 뒤 1280×720 live PNG와 표준 slide-03.png 양쪽을 직접 읽었다."
+    },
+    {
+      "slide": 4,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4di78f#4",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1500s",
+      "frameSha256": "eb924cccd38fcc8fd605fd83a610944b498f768ae809e6d5434afec4960bef43",
+      "observation": "시작 화면에서 왼쪽 두 행과 표·지도·노트·안내가 보인다. 선택 2는 오른쪽 확대 지도의 흰 ‘스터디 위키의 입구’에서 세 경로와 ‘질문 노트’, ‘15분 활동안’ 끝점으로 읽고, 왼쪽 회색 관계 설명은 두 행으로 덧붙는다. 선택 1의 일정표에서 6–11분 행과 ‘한 연결의 근거 찾기’, 3에서 원고 구절과 파란 근거 세 줄, 4에서 체크 항목과 다음 질문을 읽었다. 네 선택 동안 하단 모서리 표시만 고정 레일을 따라 움직이고 0에서 원래 격자가 돌아온다.",
+      "action": "Studio의 DevDay·제니퍼·작업 전후와 슬롯 선택을 직접 조작했다. 수정판 본편에서 0→2→1→3→4→0 키, 지도 클릭→안내 클릭→0을 수행하고 별도의 1280×720 live PNG를 읽었다. slide-04·select-1~4·clear 표준 PNG를 직접 열어, 실제 자료 네 개와 첫 회 중복 제목의 해소를 대조했다. 제니퍼 5장 원본의 실제 제품 QA 화면과 가상 스터디 자료를 구별했다."
+    },
+    {
+      "slide": 5,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4di78f#5",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1260s",
+      "frameSha256": "fd045fc3df65adb863c57768dd827a3eac5fc6ea8f647e93ca7f6b1f285aa990",
+      "observation": "큰 이름의 굵은 흰 획이 먼저 닿고 바로 아래 ‘AI와 함께 자료를 엮는 마크다운 위키’가 화면 한가운데에서 한 줄로 붙는다. 정의는 충분히 넓고 밝지만 이름보다 가벼워 첫 초점을 빼앗지 않는다. 다음 장의 좌측 사람·AI 두 행으로 넘어가며 축과 밀도가 달라진다.",
+      "action": "현재 본편에서 4장의 선택을 해제한 뒤 실제 다음 버튼으로 5→6을 확인하고, 표준 slide-05.png를 직접 열었다. 수정판의 4장 선택을 해제하고 4→5→6을 다시 넘겼으며 1차·2차 표준 slide-05.png의 동일 SHA를 대조했다."
+    },
+    {
+      "slide": 7,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4di78f#7",
+      "referenceUrl": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=210s",
+      "frameSha256": "79f350c5c5e7117c05fedcaef963a676539260f9757fdb4c7ad6092e2193d485",
+      "observation": "상변 ‘개념의 근거’는 두 상부 문서 사이에 있고 ‘읽을 메모’와 ‘선택 기준’은 사선 굴곡의 안쪽에 있다. 위 양끝은 이름 묶음 바로 옆에 있고 아래 양끝은 계획 면의 서로 다른 변에 닿는다. 높아진 계획의 크고 굵은 두 행이 아래 검은 중심을 잡는다. 6장의 AI 행 ‘개념과 비교를 계획에 연결’에서 그림으로 펼쳐진 뒤 ‘입문자와 15분’이 8장 주황 행으로 돌아온다.",
+      "action": "현재 본편 실제 다음 버튼으로 6→7→8을 넘기고 7장의 SVG 및 보이는 여섯 점을 확인했다. 표준 slide-07.png와 공식 Codex의 열린 관계 장면을 직접 대조했다. 수정판에서 6→7→8을 다시 넘겼으며 1차·2차 표준 slide-07.png의 동일 SHA를 대조했다."
+    }
+  ]
+}

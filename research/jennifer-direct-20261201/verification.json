@@ -1,0 +1,315 @@
+{
+  "repository": "https://github.com/jennifersoft/jennifer-ai-showcase",
+  "commit": "8392bd99256eaf043a1e15a44cdf817c473033e8",
+  "pristine": true,
+  "sha256": {
+    "originalServedHtml": "daf2d30414ba8d5dc58f4d7a1957f069cb4c2f2b378faee9db4ad8084e4eb0b1",
+    "experimentServedHtml": "211fe5f9f44e27645a90b2d1c78e5839277209f4924c0adb1ba75d76f6702cfb",
+    "unchangedUpstreamEngine": "f3f2ad45faf0350ee16930031f7282f1f524aab3fdaab91609da966673ad5a18",
+    "currentMarkdown": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e"
+  },
+  "routes": {
+    "original": "http://127.0.0.1:4333/slides/japan-2026",
+    "current": "http://127.0.0.1:4321/presentations/llm-wiki/",
+    "experiment": "http://127.0.0.1:4334/slides/llm-wiki-jennifer"
+  },
+  "browser": {
+    "client": "ego-browser",
+    "canvas": [
+      1280,
+      720
+    ],
+    "allSlidesVisited": {
+      "original": 20,
+      "variant": 11,
+      "current": 11
+    },
+    "activeSlideImagesDecoded": {
+      "original": 5,
+      "variant": 8,
+      "current": 8
+    },
+    "comparisonControls": {
+      "mapOriginal": {
+        "hash": "#s17",
+        "on": "s-mcp-arch",
+        "n": "17 / 20",
+        "step": "",
+        "visible": 0,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "top": 0,
+          "right": 1280,
+          "bottom": 720,
+          "left": 0
+        }
+      },
+      "mapCurrent": {
+        "hash": "#7",
+        "index": "6",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ]
+      },
+      "originalAdvanced": {
+        "hash": "#s18",
+        "on": "s-mcp",
+        "n": "18 / 20",
+        "step": "▸ 3/3",
+        "visible": 0,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "top": 0,
+          "right": 1280,
+          "bottom": 720,
+          "left": 0
+        }
+      },
+      "mapVariant": {
+        "hash": "#s7",
+        "on": "wiki-relationship",
+        "n": "7 / 11",
+        "step": "",
+        "visible": 0,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1280,
+          "height": 720,
+          "top": 0,
+          "right": 1280,
+          "bottom": 720,
+          "left": 0
+        }
+      },
+      "stageSelected": {
+        "hash": "#4",
+        "index": "3",
+        "selected": "2",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ]
+      },
+      "start": [
+        [
+          "screens/variant-evidence-start.png",
+          1280,
+          720
+        ],
+        [
+          "screens/current-evidence-start.png",
+          1280,
+          720
+        ]
+      ],
+      "end": [
+        [
+          "screens/variant-evidence.png",
+          1280,
+          720
+        ],
+        [
+          "screens/current-evidence.png",
+          1280,
+          720
+        ]
+      ],
+      "large": "screens/current-evidence.png",
+      "opening": [
+        [
+          "screens/variant-opening.png",
+          1280,
+          720
+        ],
+        [
+          "screens/current-opening.png",
+          1280,
+          720
+        ]
+      ],
+      "originalOpening": [
+        [
+          "screens/original-opening.png",
+          1280,
+          720
+        ],
+        [
+          "screens/current-opening.png",
+          1280,
+          720
+        ]
+      ],
+      "mobile": {
+        "page": 390,
+        "width": 390,
+        "stacked": true,
+        "frames": [
+          [
+            358,
+            201.375
+          ],
+          [
+            358,
+            201.375
+          ]
+        ]
+      }
+    },
+    "fixedSlotAutoplay": {
+      "original": [
+        {
+          "ms": 48,
+          "shownMessages": 1,
+          "shownImages": 0
+        },
+        {
+          "ms": 2206,
+          "shownMessages": 2,
+          "shownImages": 0
+        },
+        {
+          "ms": 5319,
+          "shownMessages": 3,
+          "shownImages": 1
+        },
+        {
+          "ms": 7522,
+          "shownMessages": 4,
+          "shownImages": 1
+        },
+        {
+          "ms": 10621,
+          "shownMessages": 5,
+          "shownImages": 2
+        },
+        {
+          "ms": 12833,
+          "shownMessages": 6,
+          "shownImages": 2
+        },
+        {
+          "ms": 15936,
+          "shownMessages": 7,
+          "shownImages": 3
+        },
+        {
+          "ms": 19051,
+          "shownMessages": 7,
+          "shownImages": 4
+        }
+      ],
+      "variant": [
+        {
+          "ms": 53,
+          "shownMessages": 1,
+          "shownImages": 0
+        },
+        {
+          "ms": 1536,
+          "shownMessages": 2,
+          "shownImages": 1
+        },
+        {
+          "ms": 3020,
+          "shownMessages": 3,
+          "shownImages": 2
+        },
+        {
+          "ms": 4552,
+          "shownMessages": 4,
+          "shownImages": 3
+        },
+        {
+          "ms": 6036,
+          "shownMessages": 4,
+          "shownImages": 4
+        }
+      ]
+    },
+    "handoff": {
+      "headers": [
+        "제니퍼 원본",
+        "현재 LLM Wiki"
+      ],
+      "frames": [
+        "http://127.0.0.1:4333/slides/japan-2026#s17",
+        "http://127.0.0.1:4321/presentations/llm-wiki/#7"
+      ],
+      "localLinksTested": 8,
+      "offlineFallback": {
+        "caption": "로컬 재생 서버에 연결할 수 없어 캡처를 표시합니다.",
+        "frame": "screens/original-map.png"
+      }
+    }
+  },
+  "captureHashes": {
+    "current-evidence-start.png": "eb924cccd38fcc8fd605fd83a610944b498f768ae809e6d5434afec4960bef43",
+    "current-evidence.png": "3f66215e03b609cd335a8b1f350d25b0ee4541910fb2bc2a42597af54e913c26",
+    "current-map.png": "d9e71c7a27e9d9a5121b3e57956a6403a83fd3cffdcf7b9d66df8522e110dbbb",
+    "current-opening.png": "c446752219e79484386aeb28f4997f977f894d1a14a0cbd24ac736b15a8f8081",
+    "original-evidence-start.png": "892ceddac13b61e20d58efb5f29fbad4954a1d17111882ed3bc4f5b81d49bfff",
+    "original-evidence.png": "a4b2a819e8239b7b5a8806ed85a8d64eeede4e2aab99b8ceddcc7f354ff8d25c",
+    "original-map.png": "891b1db1114cc924520c6753593f74ccbe1881f2107630f651632849f4ca96c2",
+    "original-opening.png": "da218e102b8234fa5eae6d4c0e0a6a629639889ee93fe8fc48302304071b5bbf",
+    "variant-evidence-start.png": "11711bb27cd9af4847b9d69021bc17aabdfd628f92b8804a15d27473c09e717b",
+    "variant-evidence.png": "69f5edf51a31f677065cefa2efa6aec4d4c703b4a9be28a3c22ff7d179efd5b9",
+    "variant-map.png": "08379a9bb70e6b1a2272633ffad95f80d8c3d74d7befa103625dacc8b9e5b3c3",
+    "variant-opening.png": "5d8a076d5731b1b0242c19e804ed689c8a059a6803220fe3e5e5e3cabb430016"
+  },
+  "stageCurrentObservedRegression": {
+    "present-1280": {
+      "checks": 2298,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1920": {
+      "checks": 2298,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "checks": 2150,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-390": {
+      "checks": 2152,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "originalTests": 10,
+  "editor": {
+    "version": "0.18.1",
+    "elements": 16,
+    "labels": 9,
+    "undirectedBoundEdges": 3,
+    "sourceSha256": "f9bbdd857a1cda1e9a8bff6342de064ea3a8f1116e0a40b5b5b8b8d2d50e1a04"
+  },
+  "reviewScope": "관계도, 자료 전개 전·후, 오프닝의 초기·완료 실물 비교. 실험판은 제니퍼 엔진에서 LLM Wiki 콘텐츠의 구도·진입 연출을 함께 바꾼 비교용 11장이다.",
+  "reviews": [
+    "reviews/art-direction.json",
+    "reviews/composition.json"
+  ],
+  "localSetup": "runtime/start-comparison.py",
+  "originalIntegrationState": "15장에는 외부 대시보드 주소가 설정되지 않았으며 18장은 내장 스냅샷을 표시한다.",
+  "palette": {
+    "personalLoopPassed": true,
+    "experimentalDiagramRejectedFills": [
+      "#734923",
+      "#f6f6f4"
+    ]
+  }
+}

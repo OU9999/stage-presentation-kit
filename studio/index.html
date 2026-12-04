@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>발표 비교실</title>
+<link rel="stylesheet" href="./studio.css?v=d770a1d5fe"><script type="module" src="./studio.js?v=df6feb331c"></script></head>
+<body><main>
+<header><h1>발표 비교실</h1><label class="project">발표 <select id="deck" aria-label="비교할 발표"></select></label></header>
+<nav aria-label="비교 방식" id="modes">
+<button data-mode="devday" aria-pressed="true">DevDay와 비교</button><button data-mode="trio" aria-pressed="false">세 발표 함께</button><button data-mode="jennifer" aria-pressed="false">제니퍼와 비교</button><button data-mode="before" aria-pressed="false">작업 전후</button>
+</nav>
+<section class="strip" aria-label="장면 선택">
+  <div class="pager"><button id="prev" aria-label="이전 장">←</button><span id="position"></span><button id="next" aria-label="다음 장">→</button></div>
+  <label><select id="scene" aria-label="현재 발표 장"></select></label>
+</section>
+<p id="notice" role="status"></p>
+<div class="panes" id="panes">
+  <article id="devday"><div class="cap"><h2>OpenAI DevDay</h2><span id="devMeta" class="meta"></span></div>
+    <div class="screen" id="official"></div>
+    <div class="actions"><label>대조 장면 <select id="reference"></select></label><button id="play" aria-pressed="false">영상 재생</button><a id="timeLink" target="_blank" rel="noopener">원본 시점 ↗</a></div>
+    <p class="note" id="devNote"></p></article>
+  <article id="jennifer" hidden><div class="cap"><h2>JENNIFER</h2><span id="jenMeta" class="meta"></span></div>
+    <div class="screen" id="jenFrame"></div><div class="actions"><button id="jenPlay" aria-pressed="false">발표 재생</button><a id="jenLink" target="_blank" rel="noopener">원본 발표 ↗</a></div></article>
+  <article id="before" hidden><div class="cap"><h2>작업 전</h2><span class="meta">12월 1일 검수본</span></div><div class="screen" id="previous"></div>
+    <div class="actions"><a href="../research/jennifer-art-audit-20261201/">당시 판정과 캡처 ↗</a></div></article>
+  <article id="current"><div class="cap"><h2 id="currentTitle">현재 발표</h2><span class="meta">현재 빌드</span></div>
+    <div class="screen" id="stage"></div>
+    <div id="choices" class="actions" aria-label="현재 자료 선택"></div>
+    <div class="actions"><a id="full" target="_blank" rel="noopener">발표 크기로 열기 ↗</a><a id="read" target="_blank" rel="noopener">읽기 화면 ↗</a></div></article>
+</div>
+<footer><a href="https://openai.com/devday/2026/" target="_blank" rel="noopener">OpenAI 공식 세션</a><a href="../research/jennifer-direct-20261201/">제니퍼 엔진 실험</a><a id="release" href="../research/devday-studio-20261201/">이번 조판의 교정 결과</a></footer>
+</main></body></html>

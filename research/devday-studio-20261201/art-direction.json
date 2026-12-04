@@ -1,0 +1,682 @@
+{
+  "format": "stage-design-review-v1",
+  "source": {
+    "path": "talks/llm-wiki/slides.md",
+    "sha256": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e"
+  },
+  "design": {
+    "path": "DESIGN.md",
+    "sha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "inputs": {
+    "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+    "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+    "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+    "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+    "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+    "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+    "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+    "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "ou.config.json": "522d5ef5c8e5c67bc8b4b5e36f13c4d02118551dfcc33837e889129ec8c89725",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+    "talks/llm-wiki/assets/archive/48-slide-original/README.md.txt": "cad91cf63be61ff37c881f6dd1de9e47ed218f8e6ff5456675ecd5ba2a26f297",
+    "talks/llm-wiki/assets/archive/48-slide-original/slides.md.txt": "fe16ea2b4397bc3be507ed55c21f284879dbc984aaedf6514ef48f2685f73bbc",
+    "talks/llm-wiki/assets/archive/48-slide-original/speaker-guide.txt": "eba1e6b4e15dc3040b77d91c59241c91f7f2c8628ccc28c66fc30f9135f573e2",
+    "talks/llm-wiki/assets/archive/48-slide-original/speaker-script.md.txt": "cde66cfbc7f44d0a90514bacb420aef6365e3bc9e9af8f41b0a4f63113970834",
+    "talks/llm-wiki/assets/current-pending.svg": "8c6c53e6a95d9840a09acce08c414baa2cb72358628f3dc41c054b6879fd655e",
+    "talks/llm-wiki/assets/decision-transition.svg": "70a44a23d5e1d48873492a30153fd2e0b7a71766aa8e7c7e63c3940b0a71e2e2",
+    "talks/llm-wiki/assets/design/ingest-map.svg": "1ea6a569bab645b16c29d332950aaa5928fcd0b4b6737ff12005bcdf3765764b",
+    "talks/llm-wiki/assets/design/knowledge-layers.svg": "64c1fd12553932973b7340a0930c2617788ad561c1e09329da9171644d4f0a56",
+    "talks/llm-wiki/assets/design/raw-wiki-rules.svg": "87b989db720d81d4ec21ed604ac24c66623ee2faa934166071449003133d900d",
+    "talks/llm-wiki/assets/devday-current/answer-window.svg": "338f4c466ed3580ee7fa7bcc200f846e3fc716bd55aba82dc114acc9b5d46851",
+    "talks/llm-wiki/assets/devday-current/condition-article.svg": "a576a8d3c9a832fd164f2a472568770ba8cf480839ad341748cd21601350ec2b",
+    "talks/llm-wiki/assets/devday-current/condition-excerpt.stage.svg": "d82f625387ff79f252aa18ffb093f724e0e77bd6b1303c0d3d5b893d4e49f1a8",
+    "talks/llm-wiki/assets/devday-current/connected-knowledge.excalidraw": "f3a0b179c1e17800798eb87a5931755603fb6641905d29f10b62efce2ba99ff7",
+    "talks/llm-wiki/assets/devday-current/connected-knowledge.svg": "67ce472bc1a7159d27f972d523632ef8bfb6b331bdb3c125c6e6082adcb29b79",
+    "talks/llm-wiki/assets/devday-current/output-brief.svg": "7be8461206aed0c5a6ca7cee6b4fe68276f8328d7b541c65831dd1b4dbcbf1f5",
+    "talks/llm-wiki/assets/devday-current/output-map.svg": "22a046efff89f4222259c67118d9002c7b0ab01169a726ac3abfabc79dfc2fbd",
+    "talks/llm-wiki/assets/devday-current/output-plan.svg": "4b90105674038c3bacf0bccb80098f02e455151f7d7a8919a3e6c550ef2434f7",
+    "talks/llm-wiki/assets/devday-current/output-question.svg": "42eb82e92c0bba9778e379dedf84202e4279d0d8a2a8bd88b56ec81883a23437",
+    "talks/llm-wiki/assets/devday-current/wiki-window.svg": "ba0ab3c77095b049d714c97885d9a419fb6a38526b07fda173127e1e3c8efb35",
+    "talks/llm-wiki/assets/examples/course.txt": "7f02c1c31f4c8337605fa61df1866659141df6d7772a19f4b896d080da5ebfe9",
+    "talks/llm-wiki/assets/examples/reading.txt": "c25067e5b335f0d6bb30dd360c91ecdc8bcdd523688001776cc8f3892207f16e",
+    "talks/llm-wiki/assets/examples/team.txt": "b9b79ffd8cd0928313ed89b389381d754f6ce33a4f166ab1025554d54585254a",
+    "talks/llm-wiki/assets/expanded-study.txt": "245ebc8ac44ecc39c5e610e3ead72c21e4594d0f419a8eb2ba33fc1e06e443e1",
+    "talks/llm-wiki/assets/expanded/agentic-routing.stage.svg": "b4d19794cdd7cc6ef229a63559bfb1dc4dc134eccddad1044aac3e29982c4ca4",
+    "talks/llm-wiki/assets/expanded/agentic-routing.svg": "fb43cf279e74afaba25328359a25f45922821f37df82390aa906eafd0502eeb5",
+    "talks/llm-wiki/assets/expanded/comparison-synthesis.stage.svg": "49abaab36886c60384e059f912f39dfefe5f6e0cba23e1bcaac20bde82e62af5",
+    "talks/llm-wiki/assets/expanded/comparison-synthesis.svg": "c87ca600705144cb03d6679474d6c02479590854ae0f69c3003a025983cad6d4",
+    "talks/llm-wiki/assets/expanded/five-layers.stage.svg": "b032d24d8a6a1c7003a96439b8055692f7ab1722fe00acdcc5684cadd7e9b88e",
+    "talks/llm-wiki/assets/expanded/five-layers.svg": "3f21a0b6f0625fccdbe57b342f603a4f005d4a79e1491f930550cf43ceddcc9c",
+    "talks/llm-wiki/assets/expanded/ingest-map.stage.svg": "e1b15b107bb32a57ba3d0dee55851fbefda3cd71133665585a312900d0763d4b",
+    "talks/llm-wiki/assets/expanded/ingest-map.svg": "8421786b1f57ae92421435c9d9a268c23610463058ea1a49b54d5595c8c007c4",
+    "talks/llm-wiki/assets/expanded/knowledge-layers.stage.svg": "380755caa604b234b5fc733f80169c7269bb7d74cf119ec3c703034165275e2e",
+    "talks/llm-wiki/assets/expanded/knowledge-layers.svg": "bf4ad827da99fa62a8358cd5e908030975d50609740fbe0a12f222e1de60d9bd",
+    "talks/llm-wiki/assets/expanded/purpose-questions.stage.svg": "5a0ba93d2997957c2f6b549c2d0fb42aa9701ed0750b78adc902ba7c6151be09",
+    "talks/llm-wiki/assets/expanded/purpose-questions.svg": "de481ad077ff50caddb7e7d5b734ff7b024a536ed5f11ab119ca8be7488c7d0d",
+    "talks/llm-wiki/assets/expanded/query-reading.stage.svg": "23a0b4c2e653eb8ed1a92d24e8f6b12bab861fdd2d716f6151867c2f957449f6",
+    "talks/llm-wiki/assets/expanded/query-reading.svg": "61efab0bdac3b690cac5855d55ab99b30f9176819751f6c8c6662ae153c37804",
+    "talks/llm-wiki/assets/expanded/rag-path.stage.svg": "d067f99bf63038fe33489d4d472de830f22e05c767ee43b8ec2acb65bf7a413d",
+    "talks/llm-wiki/assets/expanded/rag-path.svg": "1f943e43d8d729ee3f72ac755d5a66f008a6d39b893e0d5af053369a98048905",
+    "talks/llm-wiki/assets/expanded/raw-wiki-rules.stage.svg": "8d05924ba836ae13aeff85c71277412fee9eb84258d7723afbaa91e6270c6be0",
+    "talks/llm-wiki/assets/expanded/raw-wiki-rules.svg": "f2422a7925dc00a44a5e679c4859de70cd5471a9f72066a98b2eb54a2d408a77",
+    "talks/llm-wiki/assets/expanded/reflection-layers.stage.svg": "9bd0e18c53953bc94f26ddfd33f6ef70374955310e944f840f6bcb0ba9ce0f39",
+    "talks/llm-wiki/assets/expanded/reflection-layers.svg": "ab3c78b06e42b1442b4de504e2cca19165a304bc0c26ae4bd431dfe78267c9b9",
+    "talks/llm-wiki/assets/expanded/related-updates.stage.svg": "289ad2860b92c1cc271f5c463ccefc02498c541fed8e60e3bf8664905d976132",
+    "talks/llm-wiki/assets/expanded/related-updates.svg": "6b2263dbe032d576b4f734374bf49da31635a92300c6a35bd78d4dda80936a7b",
+    "talks/llm-wiki/assets/expanded/review-return.stage.svg": "89793eada512f03ea0bde92dc5e3c911bf77818c0f870677ff5642e8ade028ae",
+    "talks/llm-wiki/assets/expanded/review-return.svg": "64974be0b3ab3d5fd967fac144fa5d4882fa260a6cd72245ef0aebbe0d8de787",
+    "talks/llm-wiki/assets/expanded/rules-graph.stage.svg": "a9a9b4aac24aa4ced7a510e00848c73678a6e0cc1add0f456cddce46b266f950",
+    "talks/llm-wiki/assets/expanded/rules-graph.svg": "f3be1e228c97515072c56826772f950b77b6bfa646115691734b0057eb17407b",
+    "talks/llm-wiki/assets/expanded/saved-question.stage.svg": "00609839267fa58a585475d4ed9bc5d038389da29b7586103c48066ad1c0066d",
+    "talks/llm-wiki/assets/expanded/saved-question.svg": "e6cfdff902cdea121b1887addd66fc96ae07ca773dbe0f1a35ad3715ab6051f1",
+    "talks/llm-wiki/assets/expanded/session-plan.stage.svg": "b5dafbea785ac8fe2b614cb470f9c62c1722eff38eda68ea7a7cb4852195a25b",
+    "talks/llm-wiki/assets/expanded/session-plan.svg": "4f573bd52fd70c510c900a6feb86e2b1bf323e833c37f70d34380472a92e3c14",
+    "talks/llm-wiki/assets/expanded/shared-workspace.stage.svg": "7071c0d2dfa3f3c509abe2b29781134ff098b00b84395254f724d8696e3b1294",
+    "talks/llm-wiki/assets/expanded/shared-workspace.svg": "b60496417179d1b57e42148dc90cffa0f6b14f85e26d63b7683e5a072a8f6283",
+    "talks/llm-wiki/assets/expanded/source-concept.stage.svg": "da0ba2bf564dc25f19f10fbc9f395752adee366fa8e515be90542a96512c46ec",
+    "talks/llm-wiki/assets/expanded/source-concept.svg": "a3c7b37535df5096321fbac55c170a8a50dfff65ee56300a1820e4bbff8374be",
+    "talks/llm-wiki/assets/expanded/wiki-path.stage.svg": "1b4af698c5257332eae07cec47273cac628b7e19418668e0a87018b0532835fb",
+    "talks/llm-wiki/assets/expanded/wiki-path.svg": "e39c92d904c47c4252f4961f695081f2069036da05685b5d6d01b7329b61cfdf",
+    "talks/llm-wiki/assets/expanded/work-context.stage.svg": "922ec10cf9d249d4ee3719b2dddf8d976c4ea623ec6255ed77c6c1b9066e5285",
+    "talks/llm-wiki/assets/expanded/work-context.svg": "53a825b0ec6d66cdfd7fcc404554913d65cfcc290db536b6e3fb7e7130335d43",
+    "talks/llm-wiki/assets/impact-map.svg": "ac3c13699c773b168b15d18800012448f2ccb66b91ca4d62433896a2db8d2234",
+    "talks/llm-wiki/assets/remake/ingest-map.svg": "e93f12b83834719badcb5c0676da97cbc92162df8d0251e3484b07dd8596a28f",
+    "talks/llm-wiki/assets/remake/session-plan.svg": "71a3edfad9bd2d9e4dd6df31aa2fb485b736687f480c9ac15e678b09f6df2ced",
+    "talks/llm-wiki/assets/reuse-inputs.svg": "441435e976633935658c894c9d5792a758dd71e6f91e24caf03fd24da0fe0188",
+    "talks/llm-wiki/assets/typography/ingest-map.svg": "a3a65af7ab28b3eb7a0720d3ac9588b3a7c4dba0af3b6833a1ee89676454da8e",
+    "talks/llm-wiki/assets/typography/knowledge-layers.svg": "00cc9503c0ea5f60b60e902f45f12622da5d4696ac03d8b7296d6bf2953ab493",
+    "talks/llm-wiki/assets/typography/purpose-questions.svg": "22e3b2b1ec42fed0eeb887c9f1d7c5d8778279dc54b992897e8171b3eaf1fef0",
+    "talks/llm-wiki/assets/typography/rag-path.svg": "0aefea443a6e3de3f103c5cdbcf9d16fe025af213fd4266f213dfd28df4c5c63",
+    "talks/llm-wiki/assets/typography/raw-wiki-rules.svg": "971d2b2c25e3d9e6ae3cd17abe5c1d0aa21fc5a71e7eaa4a98c7abb60c1719ba",
+    "talks/llm-wiki/assets/typography/related-updates.svg": "e240f730668766cb72612e6d4a417127473bdd8e2d04b8a0086307e361bce67f",
+    "talks/llm-wiki/assets/typography/session-plan.svg": "a7afd1388934c61261926c78cdc0c70fb51bd62219d3b7b59f4c8ea92349a955",
+    "talks/llm-wiki/assets/typography/source-concept.svg": "cac31a82b5a0225f8bf3fb14fd713b29482bf2e84c7114a8131d3b6216195862",
+    "talks/llm-wiki/assets/typography/wiki-path.svg": "53636045579a66dfdee4f53136cf31365fc00809983cb56e0b14b224c5052840",
+    "talks/llm-wiki/demo/llm-wiki-demo.zip": "9c0a83b5bf0a2b22e9c9102ed0d26c81ce683d4fc0589ce96a741f998f6a44f2",
+    "talks/llm-wiki/materials/demo-log.md": "8786016513450b7fb35bd88d8dd2141b53b7273ede735fe9eb24b007999195ab",
+    "talks/llm-wiki/materials/diagram-reading.md": "32292ae71a01d74c66c77b5367a156c8a1b30d305a2539e07ae777d273a0867c",
+    "talks/llm-wiki/materials/index.md": "200676275753e7f54386a4b704005b069d1a3aee21ea567a5b2d528fdc12b7b3",
+    "talks/llm-wiki/materials/keynote-notes.md": "6c092442350dd62d513061617c01696ada903f47e17157e93c99f894e547307a",
+    "talks/llm-wiki/materials/reference-library.md": "60b10db89b665dbf91bf35715059598408b983abb9e372f3c3436994dcf3df44",
+    "talks/llm-wiki/materials/session-plan.md": "24b1aadb2d479b3a5d54b5296c3c4562662bff09d03cda47541daad2187db755",
+    "talks/llm-wiki/materials/speaker-script.md": "69b76452f2e3d7fc5411e3db02f5fa211b0a37a05bd851196790b56f4fe3682a",
+    "talks/llm-wiki/materials/study-guide.md": "fc223b24c15f5fa85ccfe335380ed938443108f6d08179ef239372f236aa11ff",
+    "talks/llm-wiki/materials/visual-appendix.md": "c213552b5d3812d357368561e20853457c8028518a5c268f3e7c98341acd583b",
+    "talks/llm-wiki/materials/workshop.md": "c5447d32a329cb306ef5517fff2d7d82f9583271216266a828c73ba29250a8c0",
+    "talks/llm-wiki/slides.md": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+    "talks/llm-wiki/source-labels.json": "1b90ae2b197e2c917507f68769d499b78508549e6d5fd27f90639332c7b0753b",
+    "talks/llm-wiki/stage-diagrams.json": "39a00db664db9af02e67511c7caf69bc8d22f34dfb2bb6c9da1d59e9dedebe7f",
+    "talks/llm-wiki/stage-variants.json": "903fc24f2c3845b6e544b0a51e04aca41817816b97afa587cb30ece44e364941",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+    "templates/personal.css": "dc575f6f5f6b7bc14479ef8c5a406dea0569016ee14f1ce9f9e43d5dc97790bd",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+    "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c"
+  },
+  "scope": [
+    {
+      "slides": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "capture": {
+    "designSha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae",
+    "inputs": {
+      "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+      "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+      "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+      "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+      "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+      "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+      "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+      "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+      "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+      "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+      "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+      "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+      "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+      "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+      "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+      "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+      "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+      "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+      "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+      "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+      "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+      "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+      "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+      "ou.config.json": "522d5ef5c8e5c67bc8b4b5e36f13c4d02118551dfcc33837e889129ec8c89725",
+      "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+      "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+      "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+      "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+      "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+      "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+      "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+      "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+      "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+      "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+      "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+      "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+      "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+      "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+      "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+      "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+      "talks/llm-wiki/assets/archive/48-slide-original/README.md.txt": "cad91cf63be61ff37c881f6dd1de9e47ed218f8e6ff5456675ecd5ba2a26f297",
+      "talks/llm-wiki/assets/archive/48-slide-original/slides.md.txt": "fe16ea2b4397bc3be507ed55c21f284879dbc984aaedf6514ef48f2685f73bbc",
+      "talks/llm-wiki/assets/archive/48-slide-original/speaker-guide.txt": "eba1e6b4e15dc3040b77d91c59241c91f7f2c8628ccc28c66fc30f9135f573e2",
+      "talks/llm-wiki/assets/archive/48-slide-original/speaker-script.md.txt": "cde66cfbc7f44d0a90514bacb420aef6365e3bc9e9af8f41b0a4f63113970834",
+      "talks/llm-wiki/assets/current-pending.svg": "8c6c53e6a95d9840a09acce08c414baa2cb72358628f3dc41c054b6879fd655e",
+      "talks/llm-wiki/assets/decision-transition.svg": "70a44a23d5e1d48873492a30153fd2e0b7a71766aa8e7c7e63c3940b0a71e2e2",
+      "talks/llm-wiki/assets/design/ingest-map.svg": "1ea6a569bab645b16c29d332950aaa5928fcd0b4b6737ff12005bcdf3765764b",
+      "talks/llm-wiki/assets/design/knowledge-layers.svg": "64c1fd12553932973b7340a0930c2617788ad561c1e09329da9171644d4f0a56",
+      "talks/llm-wiki/assets/design/raw-wiki-rules.svg": "87b989db720d81d4ec21ed604ac24c66623ee2faa934166071449003133d900d",
+      "talks/llm-wiki/assets/devday-current/answer-window.svg": "338f4c466ed3580ee7fa7bcc200f846e3fc716bd55aba82dc114acc9b5d46851",
+      "talks/llm-wiki/assets/devday-current/condition-article.svg": "a576a8d3c9a832fd164f2a472568770ba8cf480839ad341748cd21601350ec2b",
+      "talks/llm-wiki/assets/devday-current/condition-excerpt.stage.svg": "d82f625387ff79f252aa18ffb093f724e0e77bd6b1303c0d3d5b893d4e49f1a8",
+      "talks/llm-wiki/assets/devday-current/connected-knowledge.excalidraw": "f3a0b179c1e17800798eb87a5931755603fb6641905d29f10b62efce2ba99ff7",
+      "talks/llm-wiki/assets/devday-current/connected-knowledge.svg": "67ce472bc1a7159d27f972d523632ef8bfb6b331bdb3c125c6e6082adcb29b79",
+      "talks/llm-wiki/assets/devday-current/output-brief.svg": "7be8461206aed0c5a6ca7cee6b4fe68276f8328d7b541c65831dd1b4dbcbf1f5",
+      "talks/llm-wiki/assets/devday-current/output-map.svg": "22a046efff89f4222259c67118d9002c7b0ab01169a726ac3abfabc79dfc2fbd",
+      "talks/llm-wiki/assets/devday-current/output-plan.svg": "4b90105674038c3bacf0bccb80098f02e455151f7d7a8919a3e6c550ef2434f7",
+      "talks/llm-wiki/assets/devday-current/output-question.svg": "42eb82e92c0bba9778e379dedf84202e4279d0d8a2a8bd88b56ec81883a23437",
+      "talks/llm-wiki/assets/devday-current/wiki-window.svg": "ba0ab3c77095b049d714c97885d9a419fb6a38526b07fda173127e1e3c8efb35",
+      "talks/llm-wiki/assets/examples/course.txt": "7f02c1c31f4c8337605fa61df1866659141df6d7772a19f4b896d080da5ebfe9",
+      "talks/llm-wiki/assets/examples/reading.txt": "c25067e5b335f0d6bb30dd360c91ecdc8bcdd523688001776cc8f3892207f16e",
+      "talks/llm-wiki/assets/examples/team.txt": "b9b79ffd8cd0928313ed89b389381d754f6ce33a4f166ab1025554d54585254a",
+      "talks/llm-wiki/assets/expanded-study.txt": "245ebc8ac44ecc39c5e610e3ead72c21e4594d0f419a8eb2ba33fc1e06e443e1",
+      "talks/llm-wiki/assets/expanded/agentic-routing.stage.svg": "b4d19794cdd7cc6ef229a63559bfb1dc4dc134eccddad1044aac3e29982c4ca4",
+      "talks/llm-wiki/assets/expanded/agentic-routing.svg": "fb43cf279e74afaba25328359a25f45922821f37df82390aa906eafd0502eeb5",
+      "talks/llm-wiki/assets/expanded/comparison-synthesis.stage.svg": "49abaab36886c60384e059f912f39dfefe5f6e0cba23e1bcaac20bde82e62af5",
+      "talks/llm-wiki/assets/expanded/comparison-synthesis.svg": "c87ca600705144cb03d6679474d6c02479590854ae0f69c3003a025983cad6d4",
+      "talks/llm-wiki/assets/expanded/five-layers.stage.svg": "b032d24d8a6a1c7003a96439b8055692f7ab1722fe00acdcc5684cadd7e9b88e",
+      "talks/llm-wiki/assets/expanded/five-layers.svg": "3f21a0b6f0625fccdbe57b342f603a4f005d4a79e1491f930550cf43ceddcc9c",
+      "talks/llm-wiki/assets/expanded/ingest-map.stage.svg": "e1b15b107bb32a57ba3d0dee55851fbefda3cd71133665585a312900d0763d4b",
+      "talks/llm-wiki/assets/expanded/ingest-map.svg": "8421786b1f57ae92421435c9d9a268c23610463058ea1a49b54d5595c8c007c4",
+      "talks/llm-wiki/assets/expanded/knowledge-layers.stage.svg": "380755caa604b234b5fc733f80169c7269bb7d74cf119ec3c703034165275e2e",
+      "talks/llm-wiki/assets/expanded/knowledge-layers.svg": "bf4ad827da99fa62a8358cd5e908030975d50609740fbe0a12f222e1de60d9bd",
+      "talks/llm-wiki/assets/expanded/purpose-questions.stage.svg": "5a0ba93d2997957c2f6b549c2d0fb42aa9701ed0750b78adc902ba7c6151be09",
+      "talks/llm-wiki/assets/expanded/purpose-questions.svg": "de481ad077ff50caddb7e7d5b734ff7b024a536ed5f11ab119ca8be7488c7d0d",
+      "talks/llm-wiki/assets/expanded/query-reading.stage.svg": "23a0b4c2e653eb8ed1a92d24e8f6b12bab861fdd2d716f6151867c2f957449f6",
+      "talks/llm-wiki/assets/expanded/query-reading.svg": "61efab0bdac3b690cac5855d55ab99b30f9176819751f6c8c6662ae153c37804",
+      "talks/llm-wiki/assets/expanded/rag-path.stage.svg": "d067f99bf63038fe33489d4d472de830f22e05c767ee43b8ec2acb65bf7a413d",
+      "talks/llm-wiki/assets/expanded/rag-path.svg": "1f943e43d8d729ee3f72ac755d5a66f008a6d39b893e0d5af053369a98048905",
+      "talks/llm-wiki/assets/expanded/raw-wiki-rules.stage.svg": "8d05924ba836ae13aeff85c71277412fee9eb84258d7723afbaa91e6270c6be0",
+      "talks/llm-wiki/assets/expanded/raw-wiki-rules.svg": "f2422a7925dc00a44a5e679c4859de70cd5471a9f72066a98b2eb54a2d408a77",
+      "talks/llm-wiki/assets/expanded/reflection-layers.stage.svg": "9bd0e18c53953bc94f26ddfd33f6ef70374955310e944f840f6bcb0ba9ce0f39",
+      "talks/llm-wiki/assets/expanded/reflection-layers.svg": "ab3c78b06e42b1442b4de504e2cca19165a304bc0c26ae4bd431dfe78267c9b9",
+      "talks/llm-wiki/assets/expanded/related-updates.stage.svg": "289ad2860b92c1cc271f5c463ccefc02498c541fed8e60e3bf8664905d976132",
+      "talks/llm-wiki/assets/expanded/related-updates.svg": "6b2263dbe032d576b4f734374bf49da31635a92300c6a35bd78d4dda80936a7b",
+      "talks/llm-wiki/assets/expanded/review-return.stage.svg": "89793eada512f03ea0bde92dc5e3c911bf77818c0f870677ff5642e8ade028ae",
+      "talks/llm-wiki/assets/expanded/review-return.svg": "64974be0b3ab3d5fd967fac144fa5d4882fa260a6cd72245ef0aebbe0d8de787",
+      "talks/llm-wiki/assets/expanded/rules-graph.stage.svg": "a9a9b4aac24aa4ced7a510e00848c73678a6e0cc1add0f456cddce46b266f950",
+      "talks/llm-wiki/assets/expanded/rules-graph.svg": "f3be1e228c97515072c56826772f950b77b6bfa646115691734b0057eb17407b",
+      "talks/llm-wiki/assets/expanded/saved-question.stage.svg": "00609839267fa58a585475d4ed9bc5d038389da29b7586103c48066ad1c0066d",
+      "talks/llm-wiki/assets/expanded/saved-question.svg": "e6cfdff902cdea121b1887addd66fc96ae07ca773dbe0f1a35ad3715ab6051f1",
+      "talks/llm-wiki/assets/expanded/session-plan.stage.svg": "b5dafbea785ac8fe2b614cb470f9c62c1722eff38eda68ea7a7cb4852195a25b",
+      "talks/llm-wiki/assets/expanded/session-plan.svg": "4f573bd52fd70c510c900a6feb86e2b1bf323e833c37f70d34380472a92e3c14",
+      "talks/llm-wiki/assets/expanded/shared-workspace.stage.svg": "7071c0d2dfa3f3c509abe2b29781134ff098b00b84395254f724d8696e3b1294",
+      "talks/llm-wiki/assets/expanded/shared-workspace.svg": "b60496417179d1b57e42148dc90cffa0f6b14f85e26d63b7683e5a072a8f6283",
+      "talks/llm-wiki/assets/expanded/source-concept.stage.svg": "da0ba2bf564dc25f19f10fbc9f395752adee366fa8e515be90542a96512c46ec",
+      "talks/llm-wiki/assets/expanded/source-concept.svg": "a3c7b37535df5096321fbac55c170a8a50dfff65ee56300a1820e4bbff8374be",
+      "talks/llm-wiki/assets/expanded/wiki-path.stage.svg": "1b4af698c5257332eae07cec47273cac628b7e19418668e0a87018b0532835fb",
+      "talks/llm-wiki/assets/expanded/wiki-path.svg": "e39c92d904c47c4252f4961f695081f2069036da05685b5d6d01b7329b61cfdf",
+      "talks/llm-wiki/assets/expanded/work-context.stage.svg": "922ec10cf9d249d4ee3719b2dddf8d976c4ea623ec6255ed77c6c1b9066e5285",
+      "talks/llm-wiki/assets/expanded/work-context.svg": "53a825b0ec6d66cdfd7fcc404554913d65cfcc290db536b6e3fb7e7130335d43",
+      "talks/llm-wiki/assets/impact-map.svg": "ac3c13699c773b168b15d18800012448f2ccb66b91ca4d62433896a2db8d2234",
+      "talks/llm-wiki/assets/remake/ingest-map.svg": "e93f12b83834719badcb5c0676da97cbc92162df8d0251e3484b07dd8596a28f",
+      "talks/llm-wiki/assets/remake/session-plan.svg": "71a3edfad9bd2d9e4dd6df31aa2fb485b736687f480c9ac15e678b09f6df2ced",
+      "talks/llm-wiki/assets/reuse-inputs.svg": "441435e976633935658c894c9d5792a758dd71e6f91e24caf03fd24da0fe0188",
+      "talks/llm-wiki/assets/typography/ingest-map.svg": "a3a65af7ab28b3eb7a0720d3ac9588b3a7c4dba0af3b6833a1ee89676454da8e",
+      "talks/llm-wiki/assets/typography/knowledge-layers.svg": "00cc9503c0ea5f60b60e902f45f12622da5d4696ac03d8b7296d6bf2953ab493",
+      "talks/llm-wiki/assets/typography/purpose-questions.svg": "22e3b2b1ec42fed0eeb887c9f1d7c5d8778279dc54b992897e8171b3eaf1fef0",
+      "talks/llm-wiki/assets/typography/rag-path.svg": "0aefea443a6e3de3f103c5cdbcf9d16fe025af213fd4266f213dfd28df4c5c63",
+      "talks/llm-wiki/assets/typography/raw-wiki-rules.svg": "971d2b2c25e3d9e6ae3cd17abe5c1d0aa21fc5a71e7eaa4a98c7abb60c1719ba",
+      "talks/llm-wiki/assets/typography/related-updates.svg": "e240f730668766cb72612e6d4a417127473bdd8e2d04b8a0086307e361bce67f",
+      "talks/llm-wiki/assets/typography/session-plan.svg": "a7afd1388934c61261926c78cdc0c70fb51bd62219d3b7b59f4c8ea92349a955",
+      "talks/llm-wiki/assets/typography/source-concept.svg": "cac31a82b5a0225f8bf3fb14fd713b29482bf2e84c7114a8131d3b6216195862",
+      "talks/llm-wiki/assets/typography/wiki-path.svg": "53636045579a66dfdee4f53136cf31365fc00809983cb56e0b14b224c5052840",
+      "talks/llm-wiki/demo/llm-wiki-demo.zip": "9c0a83b5bf0a2b22e9c9102ed0d26c81ce683d4fc0589ce96a741f998f6a44f2",
+      "talks/llm-wiki/materials/demo-log.md": "8786016513450b7fb35bd88d8dd2141b53b7273ede735fe9eb24b007999195ab",
+      "talks/llm-wiki/materials/diagram-reading.md": "32292ae71a01d74c66c77b5367a156c8a1b30d305a2539e07ae777d273a0867c",
+      "talks/llm-wiki/materials/index.md": "200676275753e7f54386a4b704005b069d1a3aee21ea567a5b2d528fdc12b7b3",
+      "talks/llm-wiki/materials/keynote-notes.md": "6c092442350dd62d513061617c01696ada903f47e17157e93c99f894e547307a",
+      "talks/llm-wiki/materials/reference-library.md": "60b10db89b665dbf91bf35715059598408b983abb9e372f3c3436994dcf3df44",
+      "talks/llm-wiki/materials/session-plan.md": "24b1aadb2d479b3a5d54b5296c3c4562662bff09d03cda47541daad2187db755",
+      "talks/llm-wiki/materials/speaker-script.md": "69b76452f2e3d7fc5411e3db02f5fa211b0a37a05bd851196790b56f4fe3682a",
+      "talks/llm-wiki/materials/study-guide.md": "fc223b24c15f5fa85ccfe335380ed938443108f6d08179ef239372f236aa11ff",
+      "talks/llm-wiki/materials/visual-appendix.md": "c213552b5d3812d357368561e20853457c8028518a5c268f3e7c98341acd583b",
+      "talks/llm-wiki/materials/workshop.md": "c5447d32a329cb306ef5517fff2d7d82f9583271216266a828c73ba29250a8c0",
+      "talks/llm-wiki/slides.md": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+      "talks/llm-wiki/source-labels.json": "1b90ae2b197e2c917507f68769d499b78508549e6d5fd27f90639332c7b0753b",
+      "talks/llm-wiki/stage-diagrams.json": "39a00db664db9af02e67511c7caf69bc8d22f34dfb2bb6c9da1d59e9dedebe7f",
+      "talks/llm-wiki/stage-variants.json": "903fc24f2c3845b6e544b0a51e04aca41817816b97afa587cb30ece44e364941",
+      "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+      "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+      "templates/personal.css": "dc575f6f5f6b7bc14479ef8c5a406dea0569016ee14f1ce9f9e43d5dc97790bd",
+      "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+      "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+      "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+      "AGENTS.md": "68bc94be173d3eeaac5b47645726212d3cf3799d2ce216bbb501f7b2c8774fc3",
+      "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae",
+      "talks/llm-wiki/qa/keynote-current.json": "9f2d8f316cad6d240948581bc0545605b70795469bd5e75f79110ab9cf28329b",
+      "talks/llm-wiki/qa/keynote-coverage.json": "2fb45ec138b5932e6cc5d34475847405b8616006003cf8cf23cf68ced92fbf17"
+    },
+    "manifest": {
+      "path": "research/devday-studio-20261201/frames/manifest.json",
+      "sha256": "56b61c9b47be5365f7f6d87c09e17a440b3e5a4a6f46c815cf569beb9899d525"
+    },
+    "evidence": [
+      {
+        "path": "research/devday-studio-20261201/frames/slide-02.png",
+        "sha256": "6f3f9476e24b1c804d58c08a2f3f0417f63bdb838e81e124b075f1b309ce800b",
+        "slides": [
+          2
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/slide-03.png",
+        "sha256": "a0ebac13cdbb6f1e533b3325767aeeec0832996ceff231e2567beae1a28b6217",
+        "slides": [
+          3
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/slide-04.png",
+        "sha256": "eb924cccd38fcc8fd605fd83a610944b498f768ae809e6d5434afec4960bef43",
+        "slides": [
+          4
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/slide-05.png",
+        "sha256": "fd045fc3df65adb863c57768dd827a3eac5fc6ea8f647e93ca7f6b1f285aa990",
+        "slides": [
+          5
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/slide-07.png",
+        "sha256": "79f350c5c5e7117c05fedcaef963a676539260f9757fdb4c7ad6092e2193d485",
+        "slides": [
+          7
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      }
+    ],
+    "supportingEvidence": [
+      {
+        "path": "research/devday-studio-20261201/frames/select-1.png",
+        "sha256": "9595e1497f873e0bdb440c3460c1b0fad0cc359923405cef61b3c40b6995352f",
+        "slide": 4,
+        "state": "select-1",
+        "action": "키보드 1 입력",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        },
+        "mode": "presentation-stage-only"
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/select-2.png",
+        "sha256": "d98cb667adf2f619c571571fbb7c0a5f2c5da1defe24292c50616427477e0ad0",
+        "slide": 4,
+        "state": "select-2",
+        "action": "키보드 2 입력",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        },
+        "mode": "presentation-stage-only"
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/select-3.png",
+        "sha256": "1a918a64fcf5157487cc1fa2338333153377990ddc79085860661a8f7b7ba2bf",
+        "slide": 4,
+        "state": "select-3",
+        "action": "키보드 3 입력",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        },
+        "mode": "presentation-stage-only"
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/select-4.png",
+        "sha256": "ba1866499c3a56e386b725e286e45f952297e4553a247cddc9a883b67f4323b5",
+        "slide": 4,
+        "state": "select-4",
+        "action": "키보드 4 입력",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        },
+        "mode": "presentation-stage-only"
+      },
+      {
+        "path": "research/devday-studio-20261201/frames/clear.png",
+        "sha256": "eb924cccd38fcc8fd605fd83a610944b498f768ae809e6d5434afec4960bef43",
+        "slide": 4,
+        "state": "clear",
+        "action": "키보드 0으로 선택 해제",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        },
+        "mode": "presentation-stage-only"
+      },
+      {
+        "path": "research/devday-studio-20261201/art-input.json",
+        "sha256": "1a56f5132f4bd591cb8f91354b390cf19025706cfb07fbccb453542163eb8778"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "slide": 2,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "reviewer": "/root/jury/art",
+      "reviewedAt": "2026-12-01T07:28:14Z",
+      "status": "approved",
+      "reason": "‘이번 답’과 ‘다시 쓸 지식’이 같은 높이에서 두 자료 면 위에 붙어 비교 축을 먼저 알려 준다. 패널 안의 질문·답과 첫 계획·연결 문서가 약해지지 않고 각각 읽힌다.",
+      "visualObservation": "1장의 중앙 큰 주황 선언에서 왼쪽과 오른쪽으로 시야가 열리면서, 자료 앞의 두 흰 캡션이 함께 보인다. 왼쪽 주황 ‘질문’이 더 눈에 걸려도 이미 그 위에서 ‘이번 답’을 읽을 수 있고, 오른쪽 파란 문서명과 세부 선은 자신의 차콜 면 안에 묶인다.",
+      "evidence": [
+        "research/devday-studio-20261201/frames/slide-02.png"
+      ],
+      "findingRechecks": [
+        {
+          "outcome": "corrected",
+          "observation": "두 대비 캡션이 자료 아래를 떠나 상단 공통 기준선으로 올라왔다. 두 자료의 안쪽 문서명이 반복돼도 대비 축을 훑는 순서가 앞선다.",
+          "id": "A02-1",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-02.png"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "reviewer": "/root/jury/art",
+      "reviewedAt": "2026-12-01T07:28:14Z",
+      "status": "approved",
+      "reason": "오른쪽의 크고 굵은 흰 ‘발표자 요약’이 먼저 읽혀 아래 1인칭 세 행의 지위를 바로 정한다. 왼쪽 ‘원문 · 다음 모임의 조건 메모’, 원문 세 행과 파일명이 각자 한 묶음으로 읽힌다.",
+      "visualObservation": "오른쪽의 흰 역할명이 세 행의 첫 획 바로 위 정렬선에서 먼저 잡혔다. 같은 행 오른쪽의 회색 ‘가상 진행자의 요청’이 역할보다 뒤로 물러나고, 아래 세 행은 한 호흡으로 이어진다. 왼쪽은 회색 원문 라벨에서 본문 세 행, 같은 시작선의 파일명으로 내려가 이름과 표기가 자료에 속한다.",
+      "evidence": [
+        "research/devday-studio-20261201/frames/slide-03.png"
+      ],
+      "findingRechecks": [
+        {
+          "outcome": "corrected",
+          "observation": "기존 회색 맥락 뒤에 묻힌 역할 단어가 오른쪽 블록 앞의 크고 굵은 흰 ‘발표자 요약’으로 먼저 붙는다. 회색 맥락, 오른쪽 요약 세 행, 왼쪽 원문 세 행과 raw 파일명이 각각 실제로 읽힌다.",
+          "id": "A03-1",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-03.png"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "reviewer": "/root/jury/art",
+      "reviewedAt": "2026-12-01T07:28:14Z",
+      "status": "approved",
+      "reason": "네 자료 격자에서 하나를 선택하면 큰 실제 자료와 관련 설명을 바로 묶어 읽고, 같은 자리의 주황 코너로 선택을 확인할 수 있다. 지도 선택의 왼쪽에는 관계 설명만 두 줄 남아 오른쪽 자료 제목이 시선을 모은다.",
+      "visualObservation": "시작 화면에서 왼쪽 두 행과 표·지도·노트·안내가 보인다. 선택 2는 오른쪽 확대 지도의 흰 ‘스터디 위키의 입구’에서 세 경로와 ‘질문 노트’, ‘15분 활동안’ 끝점으로 읽고, 왼쪽 회색 관계 설명은 두 행으로 덧붙는다. 선택 1의 일정표에서 6–11분 행과 ‘한 연결의 근거 찾기’, 3에서 원고 구절과 파란 근거 세 줄, 4에서 체크 항목과 다음 질문을 읽었다. 네 선택 동안 하단 모서리 표시만 고정 레일을 따라 움직이고 0에서 원래 격자가 돌아온다.",
+      "evidence": [
+        "research/devday-studio-20261201/frames/slide-04.png"
+      ],
+      "findingRechecks": [
+        {
+          "outcome": "corrected",
+          "observation": "선택 자료 한 개가 오른쪽 큰 자리로 올라오고 설명이 같은 선택의 왼쪽에 남아 보는 대상이 곧바로 정해진다. 수정된 2번의 왼쪽은 회색 관계 설명 두 줄이며, 오른쪽 확대 지도의 큰 제목과 역할이 나뉜다.",
+          "id": "A04-1",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-04.png",
+          "states": {
+            "select-1": "research/devday-studio-20261201/frames/select-1.png",
+            "select-2": "research/devday-studio-20261201/frames/select-2.png",
+            "select-3": "research/devday-studio-20261201/frames/select-3.png",
+            "select-4": "research/devday-studio-20261201/frames/select-4.png",
+            "clear": "research/devday-studio-20261201/frames/clear.png"
+          }
+        },
+        {
+          "outcome": "corrected",
+          "observation": "숫자와 클릭 모두 하단 같은 네 자리를 써 주황 코너가 해당 한 자료에만 붙는다. 지도·안내 본문 내부의 강조와 레일 선택이 다른 위치에 있고 0에서 동시에 해제됐다.",
+          "id": "A04-2",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-04.png",
+          "states": {
+            "select-1": "research/devday-studio-20261201/frames/select-1.png",
+            "select-2": "research/devday-studio-20261201/frames/select-2.png",
+            "select-3": "research/devday-studio-20261201/frames/select-3.png",
+            "select-4": "research/devday-studio-20261201/frames/select-4.png",
+            "clear": "research/devday-studio-20261201/frames/clear.png"
+          }
+        },
+        {
+          "outcome": "corrected",
+          "observation": "선택 1에서 일정표의 6–11분 할 일·남길 것을, 선택 4에서 실제 다음 질문까지 1280×720 무대에서 읽었다. 선택 2의 확대 지도는 세 파란 연결과 끝 이름, 3의 노트는 첫 답변과 근거 세 줄을 읽을 크기로 유지한다.",
+          "id": "A04-3",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-04.png",
+          "states": {
+            "select-1": "research/devday-studio-20261201/frames/select-1.png",
+            "select-4": "research/devday-studio-20261201/frames/select-4.png"
+          }
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "reviewer": "/root/jury/art",
+      "reviewedAt": "2026-12-01T07:28:14Z",
+      "status": "approved",
+      "reason": "큰 ‘LLM Wiki’가 먼저 보인 직후 같은 중앙축 아래의 커진 한국어 정의를 한 호흡으로 읽었다. 4장의 선택 자료 밀도 뒤에 보조 요소 없이 이름을 기억할 자리가 생긴다.",
+      "visualObservation": "큰 이름의 굵은 흰 획이 먼저 닿고 바로 아래 ‘AI와 함께 자료를 엮는 마크다운 위키’가 화면 한가운데에서 한 줄로 붙는다. 정의는 충분히 넓고 밝지만 이름보다 가벼워 첫 초점을 빼앗지 않는다. 다음 장의 좌측 사람·AI 두 행으로 넘어가며 축과 밀도가 달라진다.",
+      "evidence": [
+        "research/devday-studio-20261201/frames/slide-05.png"
+      ],
+      "findingRechecks": [
+        {
+          "outcome": "corrected",
+          "observation": "정의의 글자 체급이 한 눈에 읽힐 만큼 커지고 제목과 가까워졌다. 이름의 첫 초점과 글줄 여백이 유지된다.",
+          "id": "A05-1",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-05.png"
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "reviewer": "/root/jury/art",
+      "reviewedAt": "2026-12-01T07:28:14Z",
+      "status": "approved",
+      "reason": "아래 중앙 ‘현재 계획’이 먼저 보이며 가까워진 위 두 이름과 세 관계선을 한 번에 묶어 읽는다. 여섯 별도 원점과 관계 라벨 사이의 여유가 살아 있어 파란 선 세 개의 소속이 갈라진다.",
+      "visualObservation": "상변 ‘개념의 근거’는 두 상부 문서 사이에 있고 ‘읽을 메모’와 ‘선택 기준’은 사선 굴곡의 안쪽에 있다. 위 양끝은 이름 묶음 바로 옆에 있고 아래 양끝은 계획 면의 서로 다른 변에 닿는다. 높아진 계획의 크고 굵은 두 행이 아래 검은 중심을 잡는다. 6장의 AI 행 ‘개념과 비교를 계획에 연결’에서 그림으로 펼쳐진 뒤 ‘입문자와 15분’이 8장 주황 행으로 돌아온다.",
+      "evidence": [
+        "research/devday-studio-20261201/frames/slide-07.png"
+      ],
+      "findingRechecks": [
+        {
+          "outcome": "corrected",
+          "observation": "위 두 문서와 접점이 안쪽으로 당겨지고 계획 패널이 올라가 중앙 빈 면과 시선 이동 길이가 줄었다. 양쪽 라벨은 선에 닿지 않고 화살촉이나 공통 입력점 없이 세 연결을 따라갈 수 있다.",
+          "id": "A07-1",
+          "auditSha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+          "evidence": "research/devday-studio-20261201/frames/slide-07.png"
+        }
+      ]
+    }
+  ],
+  "visualReview": {
+    "reviewer": "/root/jury/art",
+    "lens": "art-direction",
+    "references": [
+      {
+        "url": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=90s",
+        "frame": {
+          "path": "research/devday-fidelity-20261116/evidence/official-XkKdbPhIvbY-90.png",
+          "sha256": "1de8c0fcba35fcacf4184ee04e3de29bf9374bc638c634b2c24b69d674d9e1c9"
+        },
+        "observation": "검은 무대에 가는 흰 테두리의 두 창이 같은 높이와 크기로 놓이고, 왼쪽 두 에이전트와 오른쪽 반복 작업 카드가 먼저 비교된다. 바로 밑의 짧은 이름은 같은 대응 축에 붙는다. LLM Wiki에서는 나란한 자료의 상단 이름과 실제 내부가 서로 가리지 않는지 본다."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1440s",
+        "frame": {
+          "path": "research/devday-fidelity-20261116/evidence/official-Fls_onRviPM-1440.png",
+          "sha256": "4350958ec551659cd67f1b6fff6d82aaedbf7a710898db80f183217d81d606eb"
+        },
+        "observation": "왼쪽에는 날짜·분류·제목이 있는 실제 기사 면이 있고, 오른쪽 밝은 면의 큰 인용과 따옴표가 첫눈을 잡는다. 서로 다른 면과 활자 크기로 문서와 가져온 구절의 역할이 분명하다. LLM Wiki 오른쪽은 발표자 요약이라 그 지위의 식별력을 별도로 판정한다."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1500s",
+        "frame": {
+          "path": "research/devday-fidelity-20261116/evidence/official-Fls_onRviPM-1500.png",
+          "sha256": "33d718852dfd3cc2428af44712f859c2e285905612e0064e7d184364eba671f6"
+        },
+        "observation": "왼쪽 흰 두 행과 오른쪽 네 실제 작업 화면이 검은 간격을 두고 두 덩어리로 서 있다. 우측 정렬 모서리 안에서 문서·게임·차트·신고 화면은 각 자료의 표면을 유지한다. 자작 자료의 고정 팔레트를 지키면서 선택할 때 읽을 실제 자료가 화면의 무게를 갖는지 본다."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1260s",
+        "frame": {
+          "path": "research/devday-fidelity-20261116/evidence/official-Fls_onRviPM-1260.png",
+          "sha256": "eaffd143f5adbb22b4cfb7c548284d6af9e254e9ca195f0b09aec117f083474a"
+        },
+        "observation": "가운데 큰 ‘Ultrafast’에 시선이 먼저 닿고 바로 아래 흰 가용 범위와 더 낮은 대비의 숫자 행으로 내려간다. 대상 이름과 필요한 한 줄을 색면이나 반복 제목 없이 한 덩어리로 읽는 기준이다."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=210s",
+        "frame": {
+          "path": "research/devday-fidelity-20261116/evidence/official-XkKdbPhIvbY-210.png",
+          "sha256": "46703d53742bcc32fdfc5a7b897a3499109a62dbacda8368b65630dc67a56944"
+        },
+        "observation": "빈 중앙에 흰 Codex가 있고 가는 궤도에 접한 점과 주변 이름이 바로 붙는다. 왼쪽 이름이 더 밝고 오른쪽 이름은 상대적으로 낮아도 한 궤도로 따라갈 수 있다. 화살촉 없는 구조와 멀리 벌어지지 않은 라벨이 관계로 읽힌다."
+      }
+    ],
+    "calibration": {
+      "candidates": [
+        {
+          "path": "research/devday-studio-20261201/trials/K.png",
+          "sha256": "f2bdafc6d7f8f0fc125851855b1a170ac0d0cc66865a266c748e51e8d988fc5d"
+        },
+        {
+          "path": "research/devday-studio-20261201/trials/M.png",
+          "sha256": "5b9f0b1572879e77341f3e2669ce329684c833873ffa71c6a523ed66062e201e"
+        },
+        {
+          "path": "research/devday-studio-20261201/trials/T.png",
+          "sha256": "e2b24b3ea58fe45dd0312cda58fc1f5f084386845392f10e01af2a46f7f3bb2e"
+        }
+      ],
+      "finding": "K에서는 왼쪽 ‘30분이라면 무엇을 더 읽고 확인할까?’의 크고 굵은 흰 두 행이 먼저 잡히고, 오른쪽 ‘모임 준비 안내’의 제목·체크리스트·다음 질문이 바로 다음에 읽힌다. 큰 자료면 자체가 읽을 크기로 올라가고 네 선택은 아래 레일로 내려가 위계가 생긴다. 같은 질문이 왼쪽 확대 문구와 오른쪽 확대 자료에 동시에 있어 두 눈길의 역할을 정리할 여지가 있다. M에서는 왼쪽 원래 제목을 먼저 읽고, 네 자료의 동일한 격자를 훑은 뒤 안내 밑 작은 질문과 주황 꺾은 표식에 닿는다. 설명의 소속은 분명하지만 안내의 실제 글자는 여전히 작은 축척이고 아래 끝 여백이 좁다. T는 굵은 질문이 오른쪽 하단에서 처음 시선을 낚아채지만, 질문이 화면 아래에 달려 자료 위쪽의 작은 내부 글자와 시선이 왕복한다. 선택 때 실제 자료 자체를 확대하고 하단 레일을 유지한 K의 구조를 가장 먼저 검토하되, 원래 제목·확대 발췌·자료의 우선순위가 두 경쟁 제목으로 보이지 않게 본다. K는 1280×720, M/T는 1287×724 래스터로 체급 수치를 직접 비교하지 않았다."
+    },
+    "walkthrough": {
+      "path": "research/devday-studio-20261201/art-direction-walkthrough.json",
+      "sha256": "ff53809f3ecef66225e83adc99a7a9e6136fd749b8ed87af5105cbb3730ee110"
+    }
+  }
+}

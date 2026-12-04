@@ -30,6 +30,7 @@
     "build:site": "node scripts/build-site.cjs build",
     "verify:site": "node scripts/build-site.cjs verify",
     "dev": "node bin/ou-presentation.cjs dev",
+    "studio": "python3 research/jennifer-direct-20261201/runtime/start-comparison.py --studio",
     "init": "node bin/ou-presentation.cjs init",
     "new": "node bin/ou-presentation.cjs new",
     "verify": "node bin/ou-presentation.cjs verify",

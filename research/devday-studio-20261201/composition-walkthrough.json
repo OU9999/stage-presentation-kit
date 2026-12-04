@@ -1,0 +1,76 @@
+{
+  "reviewer": "/root/jury/composition",
+  "source": "talks/llm-wiki/slides.md",
+  "scenes": [
+    {
+      "slide": 2,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4djsjt#2",
+      "referenceUrl": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=90s",
+      "frameSha256": "6f3f9476e24b1c804d58c08a2f3f0417f63bdb838e81e124b075f1b309ce800b",
+      "observation": "1장의 중앙 주장에서 2장의 두 면으로 보는 대상이 바뀌고 두 위쪽 이름이 같은 높이로 이를 안내한다. 왼쪽 주황 ‘질문’과 오른쪽 파란 개념명이 각 영역의 둘째 초점에 머문다. 3장으로 가면 방금 읽은 문제와 관련된 조건 메모 및 발표자 요약으로 비교가 좁아진다. Codex 01:30도 두 근거 면을 같은 크기로 보여 주고, 배치를 훑은 뒤 서로 다른 작동을 대조한다.",
+      "action": "스튜디오에서 현재 장 1을 선택하고 Next로 1→2→3을 넘겼다. Codex 01:30 프레임과 현재 1280×720 파일을 각각 열었다. 최종 빌드에서도 같은 전환을 조작하고 1차와 표준 PNG의 RGB가 일치함을 대조했다."
+    },
+    {
+      "slide": 3,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4djsjt#3",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1440s",
+      "frameSha256": "a0ebac13cdbb6f1e533b3325767aeeec0832996ceff231e2567beae1a28b6217",
+      "observation": "2장의 같은 높이 대조 이름에서 3장으로 넘기면 오른쪽 x≈659의 흰 ‘발표자 요약’이 세 문장 행과 같은 왼쪽 기준선에 붙는다. 이어지는 회색 ‘가상 진행자의 요청’은 맥락으로 뒤따르고, 밝은 제목을 다시 거슬러 올라가지 않아도 큰 1인칭 문구의 지위를 알고 읽을 수 있다. 왼쪽 조건 메모의 첫 표지는 한 묶음의 맨 위에 있고 세 행과 그 아래 파일명이 붙어 있다. Keynote 24:00은 따옴표와 분리된 면으로 오른쪽 직접 인용의 지위를 먼저 전달한다. 이 화면의 기존 검은 바탕에서는 요약을 표시하는 흰 표현과 가까운 기준선이 해당 역할을 맡는다.",
+      "action": "최종 빌드의 스튜디오 이전·다음으로 2→3, 단독 Stage의 실제 Next로 2→3을 각각 조작했다. 단독 1280×720 라이브 화면과 최신 표준 PNG, Keynote 24:00 프레임을 직접 열어 읽는 순서를 대조했다."
+    },
+    {
+      "slide": 4,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4djsjt#4",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1500s",
+      "frameSha256": "eb924cccd38fcc8fd605fd83a610944b498f768ae809e6d5434afec4960bef43",
+      "observation": "기본은 왼쪽 두 행과 오른쪽 2×2, 선택 후에는 같은 왼쪽 시작선의 제목이 작아지고 오른쪽 넓은 자리에 선택 자료가 온다. 하단 짧은 ㄴ자와 활성 타일의 소속이 같은 위치의 네 선택에서 이어진다. 1에서 ‘6–11분’과 ‘한 연결의 근거 찾기’를 읽었다. 2에서 크게 혼자 남은 오른쪽 ‘스터디 위키의 입구’에서 파란 연결을 따라 질문 노트와 활동안을 읽고, 왼쪽 회색 설명이 무엇을 연결한 지도인지 보충한다. 3의 노트 본문과 링크, 4의 ‘남길 기록’ 아래 다음 질문도 각각 한 초점의 확대 자료에서 읽었다. DevDay 25:00은 기본 네 자료의 다른 표면을 한 장에서 펼친다. 제니퍼 5장의 실제 QA 기록은 고정 자리에 자동으로 들어오고, 여기서 준비된 가상 자료는 임의로 선택해 한 작업의 문장까지 읽힌다.",
+      "action": "스튜디오 DevDay·제니퍼·작업 전후를 전환하고 처음에는 내장 화면의 기본→일정표→지도→질문→안내→전체를 실제 버튼으로 조작했다. 최종 빌드에서 지도 자체를 포인터로 찍어 0→2→안내→전체를 재현했고 단독 Stage에서 숫자 1→2→3→4→0을 직접 눌렀다. 네 선택 및 기본·해제의 현재 표준 PNG, 제니퍼 5장 첫 요청·완료를 직접 열었다."
+    },
+    {
+      "slide": 5,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4djsjt#5",
+      "referenceUrl": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1260s",
+      "frameSha256": "fd045fc3df65adb863c57768dd827a3eac5fc6ea8f647e93ca7f6b1f285aa990",
+      "observation": "DevDay 21:00의 크고 좁은 이름 아래 한 설명 행처럼 이름과 정의가 가운데 한 덩어리를 이룬다. 4장에서 실제 예시를 본 뒤 5장에서 그 방법의 이름을 붙이고 6장에서 가상의 준비 역할 두 행으로 전환한다. 새 정의 행은 짧고 간격이 줄어 중심에서 눈을 많이 내리지 않아도 들어온다.",
+      "action": "스튜디오 Next로 4→5→6을 진행하고 Keynote 21:00 원본과 5장 표준 화면을 잘라 열어 정의의 읽는 순서를 확인했다. 최종 빌드에서도 같은 전환을 조작하고 1차와 표준 PNG의 RGB가 일치함을 대조했다."
+    },
+    {
+      "slide": 7,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "currentUrl": "http://127.0.0.1:4321/presentations/llm-wiki/index.html?review=mx4djsjt#7",
+      "referenceUrl": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=210s",
+      "frameSha256": "79f350c5c5e7117c05fedcaef963a676539260f9757fdb4c7ad6092e2193d485",
+      "observation": "6장 아래 AI 행의 비교와 계획이 상단 우측 문서와 아래 중앙 계획으로 이동한다. 현재 화면의 위 가로선은 약 330px로 짧아지고 아래 계획 면은 이전보다 올라와, ‘개념의 근거’를 확인하고 양쪽의 ‘읽을 메모’, ‘선택 기준’이 있는 변을 한 번에 훑을 수 있었다. 아래 두 사선은 짧은 수평선으로 카드 좌우 서로 다른 점에서 끝난다. Codex 03:30처럼 가까운 이름과 둥근 끝점이 시선을 안내하되 현재 세 관계에는 화살촉이 없다. 8장은 역할 기록과 같은 왼쪽 기준선으로 돌아가고 주황 갱신 행이 같은 계획을 다시 구체화한다.",
+      "action": "스튜디오 Next로 6→7→8을 진행해 새 관계도 자산이 열린 것을 확인했다. Codex 03:30 및 현재 6·7·8의 표준 1280×720 장을 각각 열어 연결과 흐름을 대조했다. 최종 빌드에서도 같은 전환을 조작하고 1차와 표준 PNG의 RGB가 일치함을 대조했다."
+    }
+  ]
+}

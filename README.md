@@ -24,7 +24,15 @@ npm run verify
 `talks/team-review/slides.md`와 `assets/`가 생성됩니다. `---`로 장을 나누고 제목·문단·목록·이미지·표를 작성하세요.
 `presentations/` 전체가 공유할 결과물이며, 원고를 수정한 뒤 다시 빌드합니다.
 
-작성은 [역할·주역·보존 brief](DESIGN.md#역할에서-시안으로-연결하기)에서 시작하고 [작은 재사용 레시피](MARKDOWN-FIRST.md#역할을-유지하는-작은-레시피)로 지원 문법을 고릅니다. 사진·연구 자료가 없어도 H2/H3 의미 그룹과 공통 안내, 읽을 구절·실제 링크로 시안화할 수 있습니다. 실제 크기에서 현재안과 비교한 뒤 기술 검사와 시각 판정을 따로 남깁니다. LLM Wiki의 현재 키노트는 [공개 해설](talks/llm-wiki/materials/keynote-notes.md)·[현재 대본](talks/llm-wiki/materials/speaker-script.md)으로 이어 읽고, [현재 역할·coverage 회귀 명령](MARKDOWN-FIRST.md#실제-관측의-프로젝트-회귀)으로 검사합니다.
+새 프로젝트는 개인 스타일을 적용합니다. Markdown에 순서·값·강조를 적으면 무대에서 단계와 비교가 드러나고 작은 화면에서는 원래 목록·표로 읽을 수 있습니다. [같은 원고의 변경 전후 화면](research/stage-theme-20261123/visuals/index.html)
+
+세밀한 시안 검토는 [역할·주역·보존 brief](DESIGN.md#역할에서-시안으로-연결하기)에서 시작하고 [작은 재사용 레시피](MARKDOWN-FIRST.md#역할을-유지하는-작은-레시피)로 지원 문법을 고릅니다. 사진·연구 자료가 없어도 H2/H3 의미 그룹과 공통 안내, 읽을 구절·실제 링크로 시안화할 수 있습니다. 실제 크기에서 현재안과 비교한 뒤 기술 검사와 시각 판정을 따로 남깁니다. LLM Wiki의 현재 키노트는 [공개 해설](talks/llm-wiki/materials/keynote-notes.md)·[현재 대본](talks/llm-wiki/materials/speaker-script.md)으로 이어 읽고, [현재 역할·coverage 회귀 명령](MARKDOWN-FIRST.md#실제-관측의-프로젝트-회귀)으로 검사합니다.
+
+## 원본 발표와 나란히 보기
+
+이 저장소에서 `npm run build` 후 `npm run studio`를 실행하고 [로컬 발표 비교실](http://127.0.0.1:4321/studio/)을 엽니다. 빌드된 발표는 오른쪽 목록에 자동으로 나타납니다. 한 장을 고르면 OpenAI DevDay 2026 공식 영상의 해당 역할 프레임과 현재 발표가 나란히 열립니다. 대조 장면을 직접 바꾸거나 원본 시점의 영상을 볼 수 있습니다. 제니퍼 원본과 세 발표를 동시에 보는 모드, LLM Wiki의 작업 전후 모드도 제공합니다.
+
+비교실의 원본 프레임·역할 매핑은 [참조 목록](studio/references.js), 판정과 재검 조건은 [검수 안내](DESIGN-REVIEW.md)에서 관리합니다. 발표자에게 배포하는 덱에는 비교 도구가 들어가지 않습니다.
 
 ## 다른 프로젝트에서 재사용하기
 
@@ -79,12 +87,13 @@ npm run build
 {
   "title": "나의 발표 모음",
   "theme": "stage",
+  "style": "personal",
   "sourceDir": "talks",
   "outputDir": "presentations"
 }
 ```
 
-테마는 `stage`, `paper`, `midnight` 중 선택합니다. 설정 경로를 지정하지 않으면 현재 폴더에서 상위로 탐색합니다.
+`style`은 Markdown의 조판을 선택합니다. 새 프로젝트는 `personal`이며 기존 설정에서 생략하면 `stage` 조판을 유지합니다. 화면 팔레트인 `theme`는 `stage`, `paper`, `midnight` 중 선택합니다. 설정 경로를 지정하지 않으면 현재 폴더에서 상위로 탐색합니다.
 기존 `stage.config.json`도 지원하며 같은 폴더에 두 설정이 있으면 `ou.config.json`을 사용합니다.
 기존 출력의 설정 파일을 바꿀 때에는 생성 폴더의 `.stage-generated.json`에 기록된 `config` 상대 경로도 새 설정에 맞춰야 합니다.
 직접 관리하던 폴더를 출력 폴더로 덮어쓰지 않습니다.

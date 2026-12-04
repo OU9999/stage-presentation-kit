@@ -1,0 +1,223 @@
+{
+  "deck": "LLM Wiki",
+  "source": "talks/llm-wiki/slides.md",
+  "sourceSha256": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+  "deployed": "content.js?v=2f6c32a62ec7",
+  "mode": "presentation-stage-only",
+  "frames": "frames/manifest.json",
+  "visual": {
+    "viewport": [
+      1280,
+      720
+    ],
+    "approvedSlides": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "approval": "동일한 장별 화면의 두 검증관 승인 통과\n기록 최신성·범위 유효 · 검토 완료: 승인 5 · 개선 필요 0 · 미확인 0 (5개 장/모드/viewport 범위, 원고 11장)\n제품 시각 승인: 명시 범위 승인",
+    "judgements": {
+      "art": {
+        "reviewer": "/root/jury/art",
+        "reviewedAt": "2026-12-01T07:28:14Z",
+        "firstNeedsChanges": [
+          3,
+          4
+        ],
+        "recheckedFindings": [
+          "A02-1",
+          "A03-1",
+          "A04-1",
+          "A04-2",
+          "A04-3",
+          "A05-1",
+          "A07-1"
+        ],
+        "finalInputSha256": "1a56f5132f4bd591cb8f91354b390cf19025706cfb07fbccb453542163eb8778",
+        "walkthroughSha256": "ff53809f3ecef66225e83adc99a7a9e6136fd749b8ed87af5105cbb3730ee110"
+      },
+      "composition": {
+        "reviewer": "/root/jury/composition",
+        "reviewedAt": "2026-12-01T07:28:16.367Z",
+        "firstNeedsChanges": [
+          3
+        ],
+        "recheckedFindings": [
+          "A02-1",
+          "A03-1",
+          "A04-1",
+          "A04-2",
+          "A04-3",
+          "A05-1",
+          "A07-1"
+        ],
+        "finalInputSha256": "31f42264c08b400538c8afe2913bb2b2c0256ae58ae5e35878f4d8288d8753eb",
+        "walkthroughSha256": "5a81e8b832988a746ce9f7906e343fbc14ae2a41cdcbf0c5f28749b1f6abfb86"
+      }
+    },
+    "changesAfterFirstJury": [
+      "slide-03.png",
+      "select-2.png"
+    ],
+    "firstJudgementsDirectory": "round-1"
+  },
+  "references": {
+    "official": "https://openai.com/devday/2026/",
+    "keynote": "https://www.youtube.com/watch?v=Fls_onRviPM&t=1500s",
+    "codex": "https://www.youtube.com/watch?v=XkKdbPhIvbY&t=210s",
+    "jennifer": "https://github.com/jennifersoft/jennifer-ai-showcase/tree/8392bd99256eaf043a1e15a44cdf817c473033e8",
+    "studio": "../../studio/",
+    "mappedBroadcastFrames": 10
+  },
+  "release": {
+    "palette": {
+      "canvas": "#080808",
+      "panel": "#1b1b1b",
+      "rule": "#353535",
+      "muted": "#a4a4a1",
+      "ink": "#f6f6f4",
+      "action": "#ff7a3d",
+      "link": "#24a8ff"
+    },
+    "checkedFrames": 16,
+    "paletteChallengeCounts": {
+      "build": 11,
+      "verify": 11
+    },
+    "testCount": 420,
+    "siteVerify": "전체 사이트 검증 완료: 기존 예제 8개 · presentations 5개 발표 · markdown-starter 1개 발표",
+    "projectObservation": {
+      "read-390": {
+        "checks": 2152,
+        "invalid": 0,
+        "regressions": 0
+      },
+      "present-1280": {
+        "checks": 2314,
+        "invalid": 0,
+        "regressions": 0
+      },
+      "read-1440": {
+        "checks": 2150,
+        "invalid": 0,
+        "regressions": 0
+      },
+      "present-1920": {
+        "checks": 2314,
+        "invalid": 0,
+        "regressions": 0
+      }
+    },
+    "observationDirectory": "output/devday-studio-20261201/release3",
+    "baseline": {
+      "checks": 72,
+      "invalid": 0,
+      "regressions": 45
+    },
+    "zipReplay": [
+      {
+        "mark": "0",
+        "src": "file:///Users/ou9999-wdl/Documents/devday-presentation-kit/output/devday-studio-20261201/offline-final/llm-wiki/assets/4b9010567403-output-plan.svg",
+        "assetWidth": 1000,
+        "copy": "한 연결의 근거 찾기",
+        "version": "content.js?v=2f6c32a62ec7"
+      },
+      {
+        "mark": "1",
+        "src": "file:///Users/ou9999-wdl/Documents/devday-presentation-kit/output/devday-studio-20261201/offline-final/llm-wiki/assets/22a046efff89-output-map.svg",
+        "assetWidth": 1000,
+        "copy": "주제 메모와 개념·비교, 질문 노트와 활동안을 연결한 지도",
+        "version": "content.js?v=2f6c32a62ec7"
+      },
+      {
+        "mark": "2",
+        "src": "file:///Users/ou9999-wdl/Documents/devday-presentation-kit/output/devday-studio-20261201/offline-final/llm-wiki/assets/42eb82e92c0b-output-question.svg",
+        "assetWidth": 1000,
+        "copy": "무엇부터 시작할까, 질문 노트",
+        "version": "content.js?v=2f6c32a62ec7"
+      },
+      {
+        "mark": "3",
+        "src": "file:///Users/ou9999-wdl/Documents/devday-presentation-kit/output/devday-studio-20261201/offline-final/llm-wiki/assets/7be8461206ae-output-brief.svg",
+        "assetWidth": 1000,
+        "copy": "30분이라면 무엇을 더 읽고 확인할까?",
+        "version": "content.js?v=2f6c32a62ec7"
+      },
+      {
+        "copy": "30분이라면 무엇을 더 읽고 확인할까?",
+        "version": "content.js?v=2f6c32a62ec7"
+      }
+    ],
+    "pdfPages": 11,
+    "packages": {
+      "stage.pdf": "ce93d46953a3a4b5df00c970ca64b12c932f1efa6c9a59eb4992331fdf65040f",
+      "llm-wiki-offline.zip": "4a47c20d53a42a6cc939bdfbbb1c86850770d22b850f1bd5b10101fea8be5cc1"
+    }
+  },
+  "engineering": {
+    "selectedDocumentIn1280px": {
+      "documentWidthBefore": 350.54,
+      "documentWidthAfter": 643.77,
+      "excerptProjectedPx": 48.8
+    },
+    "ordinaryMarkdown": {
+      "beforeComparisonCaptionOffsets": [
+        [
+          -362.828,
+          232.398
+        ],
+        [
+          -362.828,
+          207.047
+        ]
+      ],
+      "afterComparisonCaptionOffsets": [
+        [
+          13.516,
+          0.0
+        ],
+        [
+          13.516,
+          0.0
+        ]
+      ],
+      "afterQuoteAttributionGap": 8.0,
+      "diagram": {
+        "texts": 9,
+        "ports": 6,
+        "lengths": {
+          "source-concepts": {
+            "before": 440,
+            "after": 348
+          },
+          "source-plan": {
+            "before": 360.7,
+            "after": 306.5
+          },
+          "concepts-plan": {
+            "before": 325.6,
+            "after": 274.4
+          }
+        }
+      },
+      "ordinaryMarkdownVariant": "comparison",
+      "galleryWithoutSecondTitle": null,
+      "explicitGalleryVariant": null
+    },
+    "studioPhone": {
+      "width": 390,
+      "document": 390,
+      "frame": 354
+    },
+    "secondDeck": "team-learning",
+    "offlineSelections": [
+      1,
+      2,
+      3,
+      4,
+      0
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JENNIFER × LLM Wiki · 발표 비교</title>
+<link rel="stylesheet" href="compare.css"><script type="module" src="compare.js?v=20261201-studio"></script>
+</head>
+<body>
+<main>
+<header>
+  <h1>JENNIFER <span>×</span> LLM Wiki</h1>
+  <p>제니퍼소프트의 Japan 2026 발표와 현재 LLM Wiki를 같은 크기로 비교합니다.</p>
+  <a href="../jennifer-art-audit-20261201/">11장 미감 검수 보고서 ↗</a>
+  <a href="../../studio/">OpenAI DevDay와 함께 비교 ↗</a>
+</header>
+<section class="workspace" aria-label="발표 비교">
+  <div class="toolbar">
+    <div class="scenes" role="group" aria-label="비교 장면">
+      <button type="button" data-scene="map">관계도</button>
+      <button type="button" data-scene="evidence">자료 전개</button>
+      <button type="button" data-scene="opening">오프닝</button>
+    </div>
+    <div class="tools">
+      <label>비교 대상 <select id="source"><option value="original">제니퍼 원본</option><option value="variant">같은 원고 · 제니퍼 엔진</option></select></label>
+      <label>보기 <select id="view"><option value="live">실제 재생</option><option value="stills">조판 전 캡처</option></select></label>
+    </div>
+  </div>
+  <div class="decks">
+    <article id="left">
+      <div class="deck-head"><h2></h2><a class="open" target="_blank" rel="noopener">단독 열기 ↗</a></div>
+      <div class="viewport"></div>
+      <p class="caption"></p>
+    </article>
+    <article id="right">
+      <div class="deck-head"><h2></h2><a class="open" target="_blank" rel="noopener">단독 열기 ↗</a></div>
+      <div class="viewport"></div>
+      <p class="caption"></p>
+    </article>
+  </div>
+  <div class="playback">
+     <button id="replay" type="button">두 장면 다시 시작</button>
+     <div id="phases" role="group" aria-label="캡처 시점" hidden><button type="button" data-phase="start">시작</button><button type="button" data-phase="end">완료</button></div>
+     <button id="enlarge" type="button">같은 자리에서 크게 비교</button>
+     <span id="note"></span>
+  </div>
+</section>
+<section class="findings" aria-labelledby="finding-title"><h2 id="finding-title">화면에서 드러난 차이</h2><div id="findings"></div></section>
+<footer><a href="https://github.com/jennifersoft/jennifer-ai-showcase/tree/8392bd99256eaf043a1e15a44cdf817c473033e8" target="_blank" rel="noopener">제니퍼 원본 소스 ↗</a><a id="full-original" target="_blank" rel="noopener">원본 전체 20장 ↗</a><a id="full-current" target="_blank" rel="noopener">현재 발표 전체 11장 ↗</a><a id="full-variant" target="_blank" rel="noopener">같은 원고 실험판 ↗</a><a href="reviews/art-direction.json">미감 검토</a><a href="reviews/composition.json">구성 검토</a><a href="verification.json">검증 기록</a></footer>
+</main>
+<dialog id="large" aria-labelledby="large-title">
+  <div class="modal-head"><h2 id="large-title">같은 자리에서 비교</h2><button type="button" id="close">닫기</button></div>
+  <div class="flip" role="group" aria-label="크게 볼 발표"><button type="button" id="flip-left">제니퍼 원본</button><button type="button" id="flip-right">현재 LLM Wiki</button></div>
+  <div id="large-viewport" class="viewport"></div>
+  <p id="large-caption"></p>
+</dialog>
+</body></html>
