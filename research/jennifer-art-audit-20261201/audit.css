@@ -1,0 +1,64 @@
+:root {
+  color-scheme: dark;
+  --bg: #080808;
+  --ink: #f6f6f4;
+  --muted: #a4a4a1;
+  --line: #353535;
+  --accent: #ff7a3d;
+  --panel: #1b1b1b;
+  font: 16px/1.65 Inter, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+* { box-sizing: border-box; }
+body, figure, p, h1, h2, h3, h4, dl, dd { margin: 0; }
+main { max-width: 1320px; margin: auto; padding: 0 clamp(20px, 5vw, 72px) 80px; }
+.top { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; border-bottom: 1px solid var(--line); padding: 17px 0; font-size: .87rem; }
+a { color: inherit; text-underline-offset: .24em; text-decoration-color: var(--muted); }
+a:hover { text-decoration-color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+header { padding: clamp(40px,6vw,82px) 0 36px; }
+h1, h2, h3, h4 { line-height: 1.25; letter-spacing: -.045em; }
+h1 { font-size: clamp(36px,5.6vw,76px); font-weight: 570; }
+h2 { font-size: clamp(25px,3vw,40px); font-weight: 600; }
+h3 { font-size: 1.3rem; }
+header .standfirst { font-size: clamp(19px,1.9vw,25px); max-width: 44em; line-height: 1.55; margin: 20px 0 12px; }
+.meta, figcaption, .kind { color: var(--muted); font-size: .9rem; }
+nav ul, .links { display: flex; gap: 5px 18px; padding: 0; list-style: none; flex-wrap: wrap; }
+nav ul { margin: 5px 0; }
+nav a { display: inline-block; padding: 5px 2px; }
+section { margin-top: 42px; scroll-margin-top: 14px; }
+.summary { border-top: 1px solid var(--line); padding-top: 24px; }
+.summary ul { margin: 15px 0 0; max-width: 62em; padding-left: 1.22em; }
+.summary li+li { margin-top: 7px; }
+.slide, #structure, #method { border-top: 1px solid var(--line); padding-top: 22px; margin-top: clamp(44px,6vw,80px); }
+.slide-header { display: flex; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-bottom: 14px; }
+figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+figure a { display: block; }
+figcaption { margin-top: 5px; }
+.pair, .states { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; margin: 18px 0; }
+.states { grid-template-columns: repeat(auto-fit,minmax(min(185px,100%),1fr)); }
+details > summary { cursor: pointer; width: fit-content; text-decoration: underline; text-underline-offset: .23em; }
+details { margin: 10px 0 18px; }
+.first { font-size: 1.12rem; margin: 16px 0 10px; max-width: 58em; }
+.notes { max-width: 67em; }
+.notes div, .issue dl div { display: grid; grid-template-columns: 6.3em 1fr; gap: 10px; margin-top: 5px; }
+dt { color: var(--muted); }
+.issue { padding: 19px 0 14px; margin: 0; border-bottom: 1px solid var(--line); }
+.issue:first-of-type { border-top: 1px solid var(--line); }
+.issue h3 { font-size: 1.1rem; line-height: 1.55; }
+.issue-id { color: var(--muted); font-size: .83rem; font-variant-numeric: tabular-nums; letter-spacing: 0; margin-right: 10px; }
+.issue-major .issue-id { color: var(--accent); }
+.issue dl { font-size: .96rem; max-width: 70em; }
+.issue .links { font-size: .88rem; }
+.next { margin: 18px 0; font-size: .87rem; }
+#structure dt, #method h3 { margin-top: 16px; }
+#method p, #structure p { max-width: 64em; margin-top: 12px; }
+@media (max-width: 720px) {
+  .pair { grid-template-columns: 1fr; gap: 11px; }
+  .notes div, .issue dl div { grid-template-columns: 1fr; gap: 0; margin-top: 9px; }
+  .issue dl { font-size: 1rem; }
+  .top { gap: 4px 15px; }
+}

@@ -1,0 +1,106 @@
+{
+  "source": {
+    "path": "talks/llm-wiki/slides.md",
+    "sha256": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e"
+  },
+  "technical": {
+    "present-1920": {
+      "checks": 2297,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1280": {
+      "checks": 2297,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "checks": 2150,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-390": {
+      "checks": 2152,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "baseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  },
+  "localTests": 406,
+  "siteBuildAndVerify": true,
+  "readingLink": {
+    "read-1440": {
+      "text": "조건 메모 원문과 예제 팩",
+      "href": "http://127.0.0.1:4321/presentations/llm-wiki/materials/keynote-notes.html#다음-모임의-출발점",
+      "fontSize": "18px"
+    },
+    "read-390": {
+      "text": "조건 메모 원문과 예제 팩",
+      "href": "http://127.0.0.1:4321/presentations/llm-wiki/materials/keynote-notes.html#다음-모임의-출발점",
+      "fontSize": "18px"
+    }
+  },
+  "allCandidateFramesPassPalette": true,
+  "paletteProbeCount": 22,
+  "shapeAndWrapperProbes": {
+    "current": {
+      "checks": 2297,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "rejected": [
+      {
+        "label": "허용된 회색 패널",
+        "id": "text-only-source-meeting-article",
+        "status": "contract-invalid"
+      },
+      {
+        "label": "허용된 주황 밑줄",
+        "id": "text-only-source-meeting-article",
+        "status": "contract-invalid"
+      },
+      {
+        "label": "브라우저 관측에 다시 나타난 면 · quote",
+        "id": "text-only-surfaces",
+        "status": "regression"
+      },
+      {
+        "label": "브라우저 관측에 다시 나타난 면 · media",
+        "id": "text-only-surfaces",
+        "status": "regression"
+      },
+      {
+        "label": "브라우저 관측에 다시 나타난 면 · image",
+        "id": "text-only-surfaces",
+        "status": "regression"
+      }
+    ]
+  },
+  "pdf": {
+    "pages": 11,
+    "path": "output/pdf/llm-wiki.pdf",
+    "sha256": "e9c128289b2608eaff3aa18a901f0599f6955fedeaadd0fe5cb201e5b6ca5c8d"
+  },
+  "offline": {
+    "path": "output/llm-wiki-share/llm-wiki-offline.zip",
+    "sha256": "eae161dcbd5a9a03c40a99b3235e92b24132d87d480d35e6209abcddfeef619b",
+    "check": {
+      "count": 11,
+      "images": 8,
+      "theme": "stage",
+      "style": "personal",
+      "bg": "rgb(8, 8, 8)"
+    },
+    "states": [
+      "입문자 활동안의 시간과 할 일이 행으로 나뉜 일정표",
+      "주제 메모와 개념·비교, 질문 노트와 활동안을 연결한 지도",
+      "입문자가 무엇부터 할지 정리한 질문과 답",
+      "모임 전 할 일과 근거를 찾을 경로, 다음 질문을 적은 안내 예"
+    ],
+    "alt": "가상 스터디의 「다음 모임의 조건 메모」 원문. 도구 설치보다 목차와 연결을 따라 다음 질문의 근거를 찾는 경험을 먼저 하고 싶다. 출처 raw/study-retro.md."
+  }
+}

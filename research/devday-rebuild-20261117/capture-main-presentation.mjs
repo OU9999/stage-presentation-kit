@@ -41,6 +41,65 @@ await page.cdp('Emulation.setDeviceMetricsOverride', { width: request.width, hei
 await page.goto('about:blank');
 const sourceDeck = require(root+'/lib/markdown-document.cjs').parseDocument(await fs.readFile(root+'/talks/llm-wiki/slides.md','utf8'));
 const descendants=node=>[node,...(node.children||[]).flatMap(descendants)];
+async function observeResults(row) {
+  const observe = () => page.evaluate(() => {
+    const slide = document.querySelector('#slideStage .is-active');
+    const stage = slide.getBoundingClientRect(), scale = stage.width / 1600;
+    const box = element => {
+      if (!element?.checkVisibility({checkVisibilityCSS:true,checkOpacity:true})) return null;
+      const r = element.getBoundingClientRect();
+      return {x:(r.x-stage.x)/scale,y:(r.y-stage.y)/scale,width:r.width/scale,height:r.height/scale};
+    };
+    const preview = slide.querySelector('.evidence-featured-media img');
+    const excerpt = slide.querySelector('.evidence-featured-copy .evidence-detail-excerpt');
+    const description = slide.querySelector('.evidence-featured-copy .evidence-detail-copy');
+    const text = element => element && {text:element.textContent,box:box(element),fontSize:parseFloat(getComputedStyle(element).fontSize)};
+    return {
+      slots: [...slide.querySelectorAll('.results-visual > .result-item')].map(item => {
+        const button = item.querySelector('.evidence-pick'), image = item.querySelector('img');
+        const frame = image?.closest('.media-frame');
+        const marker = frame && getComputedStyle(frame,'::after');
+        return {button:box(button),pressed:button?.getAttribute('aria-pressed'),image:box(image),src:image?.getAttribute('src'),
+          marker:marker && marker.content!=='none' && parseFloat(marker.borderBlockEndWidth)>0
+            ? {inset:parseFloat(marker.insetInlineStart),width:parseFloat(marker.width)} : null};
+      }),
+      preview: box(preview) && {frame:box(preview.closest('.evidence-featured-media')),box:box(preview),
+        src:preview.getAttribute('src'),naturalWidth:preview.naturalWidth,naturalHeight:preview.naturalHeight,fit:getComputedStyle(preview).objectFit},
+      excerpt:text(excerpt),description:text(description),titleFont:text(slide.querySelector('.slide-title'))?.fontSize,
+      focus:slide.contains(document.activeElement) ? document.activeElement.dataset.evidenceIndex ?? null : null,
+    };
+  });
+  const waitFor = selected => page.waitForFunction(index => {
+    const slide = document.querySelector('#slideStage .is-active');
+    const pressed = [...slide.querySelectorAll('.evidence-pick[aria-pressed="true"]')];
+    const preview = slide.querySelector('.evidence-featured-media img');
+    return document.getAnimations().every(animation => animation.playState === 'finished') && (index < 0
+      ? !pressed.length && !preview
+      : pressed.length === 1 && Number(pressed[0].dataset.evidenceIndex) === index && preview?.complete && preview.naturalWidth > 0);
+  }, selected);
+  const states = [{...await observe(),action:'overview',filename:row.filename}];
+  const clip = {x:row.stage.x,y:row.stage.y,width:row.stage.width,height:row.stage.height};
+  for (const index of [...states[0].slots.keys(), -1]) {
+    const action = index < 0 ? 'clear' : 'select-' + (index + 1);
+    await page.keyboard.press(String(index + 1));
+    await waitFor(index);
+    const filename = row.filename.replace(/\.png$/, '-' + action + '.png');
+    await page.screenshot({path:filename,clip});
+    states.push({...await observe(),action,filename});
+  }
+  const control = index => 'css=#slideStage .is-active .evidence-pick[data-evidence-index="' + index + '"]';
+  const last = states[0].slots.length - 1;
+  await page.click(control(last), {label:'결과물 선택 확인'});
+  await waitFor(last);
+  const click = await observe();
+  await page.focus(control(1));
+  await page.keyboard.press('Enter');
+  await waitFor(1);
+  const keyboardFocus = await observe();
+  await page.keyboard.press('Escape');
+  await waitFor(-1);
+  return {states,click,keyboardFocus};
+}
 const observations = [];
 if (request.mode === 'present') {
   const count = collectInputs({ repoRoot: root, source: 'talks/llm-wiki/slides.md' }).slideCount;
@@ -64,7 +123,15 @@ if (request.mode === 'present') {
       const body=slide.querySelector('.markdown-body');
       return {
         links: [...slide.querySelectorAll('a')].map(a => ({ text: a.textContent, href: a.getAttribute('href') })),
+        sourceLabel: (()=>{const el=slide.querySelector('.stage-source-label');const lead=el?.querySelector('.stage-source-role');return el?{text:el.textContent,lead:lead?{text:lead.textContent,fontSize:parseFloat(getComputedStyle(lead).fontSize),weight:Number(getComputedStyle(lead).fontWeight),color:getComputedStyle(lead).color,contextColor:getComputedStyle(el).color}:null,rect:box(el),fontSize:parseFloat(getComputedStyle(el).fontSize),visible:el.checkVisibility({checkVisibilityCSS:true,checkOpacity:true})}:null;})(),
         bodyLogicalBox: box(body),
+        quoteSurfaces: slide.dataset.variant === 'quote-card' ? Object.fromEntries(Object.entries({
+          body: '.markdown-body', copy: '.md-copy', quote: '.md-copy > blockquote', media: '.md-media', image: '.md-media img'
+        }).map(([part, selector]) => {
+          const style = getComputedStyle(slide.querySelector(selector));
+          return [part, {background: style.backgroundColor, image: style.backgroundImage,
+            border: Math.max(...['Top','Right','Bottom','Left'].map(side => parseFloat(style['border'+side+'Width'])))}];
+        })) : null,
         quoteCardLogicalBox: slide.dataset.variant === 'quote-card' ? box(slide.querySelector('.md-copy > blockquote')) : null,
         imageFrames: [...slide.querySelectorAll('img')].map(img => {
           const frame = img.closest('.media-frame,.md-media');
@@ -86,6 +153,7 @@ if (request.mode === 'present') {
     delete row.imageFrames;
     row.filename = output + '/slide-' + String(n).padStart(2, '0') + '.png';
     await page.screenshot({ path: row.filename, clip: { x: row.stage.x, y: row.stage.y, width: row.stage.width, height: row.stage.height } });
+    if (sourceSlide.layout === 'results' && sourceSlide.variant === 'unframed') row.evidenceSelection = await observeResults(row);
     observations.push(row);
     console.log({ slide: n, width: request.width, overflow: row.overflow.length });
   }

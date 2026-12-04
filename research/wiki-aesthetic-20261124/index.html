@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>미감과 구성으로 다시 본 LLM Wiki</title>
+<style>
+:root{color-scheme:dark;--canvas:#080808;--ink:#f6f6f4;--muted:#a4a4a1;--rule:#353535;--link:#24a8ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+main{max-width:1440px;margin:auto;padding:60px clamp(20px,5vw,84px)}
+header,section{padding:32px 0 44px;border-bottom:1px solid var(--rule)}
+h1,h2,h3,p,figure{margin:0}
+h1{max-width:16em;margin:12px 0 20px;font-size:clamp(37px,5.2vw,78px);line-height:1.15;letter-spacing:-.055em}
+h2{font-size:clamp(25px,3vw,41px);letter-spacing:-.045em;line-height:1.28;margin-bottom:15px}
+h3{font-size:20px;margin:12px 0 4px}
+p{max-width:52em}
+p+p,nav{margin-top:13px}
+.eyebrow,figcaption,footer{color:var(--muted)}
+nav,footer{display:flex;gap:10px 25px;flex-wrap:wrap}
+a{color:var(--link);text-underline-offset:4px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+img{display:block;width:100%;height:auto}
+figure>a{display:block;border:1px solid var(--rule)}
+figcaption{margin-top:8px}
+details{margin-top:20px}
+summary{cursor:pointer}
+footer{padding:30px 0}
+@media(max-width:740px){main{padding-top:20px}.pair{grid-template-columns:1fr}header,section{padding:24px 0 32px}}
+section p{margin-top:12px}figure{min-width:0}.pair img{width:100%}.states{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}@media(max-width:740px){.states{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head><body><main><header><p class="eyebrow">LLM Wiki · 11장 발표 검수</p><h1>미감과 구성으로 다시 본 LLM Wiki</h1><p>같은 글과 색에서도 무엇을 먼저 보게 되는지는 달라진다. 두 검증관이 기준 발표의 장면을 읽고 같은 내용의 시안을 독립 판독한 뒤 본편을 다시 봤다.</p><nav><a href="../../presentations/llm-wiki/?v=20261124-art#3">발표 열기</a><a href="#calibration">검증관 판별 대조</a><a href="#slide-3">교정 전후</a><a href="../../output/pdf/llm-wiki.pdf">PDF</a><a href="../../output/llm-wiki-share/llm-wiki-offline.zip">오프라인 발표</a></nav></header>
+<section id="calibration"><h2>두 검증관에게 서로 다른 일을 맡겼다</h2><p>이전 기록에서 편집 검증관의 마지막 3장 승인 근거는 문장의 귀속과 파일 경로였다. 이번 미감 검증관은 타이포·여백·자료 표면이 시선을 어떻게 움직이는지 본다. 구성 검증관은 앞뒤 장이 이어지는 방식, 그림을 읽는 순서, 선택 전후에 초점이 머무는 위치를 본다. 원문 보존, 출처, 링크는 제작 QA가 확인한다.</p>
+<p>실제 DevDay 25분 장면에서는 왼쪽 문장이 자리를 지키고 오른쪽 네 자료의 질감이 서로 다르다. 제니퍼 5장에서는 대화가 진행되며 고정된 네 자리에 캡처가 쌓인다. 검증관들은 이 차이를 우리 4장의 자료 배치와 선택 표시에 적용했다.</p><div class="pair"><figure><a href="../devday-fidelity-20261116/evidence/official-Fls_onRviPM-1500.png"><img loading="lazy" src="../devday-fidelity-20261116/evidence/official-Fls_onRviPM-1500.png" alt="DevDay 키노트 25:00 · 한 주장과 네 자료"></a><figcaption>DevDay 키노트 25:00 · 한 주장과 네 자료</figcaption></figure><figure><a href="../jennifer-showcase-20261123/qa-end.webp"><img loading="lazy" src="../jennifer-showcase-20261123/qa-end.webp" alt="제니퍼 5장 · 대화와 같은 자리에 쌓인 자료"></a><figcaption>제니퍼 5장 · 대화와 같은 자리에 쌓인 자료</figcaption></figure></div><nav><a href="https://www.youtube.com/watch?v=Fls_onRviPM&amp;t=1500s">OpenAI 공식 장면</a><a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026#s5">제니퍼 공개 발표</a></nav>
+<p>제작 의도를 가린 제목 시안에서 둘 다 G의 굵은 설명 행이 제목과 경쟁한다고 판정했다. 자료 선택 시안에서는 U의 네 윤곽이 선택을 흩뜨리고, V의 단일 표시가 선택 자료로 눈을 돌려 준다고 판단했다. V를 고른 뒤에도 무선택 상태의 네 자료가 비슷한 회색판으로 보이는 문제는 따로 반려했다.</p>
+<details><summary>검증관에게 제공한 시안 보기</summary><div class="pair"><figure><a href="screens/G.png"><img loading="lazy" src="screens/G.png" alt="G · 제목 시안"></a><figcaption>G · 제목 시안</figcaption></figure><figure><a href="screens/O.png"><img loading="lazy" src="screens/O.png" alt="O · 제목 시안"></a><figcaption>O · 제목 시안</figcaption></figure></div><figure><a href="screens/E.png"><img loading="lazy" src="screens/E.png" alt="E · 선택 전 공통 화면"></a><figcaption>E · 선택 전 공통 화면</figcaption></figure><div class="pair"><figure><a href="screens/U.png"><img loading="lazy" src="screens/U.png" alt="U · 선택 후 시안"></a><figcaption>U · 선택 후 시안</figcaption></figure><figure><a href="screens/V.png"><img loading="lazy" src="screens/V.png" alt="V · 선택 후 시안"></a><figcaption>V · 선택 후 시안</figcaption></figure></div></details></section><section id="slide-3"><p class="eyebrow">발표 3장</p><h2>원문과 요지가 한 장면으로 읽히게</h2><p>두 표제와 본문 첫 행의 높이를 맞추고 열 사이 거리를 줄였다. 오른쪽의 큰 요지를 먼저 본 뒤 왼쪽 메모 첫 행으로 눈을 돌릴 수 있다.</p><div class="pair"><figure><a href="screens/before-3.png"><img loading="lazy" src="screens/before-3.png" alt="교정 전"></a><figcaption>교정 전</figcaption></figure><figure><a href="screens/slide-3.png"><img loading="lazy" src="screens/slide-3.png" alt="교정 후 · 가까워진 두 묶음과 본문 첫 행"></a><figcaption>교정 후 · 가까워진 두 묶음과 본문 첫 행</figcaption></figure></div></section><section id="slide-4"><p class="eyebrow">발표 4장</p><h2>네 자료는 같은 위치에서 서로 다른 모습으로</h2><p>표와 노트에는 자료 면을 남기고, 지도와 안내는 무대 위에 직접 배치했다. 선택하면 해당 자료의 밑변만 주황으로 표시된다. 자료와 제목은 움직이지 않는다.</p><div class="pair"><figure><a href="screens/before-4.png"><img loading="lazy" src="screens/before-4.png" alt="교정 전"></a><figcaption>교정 전</figcaption></figure><figure><a href="screens/slide-4.png"><img loading="lazy" src="screens/slide-4.png" alt="교정 후 · 서로 구별되는 표·지도·노트·안내"></a><figcaption>교정 후 · 서로 구별되는 표·지도·노트·안내</figcaption></figure></div><details><summary>두 번째 교정과 네 선택 상태</summary><p>첫 시안에서 선택 4의 설명이 ‘다음 / 질문’으로 갈렸다. 설명 폭을 조정해 둘째 행에서 ‘다음 질문’을 함께 읽을 수 있게 했다.</p><div class="pair"><figure><a href="screens/r1-selected-4.png"><img loading="lazy" src="screens/r1-selected-4.png" alt="첫 교정 · 선택 4"></a><figcaption>첫 교정 · 선택 4</figcaption></figure><figure><a href="screens/selected-4.png"><img loading="lazy" src="screens/selected-4.png" alt="최종 · 선택 4"></a><figcaption>최종 · 선택 4</figcaption></figure></div><div class="states"><figure><a href="screens/selected-1.png"><img loading="lazy" src="screens/selected-1.png" alt="활동안"></a><figcaption>활동안</figcaption></figure><figure><a href="screens/selected-2.png"><img loading="lazy" src="screens/selected-2.png" alt="지도"></a><figcaption>지도</figcaption></figure><figure><a href="screens/selected-3.png"><img loading="lazy" src="screens/selected-3.png" alt="질문 노트"></a><figcaption>질문 노트</figcaption></figure><figure><a href="screens/selected-4.png"><img loading="lazy" src="screens/selected-4.png" alt="안내"></a><figcaption>안내</figcaption></figure></div></details></section><section id="slide-7"><p class="eyebrow">발표 7장</p><h2>세 문서 사이에서 선을 따라갈 수 있게</h2><p>왼쪽 자료 이름을 연결점에 붙이고 파란 선과 끝점을 가늘게 했다. 위쪽 두 자료의 면을 열고 현재 계획에만 배경을 남겨 세 경로를 따라갈 여백이 생겼다.</p><div class="pair"><figure><a href="screens/before-7.png"><img loading="lazy" src="screens/before-7.png" alt="교정 전"></a><figcaption>교정 전</figcaption></figure><figure><a href="screens/slide-7.png"><img loading="lazy" src="screens/slide-7.png" alt="교정 후 · 얇아진 관계선과 현재 계획의 단일 자료 면"></a><figcaption>교정 후 · 얇아진 관계선과 현재 계획의 단일 자료 면</figcaption></figure></div></section><section><h2>유지한 화면과 승인 범위</h2><p>2장의 두 작업창은 동등한 무게여야 비교할 수 있다. 5장은 조밀한 자료 모음 뒤에 큰 이름 하나로 쉬어 가는 장이다. 9–11장은 세 가지 행동에서 왼쪽의 한 요청으로, 다시 중앙의 끝 질문으로 초점이 좁아진다. 두 검증관은 이 흐름을 유지했다.</p><p>동일한 1280×720 발표면 11장에 대한 미감·구성 이중 승인 검사를 통과했다. 두 사람은 4장의 네 선택 상태도 별도로 직접 확인했다. 발표·읽기 네 화면 크기의 기술 회귀 검사에서 누락·회귀는 없었다.</p><nav><a href="art-direction.json">장별 미감 판정</a><a href="composition.json">장별 구성 판정</a><a href="jury-evidence.json">독립 초안과 반려 이력</a><a href="verification.json">실행한 검증</a><a href="../../DESIGN-REVIEW.md">새 검수 기준</a></nav></section>
+<footer><a href="../wiki-quote-20261124/">직전 3장 교정 보고서</a><a href="../../presentations/llm-wiki/read.html#3">읽기 화면</a></footer></main></body></html>

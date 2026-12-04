@@ -1,0 +1,80 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="같은 원고로 출력한 LLM Wiki와 일반 Markdown 발표 11개 장면의 작업 전후 비교 보고서"><title>Markdown 발표 디자인 개선 보고서</title><style>
+:root {color-scheme:light;--ink:#20211f;--quiet:#555850;--line:#cbcec6;--paper:#fbfbf8;--blue:#205b83}
+* {box-sizing:border-box} html,body{margin:0} body{background:#e2e3dd;color:var(--ink);font-family:Inter,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+header.tools{max-width:1320px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;font-size:15px;color:#42443d}a{color:var(--blue);text-underline-offset:.22em}
+.sheet{max-width:1320px;margin:0 auto 22px;padding:34px 44px 25px;background:var(--paper);display:flex;flex-direction:column;gap:22px}
+.meta,.folio{display:flex;align-items:baseline;justify-content:space-between;gap:14px}
+.meta{padding-bottom:12px;border-bottom:1px solid var(--line);font-size:17px;color:var(--quiet);font-weight:550}.meta span:last-child{text-align:right}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-size:44px;line-height:1.18;letter-spacing:-.042em;font-weight:650}h3{font-size:22px;line-height:1.28;letter-spacing:-.025em}
+.lead{font-size:22px;line-height:1.48;margin-top:11px;letter-spacing:-.018em;max-width:49em}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.pair figure{min-width:0}
+.phase{font-size:17px;font-weight:650;letter-spacing:-.01em;margin-bottom:8px}.frame{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.caption{margin-top:12px;color:#34372f;font-size:20px;line-height:1.48;letter-spacing:-.015em}
+.folio{padding-top:10px;border-top:1px solid var(--line);margin-top:auto;font-size:15px;color:var(--quiet);font-variant-numeric:tabular-nums}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.proof dl{margin:0;border-top:1px solid var(--line)}.proof dl div{padding:13px 0;border-bottom:1px solid var(--line)}
+.proof dt{font-size:19px;font-weight:650}.proof dd{font-size:18px;line-height:1.48;margin:4px 0 0;color:#3a3d35}
+.proof figcaption{font-size:18px;color:#3b3e38;line-height:1.45;margin-top:10px}.scope{font-size:17px;line-height:1.45;color:var(--quiet)}
+@page{size:350mm 200mm;margin:0}
+@media print{
+ html,body{margin:0;padding:0;background:var(--paper);print-color-adjust:exact;-webkit-print-color-adjust:exact}header.tools{display:none}
+ .sheet{width:350mm;height:200mm;max-width:none;margin:0;padding:30px 42px 23px;gap:19px;break-inside:avoid;break-after:page}.sheet:last-child{break-after:auto}#verification{gap:15px}#verification .proof dl div{padding-block:11px}
+}
+@media screen and (max-width:800px){
+ header.tools{padding:12px 16px}.sheet{padding:20px 16px;gap:18px}.meta,.folio{font-size:13px}.pair,.proof{grid-template-columns:1fr;gap:22px}
+ h1,h2{font-size:30px}.lead,.caption{font-size:17px}.scope{font-size:15px}
+}
+</style></head><body><header class="tools"><a href="index.html">장면별 비교 보기</a><a href="visual-improvements-report.pdf" download>보고서 PDF 다운로드</a></header><main>
+<section class="sheet" id="wiki-4"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>LLM Wiki 본편 · 4장</span></div><div><h1>네 가지 결과물에서 읽을 부분에 색을 모았다</h1><p class="lead">OpenAI DevDay에서 참고한 것은 관객이 봐야 할 구절이나 값에 색을 모으는 방식이다. LLM Wiki 도식 8개를 재배색하고, 새 발표는 원고의 순서·수치·강조에 맞춰 조판하도록 바꿨다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" width="1280" height="720" src="screens/before-wiki-4.png" alt="LLM Wiki 본편 · 4장 작업 전. 지도는 짙은 파랑, 안내문은 밝은 하늘색이다. 네 결과물을 훑을 때 넓은 색면의 차이가 먼저 보인다."><figcaption class="caption">지도는 짙은 파랑, 안내문은 밝은 하늘색이다. 네 결과물을 훑을 때 넓은 색면의 차이가 먼저 보인다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" width="1280" height="720" src="screens/after-wiki-4.png" alt="LLM Wiki 본편 · 4장 개선 후. 일정표의 6~11분 행과 지도의 연결 지점에 파랑을 모았다. 일정표·지도·질문·안내문은 각각의 모양으로 구별된다."><figcaption class="caption">일정표의 6~11분 행과 지도의 연결 지점에 파랑을 모았다. 일정표·지도·질문·안내문은 각각의 모양으로 구별된다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>01 / 12</span></footer></section>
+<section class="sheet" id="wiki-2"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>LLM Wiki 본편 · 2장</span></div><div><h2>작업창을 열어 보면 무엇이 남는가</h2><p class="lead">한 번 얻은 답과 다시 꺼내 쓸 문서의 차이를 설명하는 장이다. 두 창의 배치는 같고, 관객이 처음 발견하는 요소가 달라졌다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-wiki-2.png" alt="LLM Wiki 본편 · 2장 작업 전. 두 창의 윤곽선이 밝고, 왼쪽의 파란 아이콘과 오른쪽의 여러 색 문서가 동시에 눈에 들어온다."><figcaption class="caption">두 창의 윤곽선이 밝고, 왼쪽의 파란 아이콘과 오른쪽의 여러 색 문서가 동시에 눈에 들어온다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-wiki-2.png" alt="LLM Wiki 본편 · 2장 개선 후. 창 테두리의 밝기를 낮췄다. 오른쪽의 밝은 원자료와 선택 구절에서 출발해 이어진 문서를 따라갈 수 있다."><figcaption class="caption">창 테두리의 밝기를 낮췄다. 오른쪽의 밝은 원자료와 선택 구절에서 출발해 이어진 문서를 따라갈 수 있다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>02 / 12</span></footer></section>
+<section class="sheet" id="wiki-3"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>LLM Wiki 본편 · 3장</span></div><div><h2>기사에서 함께 읽을 한 문장</h2><p class="lead">이 장에서는 원문이 어디에서 왔는지와 발표자가 읽어 줄 문장이 함께 보여야 한다. 이미 작동하던 인용문의 크기와 위치를 살렸다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-wiki-3.png" alt="LLM Wiki 본편 · 3장 작업 전. 왼쪽 기사의 푸른 회색 바탕과 오른쪽의 밝은 인용면이 겹친다. 큰 인용문은 이미 분명하게 보인다."><figcaption class="caption">왼쪽 기사의 푸른 회색 바탕과 오른쪽의 밝은 인용면이 겹친다. 큰 인용문은 이미 분명하게 보인다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-wiki-3.png" alt="LLM Wiki 본편 · 3장 개선 후. 기사 바탕의 색 기운을 줄였다. 인용면과 파란 인용 부호의 대비는 유지해, 관객이 읽을 문장의 위치가 일관된다."><figcaption class="caption">기사 바탕의 색 기운을 줄였다. 인용면과 파란 인용 부호의 대비는 유지해, 관객이 읽을 문장의 위치가 일관된다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>03 / 12</span></footer></section>
+<section class="sheet" id="wiki-7"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>LLM Wiki 본편 · 7장</span></div><div><h2>연결선은 관계를, 달력 표식은 현재 계획을 가리킨다</h2><p class="lead">자료 요약, 개념·비교, 현재 계획을 서로 연결한 장이다. 여기서 세 선은 문서 간의 관계를 나타낸다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-wiki-7.png" alt="LLM Wiki 본편 · 7장 작업 전. 세 문서와 아이콘이 어두운 바탕과 얇은 선으로 그려져 있다. 오른쪽 위와 아래의 표식은 비슷한 색이다."><figcaption class="caption">세 문서와 아이콘이 어두운 바탕과 얇은 선으로 그려져 있다. 오른쪽 위와 아래의 표식은 비슷한 색이다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-wiki-7.png" alt="LLM Wiki 본편 · 7장 개선 후. 문서의 면을 배경에서 분리하고 ‘현재 계획’의 달력에 파랑을 썼다. 세 선은 원래와 같이 화살촉 없이 연결된다."><figcaption class="caption">문서의 면을 배경에서 분리하고 ‘현재 계획’의 달력에 파랑을 썼다. 세 선은 원래와 같이 화살촉 없이 연결된다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>04 / 12</span></footer></section>
+<section class="sheet" id="md-3"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 3장</span></div><div><h2>가장 긴 42초와 강조한 18초가 함께 보인다</h2><p class="lead">원고는 폴더 목록 42초, 질문 목록 <strong>18초</strong>, 문서 검색 30초를 적은 두 열짜리 표다. 예시로 만든 수치라는 설명도 원고에 있다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-3.png" alt="일반 Markdown 샘플 · 3장 작업 전. 파란 18초는 곧바로 찾을 수 있다. 세 시간의 차이를 알려면 오른쪽 열의 숫자를 차례로 읽어야 한다."><figcaption class="caption">파란 18초는 곧바로 찾을 수 있다. 세 시간의 차이를 알려면 오른쪽 열의 숫자를 차례로 읽어야 한다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-3.png" alt="일반 Markdown 샘플 · 3장 개선 후. 같은 시작점에서 42초·18초·30초를 막대로 그렸다. 42초가 가장 길고 작성자가 고른 18초에만 파랑이 붙는다."><figcaption class="caption">같은 시작점에서 42초·18초·30초를 막대로 그렸다. 42초가 가장 길고 작성자가 고른 18초에만 파랑이 붙는다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>05 / 12</span></footer></section>
+<section class="sheet" id="md-1"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 1장</span></div><div><h2>작은 세로 목록이 무대 너비를 쓰는 세 단계가 됐다</h2><p class="lead">‘기록을 갱신하는 순서’라는 제목과 세 개의 번호 목록만 입력했다. 엔진은 제목의 과정 표현과 목록의 순서를 함께 사용한다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-1.png" alt="일반 Markdown 샘플 · 1장 작업 전. 질문 수집, 사례 대조, 안내문 수정이 제목 아래 왼쪽에 작게 모인다. 순서는 목록 번호를 따라 읽는다."><figcaption class="caption">질문 수집, 사례 대조, 안내문 수정이 제목 아래 왼쪽에 작게 모인다. 순서는 목록 번호를 따라 읽는다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-1.png" alt="일반 Markdown 샘플 · 1장 개선 후. 원래 번호와 동사를 가로로 놓고 화살표로 이었다. 제목과 첫 단계의 시작선이 맞고, 각 동작을 한 줄에서 따라갈 수 있다."><figcaption class="caption">원래 번호와 동사를 가로로 놓고 화살표로 이었다. 제목과 첫 단계의 시작선이 맞고, 각 동작을 한 줄에서 따라갈 수 있다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>06 / 12</span></footer></section>
+<section class="sheet" id="md-2"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 2장</span></div><div><h2>원고의 화살표를 제목 아래로 꺼냈다</h2><p class="lead">원고 한 줄에 ‘질문 수집 → 사례 대조 → 안내 갱신’이라고 썼다. 방향과 순서는 작성자가 이미 정했다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-2.png" alt="일반 Markdown 샘플 · 2장 작업 전. 큰 두 줄 제목 아래에 세 구절이 한 줄로 작게 붙는다. 제목을 읽은 뒤 작은 본문으로 시선을 옮겨야 한다."><figcaption class="caption">큰 두 줄 제목 아래에 세 구절이 한 줄로 작게 붙는다. 제목을 읽은 뒤 작은 본문으로 시선을 옮겨야 한다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-2.png" alt="일반 Markdown 샘플 · 2장 개선 후. 한 줄 제목과 흐름을 왼쪽에서 맞췄다. 세 구절과 원래 화살표를 함께 키워, 관계가 보이는 한 줄을 만들었다."><figcaption class="caption">한 줄 제목과 흐름을 왼쪽에서 맞췄다. 세 구절과 원래 화살표를 함께 키워, 관계가 보이는 한 줄을 만들었다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>07 / 12</span></footer></section>
+<section class="sheet" id="md-7"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 7장</span></div><div><h2>문장 안의 순서어가 단계의 시작점이 된다</h2><p class="lead">‘먼저 질문을 모은다, 다음으로 사례를 대조한다, 마지막으로 안내문을 고친다.’ 별도 그림 지시 없이 쓴 한 문장이다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-7.png" alt="일반 Markdown 샘플 · 7장 작업 전. 제목 아래 짧은 본문 한 줄이 놓인다. 세 동작의 경계는 문장을 끝까지 읽으면서 찾게 된다."><figcaption class="caption">제목 아래 짧은 본문 한 줄이 놓인다. 세 동작의 경계는 문장을 끝까지 읽으면서 찾게 된다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-7.png" alt="일반 Markdown 샘플 · 7장 개선 후. 먼저·다음으로·마지막으로를 각각의 시작에 놓았다. 원래 구절과 문장부호를 보존해 읽기 화면에서는 한 문장으로 이어진다."><figcaption class="caption">먼저·다음으로·마지막으로를 각각의 시작에 놓았다. 원래 구절과 문장부호를 보존해 읽기 화면에서는 한 문장으로 이어진다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>08 / 12</span></footer></section>
+<section class="sheet" id="md-4"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 4장</span></div><div><h2>일반 목록은 활자의 크기와 굵기로 정리했다</h2><p class="lead">‘다음 회고에서 확인할 것’은 함께 살펴볼 세 항목이다. 원고에서 굵게 표시한 말은 ‘검색어’ 하나다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-4.png" alt="일반 Markdown 샘플 · 4장 작업 전. 세 항목이 제목 바로 아래에 작게 모인다. 제목에 비해 각 항목과 강조한 낱말이 차지하는 면적이 작다."><figcaption class="caption">세 항목이 제목 바로 아래에 작게 모인다. 제목에 비해 각 항목과 강조한 낱말이 차지하는 면적이 작다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-4.png" alt="일반 Markdown 샘플 · 4장 개선 후. 목록 전체를 키우고 행 사이에 여백을 뒀다. 세 항목은 원래 순서로 읽히고, ‘검색어’는 같은 글자색 안에서 굵기로 드러난다."><figcaption class="caption">목록 전체를 키우고 행 사이에 여백을 뒀다. 세 항목은 원래 순서로 읽히고, ‘검색어’는 같은 글자색 안에서 굵기로 드러난다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>09 / 12</span></footer></section>
+<section class="sheet" id="md-6"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 6장</span></div><div><h2>104와 203은 문서를 찾는 번호다</h2><p class="lead">숫자의 역할은 ‘문서 번호’라는 열 이름에 적혀 있다. 각 행에서 문서 이름과 해당 번호를 짝지어 읽는 자료다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-6.png" alt="일반 Markdown 샘플 · 6장 작업 전. ‘회고 노트 104’, ‘다음 활동안 203’이 바깥 테두리와 어두운 머리행으로 둘러싸인 표에 놓인다."><figcaption class="caption">‘회고 노트 104’, ‘다음 활동안 203’이 바깥 테두리와 어두운 머리행으로 둘러싸인 표에 놓인다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-6.png" alt="일반 Markdown 샘플 · 6장 개선 후. 머리행의 음영과 바깥 프레임을 덜었다. 두 번호는 오른쪽 열에 남아 문서 이름과 같은 행에서 찾을 수 있다."><figcaption class="caption">머리행의 음영과 바깥 프레임을 덜었다. 두 번호는 오른쪽 열에 남아 문서 이름과 같은 행에서 찾을 수 있다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>10 / 12</span></footer></section>
+<section class="sheet" id="md-5"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>일반 Markdown 샘플 · 5장</span></div><div><h2>원본 사진과 출처를 같은 축에 놓았다</h2><p class="lead">실제 사진은 촬영된 색과 프레임 자체가 내용이다. 전후 빌드에 복사한 사진 파일의 SHA-256이 원본과 일치했다.</p></div><div class="pair">
+<figure><div class="phase">작업 전</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/before-md-5.png" alt="일반 Markdown 샘플 · 5장 작업 전. 사진은 무대 중앙에 있고 제목과 출처는 왼쪽 여백에서 시작한다. 출처를 읽으려면 사진에서 왼쪽으로 이동해야 한다."><figcaption class="caption">사진은 무대 중앙에 있고 제목과 출처는 왼쪽 여백에서 시작한다. 출처를 읽으려면 사진에서 왼쪽으로 이동해야 한다.</figcaption></figure>
+<figure><div class="phase">개선 후</div><img class="frame" loading="lazy" width="1280" height="720" src="screens/after-md-5.png" alt="일반 Markdown 샘플 · 5장 개선 후. 제목·사진·출처의 중심을 맞췄다. 인물과 노트의 원래 구도, 사진의 색, LinkedIn Sales Navigator / Pexels 크레딧이 유지된다."><figcaption class="caption">제목·사진·출처의 중심을 맞췄다. 인물과 노트의 원래 구도, 사진의 색, LinkedIn Sales Navigator / Pexels 크레딧이 유지된다.</figcaption></figure>
+</div><footer class="folio"><span>2026. 11. 23.</span><span>11 / 12</span></footer></section>
+<section class="sheet" id="verification"><div class="meta"><span>Markdown 발표 디자인 개선 보고서</span><span>검증 결과</span></div>
+<div><h2>무엇을 확인했나</h2><p class="lead">11쌍 모두 1280 × 720에서 같은 원고로 촬영했다. 일반 Markdown 샘플은 기존 Stage 조판과 새 개인 조판을, LLM Wiki는 본편의 같은 장에서 설명용 그림의 배색을 비교했다.</p></div>
+<div class="proof"><dl>
+<div><dt>원고와 자산</dt><dd>샘플과 LLM Wiki 각각의 원고 해시가 작업 전후 일치했다. 본편은 설명용 SVG 8개의 배색을 바꿨고, 샘플에서는 7장 중 과정·수치 비교 4장에 자동 도식이 적용됐다.</dd></div>
+<div><dt>발표 화면과 읽기 화면</dt><dd>샘플 7장은 Stage 1280 × 720에서 시각 승인을 받았다. 390px 읽기에서 원래 문장·표를, 발표자 창과 7쪽 발표 PDF에서 도식을 확인했다.</dd></div>
+<div><dt>기술 검증</dt><dd>자동 테스트 379개가 통과했다. LLM Wiki 11장을 발표 1920·1280px와 읽기 1440·390px에서 다시 검사해 네 범위 모두 회귀 0건을 확인했다.</dd></div>
+</dl><figure><img class="frame" loading="lazy" width="1280" height="720" src="screens/paper-wiki-7.png" alt="LLM Wiki 7장의 밝은 Paper 화면. 세 문서와 연결선, 현재 계획의 달력 아이콘이 보인다."><figcaption>LLM Wiki 7장 · 밝은 Paper 테마에서도 세 연결선과 계획 표식이 보인다. Stage와 Midnight는 어두운 배색을 공유한다.</figcaption></figure></div>
+<p class="scope">새 프로젝트는 개인 조판이 기본이다. 작성자는 원고에 제목·목록·표와 강조를 적으면 된다. 실화면 검수 환경은 Chromium이며, LLM Wiki 4장의 작은 문서 전문은 연결된 읽기 자료에서 볼 수 있다.</p>
+<footer class="folio"><span>2026. 11. 23.</span><span>12 / 12</span></footer></section></main></body></html>

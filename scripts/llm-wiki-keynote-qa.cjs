@@ -257,11 +257,24 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
     const sourceNodes=[slide.heading,...(slide.blocks||[])].filter(Boolean).flatMap(walk),sourceImages=slideImages(slide,sourceNodes),sourceLinks=sourceNodes.filter(n=>n.tag==='a');
     need((role.images||[]).length===sourceImages.length&&(role.images||[]).every((image,i)=>{
       const src=sourceImages[i];
+      if (image.sourcePath) {
+        const key = path.posix.relative(path.posix.dirname(SOURCE), image.sourcePath);
+        const variants = JSON.parse(read(assetPath('stage-variants.json')) || '{}');
+        const variant = variants[key];
+        return image.sourcePath === assetPath(src.src) && image.sourceAlt === src.alt &&
+          typeof variant?.src === 'string' && assetPath(variant.src) === image.path &&
+          variant.alt === image.alt && image.fit === src.fit;
+      }
       return image.path===assetPath(src.src)&&image.alt===src.alt&&image.fit===src.fit;
     }),'source-images-'+role.id,'Every source image has an ordered asset, exact alt text and fit contract.');
     need((role.links||[]).length===sourceLinks.length&&(role.links||[]).every((link,i)=>link.href===sourceLinks[i].attrs.href&&link.text===value(sourceLinks[i])),'source-links-'+role.id,'Every source link has the exact target and label.');
     const authoredSupport=deck.slides[role.slide-1].view?.support;
-    need(!authoredSupport&&!role.support||authoredSupport&&role.support&&authoredSupport.label===role.support.label&&authoredSupport.href===role.support.href&&role.support.sourceLine===authoredSupport.origin?.line,'source-support-'+role.id,'Declared reading navigation exactly matches the source metadata, including its control origin.');
+    need(!authoredSupport&&!role.support||authoredSupport&&role.support&&authoredSupport.label===(role.support.authoredLabel??role.support.label)&&authoredSupport.href===role.support.href&&role.support.sourceLine===authoredSupport.origin?.line,'source-support-'+role.id,'Declared reading navigation exactly matches the source metadata, including its control origin.');
+    if (role.support?.authoredLabel) {
+      const labels = JSON.parse(read(assetPath('source-labels.json')) || '{}');
+      need(labels[role.support.href]?.supportLabel === role.support.label, 'source-support-label-'+role.id,
+        'The visible link label is bound to the original support destination.');
+    }
     if(role.support){const target=role.support.target,parts=String(role.support.href||'').split('#'),supportPath=path.posix.normalize(path.posix.join(path.posix.dirname(SOURCE),parts[0]));
       need(typeof role.support.label==='string'&&role.support.label.trim()&&Number.isFinite(role.support.minReading)&&role.support.minReading>=18&&contract.publicMaterials.includes(target?.path)&&parts.length===2&&supportPath===target?.path&&parts[1]===target?.anchor,'support-target-'+role.id,'Adjacent support links use registered public Markdown, a real exact anchor, and the 18 px reading role.');
       destination(target,'adjacent-native-support-'+role.id);
@@ -282,6 +295,12 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
       need(attributes['data-material-kind']===image.kind&&['explanatory-reconstruction','editorial-adaptation'].includes(image.kind)&&
         (image.kind!=='editorial-adaptation'||identity(attributes['data-source'],image.materialSource)),'asset-kind-'+image.path,'Actual SVG marks its authored material type and, for edited materials, the underlying source.');
       need(equal([Number(attributes.width),Number(attributes.height)],image.intrinsic)&&equal(viewBox,[0,0,...image.intrinsic]),'asset-dimensions-'+image.path,'Compiled image natural dimensions match the SVG viewBox and authoring contract.');
+      if (image.textOnly) {
+        const elements = [...asset.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<([a-z][\w:-]*)\b/gi)];
+        const textElements = new Set(['svg', 'title', 'desc', 'style', 'g', 'text', 'tspan']);
+        need(elements.every(match => textElements.has(match[1])), 'text-only-source-'+role.id,
+          'The excerpt uses type alone. An approved-color rectangle or underline still breaks its reading treatment.');
+      }
       const shapes=svgShapes(asset);
       need(Array.isArray(image.shapes)&&image.shapes.length>0&&equal(shapes,image.shapes)&&new Set(shapes.map(t=>t.id)).size===shapes.length,'asset-shapes-'+image.path,'Every named SVG feature and tag is covered exactly once.');
       if(image.geometry){
@@ -396,11 +415,25 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
       if(need([left,right,leftLabel,rightLabel].every(box),'comparison-arrangement','Both actual windows and both native caption glyph rects are mandatory.')){
         const g=right.x-left.x-left.width;
         const reveal=Math.abs(left.width-right.width)<1&&Math.abs(left.height-right.height)<1&&Math.abs(left.y-right.y)<1&&bound(g,role.arrangement.gap);
-        const caption=(image,label)=>bound(label.y-image.y-image.height,role.arrangement.captionGap)&&Math.abs(label.x+label.width/2-image.x-image.width/2)<10;
-        add('comparison-arrangement',reveal&&caption(left,leftLabel)&&caption(right,rightLabel)&&Math.abs(leftLabel.y-rightLabel.y)<1?'pass':'regression','The two windows keep a shared baseline and readable gap, with each caption near its owning surface.');
+        const caption=(image,label)=>bound(image.y-label.y-label.height,role.arrangement.captionGap)&&
+          Math.abs(label.x-image.x)<4&&label.x+label.width<=image.x+image.width;
+        add('comparison-arrangement',reveal&&caption(left,leftLabel)&&caption(right,rightLabel)&&Math.abs(leftLabel.y-rightLabel.y)<1?'pass':'regression','Both comparison labels share a baseline above their respective windows and align with the window starts.');
       }
     }
     if(role.variant==='quote-card'){
+      if (role.images.some(image => image.textOnly)) {
+        const surfaces = present?.quoteSurfaces;
+        const parts = ['body', 'copy', 'quote', 'media', 'image'];
+        if (need(parts.every(part => typeof surfaces?.[part]?.background === 'string' &&
+            typeof surfaces[part].image === 'string' && Number.isFinite(surfaces[part].border)),
+          'text-only-surfaces', 'Measure the actual native quote, excerpt and their containers.')) {
+          const open = parts.every(part => {
+            const surface = surfaces[part];
+            return surface.background === 'rgba(0, 0, 0, 0)' && surface.image === 'none' && surface.border === 0;
+          });
+          add('text-only-surfaces', open ? 'pass' : 'regression', 'The native quote and excerpt remain open on the stage.');
+        }
+      }
       const card=present?.quoteCardLogicalBox,image=images[0]?.logicalBox,o=svgs[0],text=native[0]?.logicalBox;
       if(need([card,image,text,o?.svgViewBox,o?.renderedRect].every(box)&&o?.texts?.every(t=>box(t.bbox)),'article-card-arrangement','The actual quote-card, article contain rect and glyph geometry are available.')){
         const stage=present.stage,scale=stage.width/1600;
@@ -409,8 +442,22 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
         const article={x,y,width:o.svgViewBox.width*projected,height:o.svgViewBox.height*projected};
         const ink=o.texts.map(t=>({ x:x+t.bbox.x*projected,y:y+t.bbox.y*projected,width:t.bbox.width*projected,height:t.bbox.height*projected }));
         const collision=ink.some(b=>b.x+b.width>card.x&&b.x<card.x+card.width&&b.y+b.height>card.y&&b.y<card.y+card.height);
-        add('article-card-overlap',bound(article.x+article.width-card.x,role.arrangement.overlap)&&bound(card.height,role.arrangement.cardHeight)&&
-          !collision&&boxInside(text,card,0)&&boxInside(card,stageBox,0)?'pass':'regression','Article and card overlap shallowly, without covering actual article glyphs or clipping the native quote.');
+        const spacing = role.arrangement.gap ? bound(card.x-article.x-article.width, role.arrangement.gap) : bound(article.x+article.width-card.x, role.arrangement.overlap);
+        add('article-quote-spacing',spacing&&bound(card.height,role.arrangement.cardHeight)&&
+          !collision&&boxInside(text,card,0)&&boxInside(card,stageBox,0)?'pass':'regression','Source and summary keep their authored spacing without covering source glyphs or clipping the native text.');
+      }
+      if(role.arrangement.attribution){
+        const label=present?.sourceLabel;
+        if(need(box(label?.rect)&&Number.isFinite(label.fontSize)&&box(text),'quote-attribution-arrangement','The visible attribution size and the actual native summary position are measured.')){
+          const { gap, minLogical, lead, minLead }=role.arrangement.attribution;
+          if (lead && need(label.lead && Number.isFinite(label.lead.fontSize), 'quote-role-lead', 'The leading role is measured separately from its context.')) {
+            add('quote-role-lead', label.lead.text === lead && label.text.startsWith(lead) && label.lead.fontSize >= minLead &&
+              label.lead.weight >= 600 && label.lead.color !== label.lead.contextColor ? 'pass' : 'regression',
+              'The source role leads its context with a distinct readable size, weight and color.');
+          }
+          add('quote-attribution-arrangement',label.fontSize>=minLogical&&Math.abs(label.rect.x-text.x)<4&&
+            bound(text.y-label.rect.y-label.rect.height,gap)?'pass':'regression','The attribution begins on the summary axis, stays readable, and sits immediately above its prose.');
+        }
       }
     }
     if(role.variant==='unframed'&&images.every(Boolean)){
@@ -418,7 +465,52 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
       const aligned=Math.abs(a.x-c.x)<1&&Math.abs(b.x-d.x)<1&&Math.abs(a.y-b.y)<1&&Math.abs(c.y-d.y)<1;
       const rightGap=b.x-a.x-a.width,bottomGap=c.y-a.y-a.height;
       add('result-grid',aligned&&bound(rightGap,role.arrangement.gap)&&bound(bottomGap,role.arrangement.gap)?'pass':'regression','The four unframed media cells keep their ordered two-by-two rhythm and actual gaps.');
+      if(role.arrangement.selection)resultSelection(role,present,images);
     }
+  }
+  function resultSelection(role,present,images){
+    const selection=present?.evidenceSelection;
+    const contract=role.arrangement.selection;
+    const actions=['overview',...images.map((_,i)=>'select-'+(i+1)),'clear'];
+    if(!need(Array.isArray(selection?.states)&&selection.states.length===actions.length&&
+      selection.states.every((state,i)=>state.action===actions[i]&&typeof state.filename==='string'&&state.filename.endsWith('.png')),
+    'result-selection-observed','Observe the live overview, each keyboard selection, and clear in order.'))return;
+    const [overview,...steps]=selection.states;
+    const cleared=steps.pop();
+    const correctSlots=(state,selected)=>Array.isArray(state?.slots)&&state.slots.length===images.length&&state.slots.every((slot,index)=>
+      slot.src===images[index].src&&slot.pressed===String(index===selected)&&box(slot.button)&&box(slot.image)&&
+      (index===selected?slot.marker?.inset>=0&&slot.marker?.width>0&&slot.marker.inset+slot.marker.width<=slot.image.width:!slot.marker));
+    const sameSlots=(a,b)=>a.slots.every((slot,index)=>closeBox(slot.button,b.slots[index].button)&&closeBox(slot.image,b.slots[index].image));
+    const overviewReady=correctSlots(overview,-1)&&correctSlots(cleared,-1);
+    add('result-selection-clear',overviewReady&&!overview.preview&&!cleared.preview&&sameSlots(overview,cleared)?'pass':'regression',
+      'Clear removes the featured document and restores every overview image and control to its original position.');
+    const selectedReady=steps.every((step,index)=>correctSlots(step,index)&&box(step.preview?.frame));
+    add('result-selection-rail',selectedReady&&steps.every(step=>sameSlots(step,steps[0])&&closeBox(step.preview.frame,steps[0].preview.frame)&&
+      step.slots.every(slot=>slot.image.y>=step.preview.frame.y+step.preview.frame.height&&boxInside(slot.image,stageBox,1)&&
+        boxInside(slot.button,stageBox,1)))?'pass':'regression',
+      'The four controls and the featured document frame remain in the same positions as selection moves down the rail.');
+    steps.forEach((step,index)=>{
+      const preview=step.preview,excerpt=step.excerpt,description=step.description;
+      const source=images[index];
+      const expectedExcerpt=contract.excerpts[index];
+      const detailMeasured=expectedExcerpt === null ? description?.box === null && description.text === '' : box(description?.box);
+      if(!need(box(preview?.box)&&box(excerpt?.box)&&detailMeasured&&Number.isFinite(step.titleFont),
+        'result-selection-detail-'+index,'The actual featured image, native excerpt, description and heading sizes are measured.'))return;
+      const displayedWidth=Math.min(preview.box.width,preview.box.height*source.naturalWidth/source.naturalHeight);
+      const asset=preview.src===source.src&&preview.naturalWidth===source.naturalWidth&&preview.naturalHeight===source.naturalHeight&&
+        preview.fit==='contain'&&displayedWidth>=contract.minPreview&&displayedWidth>=source.logicalBox.width*contract.growth;
+      const excerptOwned=expectedExcerpt === null
+        ? identity(excerpt.text,role.images[index].alt) && bound(excerpt.fontSize,contract.descriptionRange) && step.titleFont>excerpt.fontSize
+        : identity(excerpt.text,expectedExcerpt) && identity(description.text,role.images[index].alt) &&
+          excerpt.fontSize>=contract.minExcerpt && step.titleFont<excerpt.fontSize;
+      const inside=[preview.box,excerpt.box,...(expectedExcerpt === null ? [] : [description.box])].every(rect=>boxInside(rect,stageBox,1));
+      const connected=excerpt.box.x+excerpt.box.width<=preview.box.x+1&&excerpt.box.y<preview.box.y+preview.box.height&&
+        excerpt.box.y+excerpt.box.height>preview.box.y;
+      add('result-selection-detail-'+index,asset&&excerptOwned&&inside&&connected?'pass':'regression',
+        'The same source document expands and the native excerpt is visible beside it above the rail.');
+    });
+    add('result-selection-access',correctSlots(selection.click,images.length-1)&&correctSlots(selection.keyboardFocus,1)&&selection.keyboardFocus.focus==='1'?'pass':'regression',
+      'Click and keyboard activation reach their intended material while the active keyboard control retains focus.');
   }
   function readArrangement(role,observation,images,native){
     const contract=role.readArrangement;
@@ -441,7 +533,7 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
       }
     }else if(contract.kind==='article'){
       const image=media[0],quote=native[0]?.logicalBox,order=observation.contentOrder;
-      const expected=[{kind:'copy',children:['blockquote','markdown-support']},{kind:'figure'}];
+      const expected=[{kind:'copy',children:role.sourceLabel?['span','blockquote','markdown-support']:['blockquote','markdown-support']},{kind:'figure'}];
       if(need(Array.isArray(order)&&[image,quote,link].every(box),id+'-observed','Article reading requires the measured source order, quote, link and image rects.')){
         const separated=desktop?image.x>=right(quote):bound(image.y-bottom(link),contract.mobilePreviewGap);
         show(equal(order,expected)&&separated&&bound(link.y-bottom(quote),contract.linkGap),'The quotation leads in DOM and visual order, with the article identity and full-text link adjacent to it.');
@@ -482,6 +574,16 @@ function evaluate({source, contract, coverage, readFile, readAsset, currentInput
   for(const role of roles){
     const present=manifest?.observations?.find(o=>Number(o.index)===role.slide-1),reading=readingMetrics?.observations?.find(o=>Number(o.index)===role.slide-1);
     const observed=isReading?reading:present;
+    if (isReading && role.readingNote) {
+      const note = observed?.readingNote;
+      need(note?.text === role.readingNote && box(note.rect) && note.fontSize >= 18 && note.visible === true,
+        'reading-note-'+role.id, 'The actual diagram has its readable nearby relationship explanation.');
+    }
+    if (role.sourceLabel) {
+      const label = observed?.sourceLabel;
+      need(label?.text === role.sourceLabel && box(label.rect) && label.rect.height > 0 && label.visible === true,
+        'source-label-'+role.id, 'The actual visible case or paraphrase attribution matches its approved wording.');
+    }
     const actualTypography=observed?.typography;
     need(Array.isArray(actualTypography)&&actualTypography.length===role.native.length,'native-inventory-'+role.id,'Every actual native measured field or AST node appears exactly once.');
     const native=role.native.map(t=>textObservation(role,t,observed,isReading));

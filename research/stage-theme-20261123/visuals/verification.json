@@ -1,0 +1,490 @@
+{
+  "reviewedAt": "2026-11-23T07:53:53.946Z",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "devicePixelRatio": 1
+  },
+  "comparison": "같은 원고와 같은 1280×720 Chromium 무대에서 변경 전 Stage와 기본 개인 스타일 적용 후를 캡처했다. sample-review는 샘플 발표 7장에만 해당한다.",
+  "markdown": {
+    "source": {
+      "path": "research/stage-theme-20261123/visuals/input/slides.md",
+      "sha256": "489e14f3a390d328086316a5a25e3e7cad37bc85a4224e6fafb9933fcd8f1a1e"
+    },
+    "beforeDocumentRevision": "489e14f3a390d328086316a5a25e3e7cad37bc85a4224e6fafb9933fcd8f1a1e",
+    "afterDocumentRevision": "489e14f3a390d328086316a5a25e3e7cad37bc85a4224e6fafb9933fcd8f1a1e",
+    "slidesIdentical": true,
+    "deckDifference": "두 설정 파일이 위치한 폴더가 달라 document.sourcePath 문자열만 다르다.",
+    "photo": {
+      "path": "assets/photos/write.jpg",
+      "sha256": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac"
+    }
+  },
+  "wiki": {
+    "source": {
+      "path": "talks/llm-wiki/slides.md",
+      "sha256": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e"
+    },
+    "deckDifference": "설명용 SVG 8개의 빌드 자산 해시만 변경",
+    "diagramThemes": [
+      {
+        "n": 2,
+        "theme": "stage",
+        "images": [
+          [
+            "assets/2058d46fa8ed-answer-window.svg",
+            "dark"
+          ],
+          [
+            "assets/5c59dc2aabde-wiki-window.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "theme": "stage",
+        "images": [
+          [
+            "assets/421f878b134f-condition-article.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "theme": "stage",
+        "images": [
+          [
+            "assets/05a735b3fe26-output-plan.svg",
+            "dark"
+          ],
+          [
+            "assets/4998a9c8572e-output-map.svg",
+            "dark"
+          ],
+          [
+            "assets/b4ff4111a36c-output-question.svg",
+            "dark"
+          ],
+          [
+            "assets/16fc9f6970f5-output-brief.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "theme": "stage",
+        "images": [
+          [
+            "assets/bdd4d447eca6-connected-knowledge.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "theme": "paper",
+        "images": [
+          [
+            "assets/2058d46fa8ed-answer-window.svg",
+            "light"
+          ],
+          [
+            "assets/5c59dc2aabde-wiki-window.svg",
+            "light"
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "theme": "paper",
+        "images": [
+          [
+            "assets/421f878b134f-condition-article.svg",
+            "light"
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "theme": "paper",
+        "images": [
+          [
+            "assets/05a735b3fe26-output-plan.svg",
+            "light"
+          ],
+          [
+            "assets/4998a9c8572e-output-map.svg",
+            "light"
+          ],
+          [
+            "assets/b4ff4111a36c-output-question.svg",
+            "light"
+          ],
+          [
+            "assets/16fc9f6970f5-output-brief.svg",
+            "light"
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "theme": "paper",
+        "images": [
+          [
+            "assets/bdd4d447eca6-connected-knowledge.svg",
+            "light"
+          ]
+        ]
+      },
+      {
+        "n": 2,
+        "theme": "midnight",
+        "images": [
+          [
+            "assets/2058d46fa8ed-answer-window.svg",
+            "dark"
+          ],
+          [
+            "assets/5c59dc2aabde-wiki-window.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 3,
+        "theme": "midnight",
+        "images": [
+          [
+            "assets/421f878b134f-condition-article.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 4,
+        "theme": "midnight",
+        "images": [
+          [
+            "assets/05a735b3fe26-output-plan.svg",
+            "dark"
+          ],
+          [
+            "assets/4998a9c8572e-output-map.svg",
+            "dark"
+          ],
+          [
+            "assets/b4ff4111a36c-output-question.svg",
+            "dark"
+          ],
+          [
+            "assets/16fc9f6970f5-output-brief.svg",
+            "dark"
+          ]
+        ]
+      },
+      {
+        "n": 7,
+        "theme": "midnight",
+        "images": [
+          [
+            "assets/bdd4d447eca6-connected-knowledge.svg",
+            "dark"
+          ]
+        ]
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "slide": "md-1",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-1.png",
+        "sha256": "42afe82504fb81e2e26a0e868bcfaa185d92529b79a6fb5f83a203e0b55c650d"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-1.png",
+        "sha256": "df393a99eca8f4c948e5622214109c069f059b24b6cd8a02df15455ef9759470"
+      },
+      "autoVisual": "sequence"
+    },
+    {
+      "slide": "md-2",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-2.png",
+        "sha256": "ebd4d942824dd7274ed7be90dbc20a88e456db75f151c43b1ceb81fa92944b5c"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-2.png",
+        "sha256": "71fe5866d2402372ee12ee8a6e20eefe99eb8952d1a764f18f490806cf304c99"
+      },
+      "autoVisual": "chain"
+    },
+    {
+      "slide": "md-3",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-3.png",
+        "sha256": "be792cae2ac0c0f8bac19926c4bd8c40ac22ec187c574db82d76bf2bfc225d39"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-3.png",
+        "sha256": "48e62944b840561dbb1e0c762a1765150c576d482a7b353410d46dea5b943241"
+      },
+      "autoVisual": "comparison"
+    },
+    {
+      "slide": "md-4",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-4.png",
+        "sha256": "75b159fc895f4ce7b803bbf545149ecea5263272ffe452abca4ba479971d8721"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-4.png",
+        "sha256": "b22138896cf4f42ba5c6e7dda940d13ab14af57c3e4239962362ad5c9d292271"
+      },
+      "autoVisual": null
+    },
+    {
+      "slide": "md-5",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-5.png",
+        "sha256": "60196ceca5e024c1114899cd4f692ee8daca2f4aa77fc74a24d82cab404e2ab2"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-5.png",
+        "sha256": "bceb780911655c937521b35155d9b3470b35090343b27915a494690e9a461a85"
+      },
+      "autoVisual": null
+    },
+    {
+      "slide": "md-6",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-6.png",
+        "sha256": "2033d985f5a0a22cb4563acd8ab34e9a55eca72fbda99e7bdca2fc2349f2bb41"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-6.png",
+        "sha256": "f32ed8eb021f98fb863e2b2cfc3ef8342a92ee7ae2308795fb86bf95d01a2b9c"
+      },
+      "autoVisual": null
+    },
+    {
+      "slide": "md-7",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-md-7.png",
+        "sha256": "aec707a8d217c32c2698cf129fe5b95303d6c7ea9127b4b11aa56a809c425ce0"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-7.png",
+        "sha256": "2ca851f33aecca8011f9f32b512ab17971f66519d89fb8ac871fbf113130ec20"
+      },
+      "autoVisual": "chain"
+    },
+    {
+      "slide": "wiki-2",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-wiki-2.png",
+        "sha256": "542ac5da84890744cd8317ffdb9fee38c9535d437dda40bcda9b24bbe8635f80"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-wiki-2.png",
+        "sha256": "7a13f9dbbd1e3fa0f91060318933efe764c4ecb29bee6754f8e29f48f36e685c"
+      },
+      "autoVisual": null
+    },
+    {
+      "slide": "wiki-3",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-wiki-3.png",
+        "sha256": "238b41e42d00dc72ced567baa32631595be90a36fde688ebb3779c8dbf44b112"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-wiki-3.png",
+        "sha256": "2887603be10220786eeec377811328db98cea868eedbc04b8db88999554fe7ea"
+      },
+      "autoVisual": null
+    },
+    {
+      "slide": "wiki-4",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-wiki-4.png",
+        "sha256": "9bb8ccbc62d5dc1ccab32611f4d54145f7fa190a5cbee3a982a7d1158123fbba"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-wiki-4.png",
+        "sha256": "523b6eda9ea990ad62c9c86ed1e79e006ac59a7e54cf18a8eb67902a0afab169"
+      },
+      "autoVisual": null
+    },
+    {
+      "slide": "wiki-7",
+      "before": {
+        "path": "research/stage-theme-20261123/visuals/screens/before-wiki-7.png",
+        "sha256": "964be1eee40906db4080cf4ff2ab4aa000ced7859360a75e397e0faebd4ad163"
+      },
+      "after": {
+        "path": "research/stage-theme-20261123/visuals/screens/after-wiki-7.png",
+        "sha256": "b46557b720c1ecce202a85f7917563fb9a090ca85525f05aa80a0973dc1d1d69"
+      },
+      "autoVisual": null
+    }
+  ],
+  "repeatCapture": {
+    "identicalPngs": 10,
+    "individuallyRechecked": [
+      "after-md-5.png"
+    ]
+  },
+  "paperFigure": {
+    "path": "research/stage-theme-20261123/visuals/screens/paper-wiki-7.png",
+    "sha256": "50ddcfa24a4eadfde0fbcdaa2354542790c23ab6253418fd43640ac71e122114"
+  },
+  "sampleVisualReview": {
+    "path": "research/stage-theme-20261123/visuals/sample-review.json",
+    "sha256": "f15de80aaac8c7e4a7998408264ee2f838e82b06bc326bd7956737fd16ba0ee6"
+  },
+  "beforeRuntime": {
+    "output/visual-update/old-runtime/app.js": "7b93f4a9c09c50ec9b810ed54a5a4e1b59d5299d70f33fd1dc66592748e2ff2e",
+    "output/visual-update/old-runtime/blocks.css": "3af36ff2e40e3eaa770099433b8d812a13403002959cb654a95b082e05634828",
+    "output/visual-update/old-runtime/blocks.js": "1c06e535ac5c419165bbbf9d3215795869ef8820b76606e90b561aa9d935bdd3",
+    "output/visual-update/old-runtime/deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "output/visual-update/old-runtime/styles.css": "97b65af85ace52aacd1bd0f2015d1212a67fecc1c8f5491b7aa4456e47b76127",
+    "output/visual-update/old-runtime/visual.css": "8d3411ddc36dcf23f30e57da80900e6ee974ef3a0feadd0a3c1502cea44acae5",
+    "output/visual-update/old-runtime/visual.js": "02e26db1c3ccce1d5c445ca235c78585556150b9da695b0af862ac32e62892a9"
+  },
+  "live": {
+    "mobileWidth": 390,
+    "presenter": [
+      {
+        "title": "같은 기록을 찾는 시간",
+        "visual": "comparison",
+        "values": [
+          "42초",
+          "18초",
+          "30초"
+        ]
+      },
+      {
+        "title": "다음 회고에서 확인할 것",
+        "visual": null,
+        "values": []
+      }
+    ],
+    "presenterAdvance": [
+      {
+        "title": "다음 회고에서 확인할 것",
+        "visual": null,
+        "values": []
+      },
+      {
+        "title": "기록을 남긴 현장",
+        "visual": null,
+        "values": []
+      }
+    ],
+    "chart": {
+      "n": 3,
+      "visual": "comparison",
+      "flow": [],
+      "list": [],
+      "cells": [
+        [
+          "시작점",
+          "소요 시간"
+        ],
+        [
+          "폴더 목록",
+          "42초"
+        ],
+        [
+          "질문 목록",
+          "18초"
+        ],
+        [
+          "문서 검색",
+          "30초"
+        ]
+      ],
+      "values": [
+        "42초",
+        "18초",
+        "30초"
+      ],
+      "bars": [
+        {
+          "share": "100%",
+          "color": "color(srgb 0.544706 0.544706 0.540392)",
+          "width": 368.1068420410156,
+          "start": 486.3197937011719,
+          "track": "block"
+        },
+        {
+          "share": "42.857142857142854%",
+          "color": "rgb(36, 168, 255)",
+          "width": 157.75625610351562,
+          "start": 486.3197937011719,
+          "track": "block"
+        },
+        {
+          "share": "71.42857142857143%",
+          "color": "color(srgb 0.544706 0.544706 0.540392)",
+          "width": 262.9315490722656,
+          "start": 486.3197937011719,
+          "track": "block"
+        }
+      ],
+      "note": "설명을 위한 예시 수치",
+      "figure": null
+    },
+    "printPages": 7,
+    "sourceLabelsAndValuesInPdf": true
+  },
+  "testCount": 379,
+  "site": "예제 8개, 발표 5개, 스타터 1개 최신성 검증. npm pack 결과로 만든 별도 프로젝트에서 설치·빌드·검증.",
+  "visualRegressions": {
+    "present-1920": {
+      "checks": 2281,
+      "invalid": 0,
+      "regressions": 0,
+      "report": {
+        "path": "output/visual-update/llm-wiki/present-1920/qa.json",
+        "sha256": "96cbdcb4c08e16f711ed0450bee79505441f4099e1376d2c6e54824bb6f60230"
+      }
+    },
+    "present-1280": {
+      "checks": 2281,
+      "invalid": 0,
+      "regressions": 0,
+      "report": {
+        "path": "output/visual-update/llm-wiki/present-1280/qa.json",
+        "sha256": "426dd3dbbb31ae5f762af50785bfd4efe4266a57816e0f460cd868cb07539004"
+      }
+    },
+    "read-1440": {
+      "checks": 2141,
+      "invalid": 0,
+      "regressions": 0,
+      "report": {
+        "path": "output/visual-update/llm-wiki/read-1440/qa.json",
+        "sha256": "92109314d20504fa7bbb641df10bb4684f593c647e2fa2543f8db3dddf294c6c"
+      }
+    },
+    "read-390": {
+      "checks": 2143,
+      "invalid": 0,
+      "regressions": 0,
+      "report": {
+        "path": "output/visual-update/llm-wiki/read-390/qa.json",
+        "sha256": "8b16538806813ac2fa750d51674c530d81f3d35eab925b3a93426d06ac60764b"
+      }
+    }
+  },
+  "beforeTypographyBaseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  },
+  "limitations": "LLM Wiki 4장의 작은 결과물 전문은 읽기 자료에서 확대해 확인한다. 신규 샘플과 LLM Wiki의 해당 장을 Chromium에서 비교했다. 다른 OS의 글꼴 배치와 실제 행사 프로젝터는 관측 범위 밖이다."
+}

@@ -201,3 +201,164 @@ test('declared supporting boards preserve file existence and bytes without a vis
   fs.rmSync(path.join(f.root, 'evidence/contact.jpg'));
   assert.throws(() => f.check(), /파일 누락/);
 });
+
+test('independent review gate requires two named reviewers to approve each identical frame', t => {
+  const { checkReviewPair } = require('../scripts/design-review.cjs');
+  const { root, record } = fixture(t);
+  const second = structuredClone(record);
+  const run = () => checkReviewPair({ repoRoot: root, source, record, second });
+  assert.throws(run, /서로 다른 두 검증관/);
+  second.reviews.forEach(review => { review.reviewer = '두 번째 검증관'; });
+  assert.equal(run().passed, false);
+  record.reviews.forEach(review => { review.status = 'approved'; });
+  assert.equal(run().approved, false);
+  assert.equal(run().counts['needs-changes'], 1);
+  second.reviews.forEach(review => { review.status = 'approved'; });
+  assert.equal(run().passed, true);
+});
+
+test('visual approval binds two visual lenses to each reviewer’s references, calibration and per-slide observations', t => {
+  const { checkReviewPair } = require('../scripts/design-review.cjs');
+  const { root, record } = fixture(t);
+  const second = structuredClone(record);
+  const secondPng = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAIAAAABCAIAAAB7QOjdAAAAD0lEQVR4nGMsLy9nYGAAAAcHAWcMNYkwAAAAAElFTkSuQmCC', 'base64');
+  const frames = [png, secondPng].map((bytes, i) => {
+    const target = 'evidence/candidate-' + i + '.png';
+    write(root, target, bytes);
+    return file(root, target);
+  });
+  for (const [entry, lens] of [[record, 'art-direction'], [second, 'composition']]) {
+    entry.visualReview = {
+      lens, reviewer: lens,
+      references: [{ url: 'https://example.com/talk', frame: frames[0], observation: '어두운 면이 먼저 보인다.' }],
+      calibration: { candidates: frames, finding: '첫 행과 그 아래 설명의 대비가 달라진다.' }
+    };
+    entry.reviews.forEach(item => Object.assign(item, { reviewer: lens, status: 'approved', visualObservation: '제목과 보조 문장이 같은 축에서 읽힌다.' }));
+    const name = 'evidence/' + lens + '-walkthrough.json';
+    const scenes = entry.reviews.map(item => ({
+      slide: item.slide, mode: item.mode, viewport: item.viewport, currentUrl: 'http://localhost/deck/#' + item.slide,
+      referenceUrl: 'https://example.com/talk', frameSha256: file(root, item.evidence[0]).sha256,
+      action: '앞 장에서 다음 장으로 이동', observation: '화면 왼쪽 제목 다음에 그 아래의 자료가 보인다.'
+    }));
+    json(root, name, { reviewer: lens, source, scenes });
+    entry.visualReview.walkthrough = file(root, name);
+  }
+  const run = () => checkReviewPair({ repoRoot: root, source, record, second });
+  assert.equal(run().passed, true);
+  const proof = second.visualReview.walkthrough;
+  const log = JSON.parse(fs.readFileSync(path.join(root, proof.path), 'utf8'));
+  for (const mutate of [
+    value => { value.reviewer = record.visualReview.reviewer; },
+    value => { value.scenes.pop(); },
+    value => { value.scenes[0].frameSha256 = frames[1].sha256; },
+    value => { value.scenes[0].referenceUrl = value.scenes[0].currentUrl; },
+    value => { value.scenes[0].action = ''; }
+  ]) {
+    const altered = structuredClone(log);
+    mutate(altered);
+    json(root, proof.path, altered);
+    second.visualReview.walkthrough = file(root, proof.path);
+    assert.throws(run, /직접 비교|직접 조작/);
+  }
+  delete second.visualReview.walkthrough;
+  assert.throws(run, /직접 조작/);
+  json(root, proof.path, log);
+  second.visualReview.walkthrough = file(root, proof.path);
+  second.visualReview.lens = 'art-direction';
+  assert.throws(run, /다른 관점/);
+  second.visualReview.lens = 'composition';
+  second.visualReview.calibration.candidates = [frames[0], frames[0]];
+  assert.throws(run, /중복/);
+  second.visualReview.calibration.candidates = frames;
+  delete second.reviews[0].visualObservation;
+  assert.throws(run, /장별 시선/);
+  delete second.visualReview;
+  assert.throws(run, /역할이 필요/);
+});
+
+test('registered findings follow the deck into future approvals and require both reviewers to revisit each issue in scope', t => {
+  const { root, record } = fixture(t);
+  const second = structuredClone(record);
+  second.reviews.forEach(item => { item.reviewer = '구성 담당'; });
+  const run = () => require('../scripts/design-review.cjs').checkReviewPair({ repoRoot: root, source, record, second });
+  const audit = 'evidence/art.json';
+  const rejected = 'evidence/rejected.png';
+  write(root, rejected, png);
+  const secondRejected = 'evidence/rejected-2.png';
+  write(root, secondRejected, png);
+  json(root, audit, { slides: [
+    { slide: 1, evidence: rejected, issues: [{ id: 'A01-1', severity: 'major', evidence: rejected }] },
+    { slide: 2, evidence: secondRejected, issues: [{ id: 'A02-1', severity: 'minor', evidence: secondRejected }] }
+  ] });
+  const entry = { ...file(root, audit), mode: record.scope[0].mode, frames: { [rejected]: { slide: 1, sha256: sha256(png) }, [secondRejected]: { slide: 2, sha256: sha256(png) } } };
+  json(root, 'talks/new-topic/qa/visual-findings.json', { source, audits: [entry] });
+  const retest = { auditSha256: entry.sha256, id: 'A01-1', outcome: 'corrected', observation: '다음 장에서 같은 지점에 근거가 들어온다.', evidence: 'evidence/slide-1.png' };
+  assert.throws(run, /A01-1.*재점검/);
+  record.reviews[0].findingRechecks = [retest];
+  assert.throws(run, /반려 당시 화면이 교정/);
+  const fresh = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGPg4OAAAAA0ABl8aCr0AAAAAElFTkSuQmCC', 'base64');
+  write(root, 'evidence/slide-1.png', fresh);
+  for (const reviewer of [record, second]) reviewer.capture.evidence[0].sha256 = sha256(fresh);
+  assert.throws(run, /구성 담당.*재점검/);
+  second.reviews[0].findingRechecks = [{ ...retest, outcome: 'retained' }];
+  assert.throws(run, /교정이 남아/);
+  second.reviews[0].findingRechecks = [{ ...retest, evidence: 'evidence/slide-2.png' }];
+  assert.throws(run, /해당 장/);
+  second.reviews[0].findingRechecks = [retest];
+  assert.equal(run().counts['needs-changes'], 1);
+  entry.stateRequirements = { 'A01-1': { required: ['select', 'clear'], changed: ['select'] } };
+  json(root, 'talks/new-topic/qa/visual-findings.json', { source, audits: [entry] });
+  assert.throws(run, /select 조작/);
+  const supporting = 'evidence/selected.png';
+  const selected = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGP4X2ULAAQyAbd31W9LAAAAAElFTkSuQmCC', 'base64');
+  write(root, supporting, selected);
+  for (const reviewer of [record, second]) {
+    reviewer.capture.supportingEvidence = [
+      { ...file(root, supporting), slide: 1, mode: record.scope[0].mode, viewport: size, state: 'select', action: '자료 선택' },
+      { ...file(root, 'evidence/slide-1.png'), slide: 1, mode: record.scope[0].mode, viewport: size, state: 'clear', action: '선택 해제' }
+    ];
+    reviewer.reviews[0].findingRechecks = [{ ...retest, states: { select: supporting, clear: 'evidence/slide-1.png' } }];
+  }
+  assert.equal(run().counts['needs-changes'], 1);
+  const peerFrame = second.capture.supportingEvidence[0];
+  second.capture.supportingEvidence[0] = { ...peerFrame, slide: 2 };
+  assert.throws(run, /select 조작/);
+  for (const [name, bytes, reason] of [
+    ['old', png, /반려 당시 화면이 재사용/],
+    ['default', fresh, /기본 화면/],
+    ['different-state', Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNQWfEfAAK\/AcxmVyshAAAAAElFTkSuQmCC', 'base64'), /두 판정이 본 화면이 다릅니다/]
+  ]) {
+    const target = 'evidence/' + name + '.png';
+    write(root, target, bytes);
+    second.capture.supportingEvidence[0] = { ...peerFrame, ...file(root, target) };
+    second.reviews[0].findingRechecks[0].states.select = target;
+    assert.throws(run, reason);
+  }
+  second.capture.supportingEvidence[0] = peerFrame;
+  second.reviews[0].findingRechecks[0].states.select = supporting;
+  for (const reviewer of [record, second]) {
+    reviewer.reviews[1].status = 'approved';
+    reviewer.reviews[1].findingRechecks = [{ ...retest, id: 'A02-1', outcome: 'retained', evidence: 'evidence/slide-2.png' }];
+  }
+  assert.equal(run().passed, true);
+  fs.appendFileSync(path.join(root, audit), ' ');
+  assert.throws(run, /stale 또는 변조/);
+});
+
+test('personal review fingerprints the authored image, displayed variant and evidence registry independently', t => {
+  const { root } = fixture(t);
+  const folder = 'talks/new-topic/';
+  const config = { sourceDir:'talks', outputDir:'out', theme:'stage', style:'personal' };
+  json(root, 'stage.config.json', config);
+  write(root, 'templates/personal.css', fs.readFileSync(path.join(repo, 'templates/personal.css')));
+  const variant = 'assets/figure.stage.svg';
+  write(root, folder + variant, '<svg/>');
+  json(root, folder + 'stage-variants.json', { 'assets/figure.svg':{src:variant, alt:'연결 도식'} });
+  json(root, folder + 'stage-evidence.json', {});
+  const previous = createDraft({ repoRoot:root, source, mode:'presentation-stage-only', viewport:size });
+  for (const name of [variant, 'assets/figure.svg', 'stage-evidence.json', 'stage-variants.json']) {
+    assert.equal(previous.inputs[folder + name], file(root, folder + name).sha256);
+  }
+  write(root, folder + variant, '<svg><title>변경된 자료</title></svg>');
+  assert.throws(() => checkRecord({repoRoot:root, source, record:previous}), /stale/);
+});

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stage 테마 비교</title>
+<style>
+:root{color-scheme:dark;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#161716;color:#eee;word-break:keep-all}
+*{box-sizing:border-box}body{max-width:1536px;margin:auto;padding:clamp(20px,4vw,64px)}h1,h2,p,figure{margin:0}h1{font-size:clamp(34px,4vw,60px);font-weight:530;letter-spacing:-.045em}header p{margin:12px 0 20px;color:#babbb7}
+nav{display:flex;gap:20px;flex-wrap:wrap}a{color:inherit;text-underline-offset:.22em}a:focus-visible{outline:2px solid #fff;outline-offset:3px}section{margin-top:52px;scroll-margin-top:16px}h2{font-size:26px;font-weight:500}h2 small{margin-left:10px;font-size:15px;color:#b8b9b6;font-weight:400}
+.comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 10px}figcaption{color:#b8b9b6;font-size:14px;margin-bottom:8px}img{width:100%;height:auto;display:block}p{line-height:1.6}section p{max-width:70em;color:#c9cac6;font-size:15px}footer{margin:48px 0 8px;color:#b8b9b6;line-height:1.8}
+@media(max-width:740px){.comparison{grid-template-columns:1fr}section{margin-top:36px}}
+</style></head><body><header><h1>Stage 테마 비교</h1><p>같은 Markdown을 현재 Stage와 시안으로 렌더링한 발표 화면입니다. 이미지를 누르면 원본 크기로 열립니다.</p><nav aria-label="장면 선택">
+<a href="#diagram">도식</a>
+<a href="#record">기록</a>
+<a href="#list">목록</a>
+<a href="#table">표</a>
+<a href="#image">사진</a>
+</nav></header><main>
+<section id="diagram"><h2>도식<small>LLM Wiki · 2장</small></h2><div class="comparison">
+<figure><figcaption>현재 Stage</figcaption><a href="diagram-current.png"><img width="1600" height="900" src="diagram-current.png" alt="LLM Wiki · 2장의 도식, 현재 Stage 원본 보기"></a></figure>
+<figure><figcaption>테마 시안</figcaption><a href="diagram-proposed.png"><img width="1600" height="900" src="diagram-proposed.png" alt="LLM Wiki · 2장의 도식, 테마 시안 원본 보기"></a></figure>
+</div><p>두 창의 형태와 연결선 위치가 같습니다. 시안에서는 회색 창 테두리를 뒤로 물리고, 독립된 답과 연결의 출발 문서를 밝은 면으로 잡았습니다. <a href="../../presentations/llm-wiki/index.html#2">현행 발표</a></p></section>
+<section id="record"><h2>기록<small>LLM Wiki · 6장</small></h2><div class="comparison">
+<figure><figcaption>현재 Stage</figcaption><a href="record-current.png"><img width="1600" height="900" src="record-current.png" alt="LLM Wiki · 6장의 기록, 현재 Stage 원본 보기"></a></figure>
+<figure><figcaption>테마 시안</figcaption><a href="record-proposed.png"><img width="1600" height="900" src="record-proposed.png" alt="LLM Wiki · 6장의 기록, 테마 시안 원본 보기"></a></figure>
+</div><p>카드 밖으로 제목을 꺼내고 두 기록을 같은 왼쪽 선에 맞췄습니다. 원고에서 사람과 AI에 지정한 두 색은 작은 이름에 남습니다. <a href="../../presentations/llm-wiki/index.html#6">현행 발표</a></p></section>
+<section id="list"><h2>목록<small>사진 에세이 · 6장</small></h2><div class="comparison">
+<figure><figcaption>현재 Stage</figcaption><a href="list-current.png"><img width="1600" height="900" src="list-current.png" alt="사진 에세이 · 6장의 목록, 현재 Stage 원본 보기"></a></figure>
+<figure><figcaption>테마 시안</figcaption><a href="list-proposed.png"><img width="1600" height="900" src="list-proposed.png" alt="사진 에세이 · 6장의 목록, 테마 시안 원본 보기"></a></figure>
+</div><p>색 지정이 없는 일반 Markdown입니다. 시안에서는 굵기가 강조를 맡고, 짧은 목록 전체를 무대의 수직 중앙에 놓습니다. <a href="../../presentations/photo-essay/index.html#6">현행 발표</a></p></section>
+<section id="table"><h2>표<small>제품 개선 · 3장</small></h2><div class="comparison">
+<figure><figcaption>현재 Stage</figcaption><a href="table-current.png"><img width="1600" height="900" src="table-current.png" alt="제품 개선 · 3장의 표, 현재 Stage 원본 보기"></a></figure>
+<figure><figcaption>테마 시안</figcaption><a href="table-proposed.png"><img width="1600" height="900" src="table-proposed.png" alt="제품 개선 · 3장의 표, 테마 시안 원본 보기"></a></figure>
+</div><p>같은 표에서 머리글의 배경과 외곽 테두리를 덜고, 셀의 글자와 행 간격을 키웠습니다. <a href="../../presentations/product-notes/index.html#3">현행 발표</a></p></section>
+<section id="image"><h2>사진<small>팀 학습 · 2장</small></h2><div class="comparison">
+<figure><figcaption>현재 Stage</figcaption><a href="image-current.png"><img width="1600" height="900" src="image-current.png" alt="팀 학습 · 2장의 사진, 현재 Stage 원본 보기"></a></figure>
+<figure><figcaption>테마 시안</figcaption><a href="image-proposed.png"><img width="1600" height="900" src="image-proposed.png" alt="팀 학습 · 2장의 사진, 테마 시안 원본 보기"></a></figure>
+</div><p>원본 사진과 초점 설정을 유지하고 제목과 사진을 좌우로 배치했습니다. 사진이 작은 사물이거나 넓은 풍경 자체가 주제라면 기존 가로 구도가 더 적합할 수 있습니다. <a href="../../presentations/team-learning/index.html#2">현행 발표</a></p></section>
+</main><footer>참고한 DevDay 장면 · <a href="../evidence/devday/codex-01m30.png">두 작업창</a> · <a href="../evidence/devday/keynote-20m30.png">한 문장</a> · <a href="../evidence/devday/keynote-20m00.png">제목과 도표</a></footer></body></html>

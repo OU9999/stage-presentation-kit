@@ -1,0 +1,122 @@
+{
+  "date": "2026-11-23",
+  "reference": {
+    "repository": "https://github.com/jennifersoft/jennifer-ai-showcase",
+    "revision": "8392bd99256eaf043a1e15a44cdf817c473033e8",
+    "slide": 4
+  },
+  "images": {
+    "before.png": "523b6eda9ea990ad62c9c86ed1e79e006ac59a7e54cf18a8eb67902a0afab169",
+    "idle.png": "85169d7bc29d0a874b29006daac2c3344ba992ddcceda8d051381fce0dd50b11",
+    "plain.png": "7905817126c83b66ef9ca05e3a49678aa3323d5b54a4c475322ea43b6978932e",
+    "selected.png": "6c9c4ab09fa2496aa9fa92b7457231e02bcbcd26f1e6c5473121f49f814a0db1"
+  },
+  "sourceAndPublishedDeckUnchanged": {
+    "talks/llm-wiki/slides.md": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+    "presentations/llm-wiki/content.js": "9b42a81dd1551916eec0b617ec5519abfa27f0a4e22bc7891e3315da0285f2a5"
+  },
+  "runtime": {
+    "app.js": "ca70a87c73abd64d7e48bef5a9d671b943ae31cfb3e5936ad94ca159d1dfa0a9",
+    "styles.css": "e1eeca3b80fc1aee84e83fcddba97861e3c22a76c29d73fb91f7b77e8bd41247",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "lib/project.cjs": "c676f90ec0d7eb080116b7c3d76ae17d34acf2bd3713d0e6627396a51bb50fc4",
+    "DESIGN.md": "9fdbc39db7c2844adb1ae301d1113502acf5b3003222b9b53e1930934c30c78d"
+  },
+  "browser": {
+    "제목과 네 이미지 좌표 동일": true,
+    "coordinates": [
+      [
+        74,
+        299,
+        349,
+        128
+      ],
+      [
+        486,
+        129,
+        351,
+        224
+      ],
+      [
+        856,
+        129,
+        351,
+        224
+      ],
+      [
+        486,
+        373,
+        351,
+        224
+      ],
+      [
+        856,
+        373,
+        351,
+        224
+      ]
+    ],
+    "선택 설명 전체 표시 및 자료 색 보존": true,
+    "포인터로 자료를 짚은 후 Space로 다음 장 이동": true,
+    "발표자 양방향 동기화 및 다음 장 정적 표시": true,
+    "읽기 모드에서 선택 UI 숨김": true,
+    "전체 보기에는 선택 제어 없음": true,
+    "지시문 없는 Markdown에 자동 적용": true,
+    "키보드 포커스·Enter·Space 선택": true,
+    "선택 시 기존 하단 자리에 설명과 쪽 번호 표시": true,
+    "강조 해제 후 원래 하단 문구 복귀": true,
+    "Paper에서 선택 테두리 표시": true,
+    "인쇄에서 선택 미표시·이미지 보존": true,
+    "빈 대체 텍스트가 있는 모음은 일반 이미지 유지": true
+  },
+  "originalAndIdleRGBComparison": {
+    "size": [
+      1280,
+      720
+    ],
+    "differingPixels": 3265,
+    "maxChannelDifference": 2
+  },
+  "pdf": {
+    "pages": 11,
+    "sameExtractedText": true,
+    "sameRenderedPixelsAt72DPI": true
+  },
+  "unitTests": 381,
+  "currentLLMWikiRegression": {
+    "present-1920": {
+      "status": "pass",
+      "sourceRevision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+      "checks": 2281,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1280": {
+      "status": "pass",
+      "sourceRevision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+      "checks": 2281,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "status": "pass",
+      "sourceRevision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+      "checks": 2141,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-390": {
+      "status": "pass",
+      "sourceRevision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+      "checks": 2143,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "historicBaseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  },
+  "visualApproval": false
+}

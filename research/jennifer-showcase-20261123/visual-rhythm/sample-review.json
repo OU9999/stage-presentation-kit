@@ -1,0 +1,243 @@
+{
+  "format": "stage-design-review-v1",
+  "source": {
+    "path": "research/jennifer-showcase-20261123/visual-rhythm/input/slides.md",
+    "sha256": "5e5c1da67fbe6b8f7607747e05ba36a6ae7efe854da6f8357f78f20700edd99b"
+  },
+  "design": {
+    "path": "DESIGN.md",
+    "sha256": "f8af9dd4adf6a4a2b4586500b5af6e50a4c5605ebb16de941707f1340625959e"
+  },
+  "inputs": {
+    "app.js": "1abe862e31240a4dffed2d48dff4e4de045e72874f20ac53cf413b4f18ab3413",
+    "assets/photos/capture.jpg": "2751c9fe1a7db9131964097e766b9406b48f44d338b5742e49bf62412a90f6c7",
+    "assets/photos/landscape.jpg": "c1971525c2a1b19bf2a3902d196e05e41e9f32596fd7e8ba1db80ced5c3c9a94",
+    "assets/photos/listen.jpg": "b492caded632887f2ead0bb231e9c90f0bffeb673f12e813abb5c31a9e5b8476",
+    "assets/photos/write.jpg": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac",
+    "blocks.css": "8764973c50a82a934635673eeafd10d9bd99c2227148fee7552aada76f4fa3d7",
+    "blocks.js": "410e5f22c26639119b91532b85a2232a06534fae4952de4062af1fa626ae4037",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "lib/cli.cjs": "00269d067db65fe862ff1b2e1ac9f707bbb538a0181e008668ee0ab478919f02",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/project.cjs": "c676f90ec0d7eb080116b7c3d76ae17d34acf2bd3713d0e6627396a51bb50fc4",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "research/jennifer-showcase-20261123/visual-rhythm/input/slides.md": "5e5c1da67fbe6b8f7607747e05ba36a6ae7efe854da6f8357f78f20700edd99b",
+    "research/jennifer-showcase-20261123/visual-rhythm/ou.config.json": "a6d71eb71f8684a9eda4e381d86b767a7679a9b9cc2e28e4ccbd0f541bb36386",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "d7bff784345440104a0af79fab09f3ed2508a3239ab4af1650963f69fb05d78c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "808f98de5670135026551f6ce4b378ff2d67077dbd72bf0a224f238708191e8a",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "e1eeca3b80fc1aee84e83fcddba97861e3c22a76c29d73fb91f7b77e8bd41247",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "1de237a3151e1ac39259b761a2953e867db6202065cfcaa86525da815d81c3a6",
+    "templates/personal.css": "7be6c2d2c326db27ab45e027896e30d2356ccf7cd221c734707cb7dce7ffb7ef",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "8d3411ddc36dcf23f30e57da80900e6ee974ef3a0feadd0a3c1502cea44acae5",
+    "visual.js": "02e26db1c3ccce1d5c445ca235c78585556150b9da695b0af862ac32e62892a9"
+  },
+  "scope": [
+    {
+      "slides": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "capture": {
+    "designSha256": "f8af9dd4adf6a4a2b4586500b5af6e50a4c5605ebb16de941707f1340625959e",
+    "inputs": {
+      "app.js": "1abe862e31240a4dffed2d48dff4e4de045e72874f20ac53cf413b4f18ab3413",
+      "assets/photos/capture.jpg": "2751c9fe1a7db9131964097e766b9406b48f44d338b5742e49bf62412a90f6c7",
+      "assets/photos/landscape.jpg": "c1971525c2a1b19bf2a3902d196e05e41e9f32596fd7e8ba1db80ced5c3c9a94",
+      "assets/photos/listen.jpg": "b492caded632887f2ead0bb231e9c90f0bffeb673f12e813abb5c31a9e5b8476",
+      "assets/photos/write.jpg": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac",
+      "blocks.css": "8764973c50a82a934635673eeafd10d9bd99c2227148fee7552aada76f4fa3d7",
+      "blocks.js": "410e5f22c26639119b91532b85a2232a06534fae4952de4062af1fa626ae4037",
+      "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+      "lib/cli.cjs": "00269d067db65fe862ff1b2e1ac9f707bbb538a0181e008668ee0ab478919f02",
+      "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+      "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+      "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+      "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+      "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+      "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+      "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+      "lib/project.cjs": "c676f90ec0d7eb080116b7c3d76ae17d34acf2bd3713d0e6627396a51bb50fc4",
+      "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+      "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+      "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+      "research/jennifer-showcase-20261123/visual-rhythm/input/slides.md": "5e5c1da67fbe6b8f7607747e05ba36a6ae7efe854da6f8357f78f20700edd99b",
+      "research/jennifer-showcase-20261123/visual-rhythm/ou.config.json": "a6d71eb71f8684a9eda4e381d86b767a7679a9b9cc2e28e4ccbd0f541bb36386",
+      "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+      "scripts/build-site.cjs": "d7bff784345440104a0af79fab09f3ed2508a3239ab4af1650963f69fb05d78c",
+      "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+      "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+      "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+      "scripts/llm-wiki-keynote-qa.cjs": "808f98de5670135026551f6ce4b378ff2d67077dbd72bf0a224f238708191e8a",
+      "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+      "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+      "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+      "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+      "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+      "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+      "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+      "styles.css": "e1eeca3b80fc1aee84e83fcddba97861e3c22a76c29d73fb91f7b77e8bd41247",
+      "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+      "templates/materials.css": "1de237a3151e1ac39259b761a2953e867db6202065cfcaa86525da815d81c3a6",
+      "templates/personal.css": "7be6c2d2c326db27ab45e027896e30d2356ccf7cd221c734707cb7dce7ffb7ef",
+      "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+      "visual.css": "8d3411ddc36dcf23f30e57da80900e6ee974ef3a0feadd0a3c1502cea44acae5",
+      "visual.js": "02e26db1c3ccce1d5c445ca235c78585556150b9da695b0af862ac32e62892a9",
+      "DESIGN.md": "f8af9dd4adf6a4a2b4586500b5af6e50a4c5605ebb16de941707f1340625959e"
+    },
+    "manifest": {
+      "path": "research/jennifer-showcase-20261123/visual-rhythm/screens/manifest.json",
+      "sha256": "9dd6e9b84297779003aebdfba1bc59f3d7acd21107fd3bb78db1b4ba4203e192"
+    },
+    "evidence": [
+      {
+        "path": "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-2.png",
+        "sha256": "ade9ede783abf46444351adae207e875d232e6b38bfd232a22f61cf37472f7ca",
+        "slides": [
+          2
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-3.png",
+        "sha256": "23064150e532a3ea47f661a68e79fc75aef7aa7a27a1d68f15d415ffe6e70f4d",
+        "slides": [
+          3
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-5.png",
+        "sha256": "80c0aa3b31f25dcf5cb3d775d795112238068768a2acd178484ec8348a00e240",
+        "slides": [
+          5
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-6.png",
+        "sha256": "bfd62bb984e003b4d99c9bf7851314eff2a5e44dc3a46f16995603ebe7255851",
+        "slides": [
+          6
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "slide": 2,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root/theme_team",
+      "reviewedAt": "2026-11-23T10:09:31.809Z",
+      "reason": "호수 전체와 산·반영이 주역으로 보이고 짧은 제목·출처가 사진을 가리지 않는다. 사진 윗선과 제목 시작선이 다음 3장으로 이어진다.",
+      "evidence": [
+        "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-2.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root/theme_team",
+      "reviewedAt": "2026-11-23T10:09:31.809Z",
+      "reason": "각 사진의 고유색과 가로·세로 프레임, 행동이 보이며 촬영·듣기·필기 캡션이 자기 사진 바로 아래에 붙는다. 가운데 세로 사진의 무게와 양쪽 여백에서도 짝을 찾을 수 있다.",
+      "evidence": [
+        "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-3.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root/theme_team",
+      "reviewedAt": "2026-11-23T10:09:31.809Z",
+      "reason": "두 줄 제목을 의미 단위로 읽고 사진의 인물·노트·손과 크레딧을 한 덩어리로 볼 수 있다.",
+      "evidence": [
+        "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-5.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root/theme_team",
+      "reviewedAt": "2026-11-23T10:09:31.809Z",
+      "reason": "짧은 제목 아래 여백은 더 길고, 5장과 사진 상하단 및 출처 위치가 이어져 피사체의 변화가 먼저 보인다. 산과 호수의 전체 프레임이 남는다.",
+      "evidence": [
+        "research/jennifer-showcase-20261123/visual-rhythm/screens/final-plain-6.png"
+      ]
+    }
+  ]
+}

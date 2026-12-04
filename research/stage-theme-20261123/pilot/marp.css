@@ -1,0 +1,185 @@
+/* @theme devday-study */
+
+section {
+  width: 1600px;
+  height: 900px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 88px 108px;
+  background: #080808;
+  color: #f6f6f4;
+  font: 38px/1.38 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  letter-spacing: -0.025em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  print-color-adjust: exact;
+}
+
+section > * {
+  margin: 0;
+}
+
+section > * + * {
+  margin-top: 30px;
+}
+
+h1,
+h2,
+h3 {
+  color: #f6f6f4;
+  font-weight: 720;
+  line-height: 1.13;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 80px;
+}
+
+h2 {
+  font-size: 58px;
+}
+
+h3 {
+  font-size: 46px;
+}
+
+p,
+li {
+  color: #c9c9c5;
+}
+
+strong {
+  color: #f6f6f4;
+  font-weight: 760;
+}
+
+a {
+  color: #f6f6f4;
+  text-decoration-thickness: 0.045em;
+  text-underline-offset: 0.18em;
+}
+
+section:has(> h1:only-child),
+section:has(> h1:first-child + p:last-child):not(:has(> p img, > p a)) {
+  align-items: center;
+  text-align: center;
+}
+
+section:has(> h1:only-child) > h1,
+section:has(> h1:first-child + p:last-child):not(:has(> p img, > p a)) > h1 {
+  font-size: 113px;
+}
+
+section > ul,
+section > ol {
+  padding-left: 1.25em;
+  font-size: 47px;
+}
+
+li + li {
+  margin-top: 0.36em;
+}
+
+li::marker {
+  color: #8d8d8a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 34px;
+  line-height: 1.32;
+}
+
+th,
+td {
+  padding: 0.54em 0.75em 0.54em 0;
+  border-bottom: 1px solid #454543;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: #f6f6f4;
+  font-weight: 720;
+}
+
+td {
+  color: #d7d7d3;
+}
+
+table + p {
+  margin-top: 24px;
+  font-size: 32px;
+}
+
+blockquote {
+  margin: 0;
+}
+
+blockquote p {
+  margin: 0;
+  color: #f6f6f4;
+  font-size: 58px;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+blockquote p + p {
+  margin-top: 0.45em;
+}
+
+section:has(> blockquote:only-child),
+section:has(> blockquote:first-child + p:last-child) {
+  align-items: center;
+  text-align: center;
+}
+
+section > blockquote:first-child p {
+  max-width: 1220px;
+  font-size: 76px;
+  font-weight: 680;
+  letter-spacing: -0.04em;
+}
+
+pre {
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 32px 44px;
+  background: #181818;
+  border: 1px solid #383836;
+  border-radius: 12px;
+  font: 38px/1.55 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: 0;
+  white-space: pre-wrap;
+  word-break: normal;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+img {
+  vertical-align: middle;
+  max-width: 100%;
+  max-height: 600px;
+  object-fit: contain;
+}
+
+section:has(> h1:first-child + p:last-child > img:only-child) {
+  align-items: center;
+  text-align: center;
+}
+
+section:has(> h1:first-child + p:last-child > img:only-child) > h1 {
+  font-size: 59px;
+}
+
+section > h1 + p:has(> img:only-child) {
+  margin-top: 24px;
+}

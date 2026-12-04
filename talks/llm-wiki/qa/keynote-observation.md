@@ -17,14 +17,15 @@
 
 - Markdown은 실제 AST의 `sourceLine`, 원문 text와 tag, 작성한 BR, strong·em의 글자와 순서로 대응합니다. BR 전후의 Range y를 관측하며 원문 줄 나눔과 실제 행을 함께 검증합니다.
 - 명시 레거시 결과의 제목은 `H1[data-field="title"]`이고 `slide.title`과 대응합니다. 결과 제목의 newline은 실제 두 glyph 행으로 확인합니다. `sourceLine`은 비어 있으며 임의 줄 번호를 넣으면 실패합니다.
-- 비교 라벨은 실제 `FIGURE > FIGCAPTION[data-copy-role="figure-label"]`입니다. 이미지 title의 실제 줄에서 작성하며 발표 26논리 px, 읽기 18CSS px로 관측합니다. 인용의 본문은 `BLOCKQUOTE > P`입니다.
+- 비교 라벨은 실제 `FIGURE > FIGCAPTION[data-copy-role="figure-label"]`입니다. 이미지 title의 실제 줄에서 작성하며 발표 44논리 px, 읽기 18CSS px 이상을 확인합니다. 발표에서는 두 라벨이 각 그림 위에서 같은 줄에 놓이며 자기 그림과 왼쪽 기준선을 공유해야 합니다. 읽기는 그림과 라벨의 기존 문서 순서를 유지합니다. 인용의 본문은 `BLOCKQUOTE > P`입니다.
 - 읽기와 발표의 이미지 목록은 실제 DOM 순서, 콘텐츠 해시가 반영된 src, alt, intrinsic width·height, fit과 실제 rect를 사용합니다. PNG는 실제 header와 decode 크기로, SVG는 실제 viewBox와 contain 투영으로 검증합니다.
 
 ## 발표면의 경계와 SVG
 
-- 1장 선언의 실제 두 행과 아래 행의 상대 폭, 2장 양쪽 창과 native 라벨의 실제 위치를 확인합니다.
-- 3장 `quoteCardLogicalBox`는 `.md-copy > blockquote`의 실제 stage 논리 좌표입니다. SVG `renderedRect`를 같은 좌표로 옮겨 카드와 기사의 접점과 겹침, 기사 glyph와의 충돌, native 인용의 실제 소속과 행을 검증합니다.
-- 4장은 이미지 rect와 실제 `frameLogicalBox`, `frameBorder`, `frameBackground`에서 원비율, 투명한 프레임과 2×2 정렬을 관측합니다. 읽기에서는 넓이에 맞추어 이미지의 같은 원비율을 사용합니다.
+- 1장 선언의 실제 두 행과 아래 행의 상대 폭, 2장 양쪽 창과 native 라벨의 실제 위치, 질문·답·계획과 연결 문서 이름의 표시 크기를 확인합니다.
+- 3장 `quoteCardLogicalBox`는 `.md-copy > blockquote`의 실제 stage 논리 좌표입니다. SVG `renderedRect`를 같은 좌표로 옮겨 조건 메모와 발표자 요지 사이의 간격, 메모 글자와의 충돌, 원고 문장의 실제 소속과 행을 검증합니다. `sourceLabel`의 문구·글자 크기·좌표로 발표자의 요지 표시가 해당 본문 바로 위의 같은 읽기 축에 놓였는지 확인합니다.
+- 4장 개요는 이미지 rect와 실제 `frameLogicalBox`, `frameBorder`, `frameBackground`에서 원비율, 투명한 프레임과 2×2 정렬을 관측합니다. 읽기에서는 같은 이미지의 원비율을 유지합니다.
+- `evidenceSelection`은 실제 1→2→3→4→0 키로 본 `states`와 포인터 `click`, 키보드 `keyboardFocus`를 기록합니다. 각 선택에서 같은 배포 문서가 충분히 커지는지, 원문 발췌가 더 큰 본문으로 바로 옆에 놓이는지, 선택 사이의 문서 자리와 아래 네 자료가 고정되는지 확인합니다. `0`은 개요와 처음 자료 위치를 되돌리고, 각 상태의 별도 PNG는 시각 검수에 그대로 사용합니다.
 
 SVG metrics의 각 항목에는 `slide`, `src`, `sourcePaths`, `assetSha256`, `materialKind`, `fit`, `svgViewBox`, `renderedRect`, `texts`, `geometry`가 필요합니다. `materialKind`는 SVG root의 실제 `data-material-kind`입니다. 기사와 네 결과면은 원자료 경로가 명시된 `editorial-adaptation`입니다. 두 창과 관계도는 `explanatory-reconstruction`입니다.
 
@@ -41,3 +42,5 @@ SVG metrics의 각 항목에는 `slide`, `src`, `sourcePaths`, `assetSha256`, `m
 `supportDocuments[]`에는 실제 공개 해설의 `sourcePath,url,title,text,anchors,links,scrollWidth,clientWidth`와 `paragraphs[{section,text,isQuote,fontSize,wordBreak,lines}]`를 기록합니다. ‘선택 이유 메모’ 원문과 현재 기사의 편집 문장은 각각 해당 절의 실제 인용 P, 전체 glyph, keep-all과 의미 단위의 실제 행을 확인합니다. coverage는 공개 해설·대본·읽기 위치와 요구 구절을 대조합니다. 2장 읽기는 문서 폭에 맞는 두 열 또는 한 열의 실제 이미지와 라벨 위치, 5장은 모바일 정의의 실제 한 행, 6·8·9장은 그룹 안과 그룹 사이의 glyph 간격을 관측합니다. 7장은 읽기 `svgLabels`의 실제 배포 SVG 글자 크기를 이미지 contain rect에 투영해 관계 라벨 크기를 확인합니다.
 
 누락·중복·입력 불일치는 `contract-invalid`, 관측의 행·크기·구도·넘침 문제는 `regression`입니다. 시각 판정과 승인 범위는 [검수 기록 안내](../../../DESIGN-REVIEW.md)를 따릅니다.
+
+7장의 모바일 읽기는 세 문서명과 관계 설명의 실제 SVG 크기, 인접한 18CSS px 이상의 한국어 관계 본문을 함께 검사합니다. 3·4·6·8장의 출처·사례 표시는 발표와 읽기에서 실제 화면의 텍스트·가시성·크기를 수집합니다. [2026-11-24 전후 비교와 독립 판정](../../../research/wiki-art-review-20261124/index.html)에서 두 검증관의 교정 이력을 확인할 수 있습니다.

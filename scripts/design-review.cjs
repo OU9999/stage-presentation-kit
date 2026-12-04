@@ -63,6 +63,7 @@ function collectInputs({ repoRoot, source }) {
   need(configFile, '대상 원고의 ou.config.json 또는 stage.config.json을 찾을 수 없습니다.');
   files.add(relative(root, configFile));
   const config = JSON.parse(fs.readFileSync(configFile, 'utf8'));
+  if (config.style === 'personal') files.add('templates/personal.css');
   const sourceRoot = path.resolve(path.dirname(configFile), config.sourceDir || 'talks');
   need(inside(sourceRoot, sourceFile), '원고가 설정의 sourceDir 밖에 있습니다.');
   const visited = new Set();
@@ -72,6 +73,14 @@ function collectInputs({ repoRoot, source }) {
     const target = path.resolve(path.dirname(owner), decodeURIComponent(value.split(/[?#]/)[0]));
     const name = relative(root, target);
     local(root, name); files.add(name);
+    if (config.style === 'personal' && /\.svg$/i.test(target)) {
+      const scene = target.replace(/\.svg$/i, '.excalidraw');
+      if (fs.existsSync(scene)) {
+        const sceneName = relative(root, scene);
+        local(root, sceneName);
+        files.add(sceneName);
+      }
+    }
     if (/\.md$/i.test(target)) visit(target);
   }
   function visit(file) {
@@ -80,6 +89,28 @@ function collectInputs({ repoRoot, source }) {
     const text = fs.readFileSync(file, 'utf8');
     if (path.basename(file) === 'slides.md') {
       const deck = parseDocument(text, { sourcePath: relative(root, file), theme: config.theme || 'stage' });
+      const labels = path.join(path.dirname(file), 'source-labels.json');
+      if (fs.existsSync(labels)) files.add(relative(root, labels));
+      if (config.style === 'personal') {
+        const variants = path.join(path.dirname(file), 'stage-variants.json');
+        const evidence = path.join(path.dirname(file), 'stage-evidence.json');
+        const diagrams = path.join(path.dirname(file), 'stage-diagrams.json');
+        if (fs.existsSync(diagrams)) {
+          files.add(relative(root, diagrams));
+          for (const [image, scene] of Object.entries(JSON.parse(fs.readFileSync(diagrams, 'utf8')))) {
+            reference(file, image);
+            reference(file, scene);
+          }
+        }
+        if (fs.existsSync(evidence)) files.add(relative(root, evidence));
+        if (fs.existsSync(variants)) {
+          files.add(relative(root, variants));
+          for (const [original, variant] of Object.entries(JSON.parse(fs.readFileSync(variants, 'utf8')))) {
+            reference(file, original);
+            reference(file, typeof variant === 'string' ? variant : variant.src);
+          }
+        }
+      }
       if (file === sourceFile) slideCount = deck.slides.length;
       for (const ref of collectReferences(deck)) reference(file, ref.owner[ref.key]);
       const materials = path.join(path.dirname(file), 'materials');
@@ -225,17 +256,190 @@ function createDraft({ repoRoot, source, slides, mode, viewport: size, owner = '
   return { format: FORMAT, source: { path: source, sha256: fingerprint(repoRoot, source) }, design: { path: 'DESIGN.md', sha256: fingerprint(repoRoot, 'DESIGN.md') }, inputs: current.inputs, scope: [{ slides: chosen, mode, viewport: size }], capture: null, reviews: chosen.map(slide => ({ slide, mode, viewport: size, status: 'unreviewed', owner, nextAction: '현재 화면을 캡처하고 DESIGN에 따라 직접 검토한 뒤 검토자·시점·이유·근거를 기록' })) };
 }
 
-module.exports = { FORMAT, sha256, collectInputs, createDraft, checkRecord };
+function checkVisualPreparation(root, record) {
+  const review = record.visualReview;
+  need(review && ['art-direction', 'composition'].includes(review.lens), '개인 발표 시각 승인에는 미감과 구성 검증관의 역할이 필요합니다.');
+  need(nonempty(review.reviewer), '시각 기준을 대조한 검증관을 지정하세요.');
+  function checkImage(image) {
+    verifyFile(root, image, '시각 대조 근거');
+    const bytes = fs.readFileSync(local(root, image.path));
+    const png = bytes.subarray(0, 8).equals(Buffer.from('89504e470d0a1a0a', 'hex'));
+    const jpeg = bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
+    const webp = bytes.toString('ascii', 0, 4) === 'RIFF' && bytes.toString('ascii', 8, 12) === 'WEBP';
+    need(png || jpeg || webp, '시각 대조 근거에는 실제 이미지가 필요합니다.');
+  }
+  need(Array.isArray(review.references) && review.references.length > 0, '검증관이 관찰한 비교 발표 장면이 필요합니다.');
+  for (const reference of review.references) {
+    need(URL.canParse(reference.url) && /^https?:$/.test(new URL(reference.url).protocol) && nonempty(reference.observation),
+      '비교 발표의 주소와 구체적으로 본 점이 필요합니다.');
+    checkImage(reference.frame);
+  }
+  const trial = review.calibration;
+  need(Array.isArray(trial?.candidates) && trial.candidates.length >= 2 && nonempty(trial.finding),
+    '미감 판별에 사용한 비교 후보와 검증관의 독립 판단이 필요합니다.');
+  trial.candidates.forEach(checkImage);
+  need(new Set(trial.candidates.map(file => file.sha256)).size === trial.candidates.length, '판별 후보의 실제 화면이 서로 같거나 중복됩니다.');
+  for (const item of record.reviews.filter(item => item.status !== 'unreviewed')) {
+    need(item.reviewer === review.reviewer && nonempty(item.visualObservation), '장별 시선·배치 관찰과 시각 검증관의 신원이 필요합니다.');
+  }
+}
+
+// Walkthroughs are written by the person who operated the presentation. The
+// checker binds that account to the reviewed scope; it cannot assess taste.
+function checkWalkthrough(root, source, record) {
+  const proof = record.visualReview.walkthrough;
+  need(proof, '검증관 본인이 직접 조작한 비교 화면 기록이 필요합니다.');
+  verifyFile(root, proof, '직접 비교 기록');
+  const log = JSON.parse(fs.readFileSync(local(root, proof.path), 'utf8'));
+  need(log.source === source && log.reviewer === record.visualReview.reviewer && Array.isArray(log.scenes),
+    '직접 비교 기록의 원고·검증관·장면이 맞아야 합니다.');
+  const scenes = new Map();
+  for (const scene of log.scenes) {
+    const key = scopeKey(scene.slide, scene.mode, scene.viewport);
+    need(!scenes.has(key), '직접 비교 장면 중복: ' + key);
+    scenes.set(key, scene);
+  }
+  const webUrl = value => nonempty(value) && URL.canParse(value) && ['http:', 'https:'].includes(new URL(value).protocol);
+  for (const item of record.reviews.filter(item => item.status === 'approved')) {
+    const scene = scenes.get(scopeKey(item.slide, item.mode, item.viewport));
+    const frames = record.capture.evidence.filter(frame => item.evidence.includes(frame.path));
+    need(scene && webUrl(scene.currentUrl) && webUrl(scene.referenceUrl) && scene.currentUrl !== scene.referenceUrl
+      && record.visualReview.references.some(reference => reference.url === scene.referenceUrl)
+      && frames.some(frame => frame.sha256 === scene.frameSha256)
+      && nonempty(scene.action) && nonempty(scene.observation), item.slide + '장의 직접 조작·비교 장면·현재 화면·시선 관찰이 필요합니다.');
+  }
+}
+
+function checkCorrectedStates(root, record, review, check, requirements, rejected, seen) {
+  const current = record.capture.evidence.find(frame => frame.path === check.evidence);
+  if (!requirements) {
+    need(!rejected.has(current.sha256), check.id + '의 반려 당시 화면이 교정 근거로 재사용됐습니다.');
+    return;
+  }
+  const { required, changed } = requirements;
+  need(Array.isArray(required) && required.length && new Set(required).size === required.length
+    && Array.isArray(changed) && changed.length && changed.every(state => required.includes(state)), check.id + '의 재검수 상태 정의가 잘못되었습니다.');
+  const displayed = new Map();
+  const stageHeader = fs.readFileSync(local(root, current.path)).subarray(0, 24);
+  for (const state of required) {
+    const path = check.states?.[state];
+    const frame = record.capture.supportingEvidence?.find(item => item.path === path && item.state === state
+      && item.slide === review.slide && item.mode === review.mode && viewport(item.viewport) === viewport(review.viewport));
+    need(frame && nonempty(frame.action) && frame.path.endsWith('.png'), check.id + '의 ' + state + ' 조작·화면·범위가 필요합니다.');
+    need(fs.readFileSync(local(root, frame.path)).subarray(0, 24).equals(stageHeader), check.id + '의 상태 화면 형식이나 크기가 다릅니다.');
+    const mustChange = changed.includes(state);
+    need(!displayed.has(frame.sha256) || (!displayed.get(frame.sha256) && !mustChange),
+      check.id + '의 서로 다른 교정 상태에 같은 장면이 제출됐습니다.');
+    displayed.set(frame.sha256, mustChange);
+    if (mustChange) {
+      need(frame.sha256 !== current.sha256 && !rejected.has(frame.sha256),
+        check.id + '의 ' + state + '에 기본 화면 또는 반려 당시 화면이 재사용됐습니다.');
+    }
+    const key = scopeKey(review.slide, review.mode, review.viewport) + '/' + state;
+    need(!seen.has(key) || seen.get(key) === frame.sha256, check.id + '의 같은 상태에서 두 판정이 본 화면이 다릅니다.');
+    seen.set(key, frame.sha256);
+  }
+}
+
+// Read the deck's own audit history even when a submitted review omits it.
+// A later audit can add findings without discarding an earlier rejection.
+function checkFindingRechecks(root, source, records) {
+  const name = path.posix.join(path.posix.dirname(source), 'qa/visual-findings.json');
+  if (!fs.existsSync(path.resolve(root, name))) return;
+  const history = JSON.parse(fs.readFileSync(local(root, name), 'utf8'));
+  need(history.source === source && Array.isArray(history.audits) && history.audits.length, '발표별 미감 지적 이력이 잘못되었습니다.');
+  for (const entry of history.audits) {
+    verifyFile(root, entry, '과거 비교 판정');
+    const audit = JSON.parse(fs.readFileSync(local(root, entry.path), 'utf8'));
+    need(nonempty(entry.mode) && Array.isArray(audit.slides) && audit.slides.length, '비교 판정의 장·모드가 필요합니다.');
+    const bySlide = new Map();
+    const ids = new Set();
+    const rejectedBySlide = new Map();
+    for (const [file, proof] of Object.entries(entry.frames || {})) {
+      verifyFile(root, { path: file, sha256: proof.sha256 }, '반려 당시 화면');
+      if (!rejectedBySlide.has(proof.slide)) rejectedBySlide.set(proof.slide, new Set());
+      rejectedBySlide.get(proof.slide).add(proof.sha256);
+    }
+    for (const slide of audit.slides) {
+      need(Number.isInteger(slide.slide) && slide.slide > 0 && !bySlide.has(slide.slide) && Array.isArray(slide.issues), '비교 판정에 장 누락 또는 중복이 있습니다.');
+      const evidence = [slide.evidence, ...slide.issues.map(issue => issue.evidence)];
+      need(evidence.every(file => entry.frames?.[file]?.slide === slide.slide), '반려 당시 장과 화면이 다릅니다.');
+      for (const issue of slide.issues) {
+        need(nonempty(issue.id) && !ids.has(issue.id) && ['major', 'moderate', 'minor'].includes(issue.severity), '비교 판정의 지적 번호·정도가 잘못되었습니다.');
+        ids.add(issue.id);
+      }
+      bySlide.set(slide.slide, slide.issues);
+    }
+    for (const id of Object.keys(entry.stateRequirements || {})) need(ids.has(id), '등록된 지적과 재검수 상태 번호가 다릅니다: ' + id);
+    const seenStates = new Map();
+    for (const record of records) {
+      for (const review of record.reviews.filter(item => item.status === 'approved' && item.mode === entry.mode)) {
+        for (const issue of bySlide.get(review.slide) || []) {
+          const checks = (review.findingRechecks || []).filter(check => check.id === issue.id && check.auditSha256 === entry.sha256);
+          need(checks.length === 1, review.slide + '장 ' + issue.id + '에 대한 ' + review.reviewer + '의 재점검이 필요합니다.');
+          const check = checks[0];
+          need(check.outcome === 'corrected' || (issue.severity === 'minor' && check.outcome === 'retained'), issue.id + '의 교정이 남아 있습니다.');
+          need(nonempty(check.observation) && review.evidence.includes(check.evidence),
+            issue.id + '의 재관찰과 해당 장의 검증된 화면 근거가 필요합니다.');
+          if (check.outcome === 'corrected') {
+            checkCorrectedStates(root, record, review, check, entry.stateRequirements?.[issue.id], rejectedBySlide.get(review.slide), seenStates);
+          }
+        }
+      }
+    }
+  }
+}
+
+function checkReviewPair({ repoRoot, source, record, second }) {
+  repoRoot = fs.realpathSync(repoRoot);
+  const firstResult = checkRecord({ repoRoot, source, record, requireApproved: true });
+  const secondResult = checkRecord({ repoRoot, source, record: second, requireApproved: true });
+  need(firstResult.scopeCount === secondResult.scopeCount, '두 검토 범위의 크기가 다릅니다.');
+  const key = r => scopeKey(r.slide, r.mode, r.viewport);
+  const other = new Map(second.reviews.map(r => [key(r), r]));
+  const counts = { approved: 0, 'needs-changes': 0, unreviewed: 0 };
+  if (Object.hasOwn(record.inputs, 'templates/personal.css') || record.visualReview || second.visualReview) {
+    checkVisualPreparation(repoRoot, record);
+    checkVisualPreparation(repoRoot, second);
+    need(record.visualReview.lens !== second.visualReview.lens, '미감과 구성을 서로 다른 관점에서 검토해야 합니다.');
+  }
+  // A personal deck cannot earn dual approval if the shipped builder accepts off-palette inputs.
+  if (Object.hasOwn(record.inputs, 'templates/personal.css')) {
+    require('./personal-palette-loop.cjs').checkPaletteLoop(repoRoot);
+  }
+  checkFindingRechecks(repoRoot, source, [record, second]);
+  if (record.visualReview || second.visualReview) {
+    for (const entry of [record, second]) checkWalkthrough(repoRoot, source, entry);
+  }
+  const digestFor = (entry, review) => entry.capture?.evidence.find(e =>
+    e.slides[0] === review.slide && scopeKey(review.slide, e.mode, e.viewport) === key(review))?.sha256;
+  for (const review of record.reviews) {
+    const peer = other.get(key(review));
+    need(peer, '두 검토의 장·모드·화면 크기가 다릅니다.');
+    const statuses = [review.status, peer.status];
+    const status = statuses.includes('unreviewed') ? 'unreviewed' : statuses.includes('needs-changes') ? 'needs-changes' : 'approved';
+    counts[status]++;
+    if (status !== 'unreviewed') {
+      need(review.reviewer.trim() !== peer.reviewer.trim(), '같은 장에 서로 다른 두 검증관이 필요합니다.');
+      need(digestFor(record, review) === digestFor(second, peer), '두 검증관이 본 장별 화면이 다릅니다.');
+    }
+  }
+  return { ...firstResult, counts, reviewedComplete: counts.unreviewed === 0,
+    approved: firstResult.approved && secondResult.approved, passed: firstResult.passed && secondResult.passed };
+}
+
+module.exports = { FORMAT, sha256, collectInputs, createDraft, checkRecord, checkReviewPair };
 if (require.main === module) {
   try {
     const args = process.argv.slice(2); const command = args.shift(); const options = {};
     while (args.length) {
       const name = args.shift();
       if (name === '--require-approved') options.requireApproved = true;
-      else { need(['--source', '--record', '--slides', '--mode', '--viewport', '--dpr', '--owner'].includes(name) && args.length, '알 수 없거나 값이 없는 옵션: ' + name); options[name.slice(2)] = args.shift(); }
+      else { need(['--source', '--record', '--slides', '--mode', '--viewport', '--dpr', '--owner', '--second-record'].includes(name) && args.length, '알 수 없거나 값이 없는 옵션: ' + name); options[name.slice(2)] = args.shift(); }
     }
     need(['draft', 'check'].includes(command) && options.source && options.record, '사용법: node scripts/design-review.cjs draft|check --source talks/<id>/slides.md --record review.json [draft --mode presentation-stage-only --viewport 1440x1000 --slides 1-26] [check --require-approved]');
     const repoRoot = fs.realpathSync(path.join(__dirname, '..'));
+    need(!options['second-record'] || (command === 'check' && options.requireApproved), '--second-record는 check --require-approved에서 사용하세요.');
     const recordFile = path.resolve(repoRoot, options.record);
     need(inside(repoRoot, recordFile), '기록은 저장소 안에 저장하세요.');
     if (command === 'draft') {
@@ -248,9 +452,17 @@ if (require.main === module) {
       fs.writeFileSync(recordFile, JSON.stringify(record, null, 2) + '\n', { flag: 'wx' });
       process.stdout.write('미확인 초안 생성: ' + options.record + ' (승인 없음)\n');
     } else {
-      const result = checkRecord({ repoRoot, source: options.source, record: JSON.parse(fs.readFileSync(recordFile, 'utf8')), requireApproved: options.requireApproved });
+      const record = JSON.parse(fs.readFileSync(recordFile, 'utf8'));
+      const result = options['second-record']
+        ? checkReviewPair({ repoRoot, source: options.source, record, second: JSON.parse(fs.readFileSync(local(repoRoot, options['second-record']), 'utf8')) })
+        : checkRecord({ repoRoot, source: options.source, record, requireApproved: options.requireApproved });
+      if (options.requireApproved && Object.hasOwn(record.inputs, 'templates/personal.css')) {
+        need(options['second-record'], '개인 발표 시각 승인에는 --second-record로 미감·구성의 두 기록을 함께 확인하세요.');
+      }
+      if (options['second-record']) process.stdout.write('동일한 장별 화면의 두 검증관 승인 ' + (result.passed ? '통과' : '미완료') + '\n');
       process.stdout.write('기록 최신성·범위 유효 · 검토 ' + (result.reviewedComplete ? '완료' : '미완료') + ': 승인 ' + result.counts.approved + ' · 개선 필요 ' + result.counts['needs-changes'] + ' · 미확인 ' + result.counts.unreviewed + ' (' + result.scopeCount + '개 장/모드/viewport 범위, 원고 ' + result.slideCount + '장)\n');
-      process.stdout.write('제품 시각 승인: ' + (result.approved ? '명시 범위 승인' : '완료되지 않음') + '\n');
+      if (options.requireApproved) process.stdout.write('제품 시각 승인: ' + (result.approved ? '명시 범위 승인' : '완료되지 않음') + '\n');
+      else process.stdout.write('현재 제품의 시각 승인 여부는 --require-approved로 확인하세요.\n');
       if (!result.passed) process.exitCode = 1;
     }
   } catch (error) { process.stderr.write(error.message + '\n'); process.exitCode = 1; }

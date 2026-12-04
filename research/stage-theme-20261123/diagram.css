@@ -1,0 +1,30 @@
+/* Preview skin for the two reconstructed work windows. Embedded inside their SVG
+   coordinate system so imported screenshots and photographs keep their own surfaces. */
+svg[data-material-kind="explanatory-reconstruction"] {
+  --paper: #e7e7e0;
+  --ink: #252727;
+  --rule: #727573;
+  --sheet: #202222;
+}
+
+[data-observe-id="window"] > rect { fill: #111212; stroke: #464848; }
+[data-observe-id="window"] > path { stroke: #464848; }
+[data-observe-id="window"] > g { fill: #696b69; }
+[data-observe-id="prompt-lines"] path { stroke: var(--rule); }
+[data-observe-id="answer-symbol"] circle { fill: var(--paper); }
+[data-observe-id="answer-symbol"] path { stroke: var(--ink); }
+[data-observe-id="answer-outline"] path { stroke: #909391; }
+[data-observe-id="answer-outline"] path:first-child { stroke: var(--paper); }
+
+[data-observe-id="document-connections"] { stroke: #c5c7bf; }
+[data-observe-id="source-note"] > path:first-child { fill: var(--paper); stroke: var(--paper); }
+[data-observe-id="source-note"] > path:not(:first-child) { stroke: var(--ink); }
+[data-observe-id="source-note"] > rect { fill: #c1c7b5; }
+:is([data-observe-id="concept-page"], [data-observe-id="comparison-page"], [data-observe-id="plan-page"], [data-observe-id="question-page"]) :is(path, rect) {
+  stroke: #afb2ad;
+}
+:is([data-observe-id="concept-page"], [data-observe-id="comparison-page"], [data-observe-id="plan-page"], [data-observe-id="question-page"]) > :first-child {
+  fill: var(--sheet);
+  stroke: var(--rule);
+}
+[data-observe-id="plan-page"] circle { fill: var(--paper); }

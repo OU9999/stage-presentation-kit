@@ -1,0 +1,51 @@
+{
+  "source": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+  "current": {
+    "present-1920": {
+      "checks": 2300,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1280": {
+      "checks": 2300,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "checks": 2149,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-390": {
+      "checks": 2151,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "pastBaseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  },
+  "sourceChecks": {
+    "checks": 1382,
+    "invalid": 0,
+    "regressions": 0
+  },
+  "fullStageImages": 11,
+  "fullStagePixelsMatchJury": true,
+  "offline": [
+    11,
+    "1",
+    "주제 메모와 개념·비교, 질문 노트와 활동안을 연결한 지도",
+    4
+  ],
+  "pdfPages": 11,
+  "tests": 383,
+  "serverLoad": {
+    "requests": 48,
+    "concurrent": 12,
+    "resetBefore": 39,
+    "resetAfter": 0
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "fingerprints": {
+    "DESIGN.md": "0a9a91d39c1b362221208f8817a51abab3c0c563a7f90474fb430542adb644f0",
+    "research/stage-theme-20261123/pilot/input/slides.md": "9bd6c32b91807ba3a1b97059397587c801c3ed7f6bf0827d1d148cdffb2c308b",
+    "research/stage-theme-20261123/pilot/input/assets/scene.jpg": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac",
+    "research/stage-theme-20261123/pilot/theme.css": "f2f9bcbe1fa9f542b199073c3b8e8f50b07fe60310940834da0df0346b72bdc9",
+    "research/stage-theme-20261123/pilot/marp.css": "1de5e8aa1715e9a9339839acfe5f780ac46be5415968f129df8a33858cf89b90",
+    "research/stage-theme-20261123/pilot/build.cjs": "03c638e9a62a031dfdb13b94b06af15847da9c745de3a023dc1a22c9f5494176",
+    "app.js": "fcc13e94b3b6f1ba5f3283c77af065fc0be66e9a59e3fced2c55c4a5d27c7b0e",
+    "blocks.css": "b4b5ee4ac280dee3b2a87c8f5c7550ddb3eee46d04f79f304d1c0d1c92472e36",
+    "blocks.js": "1d49586a5c53f1451b0c5b3f55b253d87dd7e7c310c97b5d0e496deed0278fc5",
+    "styles.css": "97b65af85ace52aacd1bd0f2015d1212a67fecc1c8f5491b7aa4456e47b76127",
+    "output/theme-pilot/personal/_runtime/app.js": "7af64a4733c89b2687b126a28b521889043592fbbddc258d99467f9467888a9b",
+    "output/theme-pilot/personal/_runtime/blocks.css": "bf5aecd3c093bedcf56a094fb3a2e786b738866c66b8df4af03635c79f9084da",
+    "output/theme-pilot/personal/sample/content.js": "692e34407558fcd51590513a270887fd918ad13eee5dc824c53d0fa02b0001ce",
+    "output/theme-pilot/current/sample/content.js": "692e34407558fcd51590513a270887fd918ad13eee5dc824c53d0fa02b0001ce",
+    "output/theme-pilot/marp/index.html": "8d21980ef381f4819225a0573411be988ceb1c5850fad8a0076d6d27442e8ec0",
+    "research/stage-theme-20261123/pilot/stress.md": "e64c25fb79397b12b0625378f05bbe42f28b41c8160ea6a8acb90f1608095937"
+  },
+  "screen_sha256": {
+    "current-1.png": "fffdf2f94baa6b36b1a8cac135d3399eab16943c432be762d47b776acf07432f",
+    "current-2.png": "c4863f2134bd0b915eed5101e7229eced21f70bc964f8622dbe1ce267f9c48fa",
+    "current-3.png": "de4d9150437b57ccb374843e04703db19703dfce39399ae62dfb0975347aabd5",
+    "current-4.png": "72fce8ab37a7a291e6f21a781956a7d29255540c2e2e765e5f339c0c8e1e55f7",
+    "current-5.png": "4de36a98c1ce6740d2c4db72fa42817d0ba0904f303c08bb0fabc1bc8eb07604",
+    "current-6.png": "220757c60906c5db590ff3b7908c2defa8e92a8aee75bdab2fd6a4ade8ece68c",
+    "current-7.png": "8ee9afee982a8584911006c3c965523f3b6840dcdf816e94a3eb13881ac7beb0",
+    "marp-1.png": "47466d3e5966ef33bde5116e64aeb658d9e249df8524f0eeb9a041679e5d457f",
+    "marp-2.png": "0c03624262cef0d4ac8bbf140952182d9d029ed8963ff5847a8beb98fb9199b7",
+    "marp-3.png": "50427354fa9b158a2a9dc72cb7ac5a12a8b4dc00b860692860741f39ad47a9a4",
+    "marp-4.png": "396980863dfd48048f12fd7417cda5823050a8f1f52cf3e1d85b5c69c0a0800d",
+    "marp-5.png": "2c149e87fd0cae4f7b60b21c5e5b79cbd8b22c6466ffbb4ba5fbd90d141401d7",
+    "marp-6.png": "899678891f11621139e7d80ef29a124105c2ab2ef930f3bae76bbc5fd5f0e91c",
+    "marp-7.png": "5f9e4a217b8d34a40fd752c4701ce59d0ea4b11ff9183916a57be6f80d625c38",
+    "personal-1.png": "1109a3c94f3e326596697e72e57a0380699c059f8b2b8e515e2274ce6638681b",
+    "personal-2.png": "a49aa323c67caf85ddbedd1427c8916d6e506e0fd5ab9147349544f723f7ff0e",
+    "personal-3.png": "2b32fb6947d0244f14f27ad383dfdaaa2f288671813896d4252c18f3ffaaaf03",
+    "personal-4.png": "df6788baadabb2021b9785333ca66905e92e87a202f62ed766f49c6cda4f2201",
+    "personal-5.png": "587bdbcd034ada534e26583ef420620c9b1cebc02a225ff790d1e1967119fc4c",
+    "personal-6.png": "ffb73a4865de51322d7437001fe58b39b049796a4306a7dd254d7c45e9cc82ca",
+    "personal-7.png": "e90b296a6429e63e048196b98ff55582f18f856a0489682892f6814ad8272819",
+    "presenter-5.png": "ffb2c1f17ffd0efa36eba1544bfb22f504db950f3fb3a1ea890b97d7a8bfec13",
+    "read-390.png": "39b29d66353a07aad815335bab476f44e6061593a8961986810366ac93d5d11a",
+    "stress-1.png": "9260bcf10f76a274096d3cc2458cd6a982828f212979814e34083d2608bb0406",
+    "stress-2.png": "0c83639493e3683c1255c55c11da84443a50b0d262c237b468f5afd0c5f0ac14"
+  },
+  "checks": {
+    "current": [
+      {
+        "text": "기록하는 팀의 일주일\n\n무엇을 만들었고, 무엇을 배웠을까.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(36, 168, 255)"
+      },
+      {
+        "text": "한 장면을 남기는 일\n기록하는 장면 · LinkedIn Sales Navigator / Pexels\n기록하는 팀의 일주일\n02",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [
+          [
+            "야외 테이블에서 노트에 기록하는 사람",
+            1600,
+            1067
+          ]
+        ],
+        "color": null
+      },
+      {
+        "text": "금요일에 다시 읽을 세 가지\n\n이번 주에 달라진 사용자의 행동\n\n처음 예상과 어긋난 장면\n\n다음 주에 확인할 질문 하나\n\n기록하는 팀의 일주일\n03",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(36, 168, 255)"
+      },
+      {
+        "text": "관찰에서 다음 실험으로\n관찰한 장면\t바꾼 것\t다시 볼 것\n설정을 찾느라 메뉴를 두 번 열었다\t메뉴 이름\t처음 눌러 보는 위치\n완료 후 같은 버튼을 다시 눌렀다\t완료 문구\t다음 행동까지의 망설임\n\n가상의 팀 회고 기록.\n\n기록하는 팀의 일주일\n04",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "기억이 흐려져도, 우리가 본 장면은 다시 읽을 수 있다.\n\n팀의 기록 원칙",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "기록을 다시 찾는 방법\ngit log --oneline -- notes/\ngit diff monday friday -- notes/\n\n\n두 시점의 기록에서 바뀐 문장을 확인한다.\n\n기록하는 팀의 일주일\n06",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "다음 금요일의 질문\n\n어떤 관찰이 실제 결정을 바꿨나요?\n\nMarkdown 작성 문법으로 이번 주 기록을 남겨 보세요.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(36, 168, 255)"
+      }
+    ],
+    "personal": [
+      {
+        "text": "기록하는 팀의 일주일\n\n무엇을 만들었고, 무엇을 배웠을까.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(246, 246, 244)"
+      },
+      {
+        "text": "한 장면을 남기는 일\n기록하는 장면 · LinkedIn Sales Navigator / Pexels\n기록하는 팀의 일주일\n02",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [
+          [
+            "야외 테이블에서 노트에 기록하는 사람",
+            1600,
+            1067
+          ]
+        ],
+        "color": null
+      },
+      {
+        "text": "금요일에 다시 읽을 세 가지\n\n이번 주에 달라진 사용자의 행동\n\n처음 예상과 어긋난 장면\n\n다음 주에 확인할 질문 하나\n\n기록하는 팀의 일주일\n03",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(246, 246, 244)"
+      },
+      {
+        "text": "관찰에서 다음 실험으로\n관찰한 장면\t바꾼 것\t다시 볼 것\n설정을 찾느라 메뉴를 두 번 열었다\t메뉴 이름\t처음 눌러 보는 위치\n완료 후 같은 버튼을 다시 눌렀다\t완료 문구\t다음 행동까지의 망설임\n\n가상의 팀 회고 기록.\n\n기록하는 팀의 일주일\n04",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "기억이 흐려져도, 우리가 본 장면은 다시 읽을 수 있다.\n\n팀의 기록 원칙",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "기록을 다시 찾는 방법\ngit log --oneline -- notes/\ngit diff monday friday -- notes/\n\n\n두 시점의 기록에서 바뀐 문장을 확인한다.\n\n기록하는 팀의 일주일\n06",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "다음 금요일의 질문\n\n어떤 관찰이 실제 결정을 바꿨나요?\n\nMarkdown 작성 문법으로 이번 주 기록을 남겨 보세요.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(246, 246, 244)"
+      }
+    ],
+    "marp": [
+      {
+        "text": "기록하는 팀의 일주일\n\n무엇을 만들었고, 무엇을 배웠을까.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(246, 246, 244)"
+      },
+      {
+        "text": "한 장면을 남기는 일",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [
+          [
+            "야외 테이블에서 노트에 기록하는 사람",
+            1600,
+            1067
+          ]
+        ],
+        "color": null
+      },
+      {
+        "text": "금요일에 다시 읽을 세 가지\n이번 주에 달라진 사용자의 행동\n처음 예상과 어긋난 장면\n다음 주에 확인할 질문 하나",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(246, 246, 244)"
+      },
+      {
+        "text": "관찰에서 다음 실험으로\n관찰한 장면\t바꾼 것\t다시 볼 것\n설정을 찾느라 메뉴를 두 번 열었다\t메뉴 이름\t처음 눌러 보는 위치\n완료 후 같은 버튼을 다시 눌렀다\t완료 문구\t다음 행동까지의 망설임\n\n가상의 팀 회고 기록.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "기억이 흐려져도, 우리가 본 장면은 다시 읽을 수 있다.\n\n팀의 기록 원칙",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "기록을 다시 찾는 방법\ngit log --oneline -- notes/\ngit diff monday friday -- notes/\n\n\n두 시점의 기록에서 바뀐 문장을 확인한다.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": null
+      },
+      {
+        "text": "다음 금요일의 질문\n\n어떤 관찰이 실제 결정을 바꿨나요?\n\nMarkdown 작성 문법으로 이번 주 기록을 남겨 보세요.",
+        "stage": [
+          0,
+          0,
+          1280,
+          720
+        ],
+        "overflow": [],
+        "images": [],
+        "color": "rgb(246, 246, 244)"
+      }
+    ]
+  },
+  "modes": {
+    "mobile": {
+      "width": 390,
+      "viewport": 390,
+      "slides": 7,
+      "alt": "야외 테이블에서 노트에 기록하는 사람",
+      "credit": "기록하는 장면 · LinkedIn Sales Navigator / Pexels",
+      "link": "https://commonmark.org/help/",
+      "tbl": 3
+    },
+    "presenter": {
+      "connection": "발표 화면과 연결됨",
+      "position": "5 / 7",
+      "current": "기억이 흐려져도, 우리가 본 장면은 다시 읽을 수 있다.\n\n팀의 기록 원칙",
+      "next": "기록을 다시 찾는 방법\ngit log --oneline -- notes/\ngit diff monday friday -- notes/\n\n\n두 시점의 기록에서 바뀐 문장을 확인한다.\n\n기록하는 팀의 일주일\n06",
+      "nextPosition": "6 / 7"
+    }
+  },
+  "stress": {
+    "page1": {
+      "full": 30,
+      "visible": 11,
+      "first": "기록 항목 01에서 문장과 순서를 확인한다.",
+      "last": "기록 항목 11에서 문장과 순서를 확인한다."
+    },
+    "page2": {
+      "full": 12,
+      "visible": 12,
+      "first": "과제를 수행하는 데 걸린 시간 1",
+      "last": "과제를 수행하는 데 걸린 시간 12",
+      "table": 1132.800048828125
+    },
+    "read": {
+      "width": 390,
+      "scrollWidth": 390,
+      "li": 30,
+      "columns": 12,
+      "tableBox": [
+        [
+          318,
+          1260
+        ]
+      ]
+    }
+  }
+}

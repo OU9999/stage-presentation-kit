@@ -265,7 +265,7 @@
           "text": "이번 답",
           "domText": "이번 답",
           "role": "figure-label",
-          "minLogical": 26,
+          "minLogical": 44,
           "minReading": 18,
           "directBody": false,
           "parentGroup": null,
@@ -279,7 +279,7 @@
           "text": "다시 쓸 지식",
           "domText": "다시 쓸 지식",
           "role": "figure-label",
-          "minLogical": 26,
+          "minLogical": 44,
           "minReading": 18,
           "directBody": false,
           "parentGroup": null,
@@ -316,7 +316,38 @@
               "tag": "g"
             }
           ],
-          "texts": [],
+          "texts": [
+            {
+              "text": "질문",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "다음 AI 스터디에서",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "LLM Wiki를 어떻게 시도할까?",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "답",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "세 메모를 읽고",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "첫 진행안을 만든다.",
+              "role": "body",
+              "minLogical": 32
+            }
+          ],
           "readingSupport": {
             "path": "talks/llm-wiki/materials/keynote-notes.md",
             "anchor": "검색과-지속-문서",
@@ -342,6 +373,14 @@
               "tag": "g"
             },
             {
+              "id": "plan-page",
+              "tag": "g"
+            },
+            {
+              "id": "question-page",
+              "tag": "g"
+            },
+            {
               "id": "document-connections",
               "tag": "g"
             },
@@ -356,17 +395,40 @@
             {
               "id": "comparison-page",
               "tag": "g"
-            },
-            {
-              "id": "plan-page",
-              "tag": "g"
-            },
-            {
-              "id": "question-page",
-              "tag": "g"
             }
           ],
-          "texts": [],
+          "texts": [
+            {
+              "text": "처음 계획",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "다음 스터디의 첫 시도",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "참여자와 시간은 아직 미정.",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "목적과 맥락",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "LLM Wiki 개념",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "RAG와 위키",
+              "role": "body",
+              "minLogical": 32
+            }
+          ],
           "readingSupport": {
             "path": "talks/llm-wiki/materials/keynote-notes.md",
             "anchor": "검색과-지속-문서",
@@ -396,12 +458,12 @@
       },
       "arrangement": {
         "gap": [
-          174,
-          194
+          104,
+          120
         ],
         "captionGap": [
-          12,
-          25
+          9,
+          24
         ]
       },
       "readArrangement": {
@@ -433,7 +495,7 @@
           "text": "다음 질문에 쓸 근거를 연결된 문서에서 다시 찾고 싶다",
           "domText": "다음 질문에 쓸 근거를연결된 문서에서다시 찾고 싶다",
           "role": "quotation",
-          "minLogical": 54,
+          "minLogical": 58,
           "minReading": 24,
           "directBody": false,
           "parentGroup": null,
@@ -458,8 +520,8 @@
       ],
       "images": [
         {
-          "path": "talks/llm-wiki/assets/devday-current/condition-article.svg",
-          "alt": "가상 모임 사례를 편집한 기사 ‘다음 모임의 출발점’",
+          "path": "talks/llm-wiki/assets/devday-current/condition-excerpt.stage.svg",
+          "alt": "가상 스터디의 「다음 모임의 조건 메모」 원문. 도구 설치보다 목차와 연결을 따라 다음 질문의 근거를 찾는 경험을 먼저 하고 싶다. 출처 raw/study-retro.md.",
           "fit": "contain",
           "kind": "editorial-adaptation",
           "intrinsic": [
@@ -469,106 +531,45 @@
           "materialSource": "expanded-study.txt:raw/study-retro.md",
           "shapes": [
             {
-              "id": "article-panel",
-              "tag": "rect"
-            },
-            {
               "id": "article-context",
               "tag": "text"
             },
             {
-              "id": "article-title",
+              "id": "article-body",
               "tag": "g"
             },
             {
-              "id": "article-body",
-              "tag": "g"
+              "id": "article-source",
+              "tag": "text"
             }
           ],
           "texts": [
             {
-              "text": "다음 스터디 · 조건과 목적",
+              "text": "원문 · 다음 모임의 조건 메모",
               "role": "surface-detail",
-              "minLogical": 12,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
+              "minLogical": 20,
+              "roleReason": "가상 사례 원문임을 밝히는 표시와 파일 이름."
             },
             {
-              "text": "다음 모임의 출발점",
-              "role": "surface-detail",
-              "minLogical": 38,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
+              "text": "도구 설치보다 목차와 연결을 따라",
+              "role": "body",
+              "minLogical": 32
             },
             {
-              "text": "자료를 다시 읽는 방법",
-              "role": "surface-detail",
-              "minLogical": 38,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
+              "text": "다음 질문의 근거를 찾는 경험을",
+              "role": "body",
+              "minLogical": 32
             },
             {
-              "text": "다음 모임에는 입문자가 함께한다. 본편 뒤에는 15분 동안 함께",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
+              "text": "먼저 하고 싶다.",
+              "role": "body",
+              "minLogical": 32
             },
             {
-              "text": "읽을 시간이 있다. 준비된 세 주제 메모에서 필요한 내용을 골라",
+              "text": "raw/study-retro.md",
               "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "익숙하지 않은 사람도 목차에서 문서를 찾을 수 있게 한다.",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "출발점은 목적과 맥락, 검색과 비교, 지식의 활용이다. 참여자는",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "두 메모에서 궁금한 관계를 하나 고른다. 관련 개념과 비교 문서를",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "펼쳐 보고 어떤 근거로 두 내용을 연결했는지 짚어 본다.",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "무엇을 읽었고 어떤 판단을 보탰는지 적어 두면, 다음에 같은",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "질문을 만났을 때 어디부터 다시 읽을지 알 수 있다. 아직 모르는",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "점은 후속 질문으로 남겨 다음 모임의 출발점으로 삼는다.",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "다음 질문에 쓸 근거를 연결된 문서에서 다시 찾고 싶다. 먼저",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
-            },
-            {
-              "text": "그렇게 읽어 본 뒤에 어떤 준비를 더 할지 판단하기로 한다.",
-              "role": "surface-detail",
-              "minLogical": 18,
-              "roleReason": "기사의 제목과 문장을 원래 기사 표면에서 관측합니다. 읽을 문장과 정확한 원문은 해당 공개 절에 있습니다."
+              "minLogical": 20,
+              "roleReason": "가상 사례 원문임을 밝히는 표시와 파일 이름."
             }
           ],
           "readingSupport": {
@@ -581,12 +582,15 @@
               "자료를 다시 읽는 방법",
               "어떤 준비를 더 할지 판단하기로 한다."
             ]
-          }
+          },
+          "sourcePath": "talks/llm-wiki/assets/devday-current/condition-article.svg",
+          "sourceAlt": "가상 모임 사례를 편집한 기사 ‘다음 모임의 출발점’",
+          "textOnly": true
         }
       ],
       "links": [],
       "support": {
-        "label": "가상 사례 기사와 예제 팩 원문",
+        "label": "조건 메모 원문과 예제 팩",
         "href": "./materials/keynote-notes.md#다음-모임의-출발점",
         "sourceLine": 37,
         "minReading": 18,
@@ -600,17 +604,27 @@
             "자료를 다시 읽는 방법",
             "어떤 준비를 더 할지 판단하기로 한다."
           ]
-        }
+        },
+        "authoredLabel": "가상 사례 기사와 예제 팩 원문"
       },
       "arrangement": {
-        "overlap": [
-          30,
-          52
+        "gap": [
+          56,
+          68
         ],
         "cardHeight": [
-          435,
-          475
-        ]
+          214,
+          227
+        ],
+        "attribution": {
+          "minLogical": 30,
+          "lead": "발표자 요약",
+          "minLead": 52,
+          "gap": [
+            5,
+            13
+          ]
+        }
       },
       "readArrangement": {
         "kind": "article",
@@ -622,7 +636,8 @@
           14,
           43
         ]
-      }
+      },
+      "sourceLabel": "발표자 요약 · 가상 진행자의 요청"
     },
     {
       "slide": 4,
@@ -812,46 +827,58 @@
           ],
           "texts": [
             {
-              "text": "LLM Wiki",
+              "text": "스터디 위키의 입구",
               "role": "surface-detail",
-              "minLogical": 13,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
             },
             {
               "text": "목적과 맥락",
               "role": "surface-detail",
-              "minLogical": 14,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
             },
             {
               "text": "검색과 비교",
               "role": "surface-detail",
-              "minLogical": 14,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "개념과 비교",
-              "role": "surface-detail",
-              "minLogical": 14,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "질문 노트",
-              "role": "surface-detail",
-              "minLogical": 14,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "활동안",
-              "role": "surface-detail",
-              "minLogical": 14,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
             },
             {
               "text": "지식의 활용",
               "role": "surface-detail",
-              "minLogical": 14,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
+            },
+            {
+              "text": "LLM Wiki",
+              "role": "surface-detail",
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
+            },
+            {
+              "text": "RAG와 위키",
+              "role": "surface-detail",
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
+            },
+            {
+              "text": "현재 계획",
+              "role": "surface-detail",
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
+            },
+            {
+              "text": "질문 노트",
+              "role": "surface-detail",
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
+            },
+            {
+              "text": "15분 활동안",
+              "role": "surface-detail",
+              "minLogical": 20,
+              "roleReason": "결과물 지도의 실제 메모·문서 이름. 원문과 관계 설명은 연결한 읽기 절에서 확인한다."
             }
           ],
           "readingSupport": {
@@ -897,63 +924,9 @@
           ],
           "texts": [
             {
-              "text": "first-study.md",
+              "text": "first-study.md · 가상 질문 노트 발췌",
               "role": "surface-detail",
               "minLogical": 9,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "1",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "2",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "3",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "4",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "5",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "6",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "7",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "8",
-              "role": "surface-detail",
-              "minLogical": 8,
-              "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
-            },
-            {
-              "text": "9",
-              "role": "surface-detail",
-              "minLogical": 8,
               "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
             },
             {
@@ -963,13 +936,13 @@
               "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
             },
             {
-              "text": "> 설치보다 먼저,",
+              "text": "> 새 도구 설치보다 기존 목차와",
               "role": "surface-detail",
               "minLogical": 14,
               "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
             },
             {
-              "text": "> 목차와 문서 연결을 읽는다.",
+              "text": "> 문서 연결을 읽는 것부터 시작한다.",
               "role": "surface-detail",
               "minLogical": 14,
               "roleReason": "결과물의 고유한 작업 표면을 집중해서 보여 줍니다. 문서의 필수 내용은 연결된 읽기 절과 전문에서 읽습니다."
@@ -1143,7 +1116,19 @@
         "gap": [
           22,
           26
-        ]
+        ],
+        "selection": {
+          "minPreview": 720,
+          "growth": 1.55,
+          "minExcerpt": 50,
+          "descriptionRange": [32, 40],
+          "excerpts": [
+            "한 연결의 근거 찾기",
+            null,
+            "무엇부터 시작할까, 질문 노트",
+            "30분이라면 무엇을 더 읽고 확인할까?"
+          ]
+        }
       },
       "readArrangement": {
         "kind": "results",
@@ -1151,7 +1136,8 @@
           10,
           43
         ]
-      }
+      },
+      "sourceLabel": "가상 스터디 · 15분 읽기 활동"
     },
     {
       "slide": 5,
@@ -1181,7 +1167,7 @@
           "text": "AI와 함께 자료를 엮는 마크다운 위키",
           "domText": "AI와 함께 자료를 엮는 마크다운 위키",
           "role": "cover-subtitle",
-          "minLogical": 30,
+          "minLogical": 44,
           "minReading": 18,
           "directBody": true,
           "parentGroup": null,
@@ -1336,7 +1322,8 @@
           19,
           48
         ]
-      }
+      },
+      "sourceLabel": "가상 스터디 · 진행안 작성 예시"
     },
     {
       "slide": 7,
@@ -1391,9 +1378,29 @@
           ],
           "texts": [
             {
+              "text": "개념의 근거",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "읽을 메모",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
+              "text": "선택 기준",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
               "text": "자료 요약",
               "role": "body",
               "minLogical": 36
+            },
+            {
+              "text": "목적과 맥락",
+              "role": "body",
+              "minLogical": 32
             },
             {
               "text": "개념·비교",
@@ -1401,9 +1408,19 @@
               "minLogical": 36
             },
             {
+              "text": "LLM Wiki / RAG와 위키",
+              "role": "body",
+              "minLogical": 32
+            },
+            {
               "text": "현재 계획",
               "role": "body",
               "minLogical": 36
+            },
+            {
+              "text": "입문자와 15분 읽기",
+              "role": "body",
+              "minLogical": 32
             }
           ],
           "geometry": {
@@ -1411,58 +1428,63 @@
               {
                 "id": "source",
                 "bbox": {
-                  "x": 61,
-                  "y": 197,
-                  "width": 352,
-                  "height": 108
+                  "x": 106,
+                  "y": 30,
+                  "width": 257,
+                  "height": 124
                 },
                 "ports": [
                   {
                     "id": "east",
-                    "x": 413,
-                    "y": 251
+                    "x": 363,
+                    "y": 92.0
+                  },
+                  {
+                    "id": "south",
+                    "x": 234.5,
+                    "y": 154
                   }
                 ]
               },
               {
                 "id": "concepts",
                 "bbox": {
-                  "x": 675,
-                  "y": 59,
-                  "width": 440,
-                  "height": 120
+                  "x": 711,
+                  "y": 30,
+                  "width": 400,
+                  "height": 124
                 },
                 "ports": [
                   {
                     "id": "west",
-                    "x": 675,
-                    "y": 119
+                    "x": 711,
+                    "y": 92.0
                   },
                   {
                     "id": "south",
-                    "x": 895,
-                    "y": 179
+                    "x": 911.0,
+                    "y": 154
                   }
                 ]
               },
               {
                 "id": "plan",
                 "bbox": {
-                  "x": 675,
-                  "y": 323,
-                  "width": 440,
-                  "height": 136
+                  "x": 408,
+                  "y": 299,
+                  "width": 384,
+                  "height": 145
                 },
                 "ports": [
                   {
                     "id": "west",
-                    "x": 675,
-                    "y": 391
+                    "x": 408,
+                    "y": 371.5
                   },
                   {
-                    "id": "north",
-                    "x": 895,
-                    "y": 323
+                    "id": "east",
+                    "x": 792,
+                    "y": 371.5
                   }
                 ]
               }
@@ -1479,7 +1501,7 @@
                 "id": "source-plan",
                 "from": "source",
                 "to": "plan",
-                "fromPort": "east",
+                "fromPort": "south",
                 "toPort": "west"
               },
               {
@@ -1487,7 +1509,7 @@
                 "from": "concepts",
                 "to": "plan",
                 "fromPort": "south",
-                "toPort": "north"
+                "toPort": "east"
               }
             ]
           },
@@ -1523,11 +1545,18 @@
       "readArrangement": {
         "kind": "relation-labels",
         "minPixels": [
+          10,
+          10,
+          10,
           16,
+          11,
           17,
-          19
+          10,
+          19,
+          12
         ]
-      }
+      },
+      "readingNote": "‘목적과 맥락’은 개념·비교 문서의 근거이며, 현재 계획에서 고른 읽기 메모입니다. 개념·비교 문서에는 입문자와 함께 무엇을 읽을지 정하는 선택 기준이 있습니다."
     },
     {
       "slide": 8,
@@ -1656,7 +1685,8 @@
           19,
           48
         ]
-      }
+      },
+      "sourceLabel": "같은 진행안 · 준비된 세 메모 중 두 개 선택"
     },
     {
       "slide": 9,

@@ -1,0 +1,209 @@
+{
+  "review": "색과 의미 대응을 확인한 기술·육안 관찰",
+  "viewport": [
+    1280,
+    720
+  ],
+  "inputs": {
+    "DESIGN.md": "0a9a91d39c1b362221208f8817a51abab3c0c563a7f90474fb430542adb644f0",
+    "app.js": "7b93f4a9c09c50ec9b810ed54a5a4e1b59d5299d70f33fd1dc66592748e2ff2e",
+    "blocks.js": "1c06e535ac5c419165bbbf9d3215795869ef8820b76606e90b561aa9d935bdd3",
+    "blocks.css": "3af36ff2e40e3eaa770099433b8d812a13403002959cb654a95b082e05634828",
+    "styles.css": "97b65af85ace52aacd1bd0f2015d1212a67fecc1c8f5491b7aa4456e47b76127",
+    "research/stage-theme-20261123/pilot/emphasis/slides.md": "4bf5638d80c681c0391eea51a8ca36a24d8ca4f7f7a9345d75df9f007d8670d3",
+    "research/stage-theme-20261123/pilot/input/slides.md": "9bd6c32b91807ba3a1b97059397587c801c3ed7f6bf0827d1d148cdffb2c308b",
+    "research/stage-theme-20261123/pilot/theme.css": "44e9f52a01f0671d7d68a7c01c4f555c119bcb9b36934a46e18b38eb266162f5",
+    "research/stage-theme-20261123/pilot/emphasis-review.jpg": "e11bc045fbaa559a57630d24db18c16947d37bdc550085da787616ad9e953745"
+  },
+  "observations": {
+    "week": [
+      [
+        {
+          "text": "무엇을 배웠을까.",
+          "color": "rgb(246, 246, 244)",
+          "tone": null
+        }
+      ],
+      [],
+      [
+        {
+          "text": "사용자의 행동",
+          "color": "rgb(246, 246, 244)",
+          "tone": null
+        }
+      ],
+      [],
+      [],
+      [],
+      [
+        {
+          "text": "실제 결정",
+          "color": "rgb(255, 122, 61)",
+          "tone": "orange"
+        }
+      ]
+    ],
+    "stage": [
+      [],
+      [
+        {
+          "text": "검색어",
+          "color": "rgb(246, 246, 244)",
+          "tone": null
+        }
+      ],
+      [
+        {
+          "text": "내가 했던 질문",
+          "color": "rgb(36, 168, 255)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "18초",
+          "color": "rgb(36, 168, 255)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "첫 질문",
+          "color": "rgb(255, 122, 61)",
+          "tone": "orange"
+        }
+      ]
+    ],
+    "print": [
+      [],
+      [
+        {
+          "text": "검색어",
+          "color": "rgb(246, 246, 244)",
+          "tone": null
+        }
+      ],
+      [
+        {
+          "text": "내가 했던 질문",
+          "color": "rgb(36, 168, 255)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "18초",
+          "color": "rgb(36, 168, 255)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "첫 질문",
+          "color": "rgb(255, 122, 61)",
+          "tone": "orange"
+        }
+      ]
+    ],
+    "paper": [
+      [],
+      [
+        {
+          "text": "검색어",
+          "color": "rgb(29, 29, 27)",
+          "tone": null
+        }
+      ],
+      [
+        {
+          "text": "내가 했던 질문",
+          "color": "rgb(39, 95, 137)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "18초",
+          "color": "rgb(39, 95, 137)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "첫 질문",
+          "color": "rgb(165, 74, 39)",
+          "tone": "orange"
+        }
+      ]
+    ],
+    "presenter": [
+      [
+        "내가 했던 질문",
+        "rgb(36, 168, 255)"
+      ],
+      [
+        "18초",
+        "rgb(36, 168, 255)"
+      ]
+    ],
+    "read": [
+      [],
+      [
+        {
+          "text": "검색어",
+          "color": "rgb(246, 246, 244)",
+          "tone": null
+        }
+      ],
+      [
+        {
+          "text": "내가 했던 질문",
+          "color": "rgb(36, 168, 255)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "18초",
+          "color": "rgb(36, 168, 255)",
+          "tone": "blue"
+        }
+      ],
+      [
+        {
+          "text": "첫 질문",
+          "color": "rgb(255, 122, 61)",
+          "tone": "orange"
+        }
+      ]
+    ],
+    "readWidth": 390
+  },
+  "llmWikiRegression": {
+    "read-390": {
+      "checks": 2143,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1280": {
+      "checks": 2281,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "checks": 2141,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1920": {
+      "checks": 2281,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "historicBaseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  }
+}

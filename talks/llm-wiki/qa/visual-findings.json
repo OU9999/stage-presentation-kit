@@ -1,0 +1,216 @@
+{
+  "source": "talks/llm-wiki/slides.md",
+  "audits": [
+    {
+      "path": "research/jennifer-art-audit-20261201/art.json",
+      "sha256": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+      "mode": "presentation-stage-only",
+      "frames": {
+        "research/jennifer-art-audit-20261201/screens/wiki-01.png": {
+          "slide": 1,
+          "sha256": "c446752219e79484386aeb28f4997f977f894d1a14a0cbd24ac736b15a8f8081"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-1.png": {
+          "slide": 1,
+          "sha256": "c446752219e79484386aeb28f4997f977f894d1a14a0cbd24ac736b15a8f8081"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-1.png": {
+          "slide": 1,
+          "sha256": "c446752219e79484386aeb28f4997f977f894d1a14a0cbd24ac736b15a8f8081"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-02.png": {
+          "slide": 2,
+          "sha256": "f8db3dddab281dc6d9ff1f0dc78f0994724b6a70bcbf8ca12a6e6df0be5dd466"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-2.png": {
+          "slide": 2,
+          "sha256": "2d397c5a913c66db53f87e6cbad04841155ca99aad54616a62b21521994a9170"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-2.png": {
+          "slide": 2,
+          "sha256": "bccadf8f2e0bb3ec6964ad2bcb408391068722bfcac3f98916d2fd51846f20fe"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-03.png": {
+          "slide": 3,
+          "sha256": "9d4eb10861c4e8f37eea65ebd15a26b6b926977dfd77d0b48ad894091de89016"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-3.png": {
+          "slide": 3,
+          "sha256": "9d4eb10861c4e8f37eea65ebd15a26b6b926977dfd77d0b48ad894091de89016"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-3.png": {
+          "slide": 3,
+          "sha256": "9d4eb10861c4e8f37eea65ebd15a26b6b926977dfd77d0b48ad894091de89016"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-04.png": {
+          "slide": 4,
+          "sha256": "f7cfdcea36963d1bc23b1201d34b4789731b830db4864ed787b2210df2b5679d"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-4.png": {
+          "slide": 4,
+          "sha256": "ad2f7dd15a82ebafe78d8c1361839d9be48345ee6fbce7647aa201de7f27a3ee"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4.png": {
+          "slide": 4,
+          "sha256": "ad2f7dd15a82ebafe78d8c1361839d9be48345ee6fbce7647aa201de7f27a3ee"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-05.png": {
+          "slide": 5,
+          "sha256": "3683ac509987bdb589d93fee937849fcd8219dafaac99190a3ecbeaee7fdf04e"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-5.png": {
+          "slide": 5,
+          "sha256": "3683ac509987bdb589d93fee937849fcd8219dafaac99190a3ecbeaee7fdf04e"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-5.png": {
+          "slide": 5,
+          "sha256": "3683ac509987bdb589d93fee937849fcd8219dafaac99190a3ecbeaee7fdf04e"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-06.png": {
+          "slide": 6,
+          "sha256": "91ffc00f4c9fa9084b09f58e11dadc6c3085ba891885461446ada789ba1ea253"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-6.png": {
+          "slide": 6,
+          "sha256": "91ffc00f4c9fa9084b09f58e11dadc6c3085ba891885461446ada789ba1ea253"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-6.png": {
+          "slide": 6,
+          "sha256": "91ffc00f4c9fa9084b09f58e11dadc6c3085ba891885461446ada789ba1ea253"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-07.png": {
+          "slide": 7,
+          "sha256": "5bdcfaf20934abe15be08b77d205729f4880dfae3e0ad5c05c2a808993597c8d"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-7.png": {
+          "slide": 7,
+          "sha256": "7aed2abbb7f8bf338f41a24da0409bbeab3b4bee76f05641f9f261753743fb31"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-08.png": {
+          "slide": 8,
+          "sha256": "ca0d1c76efeb6559c0e734d3cb27dade7415d9b3386f5be925115d40a2fd40c6"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-8.png": {
+          "slide": 8,
+          "sha256": "ca0d1c76efeb6559c0e734d3cb27dade7415d9b3386f5be925115d40a2fd40c6"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-8.png": {
+          "slide": 8,
+          "sha256": "ca0d1c76efeb6559c0e734d3cb27dade7415d9b3386f5be925115d40a2fd40c6"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-09.png": {
+          "slide": 9,
+          "sha256": "0da565cf01ef19f310962fcdcba424e4a9c1ed273ff46bd924251331a6427a8a"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-9.png": {
+          "slide": 9,
+          "sha256": "0da565cf01ef19f310962fcdcba424e4a9c1ed273ff46bd924251331a6427a8a"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-9.png": {
+          "slide": 9,
+          "sha256": "0da565cf01ef19f310962fcdcba424e4a9c1ed273ff46bd924251331a6427a8a"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-10.png": {
+          "slide": 10,
+          "sha256": "7544368ae750296d2165ea63f03e88eb91b4916c97d4a3fb9acda60fa1e62a4a"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-10.png": {
+          "slide": 10,
+          "sha256": "7544368ae750296d2165ea63f03e88eb91b4916c97d4a3fb9acda60fa1e62a4a"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-10.png": {
+          "slide": 10,
+          "sha256": "7544368ae750296d2165ea63f03e88eb91b4916c97d4a3fb9acda60fa1e62a4a"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-11.png": {
+          "slide": 11,
+          "sha256": "81669cbf4eec8cd910495d5cde494f6a2cc4dad7e41acd874d9d670f31761e51"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-current-11.png": {
+          "slide": 11,
+          "sha256": "81669cbf4eec8cd910495d5cde494f6a2cc4dad7e41acd874d9d670f31761e51"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-11.png": {
+          "slide": 11,
+          "sha256": "81669cbf4eec8cd910495d5cde494f6a2cc4dad7e41acd874d9d670f31761e51"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-04-2.png": {
+          "slide": 4,
+          "sha256": "8bed42a2ca3c967291f06a794e20bd44e7b007834fd3d1bf043927f3da2b5ea5"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-04-3.png": {
+          "slide": 4,
+          "sha256": "89a87d01d463c7cec78b6ef9137303d29a20ffc625dbb78798e0615991431216"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-04-1.png": {
+          "slide": 4,
+          "sha256": "893e9c422e8009a1e2b9f65df491210ac23a1969c9c242b05e9a3daac7e72002"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-04-0.png": {
+          "slide": 4,
+          "sha256": "f7cfdcea36963d1bc23b1201d34b4789731b830db4864ed787b2210df2b5679d"
+        },
+        "research/jennifer-art-audit-20261201/screens/wiki-04-4.png": {
+          "slide": 4,
+          "sha256": "de395a89b061800be94c9e5aa1a256124eff987247b6229af798cbbf363fa774"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-2.png": {
+          "slide": 4,
+          "sha256": "5a76877f34ba5ea2994766e731f622b0e44cf5733b853c20de567a90da4bc392"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-4.png": {
+          "slide": 4,
+          "sha256": "2f1acc7529ed513cef7dfa08f33ad970c022e3b00222543ab1b7db353793106c"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-reset.png": {
+          "slide": 4,
+          "sha256": "0b6d7318a67d20f61d9a4b7b88d3d393d6c57d4f8d79455eed9d53762e1d6bb4"
+        },
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-initial.png": {
+          "slide": 4,
+          "sha256": "1eb7c0d358995362cacaa562a41ce542ac67fc04dc73bcf45e4421a04b32179f"
+        }
+      },
+      "stateRequirements": {
+        "A04-1": {
+          "required": [
+            "select-1",
+            "select-2",
+            "select-3",
+            "select-4",
+            "clear"
+          ],
+          "changed": [
+            "select-1",
+            "select-2",
+            "select-3",
+            "select-4"
+          ]
+        },
+        "A04-2": {
+          "required": [
+            "select-1",
+            "select-2",
+            "select-3",
+            "select-4",
+            "clear"
+          ],
+          "changed": [
+            "select-2",
+            "select-4"
+          ]
+        },
+        "A04-3": {
+          "required": [
+            "select-1",
+            "select-4"
+          ],
+          "changed": [
+            "select-1",
+            "select-4"
+          ]
+        }
+      }
+    }
+  ]
+}

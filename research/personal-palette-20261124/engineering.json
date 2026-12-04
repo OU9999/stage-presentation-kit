@@ -1,0 +1,139 @@
+{
+  "stages": [
+    {
+      "name": "SVG만 수정한 판",
+      "finding": "비지정 페인트: 금지한 예제가 build를 통과했습니다."
+    },
+    {
+      "name": "공통 CSS 우회 반려",
+      "finding": "공통 styles.css에서 개인 발표 색 우회: 금지한 예제가 build를 통과했습니다."
+    },
+    {
+      "name": "원고와 표시 경로 통합",
+      "result": {
+        "passed": true,
+        "accepted": "역할 색 도식의 생성·검증",
+        "challenges": [
+          {
+            "name": "비지정 페인트",
+            "entry": "build",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: paint는 none 또는 이 SVG의 :root에 선언된 var(--stage-역할)이어야 합니다: #cbbdab (./diagram.svg)"
+          },
+          {
+            "name": "비지정 페인트",
+            "entry": "verify",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: paint는 none 또는 이 SVG의 :root에 선언된 var(--stage-역할)이어야 합니다: #cbbdab (./diagram.svg)"
+          },
+          {
+            "name": "글자색을 넓은 문서면으로 사용",
+            "entry": "build",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: 밝은 채우기를 작은 표시로 제한하세요 (도형 5%, 전체 12%) (./diagram.svg)"
+          },
+          {
+            "name": "글자색을 넓은 문서면으로 사용",
+            "entry": "verify",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: 밝은 채우기를 작은 표시로 제한하세요 (도형 5%, 전체 12%) (./diagram.svg)"
+          },
+          {
+            "name": "OS 라이트 모드 분기",
+            "entry": "build",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: style에 :root 팔레트 변수만 선언하세요 (./diagram.svg)"
+          },
+          {
+            "name": "OS 라이트 모드 분기",
+            "entry": "verify",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: style에 :root 팔레트 변수만 선언하세요 (./diagram.svg)"
+          },
+          {
+            "name": "일반 SVG로 표시 책임 누락",
+            "entry": "build",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: 개인 발표의 설명용 SVG 루트에 data-stage-theme=\"stage\"와 SVG 네임스페이스가 필요합니다 (./diagram.svg)"
+          },
+          {
+            "name": "일반 SVG로 표시 책임 누락",
+            "entry": "verify",
+            "reason": "talks/sample/slides.md:3: /private<fixture>/talks/sample/diagram.svg:1: 개인 발표의 설명용 SVG 루트에 data-stage-theme=\"stage\"와 SVG 네임스페이스가 필요합니다 (./diagram.svg)"
+          },
+          {
+            "name": "학습자료에만 넣은 넓은 밝은 면",
+            "entry": "build",
+            "reason": "talks/sample/materials/notes.md:3: /private<fixture>/talks/sample/diagram.svg:1: 밝은 채우기를 작은 표시로 제한하세요 (도형 5%, 전체 12%) (../diagram.svg)"
+          },
+          {
+            "name": "학습자료에만 넣은 넓은 밝은 면",
+            "entry": "verify",
+            "reason": "talks/sample/materials/notes.md:3: /private<fixture>/talks/sample/diagram.svg:1: 밝은 채우기를 작은 표시로 제한하세요 (도형 5%, 전체 12%) (../diagram.svg)"
+          },
+          {
+            "name": "개인 CSS에 직접 추가한 색",
+            "entry": "build",
+            "reason": "/private<fixture>/engine/templates/personal.css:320: 개인 CSS에서 지정 역할 밖의 색·이미지·필터를 사용할 수 없습니다 (color: #cbbdab)"
+          },
+          {
+            "name": "개인 CSS에 직접 추가한 색",
+            "entry": "verify",
+            "reason": "/private<fixture>/engine/templates/personal.css:320: 개인 CSS에서 지정 역할 밖의 색·이미지·필터를 사용할 수 없습니다 (color: #cbbdab)"
+          },
+          {
+            "name": "CSS에서 허용 글자색을 카드 배경에 사용",
+            "entry": "build",
+            "reason": "/private<fixture>/engine/templates/personal.css:320: 바탕은 어두운 역할을 사용하고 밝은 색은 제한된 선택 표시에서 사용하세요 (background: var(--personal-ink))"
+          },
+          {
+            "name": "CSS에서 허용 글자색을 카드 배경에 사용",
+            "entry": "verify",
+            "reason": "/private<fixture>/engine/templates/personal.css:320: 바탕은 어두운 역할을 사용하고 밝은 색은 제한된 선택 표시에서 사용하세요 (background: var(--personal-ink))"
+          },
+          {
+            "name": "공통 styles.css에서 개인 발표 색 우회",
+            "entry": "build",
+            "reason": "/private<fixture>/engine/styles.css:1129: 공통 CSS의 새 색 선언은 개인 팔레트 역할을 사용하거나 각 선택자를 body:not([data-style=\"personal\"])로 한정하세요 (.slide .md-heading / background: #f6f6f4)"
+          },
+          {
+            "name": "공통 styles.css에서 개인 발표 색 우회",
+            "entry": "verify",
+            "reason": "/private<fixture>/engine/styles.css:1129: 공통 CSS의 새 색 선언은 개인 팔레트 역할을 사용하거나 각 선택자를 body:not([data-style=\"personal\"])로 한정하세요 (.slide .md-heading / background: #f6f6f4)"
+          },
+          {
+            "name": "공통 blocks.css에서 개인 발표 색 우회",
+            "entry": "build",
+            "reason": "/private<fixture>/engine/blocks.css:519: 공통 CSS의 새 색 선언은 개인 팔레트 역할을 사용하거나 각 선택자를 body:not([data-style=\"personal\"])로 한정하세요 (.slide .md-heading / color: hotpink)"
+          },
+          {
+            "name": "공통 blocks.css에서 개인 발표 색 우회",
+            "entry": "verify",
+            "reason": "/private<fixture>/engine/blocks.css:519: 공통 CSS의 새 색 선언은 개인 팔레트 역할을 사용하거나 각 선택자를 body:not([data-style=\"personal\"])로 한정하세요 (.slide .md-heading / color: hotpink)"
+          },
+          {
+            "name": "공통 visual.css에서 개인 발표 색 우회",
+            "entry": "build",
+            "reason": "/private<fixture>/engine/visual.css:111: 공통 CSS의 새 색 선언은 개인 팔레트 역할을 사용하거나 각 선택자를 body:not([data-style=\"personal\"])로 한정하세요 (.slide .md-heading / background: var(--slide-text))"
+          },
+          {
+            "name": "공통 visual.css에서 개인 발표 색 우회",
+            "entry": "verify",
+            "reason": "/private<fixture>/engine/visual.css:111: 공통 CSS의 새 색 선언은 개인 팔레트 역할을 사용하거나 각 선택자를 body:not([data-style=\"personal\"])로 한정하세요 (.slide .md-heading / background: var(--slide-text))"
+          },
+          {
+            "name": "JS가 런타임에 추가한 밝은 카드",
+            "entry": "build",
+            "reason": "/private<fixture>/engine/app.js:1595: 개인 런타임의 CSS 쓰기는 기존 레이아웃 속성과 검증된 색 변수만 사용하세요"
+          },
+          {
+            "name": "JS가 런타임에 추가한 밝은 카드",
+            "entry": "verify",
+            "reason": "/private<fixture>/engine/app.js:1595: 개인 런타임의 CSS 쓰기는 기존 레이아웃 속성과 검증된 색 변수만 사용하세요"
+          }
+        ]
+      }
+    }
+  ],
+  "engineeringTeamReplay": {
+    "forbiddenStyleCasesRejected": 16,
+    "forbiddenJsAndTemplateCasesRejected": 24,
+    "validStyleControlsPassed": 4,
+    "scope": "공통 CSS 네 경로, 공통 JS 네 경로, 발표·학습자료 템플릿 두 경로를 별도 사이트 사본의 build·verify 및 CLI build·verify에 투입. 실패 전후 마지막 정상 본편 HTML 바이트 보존."
+  },
+  "command": "node scripts/personal-palette-loop.cjs",
+  "sha256": "ecdef56f0a04767dee50d59c370f8ee50dc8a75de8234cee2a5202093a6f9000"
+}

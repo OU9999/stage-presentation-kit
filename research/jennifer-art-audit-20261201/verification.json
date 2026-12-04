@@ -1,0 +1,256 @@
+{
+  "source": {
+    "path": "talks/llm-wiki/slides.md",
+    "sha256": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e"
+  },
+  "referenceCommit": "8392bd99256eaf043a1e15a44cdf817c473033e8",
+  "scenes": 11,
+  "resolution": "1280 × 720",
+  "jurors": {
+    "art": {
+      "reviewer": "/root/jury/art",
+      "screens": 42,
+      "review": "c512eb9a0d5232bb5b7994981d55d01ffc9290cd6fe13469c71336345f8d0327",
+      "actions": 59,
+      "traceSha256": "8f01e6259663820a38419b0093bd5bb35b8299b350607dfd8665741722ba03fa"
+    },
+    "composition": {
+      "reviewer": "/root/jury/composition",
+      "screens": 34,
+      "review": "f334a6759630cdc7ebe996c10186ddec9d5264baaa263113321220c8ccea8f4d",
+      "actions": 52,
+      "traceSha256": "027aeac86a6ec6dfe8de18e588e4878acc922464a7e611393b0f1b47b873475c"
+    }
+  },
+  "findings": {
+    "moderate": 4,
+    "major": 1,
+    "minor": 2
+  },
+  "slideDecisions": {
+    "needs-changes": [
+      2,
+      3,
+      4
+    ],
+    "minor": [
+      5,
+      7
+    ],
+    "keep": [
+      1,
+      6,
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "compositionGroups": 6,
+  "currentVisualApproval": false,
+  "reviewStatus": "needs-changes",
+  "registeredHistory": "talks/llm-wiki/qa/visual-findings.json",
+  "currentEntry": {
+    "entry": "http://127.0.0.1:4321/presentations/llm-wiki/?review=mx4bt3h5#7",
+    "image": "http://127.0.0.1:4321/presentations/llm-wiki/assets/a6ec819d85fb-connected-knowledge.svg",
+    "natural": [
+      1200,
+      500
+    ],
+    "openLink": "http://127.0.0.1:4321/presentations/llm-wiki/?review=mx4bt3h5#7"
+  },
+  "oldApproval": "7장 A07-1에 대한 /root/jury/art의 재점검이 필요합니다.",
+  "personalPalette": {
+    "positiveBuildAndVerify": true,
+    "rejectedChallenges": 22,
+    "screensTested": 16,
+    "authoredFramesPassed": true
+  },
+  "regressions": {
+    "present-1280": {
+      "checks": 2298,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1920": {
+      "checks": 2298,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "checks": 2150,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-390": {
+      "checks": 2152,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "historicalBaseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  },
+  "testsPassed": 417,
+  "siteVerify": true,
+  "reportBrowser": {
+    "slides": 11,
+    "issueIds": [
+      "A02-1",
+      "A03-1",
+      "A04-1",
+      "A04-2",
+      "A04-3",
+      "A05-1",
+      "A07-1"
+    ],
+    "pairs": 11,
+    "distinctImages": 31,
+    "checkedLocalUrls": 73,
+    "states": [
+      "현재 · 자료 1 선택",
+      "현재 · 자료 2 선택",
+      "현재 · 자료 3 선택",
+      "현재 · 자료 4 선택",
+      "현재 · 0 키로 해제"
+    ],
+    "desktop": {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "columns": "581px 581px"
+    },
+    "phone": {
+      "width": 390,
+      "scrollWidth": 390,
+      "columns": "350px"
+    }
+  },
+  "reportIntegrity": {
+    "path": "research/jennifer-art-audit-20261201/index.html",
+    "sha256": "5ee234ed4b7d79bef5691fd637503e231cdfdcd4b4077f9fcc9a5fc2764ebd19",
+    "cssSha256": "bea4df3944f3a22754ec7bd4a23e2fef2d0df5d698cbe01ac7b05b466a5500a4"
+  },
+  "engineering": {
+    "checker": {
+      "path": "scripts/design-review.cjs",
+      "sha256": "e6bcef2910b64c85e1cedbf2b2213450c039116f20431a9b00c9e7dee0a1a2aa"
+    },
+    "registry": {
+      "path": "talks/llm-wiki/qa/visual-findings.json",
+      "sha256": "2ce3f0c6352c918293d6bd3a01b273cf5f733b852f95f8240fccab5ac9774bc2"
+    },
+    "registeredFrames": 41,
+    "beforeFalsePasses": [
+      "scope-4-default-only-false-approval",
+      "scope-4-default-redeclared-as-selection-false-approval",
+      "scope-4-reviewers-use-different-state-frames-false-approval",
+      "scope-4-reuses-unregistered-audit-state-false-approval"
+    ],
+    "afterCases": [
+      {
+        "name": "old-review-readable-without-approval",
+        "expected": 0,
+        "exit": 0
+      },
+      {
+        "name": "old-pair-lacks-A07-1-recheck",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "personal-always-needs-two-records",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-7-valid-shape-retained-minor",
+        "expected": 0,
+        "exit": 0
+      },
+      {
+        "name": "scope-7-second-reviewer-misses-recheck",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-7-second-reviewer-wrong-current-frame-hash",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-7-second-reviewer-missing-walkthrough",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-7-second-reviewer-wrong-audit",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-major-retained",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-valid-complete-state-shape-clear-equals-default",
+        "expected": 0,
+        "exit": 0
+      },
+      {
+        "name": "scope-4-reuses-registered-rejected-state",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-state-with-wrong-slide",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-default-only-false-approval",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-default-redeclared-as-selection-false-approval",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-reviewers-use-different-state-frames-false-approval",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-reuses-unregistered-audit-state-false-approval",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-missing-clear",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-selected-state-redeclared-as-clear",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-action-omitted-in-one-state",
+        "expected": 1,
+        "exit": 1
+      },
+      {
+        "name": "scope-4-crisscross-state-labels",
+        "expected": 1,
+        "exit": 1
+      }
+    ],
+    "targetedTestsPassed": 22,
+    "scope": "검증 경로에 대한 시험용 기록. 본편 승인과 분리."
+  }
+}

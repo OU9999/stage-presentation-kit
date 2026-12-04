@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>조건 메모의 원문과 발표자의 요지 · LLM Wiki 3장</title>
+<style>
+:root{color-scheme:dark;--canvas:#080808;--ink:#f6f6f4;--muted:#a4a4a1;--rule:#353535;--link:#24a8ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+main{max-width:1440px;margin:auto;padding:60px clamp(20px,5vw,84px)}
+header,section{padding:32px 0 44px;border-bottom:1px solid var(--rule)}
+h1,h2,h3,p,figure{margin:0}
+h1{max-width:16em;margin:12px 0 20px;font-size:clamp(37px,5.2vw,78px);line-height:1.15;letter-spacing:-.055em}
+h2{font-size:clamp(25px,3vw,41px);letter-spacing:-.045em;line-height:1.28;margin-bottom:15px}
+h3{font-size:20px;margin:12px 0 4px}
+p{max-width:52em}
+p+p,nav{margin-top:13px}
+.eyebrow,figcaption,footer{color:var(--muted)}
+nav,footer{display:flex;gap:10px 25px;flex-wrap:wrap}
+a{color:var(--link);text-underline-offset:4px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+img{display:block;width:100%;height:auto}
+figure>a{display:block;border:1px solid var(--rule)}
+figcaption{margin-top:8px}
+details{margin-top:20px}
+summary{cursor:pointer}
+footer{padding:30px 0}
+@media(max-width:740px){main{padding-top:20px}.pair{grid-template-columns:1fr}header,section{padding:24px 0 32px}}
+</style>
+</head>
+<body><main>
+<header><p class="eyebrow">LLM Wiki · 발표 3장</p><h1>조건 메모의 원문과 발표자의 요지</h1>
+<p>같은 메모를 두 번 읽는 장면이다. 왼쪽에서는 진행자가 남긴 정확한 한 문장을 읽고, 오른쪽에서는 그 요청을 발표자가 어떻게 이해했는지 본다.</p>
+<nav><a href="../wiki-aesthetic-20261124/">후속 미감·구성 검수와 최신 발표면</a><a href="../../presentations/llm-wiki/?v=quote-revision#3">발표 3장 열기</a><a href="../../output/pdf/llm-wiki.pdf#page=3">PDF 3쪽</a><a href="../../output/llm-wiki-share/llm-wiki-offline.zip">오프라인 발표 받기</a></nav></header>
+<section id="slide-3"><h2>무엇이 먼저 보이나</h2>
+<div class="pair">
+<figure><a href="screens/before.png"><img src="screens/before.png" width="1280" height="720" alt="이전 3장. 왼쪽의 넓은 회색 패널에 제목, 주황 밑줄, 파일명이 있고 오른쪽에 요지가 있다."></a><figcaption>작업 전. 직전 팔레트 교정 뒤에 승인했던 실제 화면. 넓은 면이 무대의 약 22%를 차지했다.</figcaption></figure>
+<figure><a href="screens/after.png"><img src="screens/after.png" width="1280" height="720" alt="새 3장. 검정 무대에서 왼쪽의 메모 원문과 파일명, 오른쪽의 큰 발표자 요약이 크기와 여백으로 나뉜다."></a><figcaption>작업 후. 요지는 큰 세 줄로, 발췌는 정확한 제목·문장·파일명이 붙은 작은 묶음으로 읽힌다.</figcaption></figure>
+</div></section>
+<section><h2>DevDay에서 실제로 본 장면</h2>
+<p>키노트 23분 50초에는 왼쪽에 연구 기사의 제목과 지면이 보이고, 오른쪽 밝은 면에 한 구절을 크게 뽑았다. 24분 15초에는 검정 스크린에 다음 발표자의 이름만 남는다. 전자에서 가져온 것은 출처를 알아볼 단서와 한 문장의 크기 차이다. 우리 사례는 발표자가 가상 메모를 요약한 것이어서 오른쪽 요지에 직접 인용을 뜻하는 따옴표를 붙이지 않았다.</p>
+<div class="pair">
+<figure><a href="https://www.youtube.com/watch?v=Fls_onRviPM&amp;t=1430s"><img loading="lazy" src="screens/reference-1430.jpg" alt="공식 영상 23분 50초. 기사와 확대 인용이 한 화면에 보인다."></a><figcaption>23:50 · 연구 기사와 확대 발췌</figcaption></figure>
+<figure><a href="https://www.youtube.com/watch?v=Fls_onRviPM&amp;t=1455s"><img loading="lazy" src="screens/reference-1455.jpg" alt="공식 영상 24분 15초. 화면 중앙에 다음 발표자의 이름이 보인다."></a><figcaption>24:15 · 발표자 소개</figcaption></figure></div>
+<p><a href="https://www.youtube.com/watch?v=Fls_onRviPM&amp;t=1430s">OpenAI 공식 키노트에서 재생</a> · <a href="playback.json">이번에 재생한 구간과 여섯 관측 시점</a></p></section>
+<section><h2>검증관이 놓친 것</h2>
+<p>지난 판정은 정해진 색을 쓰고 원문과 요지가 구별되면 통과시켰다. 그래서 밝은 종이를 회색으로 칠한 뒤에도, 커다란 네모와 밑줄이 정말 필요한지는 검증하지 못했다.</p>
+<p>이번에는 두 검증관이 시안의 제작 의도와 상대 판정을 보기 전에 세 화면을 각각 읽었다. 구성 검증관은 오른쪽에 요지를 크게 둔 M을, 편집 검증관은 원문을 가장 빨리 찾을 수 있는 K를 골랐다. 편집 검증관은 세 안 모두에서 ‘싶다’의 주체와 원문을 찾을 문서가 충분히 드러나지 않는다고 반려했다.</p>
+<details><summary>같은 글과 같은 배치에서 회색 면만 더한 대조 보기</summary><div class="pair">
+<figure><a href="screens/J.png"><img loading="lazy" src="screens/J.png" alt="J. 왼쪽에 요지, 오른쪽에 배경 없는 원문."></a><figcaption>J · 오른쪽 원문을 무대에 직접 올린 시안</figcaption></figure>
+<figure><a href="screens/K.png"><img loading="lazy" src="screens/K.png" alt="K. J와 동일한 문구와 배치에서 오른쪽에 허용된 회색 면이 생겼다."></a><figcaption>K · 같은 위치에 허용된 회색 면을 더한 시안</figcaption></figure></div>
+<p><a href="screens/M.png">세 번째 시안 M 열기</a></p></details>
+<p>최종안에서는 큰 면이 하던 일을 원문 제목과 파일명이 맡는다. ‘가상 진행자의 요청 · 발표자 요약’ 표지로 말의 주체도 밝혔다. 원본 Markdown의 문장과 세 행의 개행은 그대로다. 읽기 화면의 자료 링크는 ‘조건 메모 원문과 예제 팩’으로 표시된다.</p></section>
+<section><h2>검수 범위</h2>
+<p>구성·편집 이중 승인 범위는 1280×720의 3장 발표면이다. 2장과 4장은 흐름을 확인하는 데 사용했다. 별도로 발표 1920·1280, 읽기 1440·390에서 본편 11장의 현재 입력 회귀 검사를 실행했다.</p>
+<p>이 장의 검사는 SVG에 회색 네모나 주황 밑줄을 되넣었을 때, 또는 인용·이미지·자료 영역에 회색 배경이 다시 관측됐을 때 실패한다. 새 발표에서 사용자가 미감을 반려하면 검증관은 같은 역할의 공식 장면과 허용색 대조안을 함께 보고, 각자 읽은 순서와 반려 이유를 먼저 기록한다.</p>
+<nav><a href="jury.json">검증관 독립 초안과 시안별 판정</a><a href="visual-review.json">구성 판정</a><a href="editorial-review.json">편집 판정</a><a href="recurrence.json">다섯 재발 사례</a><a href="verification.json">기술 검증</a><a href="../../DESIGN-REVIEW.md">검수 기준</a></nav></section>
+<footer><a href="../personal-palette-20261124/palette-snapshot.html">이전 팔레트 교정 보고서 전체</a><a href="../../presentations/llm-wiki/read.html#3">읽기 화면</a></footer>
+</main></body></html>

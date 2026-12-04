@@ -1,0 +1,327 @@
+{
+  "format": "stage-design-review-v1",
+  "source": {
+    "path": "research/stage-theme-20261123/visuals/input/slides.md",
+    "sha256": "489e14f3a390d328086316a5a25e3e7cad37bc85a4224e6fafb9933fcd8f1a1e"
+  },
+  "design": {
+    "path": "DESIGN.md",
+    "sha256": "0a9a91d39c1b362221208f8817a51abab3c0c563a7f90474fb430542adb644f0"
+  },
+  "inputs": {
+    "app.js": "b69a1d3109cc05d6cb834cb34b09a057b40efe7b61f4ae1bd924bcb6d242efcd",
+    "assets/photos/write.jpg": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac",
+    "blocks.css": "8764973c50a82a934635673eeafd10d9bd99c2227148fee7552aada76f4fa3d7",
+    "blocks.js": "410e5f22c26639119b91532b85a2232a06534fae4952de4062af1fa626ae4037",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "lib/cli.cjs": "00269d067db65fe862ff1b2e1ac9f707bbb538a0181e008668ee0ab478919f02",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/project.cjs": "de13b53895c0100273a3eed7962befd0c3e63b365d235fac7a8d5e131055aeb1",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "research/stage-theme-20261123/visuals/input/slides.md": "489e14f3a390d328086316a5a25e3e7cad37bc85a4224e6fafb9933fcd8f1a1e",
+    "research/stage-theme-20261123/visuals/ou.config.json": "f4fba148a0bc9696ead2e418933259419c2711e04406a8c6724c1cc043d64bdf",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "d7bff784345440104a0af79fab09f3ed2508a3239ab4af1650963f69fb05d78c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "808f98de5670135026551f6ce4b378ff2d67077dbd72bf0a224f238708191e8a",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "97b65af85ace52aacd1bd0f2015d1212a67fecc1c8f5491b7aa4456e47b76127",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "1de237a3151e1ac39259b761a2953e867db6202065cfcaa86525da815d81c3a6",
+    "templates/personal.css": "eec93618ee3b56aaf38b44e5881261bc062731271b8fdb3d0b7feeeef98c8f64",
+    "templates/presentation.html": "9d109186e383e77deb1faf604e63316e04856c872f74df178f93dd53203abe36",
+    "visual.css": "8d3411ddc36dcf23f30e57da80900e6ee974ef3a0feadd0a3c1502cea44acae5",
+    "visual.js": "02e26db1c3ccce1d5c445ca235c78585556150b9da695b0af862ac32e62892a9"
+  },
+  "scope": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "capture": {
+    "designSha256": "0a9a91d39c1b362221208f8817a51abab3c0c563a7f90474fb430542adb644f0",
+    "inputs": {
+      "app.js": "b69a1d3109cc05d6cb834cb34b09a057b40efe7b61f4ae1bd924bcb6d242efcd",
+      "assets/photos/write.jpg": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac",
+      "blocks.css": "8764973c50a82a934635673eeafd10d9bd99c2227148fee7552aada76f4fa3d7",
+      "blocks.js": "410e5f22c26639119b91532b85a2232a06534fae4952de4062af1fa626ae4037",
+      "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+      "lib/cli.cjs": "00269d067db65fe862ff1b2e1ac9f707bbb538a0181e008668ee0ab478919f02",
+      "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+      "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+      "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+      "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+      "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+      "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+      "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+      "lib/project.cjs": "de13b53895c0100273a3eed7962befd0c3e63b365d235fac7a8d5e131055aeb1",
+      "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+      "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+      "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+      "research/stage-theme-20261123/visuals/input/slides.md": "489e14f3a390d328086316a5a25e3e7cad37bc85a4224e6fafb9933fcd8f1a1e",
+      "research/stage-theme-20261123/visuals/ou.config.json": "f4fba148a0bc9696ead2e418933259419c2711e04406a8c6724c1cc043d64bdf",
+      "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+      "scripts/build-site.cjs": "d7bff784345440104a0af79fab09f3ed2508a3239ab4af1650963f69fb05d78c",
+      "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+      "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+      "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+      "scripts/llm-wiki-keynote-qa.cjs": "808f98de5670135026551f6ce4b378ff2d67077dbd72bf0a224f238708191e8a",
+      "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+      "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+      "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+      "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+      "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+      "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+      "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+      "styles.css": "97b65af85ace52aacd1bd0f2015d1212a67fecc1c8f5491b7aa4456e47b76127",
+      "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+      "templates/materials.css": "1de237a3151e1ac39259b761a2953e867db6202065cfcaa86525da815d81c3a6",
+      "templates/personal.css": "eec93618ee3b56aaf38b44e5881261bc062731271b8fdb3d0b7feeeef98c8f64",
+      "templates/presentation.html": "9d109186e383e77deb1faf604e63316e04856c872f74df178f93dd53203abe36",
+      "visual.css": "8d3411ddc36dcf23f30e57da80900e6ee974ef3a0feadd0a3c1502cea44acae5",
+      "visual.js": "02e26db1c3ccce1d5c445ca235c78585556150b9da695b0af862ac32e62892a9",
+      "DESIGN.md": "0a9a91d39c1b362221208f8817a51abab3c0c563a7f90474fb430542adb644f0"
+    },
+    "manifest": {
+      "path": "research/stage-theme-20261123/visuals/screens/manifest.json",
+      "sha256": "ff3f94a3b9008919949e7de6fca7b03dde33b411f5316a14a6c98f352a13534b"
+    },
+    "evidence": [
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-1.png",
+        "sha256": "df393a99eca8f4c948e5622214109c069f059b24b6cd8a02df15455ef9759470",
+        "slides": [
+          1
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-2.png",
+        "sha256": "71fe5866d2402372ee12ee8a6e20eefe99eb8952d1a764f18f490806cf304c99",
+        "slides": [
+          2
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-3.png",
+        "sha256": "48e62944b840561dbb1e0c762a1765150c576d482a7b353410d46dea5b943241",
+        "slides": [
+          3
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-4.png",
+        "sha256": "b22138896cf4f42ba5c6e7dda940d13ab14af57c3e4239962362ad5c9d292271",
+        "slides": [
+          4
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-5.png",
+        "sha256": "bceb780911655c937521b35155d9b3470b35090343b27915a494690e9a461a85",
+        "slides": [
+          5
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-6.png",
+        "sha256": "f32ed8eb021f98fb863e2b2cfc3ef8342a92ee7ae2308795fb86bf95d01a2b9c",
+        "slides": [
+          6
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/stage-theme-20261123/visuals/screens/after-md-7.png",
+        "sha256": "2ca851f33aecca8011f9f32b512ab17971f66519d89fb8ac871fbf113130ec20",
+        "slides": [
+          7
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "slide": 1,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.902Z",
+      "reason": "1번과 제목이 같은 왼쪽 기준선에서 시작한다. 번호와 연결선으로 세 작업을 한 행에서 따라갈 수 있다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-1.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.912Z",
+      "reason": "제목 아래의 세 구절이 원래 화살표를 중심으로 한 덩어리로 읽힌다. 중간에 끊기는 말이 없다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-2.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.912Z",
+      "reason": "세 막대의 시작선과 옆의 42·18·30초가 대응한다. 가장 큰 값과 강조한 값이 구분되고 예시 수치 표기가 보인다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-3.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.912Z",
+      "reason": "세 질문을 위에서 아래로 읽는다. 검색어의 굵기가 해당 항목의 초점을 잡아준다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-4.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.912Z",
+      "reason": "중앙의 인물과 노트가 주역으로 보이고 제목과 크레딧이 같은 축에 있다. 원래 사진의 전체 비율을 유지한다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-5.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.912Z",
+      "reason": "문서 이름과 번호 두 열의 정렬로 행을 찾을 수 있다. 두 식별자는 원래 숫자로만 표시된다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-6.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reviewer": "/root",
+      "reviewedAt": "2026-11-23T07:53:53.912Z",
+      "reason": "먼저·다음으로·마지막으로가 각 단계의 첫 구절에 남고, 세 구절이 각각 한 줄로 이어진다. 원래 문장의 쉼표와 마침표가 보인다.",
+      "evidence": [
+        "research/stage-theme-20261123/visuals/screens/after-md-7.png"
+      ]
+    }
+  ]
+}

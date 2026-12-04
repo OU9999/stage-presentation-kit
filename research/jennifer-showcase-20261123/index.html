@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JENNIFER와 Stage · 발표 인터랙션 비교</title>
+<style>
+:root{color-scheme:light;background:#f8f8f4;color:#20221f;font:17px/1.65 Inter,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}body{max-width:1080px;padding:clamp(20px,5vw,70px) clamp(18px,4vw,45px);margin:auto;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,p,figure,ul,ol{margin:0}h1{font-size:clamp(34px,5vw,57px);line-height:1.12;letter-spacing:-.055em;margin:.2em 0 .4em}h2{font-size:clamp(25px,3vw,35px);line-height:1.3;letter-spacing:-.035em;margin-bottom:.34em}h3{font-size:21px;margin:1.1em 0 .25em}p+p{margin-top:.6em}section{border-top:1px solid #bfc2ba;padding:27px 0 10px;margin-top:27px}a{color:#164c6e;text-underline-offset:.18em}code{font-size:.88em}li+li{margin-top:.45em}.intro{font-size:21px;max-width:44em}.small,figcaption,.refs{font-size:15px;color:#485047}.refs{margin-top:.5em}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:16px}.gallery img,.shot{display:block;width:100%;height:auto}.gallery figcaption{margin-top:3px}
+.controls{display:flex;gap:7px;margin:14px 0 9px;flex-wrap:wrap}button{font:inherit;padding:3px 13px;background:transparent;border:1px solid #898f85;border-radius:4px;cursor:pointer;color:inherit}button[aria-pressed=true]{color:white;background:#30372f}button:focus-visible{outline:3px solid #497ca1;outline-offset:2px}
+.shot{aspect-ratio:1528 / 513;background:#101014}.legend{margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55}td,th{vertical-align:top;text-align:left;padding:10px 9px 10px 0;border-bottom:1px solid #d2d4cf}td:first-child{width:18%;font-weight:600}td:nth-child(2){width:39%}
+@media(max-width:650px){.intro{font-size:18px}.gallery{gap:4px}.gallery figcaption{font-size:13px}thead{display:none}tbody,tr,td{display:block}tr{padding:11px 0;border-bottom:1px solid #ccc}td,td:first-child,td:nth-child(2){width:auto;border:none;padding:2px 0}td:nth-child(2)::before{content:"현재 Stage · ";font-weight:600}td:nth-child(3)::before{content:"차이 · ";font-weight:600}}
+</style></head><body>
+<header><p class="small">2026.11.23 · 발표 엔진 비교</p><h1>한 장 안에서 설명과 자료가<br>함께 움직이는 방식</h1>
+<p class="intro">JENNIFER의 일본 행사 덱은 발표가 진행되는 동안 같은 화면을 여러 번 사용한다. 지금 말하는 대상이 바뀔 때 그와 연결된 문장이나 캡처만 변한다. 우리 Stage에서 가장 큰 차이가 난 지점이다.</p>
+<p class="refs">공개본 20장의 구조를 소스에서 조사하고 대표 장면을 브라우저에서 조작했다. 비교 대상은 현재 Stage의 일반 Markdown 샘플과 LLM Wiki다. <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026">공개 발표</a> · <a href="https://github.com/jennifersoft/jennifer-ai-showcase/tree/8392bd99256eaf043a1e15a44cdf817c473033e8">고정한 소스 8392bd9</a> · <a href="../stage-theme-20261123/visuals/report.html">Stage 현재 화면</a></p></header>
+<p class="refs"><a href="visual-rhythm/index.html">반복 사진 장의 기준선·캡션 전후 비교</a> · <a href="implementation/index.html">Stage 첫 적용 · LLM Wiki 4장 전후 화면과 검증</a> · <a href="../devday-2026-public-links.html">OpenAI DevDay 2026 공개 자료 조사</a></p>
+<section><h2>설명이 바뀌어도 볼 자리는 같다</h2>
+<p>5장에서는 왼쪽에 QA 대화가 나오고 오른쪽에는 네 개의 캡처 자리가 있다. 실제 화면에서 네 칸이 비어 있을 때와 모두 채워졌을 때의 위치와 크기를 대조했다. 네 칸 모두 같은 자리에 있었다. 관객은 화면을 다시 훑지 않고 새로 들어온 근거를 찾을 수 있다.</p>
+<div class="controls" role="group" aria-label="5장 실제 관측 시점"><button type="button" data-frame="begin" aria-pressed="true">캡처 대기</button><button type="button" data-frame="end" aria-pressed="false">캡처 4장 표시</button></div>
+<figure><img class="shot" id="shot" src="qa-begin.webp" alt="QA 대화 오른쪽에 캡처 네 칸이 비어 있는 화면"><figcaption class="legend" id="legend" aria-live="polite">같은 5장의 처음. 오른쪽에는 아직 채워지지 않은 네 칸이 보인다.</figcaption></figure>
+<p class="refs">공개 발표의 대화·근거 영역을 같은 위치에서 잘라낸 두 시점이다. <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026#s5">5장 자동 재생</a> · <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/slides/japan-2026/slides.html#L139-L156">대화와 캡처의 단계 연결</a></p>
+<h3>같은 방식으로 서로 다른 자료를 다룬다</h3>
+<p>20장 중 내부 단계를 선언한 장은 5장이다. 4·5·18장은 입장과 함께 자동으로 진행하고 11·14장은 발표자 입력으로 시작한다. 나머지 장에도 짧은 등장 효과가 있다. <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/slides/_engine/engine.js#L13-L39">엔진의 장 진입과 다음 입력</a></p>
+<ul>
+<li><strong>4장 · 설명의 초점.</strong> 최신 대화가 1번에서 3번으로 이동하자 오른쪽 강조 카드도 1번에서 3번으로 옮겨갔다. 원문과 번역을 전환해도 대응하는 카드가 유지됐다. <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026#s4">4장</a></li>
+<li><strong>11장 · 발표자가 정하는 호흡.</strong> 첫 오른쪽 키로 프롬프트를 입력하면 코드 생성까지 자동으로 이어진다. 다음 입력마다 빌드·등록, 알림, 재현한 인시던트 화면으로 진행한다. 끝까지 주소는 <code>#s11</code>이었다. 마지막 상태에서 왼쪽 키를 누르면 10장으로 돌아갔다. <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026#s11">11장 직접 조작</a> · <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/slides/japan-2026/deck.js#L20-L36">행사 덱의 단계별 연출</a></li>
+<li><strong>7·18장 · 관객이 보는 화면을 직접 조작.</strong> 7장에서 네 영상 중 두 번째 탭을 누르자 같은 자리에서 가로 영상이 열렸고, 다른 장으로 가면 재생이 멈췄다. 18장에서는 <kbd>I</kbd>로 임베드 조작을 켜고 여백 클릭으로 발표에 복귀했다. 별도 TPS 차트에서도 포인터 위치의 시각과 값이 표시됐다. <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026#s7">영상 탭</a> · <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026#s18">데모</a> · <a href="https://jennifer-ai-showcase-iota.vercel.app/charts/tps?lang=ko">데모 데이터 차트</a></li>
+</ul></section>
+<section><h2>일관성은 위치와 역할에서 생긴다</h2>
+<p>3·8·16장은 모두 새 이야기를 여는 화면이다. 번호는 무대 왼쪽 7%·위 14%, 제목은 왼쪽 7%·위 39%에서 시작했다. 세 장의 바탕색도 같았다. 그다음 설명 장에서는 채팅, 실제 영상, 구조도 중 내용에 맞는 자료가 등장한다. 반복할 위치를 정해 두니 자료의 모양이 달라져도 장의 역할을 알아보기 쉽다.</p>
+<div class="gallery"><figure><img src="section-3.webp" alt="첫 챕터 표지"><figcaption>3장 · 개발</figcaption></figure><figure><img src="section-8.webp" alt="두 번째 챕터 표지"><figcaption>8장 · 연동</figcaption></figure><figure><img src="section-16.webp" alt="세 번째 챕터 표지"><figcaption>16장 · 데이터</figcaption></figure></div>
+<p class="refs">실제 공개 화면에서 무대에 대한 상대 좌표를 반올림했다. <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/slides/_engine/engine.css#L56-L68">공통 챕터 스타일</a> · <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/slides/japan-2026/deck.css#L1-L8">행사 덱 팔레트</a></p></section>
+<section><h2>Stage에 이미 있는 것과 부족한 것</h2>
+<table><thead><tr><th>관점</th><th>현재 Stage</th><th>차이가 나는 부분</th></tr></thead><tbody>
+<tr><td>발표 진행</td><td>장 이동, 전체 보기, 발표자 창, 단축키, 짧은 등장과 순차 등장 효과가 있다. 일반 Markdown의 세 단계는 첫 화면부터 모두 읽힌다.</td><td>발표자 입력에 따라 같은 장 안에서 현재 설명 대상이 바뀌고, 대응하는 근거가 함께 강조되는 동작이 없다. 현재 디자인 규약이 수동 단계 공개를 명시적으로 배제한다.</td></tr>
+<tr><td>자료와 설명</td><td>인용 옆 기사, 두 작업창 비교, 결과물 모음, 표의 선택값, 문서 관계도를 표현한다. LLM Wiki 7장은 이름 붙인 세 노드와 세 관계를 갖춘 SVG를 이미지로 표시한다.</td><td>장 전체를 그린 뒤 본문의 한 구절과 그림 속 특정 항목을 함께 선택하는 공통 방법이 없다. JENNIFER는 대화와 카드·캡처에 같은 단계 번호를 붙인다.</td></tr>
+<tr><td>덱 전체의 리듬</td><td>Stage·Paper·Midnight 팔레트, 섹션 양식과 개인 조판이 있다. 일반 Markdown 자동 조판은 주로 한 장의 블록과 구도를 판단한다.</td><td>새 원고에서 되풀이되는 챕터 표지와 설명 장에 같은 자리·강조 동작이 반복되도록 하는 덱 단위의 규칙은 약하다. JENNIFER의 3개 표지는 같은 섹션 클래스를 직접 선택했다.</td></tr>
+<tr><td>제품 시연</td><td>사진·영상·갤러리·포스터·차트와 읽기용 표, 기본 영상 컨트롤이 있다.</td><td>같은 틀 안에서 여러 영상 구간 선택, 재생 완료와 다음 안내 연결, 발표 키와 라이브 화면 입력의 전환은 별도 기능이다. JENNIFER 대시보드에는 갱신 실패 시 기존 값과 SNAPSHOT 표시를 유지하는 코드도 있다.</td></tr>
+<tr><td>발표자 지원</td><td>현재·다음 장을 동기화하는 발표자 창과 타이머가 있다. LLM Wiki는 별도 대본 자료를 제공한다.</td><td>같은 장의 수동·자동 진행과 시연 대체 멘트를 작은 화면에 표시하는 기능이 약하다. JENNIFER의 11장 대본은 ‘클릭 5번’을 표시하지만 단계 하나는 자동으로 넘어간다. 이를 도입할 때는 실제 필요한 입력 수와 안내가 맞아야 한다.</td></tr></tbody></table>
+<p class="refs"><a href="../../CONFIG.md">우리 모션·시각자료 계약</a> · <a href="../../DESIGN.md">Stage 디자인 기준</a> · <a href="../../app.js">장 이동과 발표자 창</a> · <a href="../../blocks.js">자동 Markdown 도식</a> · <a href="https://jennifer-ai-showcase-iota.vercel.app/slides/japan-2026/script?view=stage#s11">현장 대본</a> · <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/public/jennifer-mcp-dashboard.html#L242-L260">대시보드 갱신·스냅샷 처리</a></p></section>
+<section><h2>우리 엔진에서 먼저 시험할 순서</h2>
+<ol><li><strong>설명과 근거의 강조를 연결한다.</strong> 첫 시안은 LLM Wiki 4장의 결과물 네 개가 적합하다. 네 자료를 처음부터 보여 주고, 발표자가 일정표를 선택하면 해당 자료와 이미 연결된 설명만 강조한다. 원문에 있는 라벨·링크·의미 그룹으로 대응이 확실한 경우에 적용한다. 대응이 모호하면 현재의 완성 화면을 사용한다. 7장의 무방향 관계에는 진행 순서를 부여하지 않는다.</li>
+<li><strong>반복되는 역할에는 같은 자리를 준다.</strong> 새 발표의 챕터 경계를 원고나 프로젝트 설정에서 알 수 있을 때 개인 테마가 제목 위치와 여백을 반복하도록 한다. 관련 자료가 교체될 때는 프레임 크기와 라벨 위치를 고정한다. 사진의 고유색과 제품 UI는 보존한다.</li>
+<li><strong>시연이 필요한 발표에만 미디어 조작을 더한다.</strong> 영상 목록과 대표 정지 화면, 발표 제어로 복귀하는 방법을 먼저 갖춘다. 발표자 창은 선택 상태를 동기화하고 읽기·인쇄에서는 모든 자료와 원래 값을 제공한다. 수동 공개나 자동 재생을 채택하려면 현재 모션 규약의 적용 범위를 먼저 정한다.</li></ol>
+<p class="refs">JENNIFER는 공통 엔진에 행사별 HTML·CSS·JS를 결합한다. 공개 목록에는 실제 행사 덱 1종과 별도 템플릿이 있다. 위 우선순위는 그 행사에서 사람이 설계한 연출을 일반 Markdown으로 재사용하기 위한 제안이다. <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/lib/slides.ts#L105-L154">덱 조립 코드</a> · <a href="https://github.com/jennifersoft/jennifer-ai-showcase/blob/8392bd99256eaf043a1e15a44cdf817c473033e8/slides/_template/slides.html">저작 템플릿</a></p></section>
+<script>
+const frames={begin:['qa-begin.webp','오른쪽의 캡처 네 칸이 비어 있는 공개 발표 화면','같은 5장의 처음. 오른쪽에는 아직 채워지지 않은 네 칸이 보인다.'],end:['qa-end.webp','같은 네 자리에 제품 캡처와 설명이 채워진 공개 발표 화면','같은 5장의 마지막. 네 칸의 위치와 크기를 유지한 채 각 QA 캡처와 설명이 들어왔다.']};
+for(const button of document.querySelectorAll('[data-frame]'))button.addEventListener('click',()=>{const [src,alt,caption]=frames[button.dataset.frame];const img=document.getElementById('shot');img.src=src;img.alt=alt;document.getElementById('legend').textContent=caption;for(const b of document.querySelectorAll('[data-frame]'))b.setAttribute('aria-pressed',String(b===button));});
+</script></body></html>

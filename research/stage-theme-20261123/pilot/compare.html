@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>발표 테마 비교 · 기록하는 팀의 일주일</title>
+  <style>
+    :root { color-scheme:dark; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; color:#f0f0ed; background:#181918; }
+    * { box-sizing:border-box; }
+    body { max-width:1560px; margin:0 auto; padding:clamp(20px,4vw,60px); }
+    h1 { margin:0; font-size:clamp(30px,4vw,56px); letter-spacing:-.05em; font-weight:530; }
+    p { margin:.6rem 0 1.5rem; color:#c3c3bf; line-height:1.5; }
+    .toolbar,nav,.views,footer { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; }
+    .toolbar { justify-content:space-between; margin:2rem 0 1rem; }
+    button,select { font:inherit; padding:.45rem .75rem; border:1px solid #535552; border-radius:4px; color:inherit; background:#212221; }
+    button { cursor:pointer; }
+    button[aria-pressed="true"] { background:#edede8; color:#171817; border-color:#edede8; }
+    a { color:inherit; text-underline-offset:.24em; }
+    :focus-visible { outline:2px solid #fff; outline-offset:3px; }
+    .views { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    figure { margin:0; }
+    figcaption { display:flex; justify-content:space-between; align-items:center; gap:.5rem; font-size:14px; margin:.35rem 0 .6rem; }
+    figcaption a { color:#b8bab6; }
+    img { display:block; width:100%; height:auto; background:#080808; }
+    footer { margin-top:1.2rem; color:#b8bab6; font-size:14px; }
+    @media(max-width:760px) { .views { grid-template-columns:1fr; } .toolbar { gap:1rem; } }
+  </style>
+</head>
+<body>
+  <h1>발표 테마 비교</h1>
+  <p>같은 한국어 원고를 세 방식으로 출력했습니다. 장면을 고르고 이미지를 누르면 크게 볼 수 있습니다.</p>
+  <div class="toolbar">
+    <nav aria-label="비교할 장면"></nav>
+    <label>비교 대상
+      <select id="other">
+        <option value="current">기존 Stage</option>
+        <option value="marp">Marp 사용자 테마</option>
+      </select>
+    </label>
+  </div>
+  <main class="views">
+    <figure id="base"><figcaption><span></span><a>발표 열기</a></figcaption><a><img width="1280" height="720"></a></figure>
+    <figure id="trial"><figcaption><span>개인 테마 시안</span><a>발표 열기</a></figcaption><a><img width="1280" height="720"></a></figure>
+  </main>
+  <footer><a id="manuscript" href="input.md">원본 Markdown</a> · <a id="reference" href="https://www.youtube.com/watch?v=Fls_onRviPM&t=1230s">DevDay 참고 장면</a></footer>
+  <script>
+    const labels = ['표지', '사진', '목록', '표', '인용', '코드', '마무리'];
+    const names = {current:'기존 Stage', personal:'개인 테마 시안', marp:'Marp 사용자 테마'};
+    const decks = {current:'current/sample/', personal:'personal/sample/', marp:'marp/index.html'};
+    const inResearch = location.pathname.endsWith('/compare.html');
+    const deckRoot = inResearch ? '../../../output/theme-pilot/' : '';
+    if (inResearch) document.querySelector('#manuscript').href = 'input/slides.md';
+    const keynote = 'https://www.youtube.com/watch?v=Fls_onRviPM&t=';
+    const codex = 'https://www.youtube.com/watch?v=XkKdbPhIvbY&t=';
+    const statement = [keynote+'1230s','DevDay 키노트 20:30 · 한 문장의 크기와 여백'];
+    const evidence = [keynote+'1265s','DevDay 키노트 21:05 · 자료에 내준 화면 면적'];
+    const references = [statement, evidence, [codex+'150s','DevDay Codex 세션 02:30 · 세 항목의 관계'], [keynote+'1200s','DevDay 키노트 20:00 · 비교할 값과 라벨'], statement, [codex+'240s','DevDay Codex 세션 04:00 · 실제 작업 화면'], statement];
+    const selector = document.querySelector('#other');
+    const nav = document.querySelector('nav');
+    function selectScene() {
+      const requested = Number(location.hash.slice(1));
+      const number = Number.isInteger(requested) && requested >= 1 && requested <= labels.length ? requested : 3;
+      const reference = document.querySelector('#reference');
+      [reference.href, reference.textContent] = references[number-1];
+      for (const [id, variant] of [['base',selector.value],['trial','personal']]) {
+        const figure = document.getElementById(id);
+        const path = 'screens/' + variant + '-' + number + '.png';
+        figure.querySelector('figcaption span').textContent = names[variant];
+        figure.querySelector('figcaption a').href = deckRoot + decks[variant] + '#' + number;
+        figure.querySelector(':scope > a').href = path;
+        const img = figure.querySelector('img');
+        img.alt = names[variant] + ' ' + labels[number-1] + ' 장면';
+        img.src = path;
+      }
+      [...nav.children].forEach((button,i)=>button.setAttribute('aria-pressed', String(i+1===number)));
+    }
+    labels.forEach((label,i)=>{
+      const button=document.createElement('button');
+      button.textContent=label;
+      button.addEventListener('click',()=>location.hash=String(i+1));
+      nav.append(button);
+    });
+    selector.addEventListener('change',selectScene);
+    window.addEventListener('hashchange',selectScene);
+    selectScene();
+  </script>
+</body>
+</html>

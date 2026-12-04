@@ -1,0 +1,80 @@
+{
+  "scope": {
+    "slide": 7,
+    "mode": "presentation-stage-only",
+    "width": 1280,
+    "height": 720,
+    "dpr": 1,
+    "sha256": "d9e71c7a27e9d9a5121b3e57956a6403a83fd3cffdcf7b9d66df8522e110dbbb"
+  },
+  "markdownSha256": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+  "source": {
+    "path": "talks/llm-wiki/assets/devday-current/connected-knowledge.excalidraw",
+    "sha256": "4cb49c38c3909e7e9497db994b7332f04a9f980d41ef45ed0405f0235b573ba5",
+    "editor": "@excalidraw/excalidraw@0.18.1",
+    "roundTrip": "loadFromBlob → Excalidraw.getSceneElements → serializeAsJSON, exportToSvg",
+    "elements": 22,
+    "textLabels": 9,
+    "undirectedNativeBindings": 3,
+    "stageSvgSha256": "a6ec819d85fb07507c4b9d1a4f1f161fd20026708ae628657cb75e7808488380"
+  },
+  "reviewers": [
+    "/root/jury/art",
+    "/root/jury/composition"
+  ],
+  "scopedApproval": true,
+  "observedQA": {
+    "present-1920": {
+      "checks": 2298,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "present-1280": {
+      "checks": 2298,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-1440": {
+      "checks": 2150,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "read-390": {
+      "checks": 2152,
+      "invalid": 0,
+      "regressions": 0
+    }
+  },
+  "historicalBaseline": {
+    "checks": 72,
+    "invalid": 0,
+    "regressions": 45
+  },
+  "mobileProjectedCssPx": {
+    "first": {
+      "목적과 맥락": 10.728,
+      "LLM Wiki / RAG와 위키": 9.834,
+      "입문자와 15분 읽기": 11.92
+    },
+    "corrected": {
+      "목적과 맥락": 11.324,
+      "LLM Wiki / RAG와 위키": 10.43,
+      "입문자와 15분 읽기": 12.516
+    }
+  },
+  "regressionTests": 416,
+  "siteVerified": true,
+  "fixedPaletteFrameAudit": "frame-audit.json",
+  "unchangedAdjacentStagePixels": [
+    6,
+    8
+  ],
+  "offline": {
+    "count": 11,
+    "images": 8,
+    "theme": "stage",
+    "style": "personal",
+    "bg": "rgb(8, 8, 8)"
+  },
+  "pdfPages": 11
+}

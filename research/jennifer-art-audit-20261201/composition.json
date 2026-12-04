@@ -1,0 +1,418 @@
+{
+  "reviewer": "/root/jury/composition",
+  "lens": "composition",
+  "reviewedAt": "2026-12-01T06:40:58.895Z",
+  "browser": {
+    "tool": "ego-browser 2.2.1",
+    "taskSpaceId": 22,
+    "page": "p3",
+    "comparison": "http://127.0.0.1:4321/research/jennifer-direct-20261201/",
+    "current": "http://127.0.0.1:4321/presentations/llm-wiki/",
+    "currentFresh": "http://127.0.0.1:4321/presentations/llm-wiki/?compositionAudit=20261201T0635#1",
+    "original": "http://127.0.0.1:4333/slides/japan-2026",
+    "variant": "http://127.0.0.1:4334/slides/llm-wiki-jennifer",
+    "observations": "비교 보드 동시 iframe 841×473, 확대 대화상자의 iframe 1259×708. Stage 단독 UI는 1280×900 기록과 별도로 1376×954 DPR1에서 발표 요소만 1280×720으로 자른 11장 두 순회를 사용했다. JENNIFER 원본·동일 문구판의 주요 장과 원본 오버뷰를 1280×720 DPR1에서 열었다. 비교 보드와 독립 실행에서 조작과 크기가 다르다."
+  },
+  "actions": {
+    "trail": "research/jennifer-art-audit-20261201/composition-actions.jsonl",
+    "observations": [
+      "p3 비교 보드의 ‘자료 전개’와 ‘같은 자리에서 크게 비교’를 CDP 포인터로 눌러 서로 다른 스케일을 직접 열었다.",
+      "Stage #1에서 ‘다음 슬라이드’를 계속 눌러 #11까지 두 차례 화면을 기록했다. 두 번째 순회는 고유 쿼리로 새 문서를 요청했고 활성 링크와 보이는 이미지를 함께 기록했다.",
+      "Stage #4에서 모임 준비 안내 클릭→지도 클릭→키 0. 기존 4개의 aria-pressed, 위치·크기, 활성 설명과 회색 키보드 포커스를 비교했다.",
+      "JENNIFER 원본 첫 장에서 O 목록을 클릭해 20개 장면을 함께 봤다. 장 구분 #3·8·16, 큰 질문 #9, #17 구조부터 #18 실행예·#19 전후·#20 마무리를 단독으로 확인했다.",
+      "원본 #5는 전체 인트로가 사라진 첫 요청, 첫 QA 사진, 네 QA 사진으로 같은 자리에서 자동 진행했다. 14초 내 두 번째 사진을 포착하려던 대기가 종료된 뒤 계속 재생한 화면에서는 네 장을 확인했다. 중간 2·3장을 각각 캡처한 결과는 없다. 같은 문구판 #4도 처음 큐 후 0→4, #7은 안정된 화면을 직접 보았다."
+    ]
+  },
+  "evidence": [
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-1.png",
+      "sha256": "c446752219e79484386aeb28f4997f977f894d1a14a0cbd24ac736b15a8f8081",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-1.png",
+      "sha256": "9d408346a36407136d34338851db683d9627d1f7139a0bf53d7c752ae3968773",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-2.png",
+      "sha256": "2d397c5a913c66db53f87e6cbad04841155ca99aad54616a62b21521994a9170",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-3.png",
+      "sha256": "9d4eb10861c4e8f37eea65ebd15a26b6b926977dfd77d0b48ad894091de89016",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-4.png",
+      "sha256": "ad2f7dd15a82ebafe78d8c1361839d9be48345ee6fbce7647aa201de7f27a3ee",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-4.png",
+      "sha256": "2f1acc7529ed513cef7dfa08f33ad970c022e3b00222543ab1b7db353793106c",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-2.png",
+      "sha256": "5a76877f34ba5ea2994766e731f622b0e44cf5733b853c20de567a90da4bc392",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-wiki-4-reset.png",
+      "sha256": "0b6d7318a67d20f61d9a4b7b88d3d393d6c57d4f8d79455eed9d53762e1d6bb4",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-5.png",
+      "sha256": "3683ac509987bdb589d93fee937849fcd8219dafaac99190a3ecbeaee7fdf04e",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-6.png",
+      "sha256": "91ffc00f4c9fa9084b09f58e11dadc6c3085ba891885461446ada789ba1ea253",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-7.png",
+      "sha256": "7aed2abbb7f8bf338f41a24da0409bbeab3b4bee76f05641f9f261753743fb31",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-wiki-7.png",
+      "sha256": "4d8ce78aa4d8c901b8e89afc120dc9ad1f0f59b9b92b88d5892e71e0f7e87cff",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-17.png",
+      "sha256": "8a73cf401aa79ed810545b0500a6e85b2c067b444b4c59bd0cc13953d4423d11",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-variant-7-settled.png",
+      "sha256": "487ba818c55e28264c21ed80fd6dda9831c7f50fd2e2cc0f25e57a844f18dbac",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-8.png",
+      "sha256": "ca0d1c76efeb6559c0e734d3cb27dade7415d9b3386f5be925115d40a2fd40c6",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-9.png",
+      "sha256": "0da565cf01ef19f310962fcdcba424e4a9c1ed273ff46bd924251331a6427a8a",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-10.png",
+      "sha256": "7544368ae750296d2165ea63f03e88eb91b4916c97d4a3fb9acda60fa1e62a4a",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-current-11.png",
+      "sha256": "81669cbf4eec8cd910495d5cde494f6a2cc4dad7e41acd874d9d670f31761e51",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-20.png",
+      "sha256": "9082291abbbcf51c4f48e86a7377bffbcb5155919e6b9437eff314c566650b5c",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-board-evidence.png",
+      "sha256": "fdb094fb2da08c333863729372e9b6c01198479c071c041067d30c5ddfc4c5fe",
+      "width": 1908,
+      "height": 928
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-5-first-cue.png",
+      "sha256": "a51bc133ec54a7b95210922aaef18771fd6ff6ba9a0e227c42929d9664740ee1",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-5-step-1.png",
+      "sha256": "d4582daa27f3e16afaa54e7ddfbba1b37bbbddf7a0fe6258e0deeaa720e9bd48",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-5-step-4.png",
+      "sha256": "a94b492d638b0bf89e471f911324cc1ce51b2e497ea6caf78d088d1f13210098",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-variant-4-first-cue.png",
+      "sha256": "ce88bf95748538fbb46c72a7b833bf3b9b71d2076c90321f230d4538109c39d3",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-variant-4-settled-final.png",
+      "sha256": "82f0cb28b3d445a2066258d7e331c1328af48e659363556a4fe17f321d326898",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-18.png",
+      "sha256": "cfb3a7c114ea3b0b7e4637125f14711f6273861c06f0d1aa522d3e2f8183f575",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-9.png",
+      "sha256": "c5b11acda16fd90ce8bed7fb731bf8163c6c9875f67e18f8212b44a8c91db846",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-overview-top.png",
+      "sha256": "b40e266881a5b8bffb1a6f15cd9008f1311fc3e79f777fb73d37b5e619e156c6",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-3.png",
+      "sha256": "8620c879e28a8b52344606ca95d533b0deb7d2217447b301fdade7300592be6c",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-8.png",
+      "sha256": "223b7934da50d8ea92c36ef83423e9474d80e1f366d0245dbdcef0ccbeea4dd6",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-16.png",
+      "sha256": "9d0b541004f085398ef2ba3b2a16003e41012f39b7b4a5ab986af598985d30fc",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-original-19.png",
+      "sha256": "76056277d0bed946c87ce7fe0dbdd4e5149f72e872e4eb96927a3bc07ae301d8",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-board-expanded.png",
+      "sha256": "8ee21082b84e9c9818520c1ed3f5510b83fd10a0a49fa5121a7ad570b4e71cdf",
+      "width": 1908,
+      "height": 928
+    },
+    {
+      "path": "research/jennifer-art-audit-20261201/screens/composition-wiki-full-ui.png",
+      "sha256": "b4a839fb786ef0424a3115f64ea70a32b1cd042ae53e69ff0be81c1cfeca462b",
+      "width": 1280,
+      "height": 900
+    }
+  ],
+  "slides": [
+    {
+      "slide": 1,
+      "observation": "주황 ‘다음 질문을 바꾼다’에서 눈이 멈추는 중앙 두 행이 열고 11장의 질문이 그 약속을 회수한다. 원본 1장의 좌측 큰 일본어 제목·보조 설명·발표자 구획이 컨퍼런스 맥락을 먼저 전달하는 것과 역할이 다르다. 실제 Stage 산출에서 큰 글자의 두 행과 바깥 여백이 유지된다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-1.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-1.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "observation": "왼쪽 주황 ‘질문’→질문과 답→아래 ‘이번 답’이 먼저 읽힌다. 오른쪽 ‘다시 쓸 지식’에는 주제가 다음 계획과 파란 두 가지 개념으로 퍼지는 그림이 있다. 두 면의 외곽 크기가 비슷하므로 두 결과의 차이는 글자와 아래 이름으로 읽고, 먼저 무엇이 바뀌었는지는 발표 설명의 몫이 크다. 사례 도입에 오른쪽 핵심 변화를 앞당기는 대조 여지가 있다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-2.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "observation": "오른쪽 큰 세 행 ‘다음 질문에 쓸 근거를 / 연결된 문서에서 / 다시 찾고 싶다’가 먼저 눈에 온다. 왼쪽 ‘원문 · 다음 모임의 조건 메모’는 작은 본문 계층에서 세 행과 파일명을 보존한다. 오른쪽은 ‘가상 진행자의 요청 · 발표자 요약’으로 표시된다. 출처를 실물 제품 UI로 오인할 요소는 없다. 두 역할이 보이지만 첫눈에 큰 말을 직접 인용으로 받아들일 경우 회색 위쪽의 ‘발표자 요약’을 한 번 찾아야 한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-3.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "observation": "이미 준비된 네 자료를 한눈에 보는 상태에서 설명을 골라 보는 장이다. #4 클릭, #2 클릭, 0 순으로 조작하자 그림 네 곳 x≈486/856, y≈129/373과 크기 351×224가 유지됐다. 선택된 자료만 주황 밑선과 왼쪽 추가 설명이 바뀌고 0은 네 aria-pressed를 모두 false로 돌렸다. 키보드 조작 뒤 지도에는 점선 포커스 테두리가 남았다. 고유 과제는 왼쪽 캡션과 오른쪽 끝 자료 사이의 왕복, 첫 상태의 내부 주황선과 선택 주황선의 쓰임 차이, 재구성 자료의 세부 판독 크기다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-4.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-4.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-2.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-reset.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "observation": "2장에 먼저 나온 낱말을 이제 ‘AI와 함께 자료를 엮는 마크다운 위키’로 이름 붙인다. 4장의 네 자료·기존 설명에서 가운데 한 단어로 밀도가 급격히 줄고, 이어 6장에서 어떤 사람이 무엇을 맡았는지를 살핀다. JENNIFER의 #3·8·16이 세 장의 번호를 반복해 장을 나누는 데 비해, 한 번의 명명만으로도 현재 4→5→6의 경계가 보이는 반례다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-5.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "observation": "‘스터디 준비 기록’ 아래 주황 사람과 파란 AI가 같은 행 위치에서 다른 책임을 읽히게 한다. 사람 행의 ‘목적과 맥락’은 7장 왼쪽 위, AI 행의 개념·비교와 계획은 7장 오른쪽 위와 아래 가운데에서 다시 만난다. 실제 성과 로그로 오해하지 않도록 ‘가상 스터디 · 진행안 작성 예시’의 지위 표기를 유지한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-6.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "observation": "새 쿼리의 현재 화면은 계획의 큰 이름과 ‘입문자와 15분 읽기’가 아래 한 면에 모여 눈을 잡는다. 각 제목 옆 상변의 원, 부제 아래의 양쪽 원, 계획 좌우 원을 따라 세 관계를 확인한다. 양옆 긴 선이 가운데 아래로 모여 ‘입력 두 개→계획’이 첫눈에 먼저 보일 수 있고, 위의 ‘개념의 근거’가 닫힌 세 쌍을 확정한다. 원본 17장의 중앙 MCP→Open API 화살촉의 역할은 실제 전달 방향이다. 동일 문구판은 카드 가까이의 짧은 두 선은 빠르지만 같은 높이 카드 세 장과 아래의 긴 선·반복 설명 때문에 한 번 더 훑어야 한다. 기존 주소 브라우저에서 좌측 접점이 갈라진 예전 판도 재현됐다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-7.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-7.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-17.png",
+        "research/jennifer-art-audit-20261201/screens/composition-variant-7-settled.png"
+      ]
+    },
+    {
+      "slide": 8,
+      "observation": "6장과 같은 왼쪽 기준선 및 두 가로 행을 써서 비교 읽기를 이어 간다. 회색 ‘처음’의 미정과 주황으로 반복된 ‘입문자와 15분 동안’이 바뀐 조건을 확인하게 한다. 7장의 연결을 본 뒤라 두 번째 장면으로 넘어온 이유가 있다. 하단의 ‘연결의 근거를 찾는다’가 계획의 내용이 되지만 이 화면의 예시는 실제 참여자 모집이나 시간 실측 증거와 지위가 다르다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-8.png"
+      ]
+    },
+    {
+      "slide": 9,
+      "observation": "위 제목의 ‘두 개’는 자료 수이고 아래 세 큰 동사는 행동 수다. 주황 ‘고르기’가 시작점을 준다. 세 동작과 설명은 충분하지만 두 수가 다른 이유는 말로 넘기면 쉽게 묻힌다. 다음 장의 같은 ‘이 자료 두 개를 읽고’가 뜻을 되찾아 준다. 흐름이 약하다고 모든 동사에 화살촉을 그릴 필요가 있는지는 같은 얘기의 조작 대조로 확인할 항목이다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-9.png"
+      ]
+    },
+    {
+      "slide": 10,
+      "observation": "‘첫 요청’ 하위 세 행 중 주황 ‘근거와 모르는 점도 남겨 줘.’가 기억점이 된다. 9장의 ‘고르기·연결하기·확인하기’를 수행 가능한 주문 한 번으로 바꾸면서 왼쪽 시작선을 유지한다. 개념 반복이라도 역할이 행동 요약→직접 말할 문장으로 바뀌므로 장의 중복이라는 일률 진단에 반례다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-10.png"
+      ]
+    },
+    {
+      "slide": 11,
+      "observation": "화면 가운데 큰 질문 하나로 바뀌어 1장의 ‘다음 질문’을 관객에게 돌려준다. 9·10의 왼쪽 요청 축과 분리되어 끝을 알리고, 같은 역할의 JENNIFER #20은 처음의 네트워크와 좌측 강한 강조를 돌려쓴 뒤 감사 문구를 분리한다. 현재는 형상보다 처음 낱말의 회수로 맺는 방식이 확실하다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-11.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-20.png"
+      ]
+    }
+  ],
+  "crossSlide": [
+    {
+      "title": "기존 진입과 현재 배포 안내의 불일치",
+      "observation": "#1 표준 주소에서 Next로 #7에 이동했을 때 이전 왼쪽 분기·오른쪽 계획 도식이 p3에 보였다. `?compositionAudit=20261201T0635`를 붙여 다시 처음부터 갔을 때 여섯 접점의 아래 중앙 계획 도식이 보였다. 11장 RGB 쌍 대조에서 9장은 동일, #2는 188픽셀/최대 2단계, #7은 116,178픽셀/최대 247단계의 차이가 있었다. 새 문서의 버전은 `content.js?v=c91bb604d2dd`, SVG는 `a6ec819d85fb-connected-knowledge.svg`였다. p3의 no-store 응답 세 개는 200, Last-Modified 06:07:09 UTC, Cache-Control과 ETag 미설정이며 서비스워커 컨트롤러는 없었다.",
+      "impact": "현재 그림을 평가했다고 생각하면서 기존 그림의 약점을 말할 수 있다. URL과 픽셀이 맞는지를 검수에 포함해야 한다.",
+      "repair": "배포의 일반 HTML 진입과 비교 보드의 현재판 진입이 새 HTML을 다시 확인하는 방식을 우선 검토한다. 고유 쿼리는 원인 분리와 비교용 재현에 사용한다.",
+      "retest": "기존 문서를 이미 열어 본 p3에서 표준 URL로 재진입 및 보드 두 iframe 재시작 후 #7까지 이동한다. 신선한 탭과 비교해 동일 도식의 해시 주소와 활성 PNG가 모두 일치하는지 확인한다. 반영 전에는 두 경로로 보였던 버전을 각각 명시한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-7.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-7.png",
+        "research/jennifer-art-audit-20261201/screens/composition-board-evidence.png"
+      ]
+    },
+    {
+      "title": "4장 선택 초점과 공개 리듬",
+      "observation": "#4는 시작부터 모음 완성, 선택 4→2로 같은 좌표에서 왼쪽 문장과 오른쪽 밑선이 이동한다. 0 이후 주황 선택과 문구는 지워지고 현재 키보드 초점의 점선이 남는다. 원본 #5는 왼쪽 첫 QA 요청→오른쪽 첫 흰 제품 캡처→네 캡처를 본다. 가상 자료를 같은 엔진에 놓으면 고정 좌표 자동 공개는 재현되나 어두운 판과 끝의 네 문구가 원본의 결말만큼 강한 시선 전환을 만들지 않는다.",
+      "impact": "현재 선택 설명은 자료까지 시선을 왕복시키고, 누적 시안은 여러 설명의 대응을 순서로 추적하게 한다. 원본 실제 캡처와 가상 예시의 차이가 표현 효과에 기여한다.",
+      "repair": "현재 네 좌표와 수동 선택을 유지하고 선택 설명만 목표 타일 가까운 여백으로 옮긴 한 버전을 비교한다. 키보드 포커스는 존중하며 주황 활성 표시와 시각적으로 구별한다. 실제 절차 결과를 보여 줄 내용에서만 고정 슬롯 누적을 별도 시험한다.",
+      "retest": "4→2→0을 각각 클릭·단축키로 재현해 강사가 가리킨 자료와 정확한 설명이 한 번에 보이는지, 네 타일의 기존 크기·위치와 키보드 포커스가 보존되는지 확인한다. 자동 시안은 재생 전·첫·완료를 고정하고 각 설명 소속을 첫눈에 묻는다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-4.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-selection-2.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-4-reset.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-5-first-cue.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-5-step-1.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-5-step-4.png",
+        "research/jennifer-art-audit-20261201/screens/composition-variant-4-first-cue.png",
+        "research/jennifer-art-audit-20261201/screens/composition-variant-4-settled-final.png"
+      ]
+    },
+    {
+      "title": "관계와 실행의 방향을 분리",
+      "observation": "원본 #17은 중앙 MCP를 가장 넓고 밝게 두되 짧은 화살촉은 실제 다음 지점인 Open API를 향한다. #18은 동일 용어로 대시보드 요청과 예상 위치를 열어 구성 설명을 실행 사례로 넘긴다. Stage #6은 역할, #7은 무방향 세 관계, #8은 바뀐 조건으로 기능을 나눈다.",
+      "impact": "짧은 선과 소속 표식은 비교할 만하다. 일렬 카드나 화살촉까지 가져오면 사용 예의 세 관계가 자동 전달 계획처럼 읽힐 수 있다.",
+      "repair": "현재 #7의 삼각형과 아래 계획, 라벨·접점 주변의 여백은 유지하며 큰 간격만 줄인 한 실물 대조를 만든다.",
+      "retest": "#6→7→8을 같은 발표 크기로 보고, 세 쌍 및 단서의 소속과 다음 장으로 남는 문구를 별도로 묻는다. 선이 닿는 대상과 무방향 관계, #8의 주황 ‘입문자와 15분 동안’이 모두 바로 잡혀야 한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-6.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-7.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-8.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-17.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-18.png",
+        "research/jennifer-art-audit-20261201/screens/composition-variant-7-settled.png"
+      ]
+    },
+    {
+      "title": "첫 사례의 출처와 요약 위계",
+      "observation": "#2는 결과 두 면, #3은 왼쪽 조건 원문과 오른쪽 큰 발표자 요약, #4는 준비 예시 네 자료다. #3 오른쪽은 행과 크기가 다르고 왼쪽에 파일 경로가 남아 있어 일괄 카드라는 진단에 반례다. 원본 #9의 보라 마지막 질문과 본문도 큰 발화 장면의 별도 역할을 갖는다.",
+      "impact": "문구의 역할을 알아채기 전에는 큰 요약이 원문 발화처럼 먼저 들릴 수 있다. 4장 이후 프로젝트 명명까지는 같은 사례의 연결을 구술하는 데 의존한다.",
+      "repair": "#3의 요약 소속 표시를 큰 문구에 조금 더 붙이는 제한 대조를 하고 원문 본문·파일 표시를 보존한다. #2→4에서는 기존 예시 지위를 보이는 문구를 붙든다.",
+      "retest": "#3 단독에서 원문과 요약이 어느 쪽인지, #4를 붙였을 때 어떤 조건 때문에 준비한 결과인지 처음 화면을 보는 사람이 각각 짚을 수 있는지 확인한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-current-2.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-3.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-4.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-9.png"
+      ]
+    },
+    {
+      "title": "장 구분과 마무리의 반례",
+      "observation": "원본 오버뷰는 보라 #3·8·16을 같은 자리의 번호와 장 제목으로 통일하고, 여러 검은 실증 장 사이에 간격을 만든다. #19는 대기 포함 직렬→여러 역할의 병렬을 같은 화면에 내고 #20은 표지의 네트워크와 보라 결론을 회수한다. Stage #5의 중앙 명명과 #9→10→11의 시작 행동→직접 요청→관객 질문도 다른 구도로 정보를 넘긴다.",
+      "impact": "원본의 전체 편집 밀도는 개별 카드나 배경 효과만으로 설명하기 어렵다. 현재도 밀도와 리듬의 차이가 있고 마지막 질문을 곧바로 말할 수 있다.",
+      "repair": "#5 중앙 명명과 #11 질문은 유지하고 #9의 ‘자료 두 개’가 세 동작의 개수와 혼동되는지 순서 상에서 확인한다. 색면 챕터는 독립 주제가 실제로 갈릴 때 필요한지 별도로 대조한다.",
+      "retest": "#4~6과 #8~11을 연속 재생해 장마다 보거나 해야 할 대상이 달라지는 지점을 적는다. 마지막에 ‘어떤 질문을 다시 묻고 싶은지’와 요청의 ‘근거와 모르는 점’을 관객이 연결할 수 있는지를 확인한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-original-overview-top.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-3.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-8.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-16.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-19.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-20.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-5.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-9.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-10.png",
+        "research/jennifer-art-audit-20261201/screens/composition-current-11.png"
+      ]
+    },
+    {
+      "title": "비교 보드의 규모와 조작 UI",
+      "observation": "보드의 두 라이브 화면은 841×473이고 확대는 1259×708이다. 원본 단독의 보라 NEXT는 #17 긴 제목 끝과 같은 위치를 차지한다. Stage 단독 UI에도 상하단 조작부가 있고 여기서 분리한 1280×720 발표면에는 자체 크롬이 없다. 동일 문구 시안에는 테마·폰트·크롬·조작 방식 변경이 함께 들어 있다.",
+      "impact": "보드 미리보기가 조판과 조작 UI의 차이를 과소 또는 과대 강조할 수 있다. 엔진 단독의 영향은 이 대조로 측정하기 어렵다.",
+      "repair": "조판 수정은 실제 크기의 한 장, 네 조작 전후 화면은 같은 UI 모드에서 한 요소만 바꾼 대조부터 진행한다.",
+      "retest": "보드의 독립 조작, 확대, 단독 발표 보기 세 곳에서 같은 역할과 자료를 유지하고 비교판에서 바꾼 요인 목록을 기록한다.",
+      "evidence": [
+        "research/jennifer-art-audit-20261201/screens/composition-board-evidence.png",
+        "research/jennifer-art-audit-20261201/screens/composition-board-expanded.png",
+        "research/jennifer-art-audit-20261201/screens/composition-wiki-full-ui.png",
+        "research/jennifer-art-audit-20261201/screens/composition-original-17.png",
+        "research/jennifer-art-audit-20261201/screens/composition-variant-7-settled.png"
+      ]
+    }
+  ],
+  "limitations": [
+    "JENNIFER 20장은 라이브 목록에서 확인했고 명시한 개별 장만 단독 1280×720으로 확인했다. 원본 #18은 시작 요청과 결과 자리까지 봤다. 실제 제품의 서버 연결을 수행하거나 캡처 출처 자체를 검증하는 검사가 아니다.",
+    "색면, 선 소속, 단계별 프레임과 키 입력은 직접 관측이다. 청중의 첫눈, 설명 대응 이해, 발표 효과는 구성 가설이며 객석 테스트와 시간 계측은 별도로 필요하다.",
+    "기존 주소에서 예전 #7, 새 쿼리에서 현재 #7을 직접 보았고 현재 응답 헤더를 확인했다. 원인을 브라우저 캐시로 확정하는 저장소 검사, 전역 캐시 지우기, 게시 설정·원고 변경은 하지 않았다.",
+    "자동 재생 캡처에서 원본 0·1·4, 같은 문구판 0·4를 관측했다. 각 중간 단계의 정확한 시각, 독립 시청 경험이나 다른 접근성 설정은 측정 범위에 포함되지 않는다.",
+    "Stage와 JENNIFER의 보드 UI, 단독 조작 UI, 발표면 차이를 기록했다. 독립 비교이며 제품 시각 승인 결과가 아니다."
+  ]
+}

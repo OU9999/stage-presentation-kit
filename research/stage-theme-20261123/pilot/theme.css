@@ -1,0 +1,151 @@
+/* The shared Markdown renderer owns emphasis. This pilot changes composition and type. */
+.layout-blocks {
+  --pilot-copy: color-mix(in srgb, var(--slide-text) 88%, var(--slide-bg));
+  --pilot-rule: color-mix(in srgb, var(--slide-text) 27%, transparent);
+}
+
+.layout-blocks .markdown-body > .blocks-scroll:has(> table) {
+  border: 0;
+  border-radius: 0;
+}
+
+.layout-blocks .markdown-body table :is(th, td) {
+  border-bottom-color: var(--pilot-rule);
+}
+
+.layout-blocks .markdown-body table th {
+  background: transparent;
+  color: var(--pilot-copy);
+}
+
+/* The same canvas rules apply to presentation, overview, presenter previews and print. */
+body[data-mode="present"] .layout-blocks .md-heading {
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+
+body[data-mode="present"] .layout-blocks:not(.is-quiet) .slide-footer {
+  font-size: 15px;
+}
+
+body[data-mode="present"] .layout-blocks:is([data-composition="message"], [data-composition="closing"]) .markdown-composition {
+  gap: 28px;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="message"]:not([data-variant]) .md-heading {
+  font-size: 106px;
+  line-height: 1.15;
+  max-width: 13em;
+}
+
+body[data-mode="present"] .layout-blocks:is([data-composition="message"], [data-composition="closing"]) .markdown-body {
+  font-size: 36px;
+  line-height: 1.5;
+  color: var(--pilot-copy);
+}
+
+/* Give a message and its follow-up paragraphs one reading edge in every view. */
+body[data-mode="present"] .layout-blocks[data-composition="message"]:not([data-variant]) .markdown-composition:has(> .markdown-body > p + p) {
+  align-items: flex-start;
+  text-align: left;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="message"]:not([data-variant]) .markdown-composition:has(> .markdown-body > p + p) > .md-heading {
+  font-size: 92px;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="message"]:not([data-variant]) .markdown-composition:has(> .markdown-body > p + p) > .markdown-body > p {
+  margin-inline: 0;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="media"] .markdown-composition:has(> .md-heading + .markdown-body > figure:only-child) {
+  gap: 24px;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="media"] .markdown-composition:has(> .md-heading + .markdown-body > figure:only-child) > .md-heading {
+  text-align: center;
+  font-size: 58px;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="media"] .markdown-body > .md-media:only-child figcaption {
+  font-size: 22px;
+  text-align: center;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .md-heading {
+  font-size: 76px;
+  line-height: 1.18;
+}
+
+/* Keep document order and let tall content start at the top of its canvas. */
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-composition:has(> .md-heading + .markdown-body > :is(ul, ol, .blocks-scroll):first-child) {
+  grid-template-rows: auto auto;
+  align-content: safe center;
+  gap: 52px;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body > :is(ul, ol):only-child {
+  padding-inline-start: 1.1em;
+  color: var(--pilot-copy);
+  font-size: 43px;
+  line-height: 1.45;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body > :is(ul, ol):only-child:has(> :nth-child(5), li li) {
+  font-size: 1em;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body > ul:only-child > li::marker {
+  color: var(--slide-muted);
+  font-size: .65em;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body > .blocks-scroll:has(> table) {
+  margin: 0 0 .65em;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body table :is(th, td) {
+  padding: .55em .75em .55em 0;
+  line-height: 1.35;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body table th {
+  font-weight: 600;
+  font-size: .93em;
+  padding-top: 0;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body .blocks-scroll + p {
+  color: var(--pilot-copy);
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body > .blocks-scroll:has(> pre) {
+  width: fit-content;
+  margin: 0 0 .65em;
+  border-color: var(--pilot-rule);
+  border-radius: 12px;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="document"] .markdown-body pre {
+  padding: 28px 34px;
+  color: var(--slide-text);
+  font-size: 36px;
+  line-height: 1.55;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="quote"]:not([data-variant]) .markdown-body > blockquote {
+  font-size: 72px;
+  font-weight: 500;
+  line-height: 1.34;
+  letter-spacing: -.026em;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="quote"]:not([data-variant]) .markdown-body {
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+}
+
+body[data-mode="present"] .layout-blocks[data-composition="quote"] .markdown-body > p {
+  color: var(--pilot-copy);
+}
