@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Markdown 실험 · DevDay</title>
+  <link rel="icon" href="data:,">
+  <style>:root{/*colors*/}/*style*/</style>
+</head>
+<body>
+  <nav aria-label="실험">
+    <div aria-label="원고 선택"><!--menu--></div>
+    <div aria-label="보기 방식">
+      <button data-mode="board">전체</button>
+      <button data-mode="stage">발표</button>
+      <button data-mode="read">읽기</button>
+      <button data-mode="source">원고</button>
+    </div>
+  </nav>
+  <main><!--slides--></main>
+  <footer>
+    <div>
+      <span class="kind"></span><button class="detail" hidden>설명 보기</button>
+      <div class="charts" role="group" aria-label="차트 비교" hidden>
+        <button data-plot="columns">세로</button><button data-plot="rows">가로</button>
+        <button data-plot="clock">시간 비중</button><button data-plot="stripes">기존</button>
+      </div>
+    </div>
+    <div class="pagination">
+      <button aria-label="이전 장" class="prev">←</button>
+      <output></output>
+      <button aria-label="다음 장" class="next">→</button>
+    </div>
+  </footer>
+  <script>
+    const get = selector => document.querySelector(selector);
+    const all = selector => [...document.querySelectorAll(selector)];
+    const labels = { cover:'표지', graph:'문서 관계', chart:'시간 배분', comparison:'비교', document:'원문 표' };
+    let id, number, mode, slides, active, chart;
+    function go(deck, page, view, style = chart) {
+      location.hash = [deck, page, view, style].join('/');
+    }
+    function show() {
+      const [deck, page, view, style] = location.hash.slice(1).split('/');
+      chart = all('[data-plot]').some(b => b.dataset.plot === style) ? style : 'columns';
+      document.body.dataset.chart = chart;
+      id = all('[data-id]').some(b => b.dataset.id === deck) ? deck : 'study';
+      slides = all('article').filter(s => s.dataset.deck === id);
+      number = Math.max(1, Math.min(slides.length, parseInt(page, 10) || 1));
+      active = slides[number - 1];
+      mode = all('[data-mode]').some(b => b.dataset.mode === view) ? view :
+        (matchMedia('(max-width:640px)').matches ? 'read' : 'stage');
+      document.body.dataset.view = mode;
+      all('article').forEach(s => {
+        s.hidden = mode === 'board' ? !slides.includes(s) : s !== active;
+        s.classList.remove('expanded');
+        s.tabIndex = mode === 'board' ? 0 : -1;
+        if (mode === 'board') s.setAttribute('role', 'button');
+        else s.removeAttribute('role');
+      });
+      all('[data-id]').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
+      all('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
+      get('.kind').textContent = mode === 'board' ? slides.length + '장' : labels[active.dataset.kind];
+      get('.charts').hidden = !(mode === 'stage' && active.dataset.kind === 'chart');
+      all('[data-plot]').forEach(b => b.setAttribute('aria-pressed', b.dataset.plot === chart));
+      get('.detail').hidden = !(mode === 'stage' && active.dataset.kind === 'graph');
+      get('.detail').textContent = '설명 보기';
+      get('.detail').setAttribute('aria-expanded', 'false');
+      get('.prev').disabled = number === 1;
+      get('.next').disabled = number === slides.length;
+      get('output').textContent = number + ' / ' + slides.length;
+      get('.pagination').hidden = mode === 'board';
+      window.scrollTo(0, 0);
+    }
+    function step(delta) {
+      if (mode !== 'board' && number + delta > 0 && number + delta <= slides.length) go(id, number + delta, mode);
+    }
+    all('[data-id]').forEach(b => b.onclick = () => go(b.dataset.id, number, mode));
+    all('[data-mode]').forEach(b => b.onclick = () => go(id, number, b.dataset.mode));
+    all('[data-plot]').forEach(b => b.onclick = () => go(id, number, mode, b.dataset.plot));
+    get('.prev').onclick = () => step(-1);
+    get('.next').onclick = () => step(1);
+    get('.detail').onclick = event => {
+      const open = active.classList.toggle('expanded');
+      event.currentTarget.textContent = open ? '설명 숨기기' : '설명 보기';
+      event.currentTarget.setAttribute('aria-expanded', open);
+    };
+    all('article').forEach(s => {
+      s.onclick = () => { if (mode === 'board') go(id, s.dataset.number, 'stage'); };
+      s.onkeydown = event => {
+        if (mode === 'board' && ['Enter', ' '].includes(event.key)) {
+          event.preventDefault();
+          s.click();
+        }
+      };
+    });
+    window.addEventListener('keydown', event => {
+      if (event.metaKey || event.ctrlKey || event.altKey) return;
+      if (event.key === 'ArrowRight') step(1);
+      if (event.key === 'ArrowLeft') step(-1);
+    });
+    window.addEventListener('hashchange', show);
+    show();
+  </script>
+</body>
+</html>
