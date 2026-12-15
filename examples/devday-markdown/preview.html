@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Markdown 실험 · DevDay</title>
   <link rel="icon" href="data:,">
-  <style>:root{/*colors*/}/*style*/</style>
+  <style>:root{/*colors*/}/*style*/
+</style>
 </head>
 <body>
   <nav aria-label="실험">
@@ -35,7 +36,9 @@
   <script>
     const get = selector => document.querySelector(selector);
     const all = selector => [...document.querySelectorAll(selector)];
-    const labels = { cover:'표지', graph:'문서 관계', chart:'시간 배분', comparison:'비교', document:'원문 표' };
+    const labels = { cover:'표지', graph:'관계도', chart:'시간 배분', comparison:'비교', document:'원문',
+      metric:'핵심 수치', magnitude:'항목 비교', trend:'시간에 따른 변화', share:'구성비', paired:'전후 비교',
+      matrix:'비교표', timeline:'일정', process:'과정', quote:'인용', code:'코드', photo:'사진' };
     let id, number, mode, slides, active, chart;
     function go(deck, page, view, style = chart) {
       location.hash = [deck, page, view, style].join('/');
@@ -44,16 +47,19 @@
       const [deck, page, view, style] = location.hash.slice(1).split('/');
       chart = all('[data-plot]').some(b => b.dataset.plot === style) ? style : 'columns';
       document.body.dataset.chart = chart;
-      id = all('[data-id]').some(b => b.dataset.id === deck) ? deck : 'study';
+      id = all('[data-id]').some(b => b.dataset.id === deck) ? deck : get('[data-id]').dataset.id;
       slides = all('article').filter(s => s.dataset.deck === id);
       number = Math.max(1, Math.min(slides.length, parseInt(page, 10) || 1));
       active = slides[number - 1];
       mode = all('[data-mode]').some(b => b.dataset.mode === view) ? view :
         (matchMedia('(max-width:640px)').matches ? 'read' : 'stage');
       document.body.dataset.view = mode;
+      document.body.classList.toggle('gallery', mode === 'board' && slides.length > 4);
       all('article').forEach(s => {
+        s.dataset.chart = s.dataset.kind === 'chart' ? chart : 'columns';
+        s.dataset.caption = s.dataset.number.padStart(2, '0') + '　' + labels[s.dataset.kind];
         s.hidden = mode === 'board' ? !slides.includes(s) : s !== active;
-        s.classList.remove('expanded');
+        s.classList.toggle('expanded', s.dataset.kind === 'graph' && ['visuals','custom'].includes(id));
         s.tabIndex = mode === 'board' ? 0 : -1;
         if (mode === 'board') s.setAttribute('role', 'button');
         else s.removeAttribute('role');
@@ -64,8 +70,9 @@
       get('.charts').hidden = !(mode === 'stage' && active.dataset.kind === 'chart');
       all('[data-plot]').forEach(b => b.setAttribute('aria-pressed', b.dataset.plot === chart));
       get('.detail').hidden = !(mode === 'stage' && active.dataset.kind === 'graph');
-      get('.detail').textContent = '설명 보기';
-      get('.detail').setAttribute('aria-expanded', 'false');
+      const expanded = active.classList.contains('expanded');
+      get('.detail').textContent = expanded ? '설명 숨기기' : '설명 보기';
+      get('.detail').setAttribute('aria-expanded', expanded);
       get('.prev').disabled = number === 1;
       get('.next').disabled = number === slides.length;
       get('output').textContent = number + ' / ' + slides.length;
@@ -75,7 +82,25 @@
     function step(delta) {
       if (mode !== 'board' && number + delta > 0 && number + delta <= slides.length) go(id, number + delta, mode);
     }
-    all('[data-id]').forEach(b => b.onclick = () => go(b.dataset.id, number, mode));
+    all('[data-id]').forEach(b => b.onclick = () => {
+      if (b.dataset.id === 'visuals') go('visuals', 1, 'board');
+      else go(b.dataset.id, id === 'visuals' ? 1 : number, mode);
+    });
+    all('.copy').forEach(button => button.onclick = async () => {
+      const pre = button.parentElement.querySelector('pre');
+      try {
+        await navigator.clipboard.writeText(pre.textContent);
+        button.textContent = '복사했어요';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(pre);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        button.textContent = '선택한 원고 복사';
+      }
+      setTimeout(() => { button.textContent = '이 장 복사'; }, 1800);
+    });
     all('[data-mode]').forEach(b => b.onclick = () => go(id, number, b.dataset.mode));
     all('[data-plot]').forEach(b => b.onclick = () => go(id, number, mode, b.dataset.plot));
     get('.prev').onclick = () => step(-1);

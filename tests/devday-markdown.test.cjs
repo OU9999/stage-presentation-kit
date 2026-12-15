@@ -14,6 +14,7 @@ const specs = md => parseDocument(md).slides.map(layout);
 const study = source('study');
 const launch = source('launch');
 const limits = source('limits');
+const visuals = source('visuals');
 const time = study.split('\n---\n').at(-1).trim();
 const relation = study.split('\n---\n')[1].trim();
 
@@ -113,20 +114,106 @@ test('untrusted markup remains literal text, and drawing validation rejects non-
   assert.throws(() => renderExcalidraw(Buffer.from(JSON.stringify(data))), /색|팔레트/);
 });
 
+test('the visual gallery is an ordinary manuscript with twelve different examples', () => {
+  const kinds = ['metric', 'magnitude', 'trend', 'share', 'paired', 'matrix', 'timeline',
+    'process', 'graph', 'quote', 'code', 'photo'];
+  assert.deepEqual(specs(visuals).map(s => s.kind), kinds);
+  const doc = compile(visuals, 'gallery', () => {});
+  assert.match(doc, /제목은 잊어도<br><strong>누구와 이야기했는지/);
+  assert.doesNotMatch(doc, /class="total"|class="sum"/);
+  assert.match(doc, /data-column="2"/);
+  assert.match(doc, /class="point after low"/);
+  assert.match(doc, /class="piece selected" style="width:46%"/);
+  assert.match(doc, /class="bar focus" style="--length:100%"/);
+});
+
+test('unreliable labels, totals, axes, directions and units preserve the table', () => {
+  const parts = visuals.split('\n---\n');
+  const invalid = [
+    '# 빈 표\n\n수집 전\n\n| 항목 | 건수 |\n| --- | --- |',
+    parts[0].replace('84%', '8.4%'),
+    parts[0].replace('84%', '101%'), parts[1].replace('24건','24명'),
+    parts[2].replace('| 3주 |','| 4주 |'), parts[2].replace('| 6주 |','| 8주 |'),
+    parts[2].replace('39초','-39초'), parts[2].replace('39초','39.2초'),
+    parts[3].replace('22%', '21%'), parts[3].replace('날짜', '**날짜**'),
+    parts[4].replace('16초', '48초'), parts[4].replace('41초','41명'),
+    parts[5].replace('제목 검색','**제목 검색**'),
+    parts[6].replace('6월', '9월'), parts[7].replace('원문 대조', '너무 긴 설명을 그대로 포함')
+  ];
+  for (const sample of invalid) {
+    assert.equal(specs(sample)[0].kind, 'document', sample);
+    assert.match(compile(sample, 'check'), /<table>/);
+  }
+});
+
+test('alternate data uses a zero baseline and preserves increases, decreases and selection', () => {
+  const parts = visuals.split('\n---\n');
+  const trend = parts[2].replace('42초','0초').replace('39초','78초');
+  const result = compile(trend, 'changed');
+  assert.match(result, /points="0,240 [^"]*400,0 /);
+  const growth = compile(parts[4].replace('48초','8초'), 'growth');
+  assert.match(growth, /class="point before low"/);
+  assert.match(growth, /class="point after high"/);
+  const columns = compile(parts[1].replace('8건','0건'), 'columns');
+  assert.match(columns, /bar zero" style="--length:0%"/);
+  assert.doesNotMatch(columns, /class="total"|class="sum"/);
+});
+
+test('the timeline and the process are editable and their line endpoints stay bound', () => {
+  const files = new Map();
+  compile(visuals, 'gallery', (key,bytes) => files.set(key,bytes));
+  for (const [index,count,head] of [[7,3,null],[8,2,'arrow'],[9,3,null]]) {
+    const bytes = files.get('gallery-' + index + '.excalidraw');
+    assert.deepEqual(renderExcalidraw(bytes), files.get('gallery-' + index + '.svg'));
+    const { elements } = JSON.parse(bytes);
+    const edges = elements.filter(e => e.type === 'arrow');
+    assert.equal(edges.length, count);
+    for (const edge of edges) {
+      assert.equal(edge.endArrowhead, head);
+      assert.ok(edge.startBinding && edge.endBinding);
+      if (index === 9) continue;
+      const a = elements.find(e => e.id === edge.startBinding.elementId);
+      const b = elements.find(e => e.id === edge.endBinding.elementId);
+      assert.equal(a.x + a.width, edge.x);
+      assert.equal(b.x, edge.x + edge.points.at(-1)[0]);
+      assert.equal(a.y + a.height / 2, edge.y);
+      assert.equal(b.y + b.height / 2, edge.y);
+    }
+  }
+});
+
+test('a separate manuscript can be built and non-library images are refused', t => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'devday-user-'));
+  t.after(() => fs.rmSync(out, { recursive:true, force:true }));
+  const input = path.join(out, 'original.md');
+  fs.writeFileSync(input, visuals.split('\n---\n')[1].replace('어디서 찾았을까?', '직접 만든 자료'));
+  build(out, input);
+  const html = fs.readFileSync(path.join(out,'index.html'), 'utf8');
+  assert.match(html, /data-deck="custom" data-number="1" data-kind="magnitude"/);
+  assert.match(html, /직접 만든 자료/);
+  assert.equal(html.match(/<article /g).length, 1);
+  for (const bad of ['../assets/write.jpg','./photos/other.svg','https://example.org/write.jpg']) {
+    assert.throws(() => compile(visuals.split('\n---\n').at(-1).replace('./photos/write.jpg', bad), 'photo'));
+  }
+});
+
 test('two separate builds have identical HTML, source copies and editable drawings', t => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'devday-md-'));
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   const dirs = ['first', 'second'].map(name => path.join(root, name));
   dirs.forEach(dir => build(dir));
-  const files = ['index.html', 'study.md', 'launch.md', 'limits.md',
-    'study-2.svg', 'launch-2.svg', 'study-2.excalidraw', 'launch-2.excalidraw'];
-  for (const dir of dirs) assert.deepEqual(fs.readdirSync(dir).sort(), [...files].sort());
+  const files = ['index.html', 'study.md', 'launch.md', 'limits.md', 'visuals.md', 'photos/write.jpg',
+    ...['study-2','launch-2','visuals-7','visuals-8','visuals-9'].flatMap(name => [name+'.svg',name+'.excalidraw'])];
+  for (const dir of dirs) {
+    const built = fs.readdirSync(dir, {recursive:true}).filter(name => fs.statSync(path.join(dir,name)).isFile());
+    assert.deepEqual(built.sort(), [...files].sort());
+  }
   for (const file of files) {
     const [first, second] = dirs.map(dir => fs.readFileSync(path.join(dir, file)));
     assert.deepEqual(first, second, file);
     if (file.endsWith('.md')) assert.equal(first.toString(), source(path.basename(file, '.md')));
   }
   const doc = fs.readFileSync(path.join(dirs[0], 'index.html'), 'utf8');
-  assert.equal(doc.match(/<article /g).length, 12);
+  assert.equal(doc.match(/<article /g).length, 24);
   assert.ok(['study', 'launch'].every(id => doc.includes(`aria-labelledby="${id}-2-title ${id}-2-desc"`)));
 });

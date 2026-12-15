@@ -1,0 +1,470 @@
+{
+  "captureBuildNote": "캡처 후 빈 표 처리를 수정하고 스타일 맨 끝 개행을 HTML 템플릿으로 옮겼다. 재빌드한 HTML과 도식은 캡처 당시 파일과 바이트가 같다. 하단 입력은 재빌드 기준이며, 캡처 당시 변경 전 입력은 별도 기록했다.",
+  "captureInputDifference": {
+    "examples/devday-markdown/preview.html": "c37971e5121f128b55d11c0f948ae3a5db7078e0d192a108e704007a6667604f",
+    "examples/devday-markdown/visuals.css": "6f9122c6eece82ba28427e533109841a747657bbfcc9135570e8e97d4d0671c3",
+    "examples/devday-markdown/visuals.cjs": "bca334230b518b77d3a07b20490a424662e3bcfd49409694248e6c9ffbb00e8d"
+  },
+  "date": "2026-12-15",
+  "scope": "DevDay Markdown 예제 4벌 24장 중 시각자료 12장. 실물 투사 및 다른 OS 미확인.",
+  "visualApproval": false,
+  "sourcePdfs": {
+    "meta": "c3fadc6934382d6a7655b0b0807f170da99e5b706b29439d48cd61febc9dbd2b",
+    "aws": "5a15efc1476d29ef7ad3ae08699ea451cf1c3b1cfbc490014282e7a5d517dda5",
+    "tesla": "05dfde334f800ec5f0ee140c0dd78409f24ad775e11a0c68f8a6b534b04cafdc"
+  },
+  "inputs": {
+    "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "assets/photos/write.jpg": "478e6580030c72daa71161597b460144f6f34e8a2266f7396fc47c301e12e9ac",
+    "research/devday-graphics-20261215/silk.excalidraw": "41eebc783b5afd3407ed1075c589e9a847b205c326b8669c985b03a07d943afa",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "examples/devday-markdown/build.cjs": "630e23f24e2e6f3fad5c1560ef95d1cedbebf84a6f52bc0436cc4543d62c3538",
+    "examples/devday-markdown/sequence.cjs": "f9083be465ef67505e86e705a9a65dd661968edacbc41d793defda5312d12e8d",
+    "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+    "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+    "examples/devday-markdown/preview.html": "57e5de2d9134554ae3989eb18c9867c301ed352ec8695d7b7a7590ccc1064c22",
+    "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+    "examples/devday-markdown/visuals/slides.md": "9359df2d824e8c2c590709b9ca9810334fc2092c2e3dc3c04e4fe3451bca243d",
+    "examples/devday-markdown/study/slides.md": "03f7901b6d7b43b40e79f9c3bac34bd0f0afe66943e1c3e0971f2c91541b91e1",
+    "examples/devday-markdown/launch/slides.md": "4eed3f2b048ae67fe79d2bb01112a2367808992c4fa5822015c463d47462f51a",
+    "examples/devday-markdown/limits/slides.md": "10ca54ec262731c46ca92ffa379b2e23184832906959a5ec06b9f5cc70a38300"
+  },
+  "build": {
+    "command": "node examples/devday-markdown/build.cjs",
+    "indexSha256": "0f0c2e2e0069d7e7d83ac77faa1f048458de2d2e3172665ac03054f958e97693",
+    "drawings": {
+      "research/devday-visuals-20261215/drawings/visuals-7.excalidraw": "8c538e5b5fe92e0094abc44e3537e0544766f00c3f9a04c5fb521742d6dcc2d3",
+      "research/devday-visuals-20261215/drawings/visuals-7.svg": "39b1d1e04809a7cd3d27746d76fbdf6907598fec57d8597fc15a34e489a53d60",
+      "research/devday-visuals-20261215/drawings/visuals-8.excalidraw": "6f62f1c886bab4efc44ef79fb3a1970e3973006724a0079072eec2e6170ae749",
+      "research/devday-visuals-20261215/drawings/visuals-8.svg": "6f96ede0b5823763987de3dfe6d6c6d18f28b864116582537cf3d287cf2c712a",
+      "research/devday-visuals-20261215/drawings/visuals-9.excalidraw": "4122a568809021228f0991441af3eb84c5ca384036af2884708b4a5e6eb4c07b",
+      "research/devday-visuals-20261215/drawings/visuals-9.svg": "9f2e5af8d738a1c64a9984572942c53c2607e75751f9b71e9a0ab1b7104d885d"
+    }
+  },
+  "browser": "Ego Lite 0.6.4.33",
+  "screens": [
+    {
+      "file": "frames/board.png",
+      "sha256": "1153436dca767f415b80461cf994459783266e83d3969bff09492115f6c627ef",
+      "mode": "board",
+      "viewport": [
+        1440,
+        960
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/01.png",
+      "sha256": "98d7835de7716b722bde5415aafb5ba5008eac0c207e3736bcb1a0abc459c1fc",
+      "mode": "visuals-1-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/02.png",
+      "sha256": "0c17ea9a8ab8422bac3c24f9ec0f2f3d5f8eb52a9ae068f825c62ec5860f2137",
+      "mode": "visuals-2-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/03.png",
+      "sha256": "e5caa05b253470b1a33bae75fe241a46d17eef8bfafd194ab00b25a3393dee11",
+      "mode": "visuals-3-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/04.png",
+      "sha256": "b1431a808611cb623ea8b72fbec49b2c3ae79554b0d4cbd7ae7d48353b732dd4",
+      "mode": "visuals-4-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/05.png",
+      "sha256": "6a6a2a41d7a03ba2d46ef511cd3d4d61a65b3b2e01008856fd1c28ea214d7e9d",
+      "mode": "visuals-5-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/06.png",
+      "sha256": "bde0169b583de80c682d8fefe25cbe5b59ee7daa5ace12c2a020a19f0ba007a8",
+      "mode": "visuals-6-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/07.png",
+      "sha256": "ed93edb06023a7369aab6eeeae6059f5b1714fcf21a6a1e9fce08c3e24cc2633",
+      "mode": "visuals-7-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/08.png",
+      "sha256": "5c0fb3fbc555ce921ec5f319d763e7adc1bbeeeadeb4d3422bf260b51bb70aef",
+      "mode": "visuals-8-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/09.png",
+      "sha256": "a04a6b06725380438b6932221d1f9eaddf22adc414355bd594034892cd8ca478",
+      "mode": "visuals-9-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/10.png",
+      "sha256": "814b82ab2ca4d80845b5bbdc799209bcde517a3001573012015a7bc9f7ac8d10",
+      "mode": "visuals-10-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/11.png",
+      "sha256": "569d8e83f9070d1eda6a4050c3f518dabcb19e58a0f7804db78c4e9be0130955",
+      "mode": "visuals-11-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/12.png",
+      "sha256": "26a84fa0702f658d26354d8c49cd257ef23e9383b56f3082fce0486a100aa9c5",
+      "mode": "visuals-12-stage-1280",
+      "viewport": [
+        1280,
+        836
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/06-read-390.png",
+      "sha256": "944d14b76958bb6fd204c763eea606d06d80d98ae42b75c55fbaa391a0d3fff3",
+      "mode": "visuals-6-read-390",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1
+    },
+    {
+      "file": "frames/09-source-390.png",
+      "sha256": "a771820c3ea96113894edc0002db53febd997d199a529f7f89215f403ad463be",
+      "mode": "visuals-9-source-390",
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1
+    }
+  ],
+  "notes": [
+    {
+      "reviewer": "deck-eye-ou",
+      "scope": "미감",
+      "finding": "84%의 글자 간격과 두 시점의 점 색을 교정했다. 최종 3장의 한 줄 제목과 19초 강조, 9장의 중앙 여백과 관계 라벨의 간격을 확인했다."
+    },
+    {
+      "reviewer": "structure",
+      "scope": "구성",
+      "finding": "기간과 반등이 3장에서 함께 읽힌다. 8장의 순서에서 9장의 무방향 관계로 전환된다. 부제는 문서에, 관계명은 선에 귀속된다. 10장의 강조 구절은 한 줄에 남았다."
+    },
+    {
+      "reviewer": "source_check",
+      "scope": "원문·사실·출처",
+      "finding": "3장의 검색 시간이 일관되게 감소한다는 암시를 제거하고 9장에 예시임을 명시했다. 두 제목과 보존한 수치·강조·무방향 관계를 원고와 출력에서 재확인했다."
+    }
+  ],
+  "observations": {
+    "localOnly": {
+      "output/wiki-order/visuals-qa/observed.json": "3876be673b091b01ffdebe281c36221cf93892e478a6b36aa400b3d21f81ba33",
+      "output/wiki-order/visuals-qa/colors.json": "0542ec261441e6908211291c2a5e62e863addf2aeed2446536a6c3e62cca46b8"
+    },
+    "views": [
+      "1280×836 / 발표",
+      "1920×1196 / 발표",
+      "390×844 / 읽기",
+      "1440×1000 / 읽기",
+      "390×844 / 원고"
+    ],
+    "panels": 124,
+    "boundsFailures": 0,
+    "palette": {
+      "rawPassed": false,
+      "frames": 150,
+      "unflagged": 145,
+      "original": "assets/photos/write.jpg",
+      "note": "원본 JPG와 출력 파일의 바이트가 같다. 검사기가 보고한 미지정 단색 표본은 모두 사진 표시 영역 안에 있다. 좌표는 캡처 기준 왼쪽·위·오른쪽·아래 순서다.",
+      "warnings": [
+        {
+          "name": "12-read",
+          "photoBounds": [
+            230,
+            190.5546875,
+            856.796875,
+            608.5546875
+          ],
+          "swatches": 4
+        },
+        {
+          "name": "12-stage",
+          "photoBounds": [
+            538.8671875,
+            119.359375,
+            1203.1796875,
+            562.3671875
+          ],
+          "swatches": 4
+        },
+        {
+          "name": "visuals-12-read-1440",
+          "photoBounds": [
+            310,
+            289.5546875,
+            1059.765625,
+            789.5546875
+          ],
+          "swatches": 9
+        },
+        {
+          "name": "visuals-12-stage-1280",
+          "photoBounds": [
+            538.8671875,
+            119.359375,
+            1203.1796875,
+            562.3671875
+          ],
+          "swatches": 4
+        },
+        {
+          "name": "visuals-12-stage-1920",
+          "photoBounds": [
+            808.3046875,
+            179.03125,
+            1804.78125,
+            843.5546875
+          ],
+          "swatches": 30
+        }
+      ]
+    },
+    "typography": [
+      {
+        "key": "visuals-3-stage-1280",
+        "parts": [
+          {
+            "name": "H1",
+            "text": "6주간의 검색 시간",
+            "px": 53.8,
+            "lines": [
+              91
+            ]
+          },
+          {
+            "name": "P",
+            "text": "가상 실험 · 주별 검색 시간의 중앙값",
+            "px": 25.6,
+            "lines": [
+              170
+            ]
+          }
+        ]
+      },
+      {
+        "key": "visuals-9-stage-1280",
+        "parts": [
+          {
+            "name": "link-name-0",
+            "text": "합의한 조건",
+            "px": 24,
+            "lines": [
+              37
+            ]
+          },
+          {
+            "name": "link-name-1",
+            "text": "완료 기준",
+            "px": 24,
+            "lines": [
+              466
+            ]
+          },
+          {
+            "name": "link-name-2",
+            "text": "결정 근거",
+            "px": 24,
+            "lines": [
+              466
+            ]
+          },
+          {
+            "name": "H1",
+            "text": "세 문서의 연결 예시",
+            "px": 43.8,
+            "lines": [
+              301
+            ]
+          }
+        ]
+      },
+      {
+        "key": "visuals-10-stage-1280",
+        "parts": [
+          {
+            "name": "H1",
+            "text": "기억에 남은 단서",
+            "px": 28.2,
+            "lines": [
+              204
+            ]
+          },
+          {
+            "name": "P",
+            "text": "제목은 잊어도누구와 이야기했는지는 기억나요.",
+            "px": 64,
+            "lines": [
+              276,
+              362
+            ]
+          },
+          {
+            "name": "P",
+            "text": "가상 인터뷰를 위해 쓴 예문",
+            "px": 21.8,
+            "lines": [
+              489
+            ]
+          }
+        ]
+      },
+      {
+        "key": "visuals-3-stage-1920",
+        "parts": [
+          {
+            "name": "H1",
+            "text": "6주간의 검색 시간",
+            "px": 80.6,
+            "lines": [
+              136
+            ]
+          },
+          {
+            "name": "P",
+            "text": "가상 실험 · 주별 검색 시간의 중앙값",
+            "px": 38.4,
+            "lines": [
+              255
+            ]
+          }
+        ]
+      },
+      {
+        "key": "visuals-9-stage-1920",
+        "parts": [
+          {
+            "name": "link-name-0",
+            "text": "합의한 조건",
+            "px": 36,
+            "lines": [
+              55
+            ]
+          },
+          {
+            "name": "link-name-1",
+            "text": "완료 기준",
+            "px": 36,
+            "lines": [
+              698
+            ]
+          },
+          {
+            "name": "link-name-2",
+            "text": "결정 근거",
+            "px": 36,
+            "lines": [
+              698
+            ]
+          },
+          {
+            "name": "H1",
+            "text": "세 문서의 연결 예시",
+            "px": 65.7,
+            "lines": [
+              451
+            ]
+          }
+        ]
+      },
+      {
+        "key": "visuals-10-stage-1920",
+        "parts": [
+          {
+            "name": "H1",
+            "text": "기억에 남은 단서",
+            "px": 42.2,
+            "lines": [
+              306
+            ]
+          },
+          {
+            "name": "P",
+            "text": "제목은 잊어도누구와 이야기했는지는 기억나요.",
+            "px": 96,
+            "lines": [
+              414,
+              544
+            ]
+          },
+          {
+            "name": "P",
+            "text": "가상 인터뷰를 위해 쓴 예문",
+            "px": 32.6,
+            "lines": [
+              733
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

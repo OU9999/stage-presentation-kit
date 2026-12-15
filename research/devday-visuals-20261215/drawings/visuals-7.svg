@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" data-material-kind="explanatory-reconstruction" data-stage-source="excalidraw" role="img" aria-labelledby="title desc" data-stage-theme="stage">
+<title id="title">팀 검색 도입 일정</title>
+<desc id="desc">3월 · 질문 수집, 4월 · 기준 설정, 5월 · 사내 시험, 6월 · 팀 공개</desc>
+<style>:root { --stage-canvas: #080808; --stage-panel: #1b1b1b; --stage-rule: #353535; --stage-muted: #a4a4a1; --stage-ink: #f6f6f4; --stage-action: #ff7a3d; --stage-link: #24a8ff; }</style>
+<rect x="0" y="0" width="1600" height="900" fill="var(--stage-canvas)" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<g data-node-id="node-0">
+<rect x="253.5" y="509" width="28" height="28" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="267.5" cy="523" rx="14" ry="14" fill="var(--stage-muted)" stroke="var(--stage-muted)" stroke-width="2" stroke-linejoin="round"/>
+<text data-observe-id="main-0" x="267.5" y="427.07080078125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="41" text-anchor="middle" fill="var(--stage-ink)">3월</text>
+<text data-observe-id="detail-0" x="267.5" y="630.880859375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="44" text-anchor="middle" fill="var(--stage-ink)">질문 수집</text>
+</g>
+<g data-node-id="node-1">
+<rect x="608.5" y="509" width="28" height="28" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="622.5" cy="523" rx="14" ry="14" fill="var(--stage-muted)" stroke="var(--stage-muted)" stroke-width="2" stroke-linejoin="round"/>
+<text data-observe-id="main-1" x="622.5" y="427.07080078125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="41" text-anchor="middle" fill="var(--stage-ink)">4월</text>
+<text data-observe-id="detail-1" x="622.5" y="630.880859375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="44" text-anchor="middle" fill="var(--stage-ink)">기준 설정</text>
+</g>
+<g data-node-id="node-2">
+<rect x="963.5" y="509" width="28" height="28" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="977.5" cy="523" rx="14" ry="14" fill="var(--stage-action)" stroke="var(--stage-action)" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="977.5" cy="523" rx="24" ry="24" fill="none" stroke="var(--stage-action)" stroke-width="2" stroke-linejoin="round"/>
+<text data-observe-id="main-2" x="977.5" y="427.07080078125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="41" text-anchor="middle" fill="var(--stage-action)">5월</text>
+<text data-observe-id="detail-2" x="977.5" y="630.880859375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="44" text-anchor="middle" fill="var(--stage-action)">사내 시험</text>
+</g>
+<g data-node-id="node-3">
+<rect x="1318.5" y="509" width="28" height="28" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="1332.5" cy="523" rx="14" ry="14" fill="var(--stage-muted)" stroke="var(--stage-muted)" stroke-width="2" stroke-linejoin="round"/>
+<text data-observe-id="main-3" x="1332.5" y="427.07080078125" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="41" text-anchor="middle" fill="var(--stage-ink)">6월</text>
+<text data-observe-id="detail-3" x="1332.5" y="630.880859375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="44" text-anchor="middle" fill="var(--stage-ink)">팀 공개</text>
+</g>
+<path data-edge-id="connection-0" data-from="node-0" data-to="node-1" data-from-port="east" data-to-port="west" d="M281.5 523L608.5 523" fill="none" stroke="var(--stage-muted)" stroke-width="2.5" stroke-linejoin="round"/>
+<path data-edge-id="connection-1" data-from="node-1" data-to="node-2" data-from-port="east" data-to-port="west" d="M636.5 523L963.5 523" fill="none" stroke="var(--stage-muted)" stroke-width="2.5" stroke-linejoin="round"/>
+<path data-edge-id="connection-2" data-from="node-2" data-to="node-3" data-from-port="east" data-to-port="west" d="M991.5 523L1318.5 523" fill="none" stroke="var(--stage-muted)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

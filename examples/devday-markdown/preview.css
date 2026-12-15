@@ -56,80 +56,80 @@ article:not(.expanded) .graph text[data-observe-id="plan-name"] { transform:tran
 .focus .value { color:var(--action); font-weight:600 }
 
 /* Common baseline. The accent edge is inside the measured height, even on a short bar. */
-:is([data-chart=columns],[data-chart=stripes]) .plot {
+:is(article[data-chart=columns],article[data-chart=stripes]) .plot {
   display:grid; position:relative; grid-template-columns:repeat(var(--count),1fr); align-items:end
 }
-:is([data-chart=columns],[data-chart=stripes]) .plot::after {
+:is(article[data-chart=columns],article[data-chart=stripes]) .plot::after {
   content:""; position:absolute; background:var(--muted); height:.1cqw; inset:auto 0 0
 }
-:is([data-chart=columns],[data-chart=stripes]) .bar {
+:is(article[data-chart=columns],article[data-chart=stripes]) .bar {
   height:var(--length); position:relative; justify-self:center; display:flex; justify-content:center
 }
-:is([data-chart=columns],[data-chart=stripes]) .value { position:absolute; bottom:calc(100% + 1cqw) }
-:is([data-chart=columns],[data-chart=stripes]) .label {
+:is(article[data-chart=columns],article[data-chart=stripes]) .value { position:absolute; bottom:calc(100% + 1cqw) }
+:is(article[data-chart=columns],article[data-chart=stripes]) .label {
   position:absolute; width:calc(52cqw / var(--count)); text-align:center; top:calc(100% + 1.35cqw)
 }
-[data-chart=columns] .chart header { display:flex; flex-flow:row wrap; align-items:baseline }
-[data-chart=columns] .chart h1 { order:-1; flex-basis:100% }
-[data-chart=columns] .chart h1 { margin-bottom:1.3cqw }
-[data-chart=columns] .chart header .total { font-size:2.17cqw; font-weight:510; white-space:nowrap }
-[data-chart=columns] .total::before { content:"·"; margin:0 .65cqw; color:var(--muted) }
-[data-chart=columns] .total small { font-size:1em; margin:0 }
-[data-chart=columns] .plot { height:19cqw; margin-top:1cqw }
-[data-chart=columns] .bar { width:min(10cqw, 65%); background:var(--panel); border-radius:.35cqw .35cqw 0 0;
+article[data-chart=columns] .chart header { display:flex; flex-flow:row wrap; align-items:baseline }
+article[data-chart=columns] .chart h1 { order:-1; flex-basis:100% }
+article[data-chart=columns] .chart h1 { margin-bottom:1.3cqw }
+article[data-chart=columns] .chart header .total { font-size:2.17cqw; font-weight:510; white-space:nowrap }
+article[data-chart=columns] .total::before { content:"·"; margin:0 .65cqw; color:var(--muted) }
+article[data-chart=columns] .total small { font-size:1em; margin:0 }
+article[data-chart=columns] .plot { height:19cqw; margin-top:1cqw }
+article[data-chart=columns] .bar { width:min(10cqw, 65%); background:var(--panel); border-radius:.35cqw .35cqw 0 0;
   box-shadow:inset 0 0 0 .16cqw var(--rule) }
-[data-chart=columns] .bar::before { content:""; position:absolute; inset:0 0 auto; height:.115cqw;
+article[data-chart=columns] .bar::before { content:""; position:absolute; inset:0 0 auto; height:.115cqw;
   border-radius:.35cqw .35cqw 0 0; background:var(--muted) }
-[data-chart=columns] .focus { background:var(--rule) }
-[data-chart=columns] .focus::before { height:.42cqw; background:var(--action) }
-[data-chart=columns] .bar:not(.focus) .label { color:var(--muted); font-weight:510; font-size:1.8cqw }
-[data-chart=columns] .focus .label { font-weight:550 }
+article[data-chart=columns] .focus { background:var(--rule) }
+article[data-chart=columns] .focus::before { height:.42cqw; background:var(--action) }
+article[data-chart=columns] .bar:not(.focus) .label { color:var(--muted); font-weight:510; font-size:1.8cqw }
+article[data-chart=columns] .focus .label { font-weight:550 }
 
 /* Horizontals share a starting point. Each duration sits at its measured end. */
-[data-chart=rows] .chart { display:flex; flex-direction:column; justify-content:center; gap:5.5cqw }
-[data-chart=rows] .chart header { display:grid; width:100%; grid-template-columns:1fr auto; align-items:center }
-[data-chart=rows] .chart header p { grid-area:2/1; margin-top:.7cqw }
-[data-chart=rows] .total { grid-area:1/2/3; font-size:3.25cqw; color:var(--muted) }
-[data-chart=rows] .plot { width:100%; display:grid; gap:3.2cqw }
-[data-chart=rows] .bar { display:flex; align-items:center }
-[data-chart=rows] .label { width:21cqw; font-size:2.13cqw }
-[data-chart=rows] .bar::before { content:""; order:1; width:calc(var(--length) * .66); height:1.05cqw;
+article[data-chart=rows] .chart { display:flex; flex-direction:column; justify-content:center; gap:5.5cqw }
+article[data-chart=rows] .chart header { display:grid; width:100%; grid-template-columns:1fr auto; align-items:center }
+article[data-chart=rows] .chart header p { grid-area:2/1; margin-top:.7cqw }
+article[data-chart=rows] .total { grid-area:1/2/3; font-size:3.25cqw; color:var(--muted) }
+article[data-chart=rows] .plot { width:100%; display:grid; gap:3.2cqw }
+article[data-chart=rows] .bar { display:flex; align-items:center }
+article[data-chart=rows] .label { width:21cqw; font-size:2.13cqw }
+article[data-chart=rows] .bar::before { content:""; order:1; width:calc(var(--length) * .66); height:1.05cqw;
   background:var(--muted); border-radius:.18cqw }
-[data-chart=rows] .bar.focus::before { background:var(--action); height:1.38cqw }
-[data-chart=rows] .value { order:2; margin-left:1.3cqw; font-size:2.05cqw }
+article[data-chart=rows] .bar.focus::before { background:var(--action); height:1.38cqw }
+article[data-chart=rows] .value { order:2; margin-left:1.3cqw; font-size:2.05cqw }
 
 /* One revolution is the full budget. Labels sit just outside their sector centres. */
-[data-chart=clock] .chart { display:flex; justify-content:center }
-[data-chart=clock] .chart header { align-items:center; text-align:center; max-width:26cqw }
-[data-chart=clock] .chart h1 { font-size:2.7cqw }
-[data-chart=clock] .total { order:1; font-size:6.8cqw; margin:.65cqw 0 1cqw; letter-spacing:-.055em }
-[data-chart=clock] .total small { font-size:.54em }
-[data-chart=clock] .chart header p { order:2; font-size:1.65cqw }
-[data-chart=clock] .plot { position:absolute; inset:0 }
-[data-chart=clock] .segment { display:block; width:37cqw; height:37cqw; top:50%; left:50%;
+article[data-chart=clock] .chart { display:flex; justify-content:center }
+article[data-chart=clock] .chart header { align-items:center; text-align:center; max-width:26cqw }
+article[data-chart=clock] .chart h1 { font-size:2.7cqw }
+article[data-chart=clock] .total { order:1; font-size:6.8cqw; margin:.65cqw 0 1cqw; letter-spacing:-.055em }
+article[data-chart=clock] .total small { font-size:.54em }
+article[data-chart=clock] .chart header p { order:2; font-size:1.65cqw }
+article[data-chart=clock] .plot { position:absolute; inset:0 }
+article[data-chart=clock] .segment { display:block; width:37cqw; height:37cqw; top:50%; left:50%;
   transform:translate(-50%,-50%); color:var(--muted); stroke-width:2.5 }
-[data-chart=clock] .focus .segment { color:var(--action); stroke-width:4.5 }
-[data-chart=clock] .bar span { position:absolute; top:calc(50% + var(--y)); max-width:25cqw }
-[data-chart=clock] [data-side=right] span { left:calc(50% + var(--x)) }
-[data-chart=clock] [data-side=left] span { right:calc(50% - var(--x)); text-align:right }
-[data-chart=clock] .label { color:var(--muted); margin-top:.5cqw; font-size:1.95cqw }
-[data-chart=clock] .focus .label { color:var(--ink) }
-[data-chart=clock] .value { transform:translateY(-100%); font-size:2.75cqw }
+article[data-chart=clock] .focus .segment { color:var(--action); stroke-width:4.5 }
+article[data-chart=clock] .bar span { position:absolute; top:calc(50% + var(--y)); max-width:25cqw }
+article[data-chart=clock] [data-side=right] span { left:calc(50% + var(--x)) }
+article[data-chart=clock] [data-side=left] span { right:calc(50% - var(--x)); text-align:right }
+article[data-chart=clock] .label { color:var(--muted); margin-top:.5cqw; font-size:1.95cqw }
+article[data-chart=clock] .focus .label { color:var(--ink) }
+article[data-chart=clock] .value { transform:translateY(-100%); font-size:2.75cqw }
 
 /* Rejected draft, only shown on request for comparison. */
-[data-chart=stripes] .chart { grid-template-columns:34cqw 54cqw; padding:0 6cqw }
-[data-chart=stripes] .chart header { padding-left:1.1cqw }
-[data-chart=stripes] .chart h1 { font-size:3.65cqw; line-height:1.3; font-weight:470; margin:.62cqw 0 1.65cqw }
-[data-chart=stripes] .total { font-size:9.25cqw; letter-spacing:-.065em; line-height:1; font-weight:445 }
-[data-chart=stripes] .total small { letter-spacing:-.025em; font-size:3.9cqw; margin-left:.95cqw }
-[data-chart=stripes] .plot { height:25.75cqw; margin-top:3.15cqw }
-[data-chart=stripes] .bar { width:8.6cqw; color:var(--muted) }
-[data-chart=stripes] .value { top:-3.65cqw; bottom:auto; color:var(--ink); font-weight:520; font-size:2.3cqw }
-[data-chart=stripes] .focus,[data-chart=stripes] .focus .value { color:var(--action) }
-[data-chart=stripes] .label { width:13.2cqw; font-size:1.72cqw; color:var(--ink) }
-[data-chart=stripes] .short .value { font-size:2.9cqw; top:-4.5cqw }
-[data-chart=stripes] .short .label { color:var(--action); font-weight:550 }
-[data-chart=stripes] .lines { width:100%; height:100%; display:flex; flex-direction:column; justify-content:space-between; padding-bottom:.34cqw }
+article[data-chart=stripes] .chart { grid-template-columns:34cqw 54cqw; padding:0 6cqw }
+article[data-chart=stripes] .chart header { padding-left:1.1cqw }
+article[data-chart=stripes] .chart h1 { font-size:3.65cqw; line-height:1.3; font-weight:470; margin:.62cqw 0 1.65cqw }
+article[data-chart=stripes] .total { font-size:9.25cqw; letter-spacing:-.065em; line-height:1; font-weight:445 }
+article[data-chart=stripes] .total small { letter-spacing:-.025em; font-size:3.9cqw; margin-left:.95cqw }
+article[data-chart=stripes] .plot { height:25.75cqw; margin-top:3.15cqw }
+article[data-chart=stripes] .bar { width:8.6cqw; color:var(--muted) }
+article[data-chart=stripes] .value { top:-3.65cqw; bottom:auto; color:var(--ink); font-weight:520; font-size:2.3cqw }
+article[data-chart=stripes] .focus,article[data-chart=stripes] .focus .value { color:var(--action) }
+article[data-chart=stripes] .label { width:13.2cqw; font-size:1.72cqw; color:var(--ink) }
+article[data-chart=stripes] .short .value { font-size:2.9cqw; top:-4.5cqw }
+article[data-chart=stripes] .short .label { color:var(--action); font-weight:550 }
+article[data-chart=stripes] .lines { width:100%; height:100%; display:flex; flex-direction:column; justify-content:space-between; padding-bottom:.34cqw }
 .lines i { background:currentColor; width:100%; border-radius:1cqw }
 @media(max-width:680px) {
   footer:has(.charts:not([hidden])) .kind { display:none }
