@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>DevDay 2026 · 24장 디자인 비교</title>
+<style>
+@font-face{font-family:P;src:url('../markdown/PretendardVariable.woff2');font-weight:100 900}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 3.8vw 40px;max-width:1840px;background:#0e0e10;color:#fff;
+ font:420 16px/1.5 P,sans-serif;letter-spacing:-.012em;word-break:keep-all;color-scheme:dark}
+header,nav,.switch,.lead,figcaption,.more,.step{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header,figcaption,.lead,.more{justify-content:space-between}
+header{padding:24px 0;border-bottom:1px solid #333;font-size:17px}
+header strong{font-weight:540}a,button{color:#bfbfc4;font:inherit;letter-spacing:inherit;text-decoration:none;cursor:pointer}
+button{background:none;border:none;min-height:40px;padding:0 12px;border-radius:7px;white-space:nowrap}
+a:hover,button:hover{color:white}a:focus-visible,button:focus-visible{outline:2px solid #319cff}
+button[aria-pressed=true]{background:#2e2e32;color:#fff}
+header nav a:last-child,.live{color:#fff}
+.lead{margin:30px 0 22px}
+h1{margin:0;font-size:clamp(30px,3.1vw,52px);font-weight:510;line-height:1.2;letter-spacing:-.025em}
+.switch{gap:3px}.switch button{font-size:15px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.65vw}
+figure{margin:0}figcaption{color:#acacb1;margin-bottom:10px;font-size:15px}
+figure a,.live{color:white}.frame{display:grid;place-items:center;width:100%;aspect-ratio:16/9;background:#000;outline:1px solid #333}
+img{display:block;width:100%;height:100%;object-fit:contain}
+[hidden]{display:none!important}
+p{font-size:clamp(16px,1.25vw,21px);font-weight:410;max-width:38em;margin:16px 0 0;line-height:1.55;text-wrap:pretty;color:#bfbfc4}
+figure:last-child p{color:white}
+.more{margin-top:24px;border-top:1px solid #333;padding-top:20px}
+.step{gap:4px}.step button{font-size:20px}.step output{font-variant-numeric:tabular-nums;color:#acacb1}
+#list{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+#list button{display:flex;align-items:center;gap:9px;font-size:16px}
+#list span{font-variant-numeric:tabular-nums;color:#898990;font-size:14px}
+#list button[aria-pressed=true] span{color:#58acff}
+footer{color:#acacb1;margin-top:24px;font-size:14px}
+footer a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:810px){
+ body{padding-inline:18px}header{padding:16px 0;font-size:15px;gap:8px}
+ .lead{margin:20px 0 16px;gap:12px}main{grid-template-columns:1fr;gap:22px}
+ .more{gap:8px}button{padding:0 9px}p{margin-top:10px}#list button{font-size:15px}
+ nav{gap:12px}.switch button{font-size:14px}#list{gap:2px}
+}
+</style>
+<header>
+  <strong>DevDay 2026　/　디자인 비교</strong>
+  <nav><a href="../tone/">색과 글자 연구</a><a href="../personal/#visuals/1/board">개인 스타일</a><a href="../markdown/#visuals/1/board">새 발표 전체 보기 ↗</a></nav>
+</header>
+<div class="lead">
+  <h1></h1>
+  <nav class="switch" aria-label="왼쪽 화면"><button data-left="ref">공식 무대</button><button data-left="old">변경 전</button><button data-left="r1">1차 시안</button></nav>
+</div>
+<main>
+  <figure>
+    <figcaption><span id="label"></span><a id="link" target="_blank" rel="noopener"></a></figcaption>
+    <a class="frame" id="left" target="_blank" rel="noopener"><img alt=""><span hidden>영상에서 장면 열기 ↗</span></a>
+    <p id="note"></p>
+  </figure>
+  <figure>
+    <figcaption><span id="title"></span><a class="live">발표에서 열기 ↗</a></figcaption>
+    <a class="frame" id="right" target="_blank" rel="noopener"><img alt=""></a>
+    <p id="reason"></p>
+  </figure>
+</main>
+<div class="more">
+  <nav class="switch" id="groups" aria-label="원고"></nav>
+  <nav class="switch" id="phases" aria-label="전후 비교 단계" hidden><button>축과 범례</button><button>이전</button><button>이후</button></nav>
+  <div class="step"><button id="prev" aria-label="이전 장">←</button><output></output><button id="next" aria-label="다음 장">→</button></div>
+</div>
+<nav id="list" aria-label="장 선택"></nav>
+<footer>같은 Markdown으로 만든 24장 · 1280 × 720 실측 화면 · <a href="board.png" target="_blank">12장 한눈에 보기</a> · <a href="../markdown/#visuals/9/source">원고와 도식 다운로드</a></footer>
+<script>
+const {scenes,refs}=/*report*/;
+const q=s=>document.querySelector(s);
+const decks={visuals:'시각자료',study:'위키 스터디',launch:'제품 시연',limits:'경계 사례'};
+let index, mode='ref', phase=2;
+function move(i){location.hash=scenes[(i+scenes.length)%scenes.length].id}
+function add(parent,key,name,n){
+  const el=document.createElement('button');
+  if(n){const num=document.createElement('span');num.textContent=n.padStart(2,'0');el.append(num)}
+  el.append(name);el.dataset.key=key;el.onclick=()=>move(scenes.findIndex(s=>s.deck===key||s.id===key));
+  q(parent).append(el)
+}
+for(const [id,name] of Object.entries(decks))add('#groups',id,name);
+for(const s of scenes)add('#list',s.id,s.title,s.no);
+function paint(){
+ const s=scenes[index], paired=s.id==='visuals-5';
+ if(mode==='old'&&!s.old||mode==='r1'&&!s.first)mode='ref';
+ const ref=refs[paired?['k1580','k1585','k1595'][phase]:s.ref];
+ q('h1').textContent=s.title;
+ q('#title').textContent=decks[s.deck]+' '+s.no.padStart(2,'0')+'　/　DevDay';
+ q('.live').href='../markdown/#'+s.deck+'/'+s.no+'/stage';
+ const right=paired&&phase<2?['phase-axes','phase-before'][phase]:s.id;
+ q('#right img').src=q('#right').href=right+'.png';
+ q('#right img').alt=s.title+' · 교정 판';
+ const src=mode==='ref'?ref.src:mode+'-'+s.id+'.png';
+ q('#left img').hidden=!src;q('#left span').hidden=!!src;
+ if(src)q('#left img').src=src;
+ q('#left').href=src||ref.href;
+ q('#label').textContent=mode==='ref'?ref.label:mode==='old'?'같은 원고　/　변경 전':'같은 원고　/　1차 시안';
+ q('#left img').alt=q('#label').textContent;
+ q('#link').textContent=mode==='ref'?'원본 영상 ↗':'원본 크기 ↗';
+ q('#link').href=mode==='ref'?ref.href:src;
+ q('#note').textContent=mode==='ref'?s.note:mode==='old'?'이전 개인 스타일로 만든 같은 원고다. 강조가 처음 보이는 곳과 그다음에 읽히는 곳을 비교한다.':'첫 구현 후 실제 발표 크기에서 선의 끝점, 색의 면적과 라벨의 위치를 다시 검토했다.';
+ q('#reason').textContent=s.reason;
+ q('output').textContent=(index+1)+' / '+scenes.length;
+ for(const btn of document.querySelectorAll('[data-left]')){
+   btn.hidden=btn.dataset.left==='r1'&&!s.first||btn.dataset.left==='old'&&!s.old;
+   btn.setAttribute('aria-pressed',mode===btn.dataset.left)
+ }
+ for(const btn of document.querySelectorAll('[data-key]')){
+   if(btn.parentElement.id==='list')btn.hidden=!btn.dataset.key.startsWith(s.deck+'-');
+   btn.setAttribute('aria-pressed',[s.deck,s.id].includes(btn.dataset.key))
+ }
+ q('#phases').hidden=!paired||mode!=='ref';
+ [...q('#phases').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===phase))
+}
+function load(){
+ index=scenes.findIndex(s=>s.id===location.hash.slice(1));
+ if(index<0)index=1;
+ phase=2;paint()
+}
+for(const b of document.querySelectorAll('[data-left]'))b.onclick=()=>{mode=b.dataset.left;phase=2;paint()};
+[...q('#phases').children].forEach((b,i)=>b.onclick=()=>{phase=i;paint()});
+q('#prev').onclick=()=>move(index-1);q('#next').onclick=()=>move(index+1);
+addEventListener('keydown',e=>{if(!e.metaKey&&!e.altKey&&!e.ctrlKey&&['ArrowLeft','ArrowRight'].includes(e.key))move(index+(e.key==='ArrowLeft'?-1:1))});
+addEventListener('hashchange',load);load()
+</script>
+</html>

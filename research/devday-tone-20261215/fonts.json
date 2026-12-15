@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-15",
+  "browser": "Ego Lite 0.6.4.33 on macOS",
+  "method": "CSS.getPlatformFontsForNode + getComputedStyle",
+  "device": "1920x940 DPR 2",
+  "site": "https://openai.com/devday/2026/",
+  "language": "ko",
+  "web": [
+    {
+      "selector": "main h2",
+      "fonts": [
+        {
+          "familyName": "OpenAI Sans Hangul Variable",
+          "postScriptName": "OpenAISansHangulVariable-Medium",
+          "isCustomFont": true,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "OpenAI Sans Medium",
+          "postScriptName": "OpenAISans-Medium",
+          "isCustomFont": true,
+          "glyphCount": 14
+        }
+      ],
+      "styles": {
+        "role": "H2",
+        "family": "\"OpenAI Sans\", \"OpenAI Sans Variable Scripts\", sans-serif",
+        "weight": "500",
+        "space": "-0.3px",
+        "size": "30px",
+        "width": 1920
+      }
+    },
+    {
+      "selector": "main h3",
+      "fonts": [
+        {
+          "familyName": "OpenAI Sans Hangul Variable",
+          "postScriptName": "OpenAISansHangulVariable-Medium",
+          "isCustomFont": true,
+          "glyphCount": 6
+        },
+        {
+          "familyName": "OpenAI Sans Medium",
+          "postScriptName": "OpenAISans-Medium",
+          "isCustomFont": true,
+          "glyphCount": 1
+        }
+      ],
+      "styles": {
+        "role": "H3",
+        "family": "\"OpenAI Sans\", \"OpenAI Sans Variable Scripts\", sans-serif",
+        "weight": "500",
+        "space": "-0.22px",
+        "size": "22px",
+        "width": 1920
+      }
+    },
+    {
+      "selector": "main p",
+      "fonts": [
+        {
+          "familyName": "OpenAI Sans Hangul Variable",
+          "postScriptName": "OpenAISansHangulVariable-Regular",
+          "isCustomFont": true,
+          "glyphCount": 86
+        },
+        {
+          "familyName": "OpenAI Sans",
+          "postScriptName": "OpenAISans-Regular",
+          "isCustomFont": true,
+          "glyphCount": 36
+        }
+      ],
+      "styles": {
+        "role": "P",
+        "family": "\"OpenAI Sans\", \"OpenAI Sans Variable Scripts\", sans-serif",
+        "weight": "400",
+        "space": "-0.17px",
+        "size": "17px",
+        "width": 1920
+      }
+    }
+  ],
+  "gallery": "http://127.0.0.1:4322/markdown/#visuals/2/stage",
+  "example": [
+    {
+      "selector": "article:not([hidden]) .stage h1",
+      "fonts": [
+        {
+          "familyName": "Apple SD Gothic Neo",
+          "postScriptName": "AppleSDGothicNeo-Medium",
+          "isCustomFont": false,
+          "glyphCount": 7
+        },
+        {
+          "familyName": ".SF NS",
+          "postScriptName": ".SFNS-Regular_wdth_opsz39DCCC_GRAD_wght1E00000",
+          "isCustomFont": false,
+          "glyphCount": 2
+        }
+      ],
+      "styles": {
+        "role": "H1",
+        "family": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "weight": "480",
+        "space": "-2.60382px",
+        "size": "57.8626px",
+        "width": 1920
+      }
+    },
+    {
+      "selector": "article:not([hidden]) .stage .value",
+      "fonts": [
+        {
+          "familyName": ".SF NS",
+          "postScriptName": ".SFNS-Regular_wdth_opsz1F7EAB_GRAD_wght2580000",
+          "isCustomFont": false,
+          "glyphCount": 2
+        },
+        {
+          "familyName": "Apple SD Gothic Neo",
+          "postScriptName": "AppleSDGothicNeo-SemiBold",
+          "isCustomFont": false,
+          "glyphCount": 1
+        }
+      ],
+      "styles": {
+        "role": "SPAN",
+        "family": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "weight": "600",
+        "space": "-0.944844px",
+        "size": "31.4948px",
+        "width": 1920
+      }
+    },
+    {
+      "selector": "article:not([hidden]) .stage .label",
+      "fonts": [
+        {
+          "familyName": "Apple SD Gothic Neo",
+          "postScriptName": "AppleSDGothicNeo-SemiBold",
+          "isCustomFont": false,
+          "glyphCount": 3
+        }
+      ],
+      "styles": {
+        "role": "SPAN",
+        "family": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "weight": "550",
+        "space": "-0.897236px",
+        "size": "25.6353px",
+        "width": 1920
+      }
+    },
+    {
+      "selector": "article:not([hidden]) .stage header p",
+      "fonts": [
+        {
+          "familyName": ".SF NS",
+          "postScriptName": ".SFNS-Regular_wdth_opsz1A5E21_GRAD_wght",
+          "isCustomFont": false,
+          "glyphCount": 9
+        },
+        {
+          "familyName": "Apple SD Gothic Neo",
+          "postScriptName": "AppleSDGothicNeo-Regular",
+          "isCustomFont": false,
+          "glyphCount": 10
+        }
+      ],
+      "styles": {
+        "role": "P",
+        "family": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", sans-serif",
+        "weight": "400",
+        "space": "-0.659194px",
+        "size": "26.3678px",
+        "width": 1920
+      }
+    }
+  ]
+}

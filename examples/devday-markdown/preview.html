@@ -22,6 +22,7 @@
   <footer>
     <div>
       <span class="kind"></span><button class="detail" hidden>설명 보기</button>
+      <button class="reveal" hidden></button>
       <div class="charts" role="group" aria-label="차트 비교" hidden>
         <button data-plot="columns">세로</button><button data-plot="rows">가로</button>
         <button data-plot="clock">시간 비중</button><button data-plot="stripes">기존</button>
@@ -43,6 +44,11 @@
     function go(deck, page, view, style = chart) {
       location.hash = [deck, page, view, style].join('/');
     }
+    // Start complete. Rehearse the two observations on demand, without a timer.
+    function reveal(phase) {
+      active.dataset.phase = phase;
+      get('.reveal').textContent = { axes:'이전 값 표시', before:'이후 값 표시', both:'축부터 보기' }[phase];
+    }
     function show() {
       const [deck, page, view, style] = location.hash.slice(1).split('/');
       chart = all('[data-plot]').some(b => b.dataset.plot === style) ? style : 'columns';
@@ -58,6 +64,7 @@
       all('article').forEach(s => {
         s.dataset.chart = s.dataset.kind === 'chart' ? chart : 'columns';
         s.dataset.caption = s.dataset.number.padStart(2, '0') + '　' + labels[s.dataset.kind];
+        delete s.dataset.phase;
         s.hidden = mode === 'board' ? !slides.includes(s) : s !== active;
         s.classList.toggle('expanded', s.dataset.kind === 'graph' && ['visuals','custom'].includes(id));
         s.tabIndex = mode === 'board' ? 0 : -1;
@@ -67,6 +74,10 @@
       all('[data-id]').forEach(b => b.setAttribute('aria-pressed', b.dataset.id === id));
       all('[data-mode]').forEach(b => b.setAttribute('aria-pressed', b.dataset.mode === mode));
       get('.kind').textContent = mode === 'board' ? slides.length + '장' : labels[active.dataset.kind];
+      const staged = document.documentElement.dataset.style === 'devday' &&
+        mode === 'stage' && active.dataset.kind === 'paired';
+      get('.reveal').hidden = !staged;
+      if (staged) reveal('both');
       get('.charts').hidden = !(mode === 'stage' && active.dataset.kind === 'chart');
       all('[data-plot]').forEach(b => b.setAttribute('aria-pressed', b.dataset.plot === chart));
       get('.detail').hidden = !(mode === 'stage' && active.dataset.kind === 'graph');
@@ -105,6 +116,7 @@
     all('[data-plot]').forEach(b => b.onclick = () => go(id, number, mode, b.dataset.plot));
     get('.prev').onclick = () => step(-1);
     get('.next').onclick = () => step(1);
+    get('.reveal').onclick = () => reveal({ both:'axes', axes:'before', before:'both' }[active.dataset.phase]);
     get('.detail').onclick = event => {
       const open = active.classList.toggle('expanded');
       event.currentTarget.textContent = open ? '설명 숨기기' : '설명 보기';

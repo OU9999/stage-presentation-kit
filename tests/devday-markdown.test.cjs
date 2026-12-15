@@ -7,6 +7,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const { parseDocument } = require('../lib/index.cjs');
 const { renderExcalidraw } = require('../lib/excalidraw.cjs');
+const { renderDrawing, palette } = require('../examples/devday-markdown/devday.cjs');
 const { build, compile, layout, diagram } = require('../examples/devday-markdown/build.cjs');
 
 const source = id => fs.readFileSync(path.join(__dirname, '../examples/devday-markdown', id, 'slides.md'), 'utf8');
@@ -159,27 +160,75 @@ test('alternate data uses a zero baseline and preserves increases, decreases and
   assert.doesNotMatch(columns, /class="total"|class="sum"/);
 });
 
-test('the timeline and the process are editable and their line endpoints stay bound', () => {
-  const files = new Map();
-  compile(visuals, 'gallery', (key,bytes) => files.set(key,bytes));
-  for (const [index,count,head] of [[7,3,null],[8,2,'arrow'],[9,3,null]]) {
-    const bytes = files.get('gallery-' + index + '.excalidraw');
-    assert.deepEqual(renderExcalidraw(bytes), files.get('gallery-' + index + '.svg'));
-    const { elements } = JSON.parse(bytes);
-    const edges = elements.filter(e => e.type === 'arrow');
-    assert.equal(edges.length, count);
-    for (const edge of edges) {
-      assert.equal(edge.endArrowhead, head);
-      assert.ok(edge.startBinding && edge.endBinding);
-      if (index === 9) continue;
-      const a = elements.find(e => e.id === edge.startBinding.elementId);
-      const b = elements.find(e => e.id === edge.endBinding.elementId);
-      assert.equal(a.x + a.width, edge.x);
-      assert.equal(b.x, edge.x + edge.points.at(-1)[0]);
-      assert.equal(a.y + a.height / 2, edge.y);
-      assert.equal(b.y + b.height / 2, edge.y);
+for (const [style, render] of [['personal', renderExcalidraw], ['devday', renderDrawing]]) {
+  test(style + ' exports are editable and their line endpoints stay bound', () => {
+    const files = new Map();
+    compile(visuals, 'gallery', (key,bytes) => files.set(key,bytes), style);
+    for (const [index,count,head] of [[7,3,null],[8,2,'arrow'],[9,3,null]]) {
+      const bytes = files.get('gallery-' + index + '.excalidraw');
+      assert.deepEqual(render(bytes), files.get('gallery-' + index + '.svg'));
+      const { elements } = JSON.parse(bytes);
+      const edges = elements.filter(e => e.type === 'arrow');
+      assert.equal(edges.length, count);
+      for (const edge of edges) {
+        assert.equal(edge.endArrowhead, head);
+        assert.ok(edge.startBinding && edge.endBinding);
+        if (index === 9) continue;
+        const a = elements.find(e => e.id === edge.startBinding.elementId);
+        const b = elements.find(e => e.id === edge.endBinding.elementId);
+        assert.equal(a.x + a.width, edge.x);
+        assert.equal(b.x, edge.x + edge.points.at(-1)[0]);
+        assert.equal(a.y + a.height / 2, edge.y);
+        assert.equal(b.y + b.height / 2, edge.y);
+      }
     }
+  });
+}
+
+test('DevDay presentation colors never alter personal drawing policy or accept undeclared paints', () => {
+  const { bytes, svg } = diagram('관계', specs(relation)[0], 'devday');
+  assert.throws(() => renderExcalidraw(bytes), /색|팔레트/);
+  assert.ok(svg.includes(palette.purple));
+  assert.ok(!JSON.parse(bytes).elements.some(e => e.type === 'line'));
+  const alternate = JSON.parse(bytes);
+  const disc = alternate.elements.find(e => e.id === 'source-disc');
+  disc.backgroundColor = '#ababab';
+  assert.throws(() => renderDrawing(JSON.stringify(alternate)), /팔레트/);
+  disc.backgroundColor = palette.action;
+  disc.width = 400;
+  assert.throws(() => renderDrawing(JSON.stringify(alternate)), /작은 원/);
+  assert.throws(() => compile(study,'study',null,'unknown'), /스타일/);
+});
+
+test('DevDay ties color to the selected cell and duration, not to the example text', () => {
+  const md = visuals.split('\n---\n')[6];
+  for (const [markup, selected, other] of [[md,'detail-2','main-2'],
+    [md.replace('5월 | **사내 시험**','**5월** | 사내 시험'),'main-2','detail-2']]) {
+    const files = new Map();
+    compile(markup,'timeline',(k,v) => files.set(k,v));
+    const { elements } = JSON.parse(files.get('timeline-1.excalidraw'));
+    assert.equal(elements.find(e => e.id === selected).strokeColor, palette.action);
+    assert.equal(elements.find(e => e.id === other).strokeColor, palette.ink);
+    assert.ok(elements.filter(e => e.type === 'arrow').every(e => e.strokeColor === palette.muted));
   }
+  assert.match(compile(launch.split('\n---\n').at(-1),'time'), /bar focus short/);
+  assert.doesNotMatch(compile(time,'time'), /bar focus short/);
+  const neutral = diagram('관계', specs(relation.replace('**현재 계획**','현재 계획'))[0],'devday');
+  const nodes = JSON.parse(neutral.bytes).elements.filter(e => e.type === 'ellipse');
+  assert.deepEqual(nodes.map(n => n.width),[30,30,30]);
+});
+
+test('personal builds keep the original palette, ornament, drawings and font stack', t => {
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), 'devday-personal-'));
+  t.after(() => fs.rmSync(out, {recursive:true,force:true}));
+  build(out, undefined, 'personal');
+  const doc = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
+  assert.match(doc, /data-style="personal"/);
+  assert.doesNotMatch(doc, /PretendardVariable/);
+  assert.ok(!fs.existsSync(path.join(out, 'PretendardVariable.woff2')));
+  const original = fs.readFileSync(path.join(out, 'study-2.excalidraw'));
+  assert.deepEqual(renderExcalidraw(original), fs.readFileSync(path.join(out,'study-2.svg')));
+  assert.ok(JSON.parse(original).elements.some(e => e.type === 'line'));
 });
 
 test('a separate manuscript can be built and non-library images are refused', t => {
@@ -202,7 +251,7 @@ test('two separate builds have identical HTML, source copies and editable drawin
   t.after(() => fs.rmSync(root, { recursive: true, force: true }));
   const dirs = ['first', 'second'].map(name => path.join(root, name));
   dirs.forEach(dir => build(dir));
-  const files = ['index.html', 'study.md', 'launch.md', 'limits.md', 'visuals.md', 'photos/write.jpg',
+  const files = ['index.html', 'PretendardVariable.woff2', 'OFL.txt', 'study.md', 'launch.md', 'limits.md', 'visuals.md', 'photos/write.jpg',
     ...['study-2','launch-2','visuals-7','visuals-8','visuals-9'].flatMap(name => [name+'.svg',name+'.excalidraw'])];
   for (const dir of dirs) {
     const built = fs.readdirSync(dir, {recursive:true}).filter(name => fs.statSync(path.join(dir,name)).isFile());

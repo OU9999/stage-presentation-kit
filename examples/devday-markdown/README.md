@@ -2,22 +2,32 @@
 
 [시각자료 12종](visuals/slides.md)과 짧은 원고 세 벌을 같은 규칙으로 그립니다. 저장소의 Markdown 파서와 Excalidraw 렌더러를 사용합니다. 빌드와 보기에는 모델 호출이나 API 키가 필요 없습니다. 이 실험은 별도로 실행하며 기존 발표 빌드는 그대로 유지합니다.
 
-[![시각자료 12종 미리보기](../../research/devday-visuals-20261215/frames/board.png)](../../research/devday-visuals-20261215/README.md)
+[![시각자료 12종 미리보기](../../research/devday-style-20261215/frames/board.png)](../../research/devday-style-20261215/README.md)
+
+## 한 원고에 두 가지 스타일
+
+기본값 `devday`는 [무대 장면 조사](../../research/devday-tone-20261215/README.md)를 바탕으로 이 키트에서 설계한 스타일입니다. `personal`은 기존 고정 팔레트와 곡선 표지, 겹선 관계도를 사용합니다. 두 스타일은 같은 Markdown의 제목·표·강조·개행을 읽습니다. `npm run build`가 만드는 본편 설정은 그대로입니다.
+
+- `**`는 강조할 대상을 지정합니다. DevDay의 핵심 수치는 흰색과 크기로 읽히고, 비교 문장의 한 구절은 주황, 인용은 파랑입니다. 추이의 마지막 점과 선은 같은 계열색입니다.
+- 세로 막대의 선택값이 최댓값의 35% 미만이면 파란 면을, 그 이상이면 파란 윤곽을 씁니다. 0은 막대를 만들지 않고 값 아래에 선을 둡니다. 이 기준은 키트의 선택입니다. 공식 색상·글꼴 규격은 확인되지 않았습니다.
+- DevDay의 발표와 읽기에는 [Pretendard Variable 1.3.9](https://github.com/orioncactus/pretendard)와 [SIL OFL 1.1](fonts/OFL.txt)을 함께 배포합니다. 코드는 고정폭 서체를 사용합니다. 빌드 결과를 이동할 때 HTML과 함께 폰트·라이선스·도식·사진이 있는 폴더 전체를 복사하세요.
 
 ## 직접 보기
 
 Node.js 20 이상에서 저장소 루트의 의존성을 설치한 뒤 실행합니다.
 
 ```sh
-node examples/devday-markdown/build.cjs
+npm run devday
+npm run devday -- --style personal
 node --test tests/devday-markdown.test.cjs
 ```
 
-[생성된 미리보기](../../output/wiki-order/preview/markdown/index.html)를 브라우저에서 엽니다. 원하는 출력 폴더를 빌드 명령의 첫 인자로 지정할 수도 있습니다. 편집한 원고는 다시 빌드한 다음 브라우저를 새로 고치면 반영됩니다.
+[DevDay](../../output/wiki-order/preview/markdown/index.html)와 [개인 스타일](../../output/wiki-order/preview/personal/index.html)을 브라우저에서 엽니다. `npm run devday -- output/example`처럼 출력 폴더를 지정할 수도 있습니다. 편집한 원고는 다시 빌드한 다음 브라우저를 새로 고치면 반영됩니다.
 
 - **전체**에서 한 장을 누르면 발표 크기로 열립니다. 좌우 방향키로 이동합니다.
 - 같은 장에서 위키 스터디와 제품 시연을 오가면 다른 데이터에 적용된 같은 디자인을 비교할 수 있습니다.
 - 시간 배분 장 아래에서 **세로**, **가로**, **시간 비중**, **기존**을 전환합니다. 세로 막대는 높이, 가로 막대는 길이, 원형은 12시부터 시계 방향으로 호의 길이가 배정 시간에 비례합니다. ‘기존’은 이전 줄무늬 시안입니다. 보기 선택은 URL에 남고 원고는 바뀌지 않습니다.
+- DevDay 전후 비교 장은 완성된 상태로 열립니다. **축부터 보기 → 이전 값 표시 → 이후 값 표시**를 누를 때만 단계가 바뀝니다. 다른 화면을 보고 돌아오면 모든 관측값이 보입니다.
 - 관계도에서 **설명 보기**로 세 관계의 의미와 각 문서의 부제를 확인합니다. 시각자료와 내 원고에서는 처음부터 펼쳐집니다.
 - **읽기**는 원표와 문장을 그대로 보여 줍니다. **원고**에서 해당 장의 Markdown을 보고, 전체 원고와 편집용 도식을 내려받습니다.
 
@@ -31,7 +41,7 @@ node --test tests/devday-markdown.test.cjs
 node examples/devday-markdown/build.cjs --source examples/devday-markdown/visuals/slides.md output/devday-custom
 ```
 
-출력 경로의 기본값은 `output/devday-custom`입니다. 빌드 때마다 HTML·원고 사본과 도식이 다시 생성됩니다. 직접 편집한 도식은 출력 경로 밖에 저장하세요. 이 예제 빌드는 Markdown 표에서 도식을 매번 그립니다. 수동 편집한 파일을 본편에 넣을 때는 [도식 작성 안내](../../MARKDOWN-FIRST.md#개인-발표의-자작-도식과-원본)를 따릅니다.
+출력 경로의 기본값은 `output/devday-custom`입니다. 빌드 때마다 HTML·원고 사본과 도식이 다시 생성됩니다. 직접 편집한 도식은 출력 경로 밖에 저장하세요. 이 예제 빌드는 Markdown 표에서 도식을 매번 그립니다. DevDay 도식은 전용 색상이므로 개인 발표용으로 편집할 때는 `--style personal`로 다시 생성하세요. 수동 편집한 파일을 본편에 넣을 때는 [도식 작성 안내](../../MARKDOWN-FIRST.md#개인-발표의-자작-도식과-원본)를 따릅니다.
 
 ## 시각자료를 고르는 입력
 
@@ -74,7 +84,7 @@ node examples/devday-markdown/build.cjs --source examples/devday-markdown/visual
 
 | 제목 뒤에 오는 내용 | 결과 |
 | --- | --- |
-| 짧은 문단 하나 | 곡선 표지 |
+| 짧은 문단 하나 | 가운데 정렬한 큰 제목과 한 줄 설명. 개인 스타일은 곡선 표지 |
 | 안내 문단과 `##` 소제목·문단 두 쌍 | 두 문안을 나란히 배치 |
 | `문서 / 내용` 표와 `연결 / 의미` 표 | 세 문서 사이의 서로 다른 세 쌍이 모두 `↔`로 주어지면 관계도 |
 | 설명 문단과 두 열짜리 표 | 둘째 열 제목이 `배정 시간`이고 단위가 같으면 합계와 막대그래프 |

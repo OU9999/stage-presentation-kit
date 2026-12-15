@@ -4,7 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { parseDocument } = require('../../lib/index.cjs');
 const { renderExcalidraw } = require('../../lib/excalidraw.cjs');
-const { PERSONAL_PALETTE: palette } = require('../../lib/personal-palette.cjs');
+const { PERSONAL_PALETTE } = require('../../lib/personal-palette.cjs');
+const devday = require('./devday.cjs');
 
 const { table, plain, escape, measured, drawData } = require('./visuals.cjs');
 const { sequence } = require('./sequence.cjs');
@@ -94,7 +95,7 @@ function layout(slide) {
   return { kind: 'document' };
 }
 
-function diagram(title, spec) {
+function diagram(title, spec, style = 'personal') {
   const scene = JSON.parse(read('../../research/devday-graphics-20261215/silk.excalidraw'));
   const byId = new Map(scene.elements.map(e => [e.id, e]));
   const replace = (id, text) => Object.assign(byId.get(id), { text, originalText: text });
@@ -108,6 +109,8 @@ function diagram(title, spec) {
   byId.get('link-0').y += 6;
   byId.get('link-1').x += 24;
   byId.get('link-2').x -= 24;
+  if (style === 'devday') return devday.orbit(scene, spec);
+  const palette = PERSONAL_PALETTE;
   if (!spec.nodes[2].focus) {
     byId.get('plan-disc').backgroundColor = palette.link;
     byId.get('plan-title').strokeColor = palette.ink;
@@ -148,7 +151,7 @@ function plot({ bars, max, total, unit }, heading, note) {
   const columns = bars.map(({ label, amount, focus }, index) => {
     const ratio = amount / max;
     if (!total) {
-      return `<li class="bar${focus ? ' focus' : ''}${amount === 0 ? ' zero' : ''}" style="--length:${ratio*100}%">
+      return `<li class="bar${focus ? ' focus' : ''}${amount === 0 ? ' zero' : focus && ratio < .35 ? ' short' : ''}" style="--length:${ratio*100}%">
         <span class="label">${escape(label)}</span><span class="value">${amount}${unit}</span></li>`;
     }
     const { arc, angle, side, x, y } = parts[index];
@@ -184,7 +187,8 @@ function ribbon() {
   return `<svg aria-hidden="true" viewBox="0 0 1600 900" fill="none" stroke-width="1.9">${paths.join('')}</svg>`;
 }
 
-function compile(source, id, save) {
+function compile(source, id, save, style = 'devday') {
+  if (!['devday','personal'].includes(style)) throw new Error('지원하는 스타일은 devday와 personal입니다.');
   const { slides } = parseDocument(source, { id, sourcePath: id + '/slides.md' });
   const lines = source.replace(/\r\n?/g, '\n').split('\n');
   return slides.map((slide, index) => {
@@ -198,12 +202,12 @@ function compile(source, id, save) {
     const base = `${id}-${index + 1}`;
     switch (spec.kind) {
       case 'cover':
-        stage = ribbon() + `<header>${reading}</header>`;
+        stage = (style === 'personal' ? ribbon() : '') + `<header>${reading}</header>`;
         break;
       case 'timeline':
       case 'process':
       case 'graph': {
-        const { bytes, svg } = spec.kind === 'graph' ? diagram(slide.title, spec) : sequence(slide.title, spec);
+        const { bytes, svg } = spec.kind === 'graph' ? diagram(slide.title, spec, style) : sequence(slide.title, spec, style);
         save(base + '.excalidraw', bytes);
         save(base + '.svg', svg);
         // Standalone exports have local title/desc IDs. Namespace them in a shared DOM.
@@ -253,15 +257,23 @@ function compile(source, id, save) {
   }).join('\n');
 }
 
-function build(out, manuscript) {
+function build(out, manuscript, style = 'devday') {
+  const themed = style === 'devday';
+  const palette = themed ? devday.palette : PERSONAL_PALETTE;
+  if (!themed && style !== 'personal') throw new Error('지원하는 스타일은 devday와 personal입니다.');
   fs.mkdirSync(out, { recursive: true });
   const save = (name, content) => fs.writeFileSync(path.join(out, name), content);
   const menuItems = manuscript ? { custom: '내 원고' } : examples;
   const decks = Object.keys(menuItems).map(id => {
     const source = manuscript ? fs.readFileSync(manuscript, 'utf8') : read(id + '/slides.md');
     save(id + '.md', source);
-    return compile(source, id, save);
+    return compile(source, id, save, style);
   });
+  if (themed) {
+    for (const name of ['PretendardVariable.woff2','OFL.txt']) {
+      save(name, fs.readFileSync(path.join(__dirname, 'fonts', name)));
+    }
+  }
   for (const src of photoFiles) {
     if (!decks.some(doc => doc.includes(`<img src="${src}"`))) continue;
     fs.mkdirSync(path.join(out,'photos'), { recursive:true });
@@ -270,15 +282,22 @@ function build(out, manuscript) {
   const menu = Object.entries(menuItems).map(([id, title]) => `<button data-id="${id}">${title}</button>`);
   const colors = Object.entries(palette).map(([name, value]) => `--${name}:${value}`).join(';');
   save('index.html', read('preview.html')
-    .replace('/*colors*/', colors).replace('/*style*/', () => read('preview.css') + read('visuals.css'))
+    .replace('<html lang="ko">', `<html lang="ko" data-style="${style}">`)
+    .replace('/*colors*/', colors).replace('/*style*/', () => read('preview.css') + read('visuals.css') + (themed ? read('devday.css') : ''))
     .replace('<!--menu-->', menu.join('')).replace('<!--slides-->', () => decks.join('\n')));
 }
 
 if (require.main === module) {
-  const [first, second, third] = process.argv.slice(2);
-  if (first === '--source') {
-    if (!second) throw new Error('--source 다음에 Markdown 파일을 지정하세요.');
-    build(path.resolve(third || 'output/devday-custom'), second);
-  } else build(path.resolve(first || path.join(__dirname, '../../output/wiki-order/preview/markdown')));
+  const { parseArgs } = require('node:util');
+  const { values: { style, source }, positionals } = parseArgs({
+    allowPositionals: true,
+    options: { style: { type: 'string', default: 'devday' }, source: { type: 'string' } }
+  });
+  if (positionals.length > 1 || source === '') {
+    throw new Error('사용법: npm run devday -- [--style devday|personal] [--source 파일.md] [출력폴더]');
+  }
+  const defaultDir = source ? 'output/' + style + '-custom'
+    : path.join(__dirname, '../../output/wiki-order/preview', style === 'devday' ? 'markdown' : 'personal');
+  build(path.resolve(positionals[0] || defaultDir), source, style);
 }
 module.exports = { build, compile, layout, diagram };

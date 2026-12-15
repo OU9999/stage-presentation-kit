@@ -4,7 +4,7 @@ Markdown 하나로 발표 화면과 읽기 자료를 만드는 재사용 가능�
 발표마다 원고와 자료를 독립적으로 관리하며, 공통 Stage 테마는 검정 바탕·큰 글자·넓은 여백을 유지합니다.
 Node.js 20 이상이 필요하고, 생성한 발표를 재생할 때에는 Node.js나 패키지 설치가 필요하지 않습니다.
 
-[DevDay 시각자료 12종](examples/devday-markdown/README.md)에서 예제 한 장의 Markdown을 복사해 별도로 빌드할 수 있습니다. [실제 화면과 선정 근거](research/devday-visuals-20261215/README.md)도 함께 볼 수 있습니다.
+[DevDay 시각자료 12종](examples/devday-markdown/README.md)에서 예제 한 장의 Markdown을 복사해 별도로 빌드할 수 있습니다. `npm run devday`로 24장 예제를 만들고 `npm run devday -- --style personal`로 같은 원고의 개인 스타일을 비교합니다. [색과 글자 조사](research/devday-tone-20261215/README.md)와 [구현 전후의 실제 화면](research/devday-style-20261215/README.md)에 선택 이유를 남겼습니다.
 
 ## 바로 시작하기
 

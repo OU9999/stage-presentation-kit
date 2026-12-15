@@ -1,0 +1,146 @@
+/* A separate skin for the Markdown renderer. No changes to the personal runtime. */
+@font-face {
+  font-family: "Pretendard Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./PretendardVariable.woff2") format("woff2");
+}
+body {
+  font-family:"Pretendard Variable", -apple-system, "Apple SD Gothic Neo", sans-serif;
+  letter-spacing:-.01em;
+}
+.scene { letter-spacing:-.01em; font-size:2.1cqw }
+.scene h1 { font-weight:475; font-size:4.16cqw; line-height:1.15; letter-spacing:-.015em }
+.scene header p { font-size:1.94cqw; font-weight:420; letter-spacing:-.005em; line-height:1.4 }
+.scene strong, .scene b { font-weight:inherit }
+.scene :is(h1,h2,p) { text-wrap:balance }
+.scene svg text { font-family:inherit; letter-spacing:-.01em }
+.reading h1 { letter-spacing:-.015em }
+.reading strong { font-weight:560 }
+[data-kind=matrix] .reading strong { color:var(--green) }
+[data-kind=comparison] .reading strong { color:var(--orange) }
+[data-kind=graph] .reading strong { color:var(--purple) }
+[data-kind=metric] .reading strong { color:var(--ink); font-size:1.3em }
+.reading th { font-weight:480 }
+.reading td { font-variant-numeric:tabular-nums }
+.source pre { font-variant-ligatures:none }
+nav button,footer button { font-weight:480 }
+nav button[aria-pressed=true] { background:var(--panel) }
+
+/* One large name, then a second reading distance. */
+.cover { display:grid; place-content:center; text-align:center }
+.cover header { position:static; width:88cqw }
+.cover h1 { font-size:9.8cqw; line-height:1.09; letter-spacing:-.025em; font-weight:500 }
+.cover header p { font-size:2.65cqw; margin:2.6cqw auto 0; color:var(--ink) }
+.comparison { gap:7cqw; padding-inline:6.25cqw }
+.comparison .pair { width:100%; gap:5.6cqw }
+.pair h2 { font-size:2.08cqw; color:var(--muted); letter-spacing:-.01em }
+.pair p { font-size:3.08cqw; font-weight:470; line-height:1.38; letter-spacing:-.015em }
+.pair section:first-child p { color:var(--ink) }
+.pair strong { color:var(--orange) }
+.metric .figure { color:var(--ink); font-size:16.3cqw; line-height:.96; letter-spacing:-.035em;
+  margin:0 0 3.6cqw; font-weight:540; font-variant-numeric:proportional-nums }
+.metric .figure small { font-size:.8em; margin-left:.015em; letter-spacing:-.03em }
+.metric h1 { font-size:3.55cqw }
+.metric .measure { font-size:2.18cqw; margin-top:1.25cqw; margin-bottom:.28cqw; font-weight:450 }
+.metric header p { font-size:1.85cqw }
+.quote { padding-inline:6.3cqw; align-items:center; text-align:center }
+.quote h1,.quote > p { color:var(--muted); letter-spacing:-.01em; font-size:1.86cqw; font-weight:420 }
+.quote blockquote { font-weight:470; font-size:5.26cqw; line-height:1.24;
+  max-width:87.4cqw; letter-spacing:-.015em; margin:2.7cqw 0 3cqw }
+.quote strong { color:var(--action) }
+
+/* One numeric scale per chart. Maintain the common baseline when selection moves. */
+.chart { grid-template-columns:34cqw 51.5cqw; gap:2cqw; padding-inline:6.25cqw }
+.chart h1 { font-size:4.32cqw; letter-spacing:-.016em; line-height:1.17 }
+.chart header p { font-size:1.85cqw }
+article[data-chart=columns] .chart header { padding-right:1.4cqw }
+article[data-chart=columns] .total { color:var(--muted) }
+article[data-chart=columns] .chart header .total { font-size:1.85cqw; font-weight:420 }
+article[data-chart=columns] .total small { margin:0; letter-spacing:0 }
+article[data-chart=columns] .plot { height:20.4cqw; margin-top:0 }
+article[data-chart=columns] .plot::before { content:""; position:absolute; left:0; bottom:0; width:.095cqw; height:120%; background:var(--muted) }
+article[data-chart=columns] .plot::after { height:.095cqw }
+article[data-chart=columns] .bar { background:var(--panel); border-radius:.42cqw .42cqw 0 0;
+  width:min(10cqw,66%); box-shadow:inset 0 0 0 .115cqw var(--rule) }
+article[data-chart=columns] .bar::before { display:none }
+article[data-chart=columns] .bar.focus { box-shadow:inset 0 0 0 .29cqw var(--action) }
+article[data-chart=columns] .bar.focus.short { background:var(--link); box-shadow:inset 0 0 0 .1cqw var(--ink) }
+article[data-chart=columns] .bar.zero { box-shadow:none }
+article[data-chart=columns] .bar.zero.focus .value { text-decoration:underline var(--action); text-underline-offset:.27em }
+article[data-chart=columns] .bar .value { font-size:1.85cqw; font-weight:480; bottom:calc(100% + .84cqw);
+  color:var(--ink); letter-spacing:-.005em; white-space:nowrap }
+article[data-chart=columns] .plot .bar .label { color:var(--ink); font-size:1.69cqw; font-weight:460;
+  top:calc(100% + 1.6cqw); letter-spacing:-.01em; line-height:1.3; width:calc(47.8cqw / var(--count)) }
+article[data-chart=rows] .bar.focus::before { height:1.05cqw }
+article[data-chart=rows] .focus .value { color:var(--ink); font-weight:500 }
+article[data-chart=clock] .segment { color:var(--muted) }
+article[data-chart=clock] .focus .segment { color:var(--action) }
+article[data-chart=clock] .focus .value { color:var(--ink); font-weight:500 }
+
+:is(.trend,.share,.paired,.matrix,.process,.timeline) header { top:6.6cqw; left:6.25cqw; right:6.25cqw }
+.trend .series { bottom:9.8cqw; height:20.2cqw; left:9.9cqw; right:9.9cqw }
+.series::before { background:var(--rule); height:.105cqw }
+.series polyline { stroke:var(--action) }
+.sample span { font-size:1.74cqw }
+.sample b { font-size:1.95cqw; font-weight:450; bottom:calc(100% - var(--y) + 1.48cqw) }
+.sample::before { background:var(--action); width:.9cqw; height:.9cqw }
+.sample.selected b { color:var(--ink); font-weight:480 }
+.sample.selected::before { width:1.22cqw; height:1.22cqw; outline:.14cqw solid var(--action);
+  outline-offset:.3cqw; box-shadow:0 0 0 .32cqw var(--canvas) }
+.share ul { left:6.25cqw; right:6.25cqw; top:27.5cqw }
+.piece { --band:var(--action); border-top:1.3cqw solid var(--band); padding-top:2.4cqw }
+.piece:nth-child(2) { --band:var(--green) }
+.piece:nth-child(3) { --band:var(--purple) }
+.piece:nth-child(4) { --band:var(--orange) }
+.piece::before { top:-1.34cqw; height:1.45cqw; width:.38cqw }
+.piece:last-child::before { display:none }
+.piece b { font-size:4.65cqw; letter-spacing:-.01em; color:var(--ink); font-weight:480 }
+.piece span { font-size:2.04cqw; line-height:1.28; color:var(--ink) }
+.piece.selected { border-color:var(--band) }
+.piece.selected span { color:var(--band); font-weight:580 }
+.paired .point.low b { right:calc(100% + .52cqw); padding-inline-start:.2cqw }
+.paired .point.high b { left:calc(100% + .52cqw); padding-inline-end:.2cqw }
+.paired .key { top:13.3cqw; right:6.25cqw; font-size:1.8cqw }
+.paired ul { left:6.25cqw; right:6.25cqw; bottom:6.5cqw }
+.pair-row { font-size:2.35cqw; font-weight:440 }
+.pair-row.selected { color:var(--ink); font-weight:560 }
+.pair-row.selected .rail i { height:.3cqw; background:var(--action) }
+.selected .point.after b { color:var(--ink); font-weight:560 }
+.paired .after::before { background:var(--action) }
+.paired .selected .after::before { outline:.12cqw solid var(--action); outline-offset:.24cqw; box-shadow:0 0 0 .25cqw var(--canvas) }
+.paired .rail { margin-right:9.2cqw; width:53cqw; background:var(--rule) }
+.matrix > div { left:6.25cqw; right:6.25cqw }
+.matrix table { font-size:2.06cqw }
+.matrix thead th { font-weight:510 }
+.matrix strong { color:var(--green); font-weight:530 }
+.matrix [data-column="1"] th:nth-child(2),.matrix [data-column="2"] th:nth-child(3) { border-color:var(--green) }
+.matrix tbody td:first-child,.matrix th:first-child { color:var(--muted) }
+.process header,.timeline header { text-align:center; top:9.3cqw }
+.process header h1 { font-size:5.2cqw }
+.timeline header h1 { font-size:4.72cqw }
+.graph h1 { font-size:3.12cqw; font-weight:475; line-height:1.2; width:31.5cqw; letter-spacing:-.02em }
+.graph text[data-observe-id$="-name"] { font-weight:480 }
+.scene :is(ellipse,path) { stroke-linejoin:round }
+.code { grid-template-columns:30cqw 53.5cqw; padding:0 6.25cqw }
+.code h1,.photo h1 { font-size:4.7cqw }
+.code header p,.photo header p { margin-top:1.6cqw; line-height:1.45 }
+.code pre { padding:.8cqw 0 .8cqw 2.5cqw; font-size:1.92cqw; border-color:var(--rule);
+  line-height:1.68; letter-spacing:-.025em; font-variant-ligatures:none }
+.photo { padding:0 6.25cqw; grid-template-columns:30cqw 53.5cqw }
+.photo img { max-height:40cqw }
+.photo figcaption { font-size:1.4cqw; letter-spacing:0 }
+.document h1 { margin-bottom:1.35cqw }
+.document td,.document th { border-color:var(--rule) }
+.document table { font-size:1.96cqw }
+.document strong { font-weight:520 }
+
+.reveal { background:var(--panel); color:var(--ink) }
+[data-phase=axes] .point, :is([data-phase=axes],[data-phase=before]) :is(.point.after,.rail i) {
+  visibility:hidden
+}
+:is([data-phase=axes],[data-phase=before]) .pair-row { font-weight:440 }
+@media(max-width:380px) {
+  footer:has(.reveal:not([hidden])) .kind { display:none }
+}

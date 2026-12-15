@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevDay 2026 · 색과 글자</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#aaa9ab;--edge:#333;--ink:#f6f6f4;--bg:#080808}
+body{margin:auto;padding:0 5vw 6rem;max-width:1840px;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;letter-spacing:-.018em;word-break:keep-all}
+nav,.between,.options,.markers,.row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+nav,.between{justify-content:space-between}
+nav{border-bottom:1px solid var(--edge);padding:21px 0;font-size:15px}
+nav a,small,.quiet,.row,.cap{color:var(--muted)}
+a{text-decoration:none;color:inherit}a:hover{text-decoration:underline;text-underline-offset:5px}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-weight:500;line-height:1.15}
+h1{font-size:clamp(36px,4.4vw,70px);letter-spacing:-.052em}
+h2{font-size:clamp(28px,3.2vw,50px);letter-spacing:-.04em}
+h3{font-size:22px;margin:2rem 0 .7rem}
+header{margin:3rem 0 2.1rem}
+p{max-width:49em}header p,section>p{color:#c1c1bf;margin-top:1rem;font-size:clamp(16px,1.3vw,21px)}
+section{margin-top:5rem;border-top:1px solid var(--edge);padding-top:3rem;scroll-margin:1rem}
+.options{gap:4px;border-radius:40px;padding:4px;background:#1b1b1b;width:max-content;max-width:100%}
+button{border:0;background:transparent;cursor:pointer;color:var(--muted);border-radius:36px;font:inherit;font-size:15px;padding:9px 18px;line-height:1.4}
+button:hover{color:white}button[aria-pressed=true]{background:var(--ink);color:#080808}
+.dual,.cards,.swatches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+.dual{margin:1.65rem 0}
+.dual>*{min-width:0}
+.cap{margin-bottom:.65rem;font-size:15px;display:flex;gap:6px;align-items:center;justify-content:space-between}
+.plate,.still{outline:1px solid var(--edge);aspect-ratio:16/9;display:block;width:100%;background:#080808;overflow:hidden}
+.still img{width:100%;height:100%;display:block;object-fit:contain}
+.desc{font-size:17px;max-width:41em;margin-top:1rem;color:#d3d3d1}
+.desc strong{color:white;font-weight:560}
+.swatches{margin-top:2.2rem;gap:1rem;grid-template-columns:repeat(4,1fr)}.paint{height:clamp(80px,9vw,144px);margin-bottom:1rem}
+.swatches b{font-weight:500;font-size:20px}
+code{letter-spacing:0;font:14px ui-monospace,Menlo,monospace}
+.row{font-size:15px;margin-top:6px;gap:.5rem;justify-content:space-between}
+.note{color:var(--muted);font-size:15px;margin-top:1.5rem}
+.note a,.desc a,.links a{text-decoration:underline;text-underline-offset:.25em}
+.markers i{width:26px;height:26px;border-radius:50%;display:inline-block;margin-right:.65rem;vertical-align:middle}
+.markers{gap:1.7rem;margin:1.2rem 0;font-variant-numeric:tabular-nums}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.2rem 1.5rem;margin-top:2.2rem}
+.cards .desc{font-size:16px;margin:.5rem 0}
+.cards .cap{margin:1rem 0 .5rem}
+.cards b{color:white;font-weight:500;font-size:19px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:1.3rem 0}
+td,th{text-align:left;font-weight:400;padding:.55rem .5rem .55rem 0;border-bottom:1px solid var(--edge)}
+th{color:var(--muted);font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;font-size:15px}
+@media(max-width:980px){.cards{grid-template-columns:1fr 1fr}.swatches{grid-template-columns:1fr 1fr}.dual{gap:1rem}.cap{font-size:13px}}
+@media(max-width:740px){.dual,.cards{grid-template-columns:1fr}body{font-size:16px}.options{gap:1px}button{padding:9px 11px;font-size:14px}header{margin:2rem 0 1.75rem}.desc{font-size:16px}.swatches b{font-size:17px}.row{font-size:13px}nav{gap:.5rem}nav .between{gap:.8rem}.cards,.dual{gap:1.8rem}section{margin-top:3rem;padding-top:2rem}}
+</style>
+</head>
+<body>
+<nav><a href="./">DevDay 2026　/　시각 연구</a><div class="between"><a href="#color">색 표본</a><a href="#type">타이포</a><a href="#charts">차트 전개</a><a href="#scenes">장면 모음</a></div></nav>
+<header><h1>색이 어디에 놓이는가</h1>
+<p>같은 색도 숫자에 찍을 때와 막대를 채울 때 시선이 다르게 움직입니다.<br>OpenAI의 발표 장면 옆에서 같은 원고에 강조를 다르게 준 결과를 비교해 보세요.</p></header>
+<div class="between"><div class="options" id="subjects" aria-label="자료 종류"></div><div class="options" id="modes" aria-label="비교 방식"></div></div>
+<div class="dual" aria-live="polite">
+  <div id="original"></div>
+  <div><div class="cap"><span id="sample"></span><a href="../markdown/#visuals/2/stage" id="open">예제 열기 ↗</a></div>
+    <div class="plate" id="demo"></div><p class="desc" id="reason"></p></div>
+</div>
+<section id="color">
+<h2>한 행사에서 관찰한 네 가지 색</h2>
+<p>첫 두 행은 무대 촬영이 섞이지 않은 두 세션의 오프닝입니다. 마지막 행은 키노트 23분의 원형 아이콘입니다. 영상에서 관측한 값이며 공식 색상 규격은 확인되지 않았습니다.</p>
+<div class="swatches" id="paints"></div>
+<div class="links" id="inks"></div>
+<div class="dual"><div id="side"></div><div id="front"></div></div>
+<p class="note">같은 이름의 보라색도 15초 사이 카메라가 바뀌며 다르게 잡힙니다. 조명, 노출, 디스플레이, 영상 압축의 영향을 분리할 수 없습니다. 투사면의 회색 반사까지 배경으로 만들면 차이가 더 커집니다.</p>
+</section>
+<section id="type">
+<h2>제목과 숫자 사이의 거리</h2>
+<p>큰 글자에 항상 색을 더하지 않습니다. 제품명은 크기만으로 앞에 서고, 차트의 숫자와 항목명은 서로 비슷한 크기로 한 쌍을 이룹니다.</p>
+<div class="dual"><div id="display"></div><div>
+<div class="cap">차트의 글자 높이 / 화면 높이</div>
+<table><thead><tr><th>역할</th><th>키노트 25:50</th><th>예제 02</th></tr></thead><tbody id="metrics"></tbody></table>
+<p class="desc">영문과 한글의 실제 글자 높이를 비교했습니다. 촬영 화면은 스크린 높이 약 710px, 예제는 720px 기준입니다. 글자 모양과 받침에 따라 달라지므로 CSS 크기로 옮길 수치는 아닙니다.</p>
+<p class="desc"><a href="https://openai.com/brand/" target="_blank" rel="noopener">공식 브랜드 지침 ↗</a>은 OpenAI Sans의 둥근 곡선과 기하학적 형태를 설명합니다. 5개 기본 굵기와 같은 폭의 숫자 기능이 있습니다. 발표 파일의 실제 서체명과 굵기는 확인되지 않았습니다.</p>
+</div></div>
+<h3>한글은 어떤 글꼴로 그려졌나</h3>
+<p class="desc">같은 Mac에서 브라우저가 실제로 사용한 글꼴을 조회했습니다. 공식 행사 웹의 제목과 현재 예제의 제목에는 서로 다른 한글 서체와 자간이 적용됩니다.</p>
+<div class="dual">
+<div><div class="cap"><span>DevDay 한국어 웹 · 세션 제목</span><a href="https://openai.com/devday/2026/">공식 페이지 ↗</a></div>
+<b>OpenAI Sans Hangul Variable</b>
+<p class="desc">제목 Medium 500, 본문 Regular 400. 둘 다 자간 −0.01em입니다. 영문에는 OpenAI Sans가 함께 쓰입니다.</p></div>
+<div><div class="cap"><span>예제 02 · 세로 막대</span><a href="../markdown/#visuals/2/stage">현재 예제 ↗</a></div>
+<b>Apple SD Gothic Neo</b>
+<p class="desc">제목은 CSS 480으로 요청해 Medium이 표시됐습니다. 제목 자간은 −0.045em이고, 강조한 36건은 한글 SemiBold와 숫자 SF가 섞입니다.</p></div>
+</div>
+<div class="cap">같은 시스템 한글 서체에서 자간만 비교</div>
+<div class="dual" style="margin-top:.5rem">
+<div><div style="font-size:clamp(28px,3.6vw,64px);font-weight:500;letter-spacing:-.045em">어디서 찾았을까?</div><small>현재 제목　−0.045em</small></div>
+<div><div style="font-size:clamp(28px,3.6vw,64px);font-weight:500;letter-spacing:-.01em">어디서 찾았을까?</div><small>웹의 자간 적용　−0.01em</small></div>
+</div>
+<p class="note">두 줄 모두 이 기기의 시스템 글꼴로 표시합니다. OpenAI 폰트 파일은 포함하지 않았습니다. <a href="fonts.json">실제 글꼴 관측 기록</a></p>
+</section>
+<section id="charts">
+<h2>차트가 완성되는 순서</h2><p>키노트에서 같은 문장과 축이 남아 있는 동안 새로운 계열과 결론이 차례로 들어옵니다. 아래 시점을 눌러 그림이 바뀌는 위치를 비교해 보세요.</p>
+<div class="dual"><div id="steps"></div><div>
+<div class="options" id="times" aria-label="시점 선택"></div>
+<h3 id="step"></h3><p class="desc" id="stepText"></p><p class="note">서로 다른 시점의 정지 화면을 비교했습니다. 타임코드는 각 상태를 볼 수 있는 지점입니다.</p></div></div>
+</section>
+<section id="scenes">
+<h2>색의 역할이 바뀌는 장면들</h2><p>같은 범주끼리 묶고, 현재 구간을 표시하고, 실제 자료에 시선을 넘깁니다. 화면을 누르면 원본 영상의 해당 지점으로 이동합니다.</p>
+<div class="cards" id="gallery"></div>
+</section>
+<section><h2>출처와 측정</h2>
+<p>2026년 공식 영상 세 편의 선택한 시점에서 프레임을 추출했습니다. 전체 발표의 색 빈도를 추정하지 않았습니다. 색은 3×3 영역에서 채널별 편차가 작은 내부 픽셀을 골라 RGB 채널별 중앙값을 구했습니다.</p>
+<div class="links"><a href="https://openai.com/devday/2026/">공식 세션 목록 ↗</a><a href="https://openai.com/brand/">브랜드 지침 ↗</a><a href="samples.json">측정 좌표와 값</a><a href="../markdown/#visuals/1/board">현재 예제 12장 ↗</a></div>
+<p class="note">연구용 비교 화면입니다. 발표 원고와 개인 팔레트는 그대로 유지했습니다.</p></section>
+<script>
+const {samples,scenes,gallery,style}=/*DATA*/null;
+const el=id=>document.getElementById(id);
+const hex=key=>samples.color[key].hex;
+const link=key=>`<a target="_blank" rel="noopener" href="${scenes[key].url}">${scenes[key].label} ↗</a>`;
+const pic=(key,alt)=>`<a class="still" target="_blank" rel="noopener" href="${scenes[key].url}">${scenes[key].img?'<img src="'+scenes[key].img+'" loading="lazy" alt="'+alt+'">':'원본 영상에서 이 장면 보기 ↗'}</a>`;
+const block=(key,title,desc)=>`<div class="cap"><span>${title}</span>${link(key)}</div>${pic(key,title)}<p class="desc">${desc}</p>`;
+function choose(id,names,initial,update){
+  const group=el(id);
+  group.innerHTML=names.map(n=>'<button type="button">'+n+'</button>').join('');
+  const buttons=[...group.children];
+  buttons.forEach((button,i)=>button.onclick=()=>{buttons.forEach((b,k)=>b.setAttribute('aria-pressed',k===i));update(i)});
+  buttons[initial].click();
+}
+const shadow=el('demo').attachShadow({mode:'open'});
+const details=[
+ ['k1550','값보다 막대에 색이 보입니다. 가장 짧은 막대를 파란 면으로 채우고 세 값은 모두 밝게 둡니다. 왼쪽에는 낮을수록 좋다는 설명이 붙습니다.',
+ '주황색 숫자와 가는 윗선이 36건을 가리킵니다.',
+ '윗선과 값만 파랑으로 바꿨습니다. 먼저 보이는 대상은 여전히 숫자입니다.',
+ '가장 높은 막대를 채우면 화면 약 3%가 파란 면이 됩니다. 키노트의 짧은 막대는 약 0.5%입니다. 값과 항목명은 중립색으로 두었습니다.',
+ '같은 파랑으로 36건의 외곽만 두릅니다. 높은 막대가 화면을 지배하지 않으면서 항목과 값을 한 쌍으로 읽을 수 있습니다.'],
+ ['k1260','밝은 제품명 아래에 작은 설명과 한층 더 낮은 명도의 보충 정보가 있습니다. 제품명이 화면의 중심입니다.',
+ '가장 큰 숫자에 주황색도 함께 씁니다.',
+ '크기와 배열을 유지하고 숫자 한 곳만 흰색으로 바꿨습니다.',
+ '숫자를 흰색으로 두고 지표명을 한 단계 가볍게 조정했습니다. 규모와 명도 차이로 먼저 읽을 대상을 구분합니다.'],
+ ['k1410','발언의 한 구절에만 파랑이 들어옵니다. 강조 앞뒤의 글자 크기가 같습니다.',
+ '주황색 어절이 첫눈에 들어옵니다.',
+ '키노트의 인용 장면처럼 색상만 파랑으로 바꿨습니다.',
+ '강조 어절과 앞뒤 글자를 같은 굵기로 두고 아래 출처와 간격을 벌렸습니다. 줄바꿈과 인용 원문은 유지했습니다.'],
+ ['k1568','한 계열에 파란 선을 쓰고 날짜는 축에 둡니다. 마지막 지점에 다른 색을 더하지 않습니다.',
+ '파란 추이에 주황색 끝점을 더했습니다.',
+ '선과 선택점을 한 색으로 모았습니다.',
+ '한 계열에 파랑 하나를 쓰고 값은 모두 밝게 표시했습니다. 19초 선택은 점 크기로 남기고, 여섯 관측값은 보존했습니다.']
+];
+let subject=0,mode=2;
+function show(){
+ const n=[2,1,10,3][subject],entry=details[subject];
+ el('original').innerHTML=block(entry[0],'발표 장면',entry[1]);
+ el('sample').textContent='예제 '+String(n).padStart(2,'0')+' · '+el('modes').children[mode].textContent;
+ el('open').href='../markdown/#visuals/'+n+'/stage';
+ el('reason').textContent=entry[mode+2];
+ const blue=hex('bar');
+ const tones=':host{--action:'+(subject===1?'var(--ink)':blue)+';--link:'+blue+'}';
+ const variants=[
+  `article[data-chart=columns] .bar.focus{background:${blue};box-shadow:inset 0 0 0 .12cqw var(--ink)}
+   article[data-chart=columns] .bar:before{display:none}
+   article[data-chart=columns] .plot .bar :is(.value,.label){color:var(--ink);font-weight:470}
+   article[data-chart=columns] .chart h1{font-weight:420;letter-spacing:-.01em}`,
+  '.metric .measure{font-weight:400;color:var(--muted)}',
+  '.quote blockquote,.quote strong{font-weight:440}.quote>p{margin-top:1.2cqw}',
+  '.trend .sample b{color:var(--ink);font-weight:470}.trend .sample::before{background:var(--link)}'
+ ];
+ const outline='article[data-chart=columns] .bar.focus{background:var(--panel);box-shadow:inset 0 0 0 .34cqw '+blue+'}';
+ shadow.innerHTML='<style>'+style+(mode?tones:'')+(mode>=2?variants[subject]:'')+(mode===3?outline:'')+'</style><div class="frame">'+gallery[subject]+'</div>';
+}
+choose('subjects',['세로 막대','핵심 수치','인용','추이'],0,i=>{
+ subject=i;
+ const names=i===0?['현재','색만 변경','면 채우기','윤곽선']:['현재','색만 변경','배치 실험'];
+ choose('modes',names,Math.min(mode,names.length-1),j=>{mode=j;show()});
+});
+el('paints').innerHTML=['Blue','Green','Orange','Purple'].map((s,i)=>`<div><div class="paint" style="background:${hex('a'+s)}"></div><b>${['파랑','초록','주황','보라'][i]}</b>${['a','c','icon'].map((prefix,k)=>'<div class="row"><span>'+['Agents API','Codex','키노트 아이콘'][k]+'</span><code>'+hex(prefix+s)+'</code></div>').join('')}</div>`).join('');
+el('inks').innerHTML=['a1','c1','a4','c4','a7','c7','k1380'].map(link).join('');
+el('side').innerHTML=block('k1455','측면 · '+hex('nameSide'),'');
+el('front').innerHTML=block('k1470','정면 · '+hex('nameFront'),'');
+el('display').innerHTML=block('k1260','제품명과 설명','화면 높이에 대한 실제 글자 높이는 큰 이름 약 21%, 설명 4.6%, 작은 보충 문장 3.4%입니다.');
+el('metrics').innerHTML=['heading','qualifier','value','category'].map((s,i)=>'<tr><td>'+['제목 첫 줄','보충 설명','막대 위 수치','항목명'][i]+'</td><td>'+samples.type[s].percent+'%</td><td>'+samples.type['our'+s[0].toUpperCase()+s.slice(1)].percent+'%</td></tr>').join('');
+choose('times',['26:20','26:25','26:35'],0,i=>{
+ el('steps').innerHTML=block(['k1580','k1585','k1595'][i],'같은 비교축','');
+ el('step').textContent=['비교의 기준을 먼저 놓는다','기준 시점과 한 구간을 짚는다','새 계열에서 결론을 꺼낸다'][i];
+ el('stepText').textContent=['축, 단위, 두 시점의 범례가 먼저 나타납니다. 왼쪽 주장은 세 장면 내내 같은 자리에 있습니다.','회색 관측선과 오차막대, 8–16시간 구간을 짚는 옅은 세로 면이 보입니다.','파란 계열이 추가되고, 오른쪽 요약에서 두 색을 그대로 반복해 35%와 10%를 비교합니다.'][i];
+});
+const cards=[
+ ['k1380','같은 위계의 다섯 범주','원과 그 아래 이름을 같은 색으로 묶습니다. 흰색도 한 범주입니다.'],
+ ['a52','세 범주의 다른 방법','아이콘에만 색을 넣고 두 줄의 이름은 모두 흰색으로 둡니다.'],
+ ['a196','단계의 깊이','파란색의 명도 차이와 층의 위치를 함께 씁니다.'],
+ ['k1200','여러 계열 비교','선에 가까운 곳에 이름을 놓고 색과 선의 모양을 구분합니다.'],
+ ['c125','단계별 시간','선과 단계 이름은 같은 색입니다. 시간 숫자는 흰색입니다. 간격은 실제 시간에 비례하지 않습니다.'],
+ ['c210','관계와 상태','가는 선 하나에 색점과 체크를 둡니다. 이름의 명도도 함께 바뀝니다.'],
+ ['a413','환경 설명','왼쪽 위 파란 표지와 가운데 파란 기호가 연결됩니다. 나머지 장치는 선으로만 그립니다.'],
+ ['a515','진행 기록','초록색 표지는 같은 자리에 남고, 작업과 결과를 글자의 정렬로 구분합니다.'],
+ ['a640','연결이 많은 도식','보라 표지와 중앙 노드가 짝을 이룹니다. 흰 주변 노드와 가는 선은 연결을 보여 줍니다.'],
+ ['c1200','문장 전체가 강조될 때','두 번째 행에 주황을 씁니다. 주황색을 쓸 수 있는 분명한 반례입니다.'],
+ ['c55','숫자가 이미지일 때','다색 입자가 숫자 자체를 만듭니다. 건조한 수치 비교와 다른 처리입니다.'],
+ ['k1440','원문과 인용','왼쪽 원문의 일부를 오른쪽 밝은 면에 확대해 읽히도록 합니다.'],
+ ['a285','넓은 색면의 예외','책임 범위의 차이를 넓은 연보라색 면으로 나눕니다. 작은 포인트만 쓰는 규칙은 성립하지 않습니다.'],
+ ['k1500','제품 자료','문서, 분석, 장면의 밝기와 고유색을 살리고 바깥 간격을 맞춥니다.'],
+ ['k2910','인물 사진','같은 세로 폭과 일정한 검은 간격으로 여섯 장의 서로 다른 색을 정리합니다.']
+];
+el('gallery').innerHTML=cards.map(([key,title,desc])=>'<figure>'+pic(key,title)+'<figcaption class="cap"><b>'+title+'</b>'+link(key)+'</figcaption><p class="desc">'+desc+'</p></figure>').join('');
+</script>
+</body>
+</html>

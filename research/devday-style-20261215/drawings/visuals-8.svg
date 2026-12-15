@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" data-material-kind="explanatory-reconstruction" data-stage-source="excalidraw" role="img" aria-labelledby="title desc" data-stage-theme="devday">
+<title id="title">답을 공유하기 전에</title>
+<desc id="desc">검색 · 문서 찾기 → 검토 · 원문 대조 → 공유 · 출처 첨부</desc>
+<style>svg[data-stage-theme="devday"] { --stage-canvas: #000000; --stage-ink: #ffffff; --stage-muted: #acacb1; --stage-link: #319cff; --stage-action: #ff793c; --stage-panel: #5eb771; --stage-rule: #9066ff; }</style>
+<rect x="0" y="0" width="1600" height="900" fill="var(--stage-canvas)" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<g data-node-id="node-0">
+<rect x="264" y="424" width="92" height="92" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="310" cy="470" rx="46" ry="46" fill="var(--stage-panel)" stroke="var(--stage-panel)" stroke-width="2" stroke-linejoin="round"/>
+<text data-observe-id="number-0" x="310" y="483.5009765625" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="50" text-anchor="middle" fill="var(--stage-canvas)">1</text>
+<text data-observe-id="main-0" x="310" y="610.9609375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="48" text-anchor="middle" fill="var(--stage-ink)">검색</text>
+<text data-observe-id="detail-0" x="310" y="676.1806640625" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="34" text-anchor="middle" fill="var(--stage-muted)">문서 찾기</text>
+</g>
+<g data-node-id="node-1">
+<rect x="754" y="424" width="92" height="92" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="800" cy="470" rx="46" ry="46" fill="var(--stage-action)" stroke="var(--stage-action)" stroke-width="4" stroke-linejoin="round"/>
+<text data-observe-id="number-1" x="800" y="483.5009765625" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="50" text-anchor="middle" fill="var(--stage-canvas)">2</text>
+<text data-observe-id="main-1" x="800" y="610.9609375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="48" text-anchor="middle" fill="var(--stage-action)">검토</text>
+<text data-observe-id="detail-1" x="800" y="676.1806640625" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="34" text-anchor="middle" fill="var(--stage-muted)">원문 대조</text>
+</g>
+<g data-node-id="node-2">
+<rect x="1244" y="424" width="92" height="92" fill="none" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="1290" cy="470" rx="46" ry="46" fill="var(--stage-rule)" stroke="var(--stage-rule)" stroke-width="2" stroke-linejoin="round"/>
+<text data-observe-id="number-2" x="1290" y="483.5009765625" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="50" text-anchor="middle" fill="var(--stage-canvas)">3</text>
+<text data-observe-id="main-2" x="1290" y="610.9609375" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="48" text-anchor="middle" fill="var(--stage-ink)">공유</text>
+<text data-observe-id="detail-2" x="1290" y="676.1806640625" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="34" text-anchor="middle" fill="var(--stage-muted)">출처 첨부</text>
+</g>
+<path data-edge-id="connection-0" data-from="node-0" data-to="node-1" data-from-port="east" data-to-port="west" d="M356 470L754 470M730.5076844803523 461.44949641685827L754 470L730.5076844803523 478.55050358314173" fill="none" stroke="var(--stage-muted)" stroke-width="2.5" stroke-linejoin="round"/>
+<path data-edge-id="connection-1" data-from="node-1" data-to="node-2" data-from-port="east" data-to-port="west" d="M846 470L1244 470M1220.5076844803523 461.44949641685827L1244 470L1220.5076844803523 478.55050358314173" fill="none" stroke="var(--stage-muted)" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
