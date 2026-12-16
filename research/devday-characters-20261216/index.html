@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DevDay 2026 · 색과 얼굴</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--light:#f6f6f4;--dim:#a4a4a1;--line:#353535}
+body{margin:0;background:#000;color:var(--light);font-family:"Helvetica Neue","Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em}
+main,header,footer{width:min(89%,1344px);margin:auto}
+header,footer,.row,figcaption,.bar,nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+nav{gap:clamp(1rem,3vw,3rem)}
+header,footer{font-size:15px;padding:24px 0}
+header{border-bottom:1px solid var(--line)}
+header b{font-size:18px;letter-spacing:-.035em;font-weight:550}
+a{color:inherit;text-underline-offset:.24em;text-decoration-color:#686868}
+nav a,figcaption a{text-decoration:none;color:var(--dim)}
+a:hover,button:hover{color:#fff;text-decoration:underline}
+button{font:inherit;background:none;border:none;cursor:pointer;padding:0;color:inherit;letter-spacing:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid #24a8ff;outline-offset:3px}
+section{padding:clamp(3rem,5.6vw,5.4rem) 0;border-bottom:1px solid var(--line)}
+#intro{padding:clamp(2.75rem,4.4vw,4.2rem) 0 2.2rem}
+h1,h2,p,figure{margin:0}
+h1,h2{font-size:clamp(38px,5.15vw,78px);font-weight:580;letter-spacing:-.065em;line-height:1.13;text-wrap:balance}
+h2{font-size:clamp(30px,3.55vw,51px);margin-bottom:1rem}
+p{max-width:51em;font-size:clamp(17px,1.43vw,21px);line-height:1.62;color:#cececa;margin-top:1rem}
+small,.note{display:block;font-size:15px;line-height:1.65;color:var(--dim)}
+.note{max-width:61em;margin-top:1.4rem}
+.bar{margin-top:2.25rem}
+#sessions{display:flex;gap:1.5em;align-items:baseline;flex-wrap:wrap}
+#sessions button{padding:7px 0;border-bottom:2px solid transparent;color:var(--dim);font-size:16px}
+#sessions button[aria-pressed=true]{color:#fff;border-color:currentColor}
+#strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:1.3rem auto 1.4rem}
+#strip button{width:100%;text-align:center;position:relative}
+#strip button:focus-visible{z-index:1}
+.crop{position:relative;display:block;width:100%;aspect-ratio:1.25;overflow:hidden}
+.crop img{display:block;position:absolute;top:50%;left:50%;width:680%;transform:translate(-50%,-50%);max-width:none}
+#strip time{display:block;margin-top:.55rem;color:var(--dim);font-variant-numeric:tabular-nums;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem clamp(1rem,2vw,2rem);margin-top:2.2rem}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+figure button{display:block;width:100%;cursor:zoom-in}
+figure img,dialog img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+figure img{outline:1px solid #242424;outline-offset:-1px}
+figcaption{margin-top:.85rem;font-size:16px;align-items:baseline;line-height:1.5}
+figcaption a{white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+.eyebrow{font-size:15px;letter-spacing:0;color:var(--dim);margin-bottom:1.1rem}
+dialog{padding:0;background:#000;color:#fff;border:none;width:min(96vw,151vh,1600px);max-height:97dvh}
+dialog::backdrop{background:#080808ed}
+dialog .row{padding:14px 12px;flex-wrap:wrap}
+dialog button{padding:.45em .8em;border:1px solid var(--line)}
+dialog a{margin-left:auto;font-size:.94rem}
+footer{color:var(--dim);align-items:baseline;flex-wrap:wrap;padding-bottom:3rem}
+@media(max-width:960px){
+.trio{grid-template-columns:repeat(2,minmax(0,1fr))}
+figcaption,.bar{flex-direction:column;align-items:start;gap:.4rem}
+.row{flex-wrap:wrap}
+}
+@media(max-width:680px){
+header{align-items:start;flex-direction:column;padding:20px 0 16px;gap:14px}
+header b{font-size:17px}
+#strip{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:1.35em}
+#strip time{margin-top:.28rem;font-size:13px}
+#sessions{gap:.94rem}
+#sessions button{font-size:14px}
+.grid,.trio{grid-template-columns:1fr;gap:1.65rem;margin-top:1.8rem}
+p{font-size:17px}
+h1{font-size:clamp(32px,8.5vw,48px)}
+section,#intro{padding:2.6rem 0}
+.bar{margin-top:1.35rem}
+small,.note{font-size:14px}
+#modalTitle{width:100%}
+dialog a{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header>
+<b>OpenAI DevDay 2026　/　시각 연구</b>
+<nav aria-label="장면 이동"><a href="#intro">오프닝</a><a href="#return">재등장</a><a href="#eyes">표정</a><a href="#topics">주제색</a><a href="#use">적용</a></nav>
+</header>
+<main>
+<section id="intro">
+<h1>여섯 얼굴이 나오는 순서</h1>
+<p>키노트와 세 세션에서 같은 순서로 얼굴이 지나갑니다. 본문의 색 순서는 발표마다 달라집니다.</p>
+<div class="bar"><div id="sessions" role="group" aria-label="오프닝 영상 선택"></div><small>얼굴을 누르면 전체 화면을 볼 수 있습니다.</small></div>
+<div id="strip"></div>
+<div class="row"><small id="scope" aria-live="polite"></small><a id="watch" target="_blank" rel="noopener">오프닝 보기 ↗</a></div>
+</section>
+<section id="return">
+<div class="eyebrow">01　 /　 Agents API</div>
+<h2>도입부의 얼굴들이 마지막 질문에 돌아옵니다</h2>
+<p>왼쪽 위에는 초록과 흰색, 오른쪽 위에는 보라. 아래쪽의 회색과 파랑, 오른쪽 끝의 주황까지 자리가 같습니다. 가운데 문장이 바뀌어도 처음 본 장면을 알아볼 수 있습니다.</p>
+<div class="grid" id="ends"></div>
+</section>
+<section id="eyes">
+<div class="eyebrow">02　 /　 Codex</div>
+<h2>초록 얼굴은 9초 동안 세 표정을 짓습니다</h2>
+<p>오른쪽 아래를 보세요. 눈이 더하기 기호에서 가로선, 동그라미로 바뀝니다. 그동안 강조 문구는 계속 주황입니다.</p>
+<div class="grid trio" id="expression"></div>
+<p class="note">오프닝에서도 주황 얼굴의 눈이 <button data-open="a,3.3"><u>3.30초의 가로선</u></button>에서 <button data-open="a,3.65"><u>3.65초의 동그라미</u></button>로 변합니다. 특정 색에 표정 하나나 성격 하나를 고정할 근거는 부족합니다.</p>
+</section>
+<section id="topics">
+<div class="eyebrow">03　 /　 Agents API</div>
+<h2>얼굴이 사라져도 주제색은 남습니다</h2>
+<p>환경을 설명할 때는 파랑, 작업 진행을 보여줄 때는 초록, 긴 작업과 복구에는 보라를 씁니다. 세 주제가 마지막에 같은 순서와 색으로 한 화면에 모입니다.</p>
+<div class="grid" id="chapters"></div>
+<p class="note">같은 주제 안에서도 그림은 달라집니다. 파란 얼굴이 <button data-open="a,366"><u>노트북 안</u></button>에서 여러 기기 위로 옮겨 갑니다. 초록 경로가 <button data-open="a,515"><u>작업 기록</u></button>으로 바뀌면 왼쪽 위의 초록 표지가 주제를 이어 줍니다.</p>
+</section>
+<section id="sessions-color">
+<div class="eyebrow">04　 /　 Agents API · GPT-Live</div>
+<h2>제목과 발표자 이름은 같은 색으로 이어집니다</h2>
+<p>두 세션의 오프닝은 같았습니다. 이어지는 두 장은 Agents API에서 주황, GPT-Live에서 파랑으로 맞췄습니다.</p>
+<div class="grid" id="titles"></div>
+</section>
+<section id="order">
+<div class="eyebrow">05　 /　 Codex · Agents API · GPT-Live · Keynote</div>
+<h2>여러 항목을 나열할 때도 순서가 달라집니다</h2>
+<p>Codex의 시간축과 기기 세 개는 파랑·주황·보라가 반복됩니다. 세 항목이라도 Agents API는 초록·주황·보라, GPT-Live는 초록·보라·파랑입니다.</p>
+<div class="grid" id="lists"></div>
+<p class="note">이 비교는 화면 안에서 왼쪽부터 읽은 순서입니다. <button data-open="k,1380"><u>키노트의 다섯 범주</u></button>는 파랑·초록·흰색·주황·보라입니다. 기호가 든 원과 눈이 있는 얼굴을 따로 셌습니다.</p>
+</section>
+<section id="live">
+<div class="eyebrow">06　 /　 GPT-Live</div>
+<h2>두 목소리는 원과 이름으로 구별합니다</h2>
+<p>Marin은 초록, Colin은 보라입니다. 둘 사이에 지시와 응답을 설명하는 선이 생겨도 이 짝은 그대로입니다. <button data-open="g,1325"><u>마지막 안내</u></button>에는 두 QR 코드가 중심에 놓입니다.</p>
+<div class="grid" id="voices"></div>
+</section>
+<section id="product">
+<div class="eyebrow">07　 /　 Keynote</div>
+<h2>제품 소개에서 본 네 캐릭터도 다시 만납니다</h2>
+<p><a href="https://openai.com/index/devday-2026-recap/" target="_blank" rel="noopener">Dots</a>를 소개할 때 나온 네 캐릭터가 끝부분 요약의 왼쪽 위에 모입니다. 이 장면만으로 오프닝의 원형 얼굴 여섯과 개별 대응을 정할 수는 없습니다.</p>
+<div class="grid" id="dots"></div>
+</section>
+<section id="use">
+<div class="eyebrow">Xconverter　 /　 적용 제안</div>
+<h2>다시 알아봐야 할 것에만 색을 약속합니다</h2>
+<p>3장과 5장에서 같은 팀 원본과 작업 브랜치를 따라갈 수 있도록 선과 점의 색을 유지합니다. 4장에서 소개한 PR과 병합도 5장의 경로에서 같은 색으로 만납니다. 6·7장의 요청문에서는 행동 하나에 시선을 모읍니다.</p>
+<p>캐릭터를 시험한다면 2장에서 작업 브랜치에 작은 얼굴을 붙여 소개합니다. 5장에서 같은 얼굴이 돌아오고, 수정이 팀 원본에 반영되는 순간에만 표정을 바꿉니다. 6·7장에서는 요청문을 읽고 복사할 수 있게 얼굴을 뺍니다.</p>
+<p class="note">위 제안은 이 프로젝트를 위한 해석입니다. 공식 색상 규격이나 캐릭터 이름, 모든 슬라이드에 공통인 색 순환 규칙은 확인하지 못했습니다. 기존 발표자료는 유지했습니다.</p>
+</section>
+</main>
+<footer><span>공개 영상에서 발췌한 연구용 화면 · 원본 © OpenAI</span><a href="https://openai.com/devday/2026/" target="_blank" rel="noopener">공식 세션 목록 ↗</a><a href="intro.csv" download>오프닝 관측값 CSV ↓</a><a href="#intro">처음으로 ↑</a></footer>
+<dialog id="zoom" aria-labelledby="modalTitle"><img alt=""><div class="row"><span id="modalTitle"></span><a target="_blank" rel="noopener">영상에서 보기 ↗</a><button autofocus>닫기</button></div></dialog>
+<script>
+const videos={
+ k:['키노트','Fls_onRviPM'],a:['Agents API','b7l_Dhe1h8M'],c:['Codex','XkKdbPhIvbY'],g:['GPT-Live','jDxKzlGLCas']
+};
+const colors=['파랑','짙은 회색','보라','초록','흰색','주황'];
+const $=id=>document.getElementById(id);
+const path=(key,t)=>'frames/'+videos[key][1]+'-'+t+'.jpg';
+const url=(key,t)=>'https://www.youtube.com/watch?v='+videos[key][1]+'&t='+Math.floor(t)+'s';
+const stamp=t=>t<5?t.toFixed(2)+'초':[Math.floor(t/60),t%60].map(n=>String(n).padStart(2,'0')).join(':');
+const groups={
+ ends:[['a',34,'도입 문장을 감싼 여섯 얼굴'],['a',1166,'같은 자리에 돌아온 얼굴들']],
+ expression:[['c',1198,'더하기 기호'],['c',1200,'가로선'],['c',1207,'동그라미']],
+ chapters:[['a',413,'작업 환경과 파란 얼굴'],['a',475,'진행 과정을 그린 초록 경로'],['a',640,'복구를 설명하는 보라 얼굴'],['a',690,'세 주제를 다시 보여주는 요약']],
+ titles:[['a',13,'제목의 앞부분'],['a',24,'두 발표자 이름'],['g',11,'제목 전체'],['g',22,'두 발표자 이름']],
+ lists:[['c',125,'시간축의 세 구간'],['c',160,'세 가지 기기 환경'],['a',52,'세 가지 업무'],['g',710,'화면에 보여 줄 세 요소']],
+ voices:[['g',160,'목소리 두 개의 소개'],['g',310,'두 목소리의 연결']],
+ dots:[['k',162,'Dots 로고 아래의 네 캐릭터'],['k',2870,'발표 요약의 왼쪽 위']]
+};
+for(const [group,frames] of Object.entries(groups)){
+ for(const [key,t,text] of frames){
+  const fig=document.createElement('figure');
+  const label=videos[key][0]+' '+stamp(t);
+  fig.innerHTML='<button data-open="'+key+','+t+'" aria-label="'+label+' 확대"><img alt="'+text+'" src="'+path(key,t)+'"></button><figcaption><span>'+text+'</span><a target="_blank" rel="noopener" href="'+url(key,t)+'">'+label+' ↗</a></figcaption>';
+  $(group).append(fig);
+ }
+}
+const dialog=$('zoom');
+function show(key,t,text){
+ const title=videos[key][0]+' · '+stamp(t)+'　'+text;
+ $('modalTitle').textContent=title;
+ dialog.querySelector('img').src=path(key,t);
+ dialog.querySelector('img').alt=title;
+ dialog.querySelector('a').href=url(key,t);
+ dialog.showModal();
+}
+document.addEventListener('click',e=>{
+ const btn=e.target.closest('[data-open]');
+ if(!btn)return;
+ const [key,t]=btn.dataset.open.split(',');
+ show(key,Number(t),btn.querySelector('img')?.alt||btn.innerText);
+});
+dialog.querySelector('button').onclick=()=>dialog.close();
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+function choose(key){
+ for(const button of $('sessions').children)button.setAttribute('aria-pressed',String(button.value===key));
+ $('strip').replaceChildren();
+ const times=key==='k'?[2.7,3,3.3,3.6,3.9,4.2]:[1,1.95,2.3,2.6,2.95,3.3];
+ times.forEach((t,i)=>{
+  const button=document.createElement('button');
+  button.dataset.open=key+','+t;
+  button.innerHTML='<span class="crop"><img src="'+path(key,t)+'" alt="'+colors[i]+' 얼굴"></span><time>'+stamp(t)+'</time>';
+  $('strip').append(button);
+ });
+ $('scope').innerHTML=key==='k'?'키노트는 <button data-open="k,1.8"><u>초록 얼굴</u></button>이 먼저 나옵니다. 그 뒤의 공통 구간을 비교했습니다.':'공통 오프닝에서 눈이 보이는 여섯 시점을 골라 가운데를 확대했습니다.';
+ $('watch').href=url(key,0);
+}
+for(const [key,[name]] of Object.entries(videos)){
+ const b=document.createElement('button');b.value=key;b.textContent=name;b.onclick=()=>choose(key);$('sessions').append(b);
+}
+choose('a');
+</script>
+</body>
+</html>

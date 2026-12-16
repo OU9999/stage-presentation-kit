@@ -6,6 +6,8 @@ Node.js 20 이상이 필요하고, 생성한 발표를 재생할 때에는 Node.
 
 [DevDay 시각자료 12종](examples/devday-markdown/README.md)에서 예제 한 장의 Markdown을 복사해 별도로 빌드할 수 있습니다. `npm run devday`로 24장 예제를 만들고 `npm run devday -- --style personal`로 같은 원고의 개인 스타일을 비교합니다. [색과 글자 조사](research/devday-tone-20261215/README.md)와 [구현 전후의 실제 화면](research/devday-style-20261215/README.md)에 선택 이유를 남겼습니다.
 
+**OpenAI DevDay 2026**의 [영상 네 편과 장면별 관찰](research/devday-characters-20261216/README.md)에서 오프닝의 여섯 얼굴, 본문과 요약에 쓰인 색, 글자와 차트를 확인할 수 있습니다. [51개 장면 비교](research/devday-characters-20261216/index.html)는 저장소를 내려받은 뒤 브라우저에서 바로 열 수 있습니다. 다음 구현은 [목표와 검증 절차](docs/devday-2026-goal.md)를 참고하세요.
+
 ## 바로 시작하기
 
 ```sh
