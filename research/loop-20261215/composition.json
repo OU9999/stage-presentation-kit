@@ -1,0 +1,482 @@
+{
+  "format": "stage-design-review-v1",
+  "source": {
+    "path": "examples/devday-markdown/loop/slides.md",
+    "sha256": "8e9990bfc9c60c1ee1589e6dd7dd46ad8372595da7d1d10e1a3aaefce0af8880"
+  },
+  "design": {
+    "path": "DESIGN.md",
+    "sha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "inputs": {
+    "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+    "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+    "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "examples/devday-markdown/loop/ou.config.json": "5112b23acf1c822da235c5bda7aed4e827dbc3741fbcb4fc92bf952b1429492e",
+    "examples/devday-markdown/loop/slides.md": "8e9990bfc9c60c1ee1589e6dd7dd46ad8372595da7d1d10e1a3aaefce0af8880",
+    "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+    "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+    "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+    "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+    "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+    "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+    "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+    "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+    "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+    "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+    "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+    "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+    "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+    "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+    "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+    "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "examples/devday-markdown/loop/build.cjs": "502110ca016fcd1139bb5139cc015cc73f07324567272d98fa84c40019b93a07",
+    "examples/devday-markdown/loop/score.cjs": "cc570c26dc0636a097204dfcb0984e446187035eafa3c6a48a0998d83941340d",
+    "examples/devday-markdown/loop/player.css": "6e0a9883ecb3bb3526d2119c988356039876888e1e83fbe8fc11823b4dd7683c",
+    "examples/devday-markdown/loop/player.js": "4b7903a1e7361d5f37c69cf23d219a0f7657b01f91b142c75a671e539b01853e"
+  },
+  "scope": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "capture": {
+    "designSha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae",
+    "inputs": {
+      "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+      "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+      "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+      "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+      "examples/devday-markdown/loop/ou.config.json": "5112b23acf1c822da235c5bda7aed4e827dbc3741fbcb4fc92bf952b1429492e",
+      "examples/devday-markdown/loop/slides.md": "8e9990bfc9c60c1ee1589e6dd7dd46ad8372595da7d1d10e1a3aaefce0af8880",
+      "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+      "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+      "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+      "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+      "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+      "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+      "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+      "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+      "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+      "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+      "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+      "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+      "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+      "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+      "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+      "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+      "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+      "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+      "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+      "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+      "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+      "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+      "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+      "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+      "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+      "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+      "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+      "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+      "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+      "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+      "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+      "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+      "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+      "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+      "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+      "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+      "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+      "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+      "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+      "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+      "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+      "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+      "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+      "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+      "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+      "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+      "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+      "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+      "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+      "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+      "examples/devday-markdown/loop/build.cjs": "502110ca016fcd1139bb5139cc015cc73f07324567272d98fa84c40019b93a07",
+      "examples/devday-markdown/loop/score.cjs": "cc570c26dc0636a097204dfcb0984e446187035eafa3c6a48a0998d83941340d",
+      "examples/devday-markdown/loop/player.css": "6e0a9883ecb3bb3526d2119c988356039876888e1e83fbe8fc11823b4dd7683c",
+      "examples/devday-markdown/loop/player.js": "4b7903a1e7361d5f37c69cf23d219a0f7657b01f91b142c75a671e539b01853e",
+      "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+    },
+    "manifest": {
+      "path": "research/loop-20261215/frames/manifest.json",
+      "sha256": "70dea2e80a810c3d17abf91f7e5dc9d062f8ad72cef626a469616c84c7f6721d"
+    },
+    "evidence": [
+      {
+        "path": "research/loop-20261215/frames/stage-1280-1.png",
+        "sha256": "fd96f0506dee0e6c7ba1f13b19c89115388b4df523b8719534efc1fe30dfc11e",
+        "slides": [
+          1
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-2.png",
+        "sha256": "2c2c516b8d2e23db40dfbddc85fa8be34d091f04d448a7f1dfbf1a990229eac2",
+        "slides": [
+          2
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-3.png",
+        "sha256": "30ed6063f73e4582f23f90bb304d517b17f10f023bd0f579739d55d71a4975e7",
+        "slides": [
+          3
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-4.png",
+        "sha256": "c38c632c28ad7e39020563b3a7e17a844915f19b6767ac40fdde927a8f3242d1",
+        "slides": [
+          4
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-5.png",
+        "sha256": "0653def516acf833fccee7030648ba402fca05392993f79355eaeba08143313e",
+        "slides": [
+          5
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-6.png",
+        "sha256": "d017a89778753bd3e41362faa74194c9a7c8f9bd9a3c340bf0e08390e7559026",
+        "slides": [
+          6
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-7.png",
+        "sha256": "e96e3243bde9d94fdb8fc5772f49282b3ce496c5f8027b3c8b09b41c5ee79c52",
+        "slides": [
+          7
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/loop-20261215/frames/stage-1280-8.png",
+        "sha256": "034205ad5dff615802b0d8ad930c91441828523beb811e9f31f2b1a6d64f8d82",
+        "slides": [
+          8
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      }
+    ],
+    "supportingEvidence": [
+      {
+        "path": "research/loop-20261215/frames/board-1440.png",
+        "sha256": "31ad286a5de91c906811a916a3b8c8584bf2285d6913eb0f6e556b88b497b729"
+      },
+      {
+        "path": "research/loop-20261215/frames/playing-3.png",
+        "sha256": "b32817c4966b0f4367f9f0c7e312a31e36baba38151a8ddcaea2f2d1187c86b1"
+      },
+      {
+        "path": "research/loop-20261215/frames/playing-4.png",
+        "sha256": "6566cc2fb3256c6be334163e2684298ff078d86a13b8d986f28bbf2ef8122b1a"
+      },
+      {
+        "path": "research/loop-20261215/frames/playing-6.png",
+        "sha256": "c75432fec72fc43e66edfabb4ebb316d0b9c084de64ff545985722869b521511"
+      },
+      {
+        "path": "research/loop-20261215/frames/playing-7.png",
+        "sha256": "b4c7c9e0fc978a7c107084caa8213b2efc4920125184161e7b47bb17050f8fe7"
+      },
+      {
+        "path": "research/loop-20261215/frames/read-390-7.png",
+        "sha256": "851aef763ee404412722347f535f1681eca6b8de140e292eeebf262ba80c8c39"
+      },
+      {
+        "path": "research/loop-20261215/frames/source-390-4.png",
+        "sha256": "66d91f583a62996d3828be5d062d6848c8ebf0d9991485fadecb960c6f03b498"
+      },
+      {
+        "path": "research/loop-20261215/frames/swatches.png",
+        "sha256": "bc6abc84aa8af56e16dfe4cc03f3ca4be0049fd5c0fbe72b2c3c7fc6bc87e431"
+      },
+      {
+        "path": "research/loop-20261215/compare/a-1.png",
+        "sha256": "2e0c3a633354b4639bc484db81f53e0c0e6124de1c983f253edf55e8fef8d485"
+      },
+      {
+        "path": "research/loop-20261215/compare/a-2.png",
+        "sha256": "9bd5b0bd0e8446cb5e09ff07eca6cbc7b28cf6ca22083c04f166feafd7d7dab2"
+      },
+      {
+        "path": "research/loop-20261215/compare/a-4.png",
+        "sha256": "771edfd598679126573ac91ffa0cab1bb655639c75df3749912704084282aaa2"
+      },
+      {
+        "path": "research/loop-20261215/compare/a-5.png",
+        "sha256": "61621a42036031f051e54e071b320e8bec416fb737a3ec84cc7e05d72d46b9f4"
+      },
+      {
+        "path": "research/loop-20261215/compare/a-6.png",
+        "sha256": "be136e90b457b68468b52a02be78106bf3b78617d9fb2e318fa3ee3a33e56fab"
+      },
+      {
+        "path": "research/loop-20261215/compare/b-1.png",
+        "sha256": "7e6e76a16329dcc1a5c12cb937339cf3cc26b93610315cacff0b77180995a353"
+      },
+      {
+        "path": "research/loop-20261215/compare/b-2.png",
+        "sha256": "5bb1029947dd97be772c4bd5a023c0567f9d280d2f00053b8ff61a1ee785b30a"
+      },
+      {
+        "path": "research/loop-20261215/compare/b-4.png",
+        "sha256": "03068f07ee7f687a042e9b8cd1fc25343f13a95d5c9105559b7eff403474dde4"
+      },
+      {
+        "path": "research/loop-20261215/compare/b-5.png",
+        "sha256": "61621a42036031f051e54e071b320e8bec416fb737a3ec84cc7e05d72d46b9f4"
+      },
+      {
+        "path": "research/loop-20261215/compare/b-6.png",
+        "sha256": "39305bfbfc70acfccb3ef38d4de343861d8915bccdb4bf387532b6d9874b979d"
+      },
+      {
+        "path": "research/loop-20261215/measurements.json",
+        "sha256": "f3af7ed35d1e8e6fa570111d56ab48c1a92f91c307f98b20c99d22a0da4522d8"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "slide": 1,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "중앙의 큰 흰 ‘한 소절’이 먼저 읽히고, 아래 설명이 두 마디씩 연습한다는 약속을 전합니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-1.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "파란 질문이 한 줄에서 먼저 읽히고, 바로 아래 가상 독백 표기가 붙어 다음 장의 듣기 시연으로 이어집니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-2.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "제목 다음에 전체 파형이 읽히며, 0–16초 축과 ‘전체 듣기 16초’가 일치하고 재생선도 같은 축에 놓입니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-3.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "앞 장과 같은 파형에서 4초와 8초를 짚고, 재생선은 선택한 구간 안에서 움직입니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-4.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "‘세 번 듣는 시간’이 한 줄에 들어오고, 공통 기준선과 48초·12초의 높이 차이로 비교가 분명합니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-5.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "‘반 속도’에서 3–4마디 오른손 선율로 이어지며, 60 BPM·1회·8초와 현재 음표를 각각 바로 찾을 수 있습니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-6.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "앞 장과 같은 위치의 오른손 선율을 보면서, ‘반주만 듣기’와 120 BPM·3회·12초로 재생 조건을 구별합니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-7.png"
+      ]
+    },
+    {
+      "slide": 8,
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "status": "approved",
+      "reason": "‘두 손은 건반 위에 그대로’가 먼저 읽혀 2장의 문제를 회수하고, 작은 파형과 도구명으로 마무리됩니다.",
+      "reviewer": "/root/structure",
+      "reviewedAt": "2026-12-15",
+      "evidence": [
+        "research/loop-20261215/frames/stage-1280-8.png"
+      ]
+    }
+  ],
+  "reviewSource": {
+    "path": "research/loop-20261215/reviews.md",
+    "sha256": "774cdf698b3cb263c14decff9c60a8eacc572aeb613c391339a67abe20687777"
+  },
+  "recordAuthor": "root"
+}

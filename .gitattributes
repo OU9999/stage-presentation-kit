@@ -4,3 +4,6 @@ research/evidence/completed-cities/*.html -text -whitespace
 
 # Unified diffs keep the leading context marker on otherwise blank lines.
 talks/llm-wiki/demo/changes.diff -text -whitespace
+
+# Keep exported review PDFs byte-identical even when their headers look like text.
+research/**/*.pdf binary
