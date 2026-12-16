@@ -1,0 +1,41 @@
+/* The completed slide is the print, reading and reduced-motion default. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  body[data-view="stage"] .scene [data-pending] { visibility:hidden }
+  body[data-view="stage"] .scene.matrix tr > [data-pending] { border-color:transparent }
+  body[data-view="stage"] .scene .bar[data-pending] .label { visibility:visible }
+  body[data-view="stage"] .scene .axes .bar[data-unaccented] {
+    background:var(--panel); box-shadow:inset 0 0 0 .115cqw var(--rule)
+  }
+  body[data-view="stage"] .stage { cursor:pointer; touch-action:manipulation }
+}
+.cue-nav { gap:6px; font-variant-numeric:tabular-nums }
+.cue-nav button { font-size:14px; padding-inline:10px }
+.cue-nav .cue-count { min-width:68px; text-align:center; color:var(--ink); font-size:14px }
+.cue-nav .cue-count:empty { display:none }
+@media screen and (max-width:900px) {
+  body[data-view="stage"]:not(.focus-view) {
+    display:grid; grid-template-rows:auto minmax(0,1fr) auto; height:100dvh;
+  }
+  body[data-view="stage"]:not(.focus-view) :is(nav,footer) { width:100% }
+  body[data-view="stage"]:not(.focus-view) main { min-height:0; container-type:size }
+  body[data-view="stage"]:not(.focus-view) article { width:min(100cqw,100cqh * 16 / 9) }
+  body[data-view="stage"]:has(.cue-nav:not([hidden])) footer {
+    height:auto; min-height:58px; flex-wrap:wrap; justify-content:space-around;
+  }
+  .cue-nav { gap:1px }
+  .cue-nav button { padding:0 6px }
+}
+@media screen and (max-width:680px) {
+  body[data-view="stage"] nav { flex-direction:row; height:48px }
+  body[data-view="stage"] nav button { padding:0 6px }
+  body:has(.cue-nav:not([hidden])) footer .kind { display:none }
+  body:has(.cue-nav:not([hidden])) footer button { font-size:13px; padding:0 5px }
+  body:has(.cue-nav:not([hidden])) .pagination { gap:0 }
+  body:has(.cue-nav:not([hidden])) .pagination button { font-size:18px }
+}
+@media screen and (max-width:520px) {
+  body[data-view="stage"]:not(.focus-view):has(.cue-nav:not([hidden])) footer {
+    display:grid; grid-template-columns:auto 1fr 1fr auto; gap:0; justify-items:center;
+  }
+  .cue-nav { grid-row:2; grid-column:1 / -1 }
+}

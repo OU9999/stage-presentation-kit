@@ -1,5 +1,17 @@
 # ou-presentation 작업 로그
 
+## 2026-12-16 — LLM Wiki의 발표자 조작과 장면 안의 변화
+
+- 사용자가 지적한 인터랙션 부족을 다루기 위해 root가 [2026년 키노트와 Codex 세션의 시간별 변화](research/devday-motion-20261216/README.md)를 확인했다. 촬영본에서 확인할 수 없는 조작 방식과 길이는 시안에서 정했다. 원고·공통 렌더러·기본판·검사 규칙을 보존하고 [선택형 빌더](examples/devday-markdown/2026/presenter/build.cjs)와 [설정](examples/devday-markdown/llm-wiki/motion.json)을 추가했다. 별도 AI 호출 없이 5·8·10·12·14장을 발표자가 8번 더 넘긴다. 표지·목록·눈 깜빡임은 자동이다.
+- DESIGN 050aca03 기준으로 비교표의 빈 강조선, SVG 부분 갱신 자국, 화살표의 노출 범위, 막대 비율, Shift 클릭과 휴대폰 가로 화면을 교정했다. [현재 판 검사](research/devday-motion-20261216/report.json)에서 64개 완성 화면이 기본판과 일치했다. 26개 단계 화면, 역순 46회, 동작 중 10개 표본, 동작 줄이기 16장과 모드 전환을 검사했다. 기존 테스트 459개, 기존 LLM Wiki 네 범위 및 DevDay 회귀도 통과했다.
+- 기존 Herdr 4322에서 [발표용 시안](http://127.0.0.1:4322/llm-wiki-live/#custom/12/stage)을 열어 Ego에서 12장의 세 단계와 되돌리기·재시작을 확인하고 첫 단계에 남겼다. [시연 영상](research/devday-motion-20261216/demo.mp4)과 재현 명령을 보관했다. 제작 점검까지 완료했다. 독립 시각 승인과 전체 발표의 기본 동작 변경은 범위에 포함하지 않았다.
+
+## 2026-12-16 — LLM Wiki를 DevDay 2026으로 다시 제작
+
+- 사용자 요청으로 root가 [기존 키노트](talks/llm-wiki/slides.md) 11장과 공개 해설·예제 팩을 [16장 별도 원고](examples/devday-markdown/llm-wiki/slides.md)로 편집했다. 기존 발표와 승인·검수 기록, 공통 렌더러, 자동 검사 규칙은 보존했다. [원고 근거와 검수 기록](examples/devday-markdown/llm-wiki/README.md)에 입력, 화면과 재현 방법을 기록했다.
+- DESIGN 050aca03 기준으로 5장 모바일 비교표는 항목을 짧게 고쳤다. 13장은 실제 마크다운 형식의 질문 예시로, 14장은 처음의 일반 표를 6장과 같은 세 번호의 과정으로 바꿨다. 8·14장 도식은 편집 원본을 보존했다. 네 크기에서 64개 기본 화면 및 23개 추가 상태를 새로 관측한 뒤 저장본 재검사도 통과했다. 기존 LLM Wiki 현재 입력 네 범위와 DevDay 9편 재검사도 통과했다.
+- [미리보기](http://127.0.0.1:4322/llm-wiki-2026/#custom/1/stage)는 기존 4322 서버를 재사용하고 Ego의 ‘LLM Wiki · DevDay 2026’에서 첫 장을 화면 채우기로 열었다. 사용자가 직접 비교할 시안이며 기존 본편 교체나 독립 시각 승인은 진행하지 않았다.
+
 ## 2026-12-16 — 상현님께 전달할 Xconverter 안내
 
 - root가 [메시지](examples/devday-markdown/xconverter-guide/message.txt)와 [7장 원고](examples/devday-markdown/xconverter-guide/slides.md)를 따로 작성했다. 기존 Xconverter 원고와 승인 기록, 공통 스타일은 보존했다. 기존 2.0.5 폴더와 미게시 수정 확인을 먼저 안내하고, 시작 요청에 `git fetch`를 명시했다. PR의 추가 수정은 병합 전까지 같은 브랜치에서 한다. 수신자에게 직접 전송하지 않았다.
