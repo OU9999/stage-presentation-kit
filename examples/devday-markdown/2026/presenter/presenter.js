@@ -17,7 +17,9 @@
   const opening = () => document.querySelector('.opening:not([hidden])');
   const stage = () => document.body.dataset.view === 'stage';
   const enabled = () => stage() && !print.matches && !reduce.matches && !!Element.prototype.animate;
-  let slide, role, returnTo, groups = [], index = 0, guided = true, running = [];
+  let slide, role, returnTo, detour, groups = [], index = 0, guided = true, running = [];
+  const positions = new Map();
+  const stageNumber = () => Number(slide?.dataset.number);
   const allIn = selector => [...slide.querySelectorAll('.scene ' + selector)];
   const animate = (node, frames, duration, delay = 0, easing = 'cubic-bezier(.2,.65,.28,1)') => {
     running.push(node.animate(frames, { duration, delay, easing, fill:'backwards' }));
@@ -33,7 +35,68 @@
     if (slide) {
       for (const el of allIn('[data-pending]')) el.removeAttribute('data-pending');
       for (const el of allIn('[data-unaccented]')) el.removeAttribute('data-unaccented');
+      for (const el of allIn('[data-current]')) el.removeAttribute('data-current');
+      const code = slide.querySelector('.scene code[data-question]');
+      if (code) {
+        code.textContent = code.textContent;
+        code.removeAttribute('data-question');
+      }
     }
+  }
+  // The drawing has its own paint order. Narrate the rows in the author's order.
+  function relations() {
+    const nodes = allIn('g[data-node-id]');
+    const edges = allIn('path[data-edge-id]');
+    const rows = Array.from(slide.querySelectorAll('.reading table:last-of-type tbody tr'));
+    if (rows.length !== edges.length || !edges.length) return [];
+    const byName = new Map(nodes.map(node => [
+      node.querySelector('text[data-observe-id$="-name"]')?.textContent.trim(), node
+    ]));
+    const seen = new Set();
+    const result = [];
+    for (const row of rows) {
+      const ends = row.cells[0].textContent.split('↔').map(s => byName.get(s.trim()));
+      if (ends.length !== 2 || !ends.every(Boolean)) return [];
+      const ids = ends.map(n => n.dataset.nodeId);
+      const line = edges.find(e => ids.includes(e.dataset.from) && ids.includes(e.dataset.to));
+      const label = line?.nextElementSibling;
+      if (!label || seen.has(line) || label.textContent.trim() !== row.cells[1]?.textContent.trim()) return [];
+      seen.add(line);
+      const marks = [line, label];
+      result.push({ nodes:marks, highlight:[...ends, ...marks], play() {
+        for (const el of marks) fade(el);
+        // On the last beat the diagram resolves to its original line weights.
+        if (index === result.length - 1) {
+          animate(line, [{strokeWidth:4}, {strokeWidth:4, offset:.67}, {strokeWidth:getComputedStyle(line).strokeWidth}], 900);
+          const captions = ends.map(n => n.querySelector('text[data-observe-id$="-caption"]'));
+          for (const text of [label, ...captions.filter(Boolean)]) {
+            animate(text, [{fill:'white'}, {fill:'white', offset:.67}, {fill:getComputedStyle(text).fill}], 900);
+          }
+        }
+      }});
+    }
+    return result;
+  }
+  // Only a Markdown question with an answer and a cited source can pause.
+  function question() {
+    const code = slide.querySelector('.scene pre code');
+    if (!code || code.children.length) return [];
+    const match = code.textContent.match(/^(# [^\n]*[?？])(\n\n\S[\s\S]*\n\[[^\n]+\]\([^\n]+\)\s*)$/);
+    if (!match || Array.from(match[1]).length > 27 ||
+        Array.from(slide.querySelector('.scene h1').textContent).length > 27) return [];
+    const prompt = document.createElement('span');
+    const answer = document.createElement('span');
+    const syntax = document.createElement('span');
+    syntax.className = 'syntax';
+    syntax.textContent = '# ';
+    prompt.append(syntax, match[1].slice(2));
+    answer.textContent = match[2];
+    code.replaceChildren(prompt, answer);
+    code.setAttribute('data-question', '');
+    const note = slide.querySelector('.scene header p');
+    const nodes = [answer,note].filter(Boolean);
+    // Cut to the full note. The same question is its heading.
+    return [{nodes:[]}, {nodes}];
   }
   // Each group owns only the new marks. Previous geometry stays in place.
   function compose() {
@@ -101,6 +164,17 @@
     if (!plan.entrance.includes(role)) return;
     if (role === 'poster') allIn('.bill > div').forEach((el,i) => fade(el, i*95));
     if (role === 'topics') allIn('li').forEach((el,i) => fade(el, 60 + i*140));
+    // The values are real from the first frame. Only contrast changes.
+    if (role === 'magnitude') for (const bar of allIn('.bar.focus')) {
+      animate(bar, [{boxShadow:'inset 0 0 0 .23cqw var(--series)',backgroundColor:'var(--series)'},
+        {boxShadow:getComputedStyle(bar).boxShadow,backgroundColor:getComputedStyle(bar).backgroundColor}], 520);
+    }
+    if (role === 'comparison') for (const phrase of allIn('section:last-child strong')) {
+      animate(phrase, [{color:'white'}, {color:getComputedStyle(phrase).color}], 350, 85);
+    }
+    if (role === 'process') for (const item of allIn(':is(path[data-edge-id],text[data-observe-id^="detail-"])')) {
+      fade(item, 145);
+    }
     if (role === 'statement') {
       // A single blink, confined to the eyes of one peripheral face.
       const closed = 'path("M-14 0H14M0 0V0")';
@@ -118,14 +192,24 @@
     toggle.setAttribute('aria-pressed', String(guided));
     restart.hidden = !guided || (!groups.length && !plan.entrance.includes(role));
     status.textContent = groups.length > 1 ? index + 1 + ' / ' + groups.length + ' 단계' : '';
+    status.title = '숫자 키로 단계 선택 · Shift + 좌우 화살표로 장 이동';
+    back.setAttribute('aria-label', index > 0 ? '이전 단계' : '이전 장');
+    next.setAttribute('aria-label', index < groups.length - 1 ? '다음 단계' : '다음 장');
     if (!stage()) return;
     back.disabled = !slide.previousElementSibling && index === 0;
     next.disabled = !slide.nextElementSibling && index >= groups.length-1;
   }
   function present(at, animated) {
-    const rewind = at < index;
     stop();
     index = at;
+    if (groups.length) {
+      positions.set(stageNumber(), index);
+      if (history.state?.cue?.n !== stageNumber() || history.state.cue.index !== index)
+        history.replaceState({...history.state, cue:{n:stageNumber(), index}}, '');
+    }
+    const highlight = index < groups.length - 1 ? groups[index]?.highlight : null;
+    for (const el of allIn('[data-current]')) el.removeAttribute('data-current');
+    if (highlight) for (const el of highlight) el.setAttribute('data-current', '');
     let old;
     for (const [i, group] of groups.entries()) {
       for (const node of group.nodes) node.toggleAttribute('data-pending', i > index);
@@ -137,11 +221,11 @@
     }
     if (animated) {
       if (index === 0) entrance();
-      groups[index]?.play(old);
+      groups[index]?.play?.(old);
     }
     // Repaint the whole scene at rest, avoiding antialiasing seams at
     // the boundary of a moving stroke and its stationary neighbour.
-    if (running.length || rewind) {
+    if (running.length || (!animated && groups.length)) {
       const scene = slide.querySelector('.scene');
       const batch = running;
       scene.style.willChange = 'opacity';
@@ -153,7 +237,7 @@
     }
     update();
   }
-  function mount(completed = false) {
+  function mount(completed = false, resume = false) {
     clear();
     slide = document.querySelector('article:not([hidden])');
     role = slide?.dataset.kind;
@@ -161,7 +245,12 @@
     groups = [];
     if (enabled() && guided) {
       if (plan.advance.includes(role)) groups = compose();
-      present(completed ? Math.max(0, groups.length - 1) : 0, !completed);
+      if (plan.explain.includes(role)) groups = role === 'graph' ? relations() : question();
+      const last = Math.max(0, groups.length - 1);
+      const saved = history.state?.cue;
+      const previous = saved?.n === stageNumber() ? saved.index : positions.get(stageNumber());
+      const restore = resume && Number.isInteger(previous) && previous >= 0 && previous <= last;
+      present(restore ? previous : completed ? last : 0, !completed && !restore);
     } else update();
   }
   function reset() {
@@ -172,7 +261,7 @@
   }
   toggle.onclick = () => {
     guided = !guided;
-    mount();
+    mount(false, true);
   };
   restart.onclick = () => mount();
   // Keep ordinary navigation, hash links, source and gallery owned by the base player.
@@ -190,6 +279,11 @@
     if (!stage() || event.altKey || event.ctrlKey || event.metaKey || event.isComposing ||
         event.target.closest?.('textarea,input,select,[contenteditable]')) return;
     const key = event.key.toLowerCase();
+    if (enabled() && guided && !opening() && /^[1-9]$/.test(key) && Number(key) <= groups.length) {
+      event.preventDefault();
+      if (!event.repeat) present(Number(key)-1, false);
+      return;
+    }
     const direction = {arrowright:1, arrowleft:-1, pagedown:1, pageup:-1, ' ':event.shiftKey ? -1 : 1}[key];
     if (!direction && key !== 'r' && key !== 'a') return;
     if (key === ' ' && event.target.closest?.('button:focus-visible,a')) return;
@@ -197,7 +291,15 @@
     event.stopImmediatePropagation();
     if (event.repeat) return;
     if (opening()) { opening().click(); return; }
-    if (direction) (direction > 0 ? next : back).click();
+    if (direction && event.shiftKey && key.startsWith('arrow')) {
+      // A detour for a question bypasses builds and remembers the point of return.
+      const dest = stageNumber() + direction;
+      if (dest > 0 && dest <= document.querySelectorAll('article').length) {
+        if (groups.length && detour !== dest) detour = stageNumber();
+        returnTo = dest;
+        location.hash = [slide.dataset.deck,dest,'stage','columns'].join('/');
+      }
+    } else if (direction) (direction > 0 ? next : back).click();
     else if (enabled() && key === 'a') toggle.click();
     else if (enabled() && guided && key === 'r') mount();
   }, true);
@@ -210,14 +312,20 @@
     if (!canvasClick(event) || !getSelection().isCollapsed || event.detail > 1) return;
     (event.shiftKey ? back : next).click();
   });
-  addEventListener('hashchange', () => {
+  addEventListener('hashchange', event => {
     const target = document.querySelector('article:not([hidden])');
-    mount(stage() && Number(target?.dataset.number) === returnTo);
+    const number = Number(target?.dataset.number);
+    // Board mode displays all articles. The URI retains the actual slide.
+    const [,previous,view] = new URL(event.oldURL).hash.split('/');
+    const resume = !!history.state?.cue || detour === number || (returnTo === number && positions.has(number)) ||
+      (view !== 'stage' && Number(previous) === number);
+    mount(stage() && number === returnTo && number < stageNumber(), resume);
+    if (stage() && (detour === number || Math.abs(detour - number) > 1)) detour = undefined;
     returnTo = undefined;
   });
   reduce.addEventListener('change', () => mount(true));
-  print.addEventListener('change', () => mount(true));
+  print.addEventListener('change', () => mount(true, true));
   addEventListener('beforeprint', reset);
-  addEventListener('afterprint', () => mount(true));
-  mount();
+  addEventListener('afterprint', () => mount(true, true));
+  mount(false, true);
 })();

@@ -11,7 +11,19 @@
 - 9–13장은 팩의 `raw/study-retro.md`와 `wiki/syntheses/study-plan.md`의 처음·갱신, `wiki/outputs/study-session-plan.md`를 사용했다. 9장 질문과 13장 노트는 발표용으로 편집했다. 12장의 2분·4분·5분·4분은 예시 활동의 배정 시간이다. 13장 링크 표기는 팩 안의 `wiki/questions/`를 기준으로 쓴 마크다운 예문이다. [네 가지 결과물 전문](../../../talks/llm-wiki/materials/keynote-notes.md#네-가지-작업-결과)에서 지도와 질문 노트, 활동안, 모임 안내를 볼 수 있다.
 - 14–16장은 [14장 원본](custom-14.excalidraw)의 세 단계, [복사할 첫 요청 전문](../../../talks/llm-wiki/materials/keynote-notes.md#시작-요청과-선택-기준)과 원본 마지막 질문을 연결한다.
 
-## 단계별로 발표하기
+## 발표자가 질문을 받으며 진행하는 시안
+
+[22.7초 시연](../../../research/devday-motion-review-20261216/demo.mp4) · [회의와 화면 비교](../../../research/devday-motion-review-20261216/README.md) · [발표용 설정](talk.json)
+
+```sh
+node examples/devday-markdown/2026/presenter/build.cjs --source examples/devday-markdown/llm-wiki/slides.md --motion examples/devday-markdown/llm-wiki/talk.json --out output/wiki-order/preview/llm-wiki-motion
+```
+
+5장 비교표에서 한 번, 8장 관계도에서 두 번, 13장 질문에서 한 번 더 넘긴다. 숫자 키로 현재 장의 단계를 바로 선택한다. `A`를 두 번 누르면 전체 내용을 보고 설명하던 단계로 돌아온다. 13장에서는 `Shift + ←`로 12장 차트를 확인하고 `→`로 돌아온다. 질문만 보였으면 질문으로, 답을 공개했으면 완성 노트로 돌아온다. `←`만 누르면 한 단계씩 거슬러 간다.
+
+`talk.json`의 `explain`은 관계 표와 질문 노트에만 적용한다. 관계 표는 문서 두 개와 관계명이 도식에 대응해야 한다. 질문 노트는 코드 블록 안에 물음표로 끝나는 마크다운 제목, 빈 행, 답, 마지막 행의 근거 링크가 있어야 한다. 슬라이드 제목이나 질문 행이 27자를 넘거나 형식이 맞지 않으면 완성 화면을 사용한다. `entrance`는 처음 보일 때 자동 실행하고 `advance`는 입력을 기다린다. 같은 역할을 두 목록에 중복 지정할 수 없다.
+
+## 기존 단계별 버전
 
 [시연 영상](../../../research/devday-motion-20261216/demo.mp4) · [동작 설정](motion.json) · [2026년 관측과 검증 방법](../../../research/devday-motion-20261216/README.md)
 

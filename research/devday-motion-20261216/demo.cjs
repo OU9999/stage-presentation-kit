@@ -6,10 +6,9 @@ const { pathToFileURL } = require('node:url');
 const { execFileSync } = require('node:child_process');
 const { chromium } = require('../../tools/design-qa/node_modules/playwright-core');
 process.chdir(path.resolve(__dirname, '../..'));
-const out = 'output/wiki-order/preview/llm-wiki-live';
 const fps = 30;
-const file = pathToFileURL(out + '/deck.html').href;
-async function record() {
+async function record(out, scenes) {
+  const file = pathToFileURL(out + '/deck.html').href;
   const browser = await chromium.launch();
   const folder = fs.mkdtempSync(path.join('output','reel-'));
   try {
@@ -18,8 +17,7 @@ async function record() {
     await p.goto(file + '#custom/1/stage');
     await p.evaluate(async () => { await document.fonts.ready; });
     await p.keyboard.press('f');
-    for (const [n, beats] of [[2,[46]], [5,[34,47]], [8,[41,38,48]], [10,[41,49]],
-      [12,[30,49,44]], [14,[34,38,51]]]) {
+    for (const [n, beats] of scenes) {
       await p.goto(file + '#custom/' + n + '/stage');
       await p.waitForFunction(n => +document.querySelector('article:not([hidden])').dataset.number === n, n);
       for (const [i, length] of beats.entries()) {
@@ -54,4 +52,8 @@ async function record() {
     fs.rmSync(folder, {recursive:true, force:true});
   }
 }
-record().catch(e => {console.error(e); process.exitCode = 1;});
+module.exports = { record };
+if (require.main === module) {
+  record('output/wiki-order/preview/llm-wiki-live', [[2,[46]], [5,[34,47]], [8,[41,38,48]],
+    [10,[41,49]], [12,[30,49,44]], [14,[34,38,51]]]).catch(e => {console.error(e); process.exitCode = 1;});
+}

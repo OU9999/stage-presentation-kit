@@ -1,5 +1,16 @@
 # ou-presentation 작업 로그
 
+## 2026-12-16 — 발표 인터랙션 강화판 게시
+
+- 사용자 요청에 따라 root가 LLM Wiki의 진행 설정과 질문 복귀 기능, [비교 시안과 검증 자료](research/devday-motion-review-20261216/README.md)를 한 커밋으로 묶어 앞선 `869d30e`와 `cae110c`를 포함해 `origin/main`에 게시한다. 원고·코드·HTML 8개와 화면 27개의 해시, 시연 영상, 기본판의 저장된 검증 기록을 다시 대조했다. 로컬 미리보기 폴더는 제외했다.
+
+## 2026-12-16 — LLM Wiki 발표 중 멈춤과 질문 복귀
+
+- 사용자 요청에 따라 root가 Xconverter 안내를 `869d30e`, LLM Wiki와 기존 진행 방식을 `cae110c`에 각각 커밋했다. 푸시하지 않았다. 이후 같은 Herdr 탭의 deck-eye-ou가 미감·동작을, devday-research가 DevDay 2026 근거·구성과 조작을 독립 검토하고 서로의 제안과 화면을 대조했다. root가 구현·실측과 의견 조정을 맡았다.
+- [회의와 시안 근거](research/devday-motion-review-20261216/README.md)에 10·14장 수동 공개에 대한 이견과 13장 중앙 질문 채택 이유를 남겼다. 두 담당자에게 선정안과 재검수 자료를 각각 전달했다. 기존 원고·기본판·1차 설정과 원본 도식은 보존했다. 선택형 [발표 설정](examples/devday-markdown/llm-wiki/talk.json)에서 5·8·13장만 추가 입력을 받는다. 8장 표 순서와 선·양끝, 12장 수치와 실제 높이, 13장 답 노출 시점, 14장 동사와 행동을 함께 검토했다.
+- DESIGN 050aca03 기준 [실측](research/devday-motion-review-20261216/report.json)에서 완성 화면 64개, 역순 38회, 단계 선택·복귀 16회와 동작 줄이기 16장을 대조하고 중간 표본 7개를 검사했다. 8장 전체 보기 복귀 오류와 SVG 부분 갱신 흔적을 고쳤다. 459개 테스트, 기존 1차 진행판과 DevDay 회귀, 기존 LLM Wiki 네 범위가 통과했다. Ego에서 A 왕복, 질문과 답 상태의 차트 재방문을 직접 확인하고 [13장](http://127.0.0.1:4322/llm-wiki-motion/#custom/13/stage)을 열어 뒀다.
+- 두 전문가가 최종 표본 다섯 개를 각각 점검했다. 이 버전은 별도 비교 시안이며 정식 시각 승인 범위는 없다. 실제 강연에서 청중의 기억과 발표자의 복귀 시간을 비교하는 일은 남아 있다.
+
 ## 2026-12-16 — LLM Wiki의 발표자 조작과 장면 안의 변화
 
 - 사용자가 지적한 인터랙션 부족을 다루기 위해 root가 [2026년 키노트와 Codex 세션의 시간별 변화](research/devday-motion-20261216/README.md)를 확인했다. 촬영본에서 확인할 수 없는 조작 방식과 길이는 시안에서 정했다. 원고·공통 렌더러·기본판·검사 규칙을 보존하고 [선택형 빌더](examples/devday-markdown/2026/presenter/build.cjs)와 [설정](examples/devday-markdown/llm-wiki/motion.json)을 추가했다. 별도 AI 호출 없이 5·8·10·12·14장을 발표자가 8번 더 넘긴다. 표지·목록·눈 깜빡임은 자동이다.

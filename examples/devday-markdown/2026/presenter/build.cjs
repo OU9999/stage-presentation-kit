@@ -10,7 +10,8 @@ function read(name) {
 function validate(plan) {
   const roles = {
     advance: ['matrix', 'comparison', 'duo', 'graph', 'process', 'magnitude'],
-    entrance: ['poster', 'statement', 'topics'],
+    entrance: ['poster', 'statement', 'topics', 'comparison', 'magnitude', 'process'],
+    explain: ['graph', 'code'],
   };
   if (!plan || typeof plan !== 'object' || Array.isArray(plan)) throw Error('동작 설정을 확인하세요.');
   for (const [key, value] of Object.entries(plan)) {
@@ -18,7 +19,9 @@ function validate(plan) {
         value.some(item => !roles[key].includes(item)) || new Set(value).size !== value.length)
       throw Error('지원하지 않거나 중복된 동작 설정 ' + key);
   }
-  return { advance: [], entrance: [], ...plan };
+  const all = Object.values(plan).flat();
+  if (new Set(all).size !== all.length) throw Error('한 자료에 두 진행 방식을 지정할 수 없습니다.');
+  return { advance: [], entrance: [], explain: [], ...plan };
 }
 function build(out, source, motion) {
   const folder = path.dirname(source);

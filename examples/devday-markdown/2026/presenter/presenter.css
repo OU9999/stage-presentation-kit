@@ -3,6 +3,21 @@
   body[data-view="stage"] .scene [data-pending] { visibility:hidden }
   body[data-view="stage"] .scene.matrix tr > [data-pending] { border-color:transparent }
   body[data-view="stage"] .scene .bar[data-pending] .label { visibility:visible }
+  body[data-view="stage"] .graph path[data-current] { stroke:var(--stage-ink); stroke-width:3.5 }
+  body[data-view="stage"] .graph text[data-current] { fill:var(--stage-ink); font-weight:550 }
+  body[data-view="stage"] .graph g[data-current] text { fill:var(--stage-ink) }
+  body[data-view="stage"] .graph svg:has([data-current]) g[data-node-id]:not([data-current]) text { opacity:.8 }
+  body[data-view="stage"] .scene code[data-question] > span:first-child { display:inline-block }
+  body[data-view="stage"] .code:has(code[data-question] [data-pending]) pre { border-color:transparent }
+  body[data-view="stage"] .scene.code:has(code[data-question] [data-pending]) h1 {
+    position:absolute; inset:39% 6% auto; color:var(--muted); font-size:2.72cqw;
+    text-align:center; line-height:1.2; font-weight:480
+  }
+  body[data-view="stage"] .scene.code code[data-question]:has([data-pending]) > span:first-child {
+    position:absolute; inset:48% 5% auto; text-align:center; white-space:normal;
+    font:500 6.48cqw/1.18 "Pretendard Variable",sans-serif; letter-spacing:-.03em; text-wrap:balance
+  }
+  body[data-view="stage"] code[data-question]:has([data-pending]) .syntax { display:none }
   body[data-view="stage"] .scene .axes .bar[data-unaccented] {
     background:var(--panel); box-shadow:inset 0 0 0 .115cqw var(--rule)
   }
