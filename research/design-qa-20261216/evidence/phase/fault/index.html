@@ -1,0 +1,400 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>수령까지 걸린 시간 · 디자인 검사</title><style>* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f7f5;
+  color: #191a1c;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  word-break: keep-all;
+}
+main {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 4vw;
+}
+header,
+nav,
+.hero,
+#phases,
+#neighbors {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  height: 64px;
+  border-bottom: 1px solid #d8dad8;
+  font-size: 12px;
+}
+header b {
+  letter-spacing: 0.08em;
+  margin-right: auto;
+}
+header i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #145bfa;
+  margin-right: 6px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: #145bfa;
+}
+.hero {
+  justify-content: space-between;
+  margin-top: 32px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+h1 {
+  font-size: clamp(28px, 3.3vw, 50px);
+  font-weight: 590;
+  letter-spacing: -0.05em;
+}
+small,
+header span,
+.stats,
+footer,
+aside p {
+  color: #646669;
+}
+small {
+  font:
+    12px ui-monospace,
+    monospace;
+}
+.stats {
+  margin: 6px 0 26px;
+}
+.status {
+  color: #146842;
+  font-weight: 650;
+}
+.status.issues {
+  color: #b44620;
+}
+button,
+select {
+  font: inherit;
+  background: none;
+  border: 1px solid #cccecc;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: inherit;
+}
+button:hover:not(:disabled),
+select:hover {
+  border-color: #101116;
+}
+button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+[aria-pressed='true'] {
+  background: #101116;
+  border-color: #101116;
+  color: white;
+}
+#screen {
+  margin-right: auto;
+}
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 2.55fr) minmax(270px, 1fr);
+  gap: 3vw;
+  margin: 16px 0 32px;
+}
+#display {
+  background: #eaeae8;
+  border-radius: 10px;
+  overflow: auto;
+  max-height: 78vh;
+}
+#display a {
+  position: relative;
+  display: block;
+  max-width: 100%;
+  width: fit-content;
+  margin: auto;
+  overflow: hidden;
+}
+#display img {
+  width: 100%;
+  display: block;
+}
+#display i {
+  position: absolute;
+  outline: 3px solid #ff6236;
+  outline-offset: -3px;
+  pointer-events: none;
+}
+#phases,
+#neighbors {
+  margin-top: 14px;
+  font-size: 13px;
+  gap: 6px;
+}
+#neighbors {
+  align-items: flex-start;
+}
+#neighbors button {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: left;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+#neighbors img {
+  display: block;
+  width: 100%;
+  max-height: 118px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+aside {
+  max-height: 78vh;
+  overflow: auto;
+}
+aside div {
+  border-top: 1px solid #d8dad8;
+  padding: 15px 0;
+}
+aside button {
+  color: #a43518;
+  padding: 0;
+  border: 0;
+}
+aside a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #124db9;
+}
+aside h2 {
+  margin: 8px 0 18px;
+  font-size: 26px;
+  letter-spacing: -0.03em;
+}
+aside h3 {
+  margin: 7px 0 12px;
+  font-size: 18px;
+}
+aside p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+aside .selected {
+  border-color: #fa6438;
+}
+footer,
+details {
+  padding: 20px 0;
+  border-top: 1px solid #d8dad8;
+}
+summary {
+  cursor: pointer;
+}
+.table {
+  overflow-x: auto;
+}
+table {
+  min-width: 680px;
+  width: 100%;
+  font-size: 13px;
+  text-align: right;
+  border-collapse: collapse;
+}
+td,
+th {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+@media (max-width: 780px) {
+  article {
+    display: flex;
+    flex-direction: column;
+  }
+  header span {
+    display: none;
+  }
+  aside {
+    max-height: none;
+  }
+  nav {
+    gap: 5px;
+  }
+  button,
+  select {
+    padding: 5px 7px;
+    font-size: 13px;
+  }
+  #screen {
+    order: 5;
+    width: 100%;
+  }
+  #prev {
+    margin-left: auto;
+  }
+}
+</style><body><main><header><b><i></i> DESIGN QA</b><span>devday-2026　/　160.0.8195.19</span><a href="report.json">JSON ↗</a></header><section class="hero"><div><small>다른 이름.md</small><h1>수령까지 걸린 시간</h1></div><div class="status issues">수정 필요</div></section><p class="stats">1장　 4개 화면　 4개 추가 상태　 ·　 오류 1　 검토 0　 미완료 0</p><nav><button id="all">전체</button><button id="issues">문제만</button><select aria-label="검사한 화면" id="screen"></select><button id="prev" aria-label="이전">←</button><span id="pos"></span><button id="next" aria-label="다음">→</button></nav><article><div><div id="display"></div><div id="phases"></div><div id="neighbors"></div></div><aside id="detail"></aside></article><details><summary>규칙별 검사 내역</summary><div class="table"><table><thead><tr><th>규칙</th><th>판정 수</th><th>통과</th><th>오류</th><th>검토</th><th>미완료</th><th>비대상 화면</th></tr></thead><tbody><tr><td>source.role</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>source.measure</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.content</td><td>32</td><td>32</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.size</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.break</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>type.copy</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>type.ink</td><td>54</td><td>54</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.width</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.clip</td><td>54</td><td>54</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>color.palette</td><td>16</td><td>16</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.space</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>type.rows</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>layout.overlap</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>layout.align</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>layout.lead</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>layout.space</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>color.count</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>color.topic</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>color.accent</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>face.count</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>face.cast</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>face.cover</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>face.anchor</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>chart.value</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>chart.labels</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>chart.axis</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>chart.scale</td><td>12</td><td>12</td><td>0</td><td>0</td><td>0</td><td>2</td></tr><tr><td>chart.gap</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.structure</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.export</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.contact</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.node</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.label</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.attach</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.order</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>graph.event</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>motion.reduced</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr><tr><td>motion.anchor</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td></tr><tr><td>motion.phase</td><td>3</td><td>2</td><td>1</td><td>0</td><td>0</td><td>3</td></tr><tr><td>motion.intro</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>4</td></tr><tr><td>motion.print</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table></div></details><footer>실제 화면의 자동 검사 결과입니다. 시각 승인과 별도로 관리합니다.</footer></main><script>(function viewer(data) {
+  const $ = (id) => document.getElementById(id);
+  function tag(kind, text, parent, cls) {
+    const el = document.createElement(kind);
+    el.textContent = text;
+    el.className = cls || '';
+    parent.append(el);
+    return el;
+  }
+  const button = (label, parent, fn) => {
+    const b = tag('button', label, parent);
+    b.onclick = fn;
+    return b;
+  };
+  const url = (f) => data.frames + '/' + f.image.name;
+  const names = {
+    base: '완성',
+    enter: '진입',
+    middle: '중간',
+    end: '전환 끝',
+    axes: '축',
+    before: '이전 값',
+    both: '두 계열',
+    reduced: '동작 줄이기',
+  };
+  const name = (step) =>
+    names[step] || (step.startsWith('intro-') ? '도입 ' + (Number(step.slice(6)) + 1) : step);
+  let issueOnly = data.findings.length > 0,
+    idx = 0,
+    step = 'base';
+  const options = data.shots.filter((s) => s.n === 1);
+  for (const s of options)
+    $('screen').add(
+      new Option((s.mode === 'stage' ? '발표' : '읽기') + '  ' + s.width + ' × ' + s.height, s.width),
+    );
+  const match = (s, f) => s.n === f.n && s.width === f.width && s.mode === f.mode;
+  const list = () => (issueOnly ? data.findings : data.scenes);
+  function jump(i) {
+    idx = i;
+    step = issueOnly ? list()[i].step : 'base';
+    draw();
+  }
+  function select(n, w) {
+    issueOnly = false;
+    $('screen').value = w;
+    jump(n - 1);
+  }
+  function draw() {
+    const chosen = issueOnly ? list()[idx] : null;
+    const n = chosen ? chosen.n : idx + 1;
+    const s = data.shots.find((v) => v.n === n && v.width === (chosen?.width || +$('screen').value));
+    $('screen').value = s.width;
+    const scene = data.scenes[n - 1],
+      current = data.findings.filter((f) => match(s, f));
+    const extras = data.states.filter((f) => f.n === n && s.width === options[0].width);
+    const shown = extras.find((f) => f.step === step) || s;
+    $('issues').disabled = !data.findings.length;
+    for (const id of ['all', 'issues'])
+      $(id).setAttribute('aria-pressed', String((id === 'issues') === issueOnly));
+    $('prev').disabled = idx === 0;
+    $('next').disabled = idx + 1 === list().length;
+    $('pos').textContent = idx + 1 + ' / ' + list().length;
+    for (const id of ['detail', 'phases', 'display', 'neighbors']) $(id).replaceChildren();
+    const d = $('detail');
+    tag('small', n + '장　/　원고 ' + scene.line + '행　/　' + s.role, d);
+    tag('h2', scene.title, d);
+    const link = tag('a', '', $('display'));
+    link.href = url(shown);
+    link.target = '_blank';
+    const img = tag('img', '', link);
+    img.src = link.href;
+    img.alt = scene.title;
+    if (!current.length) tag('p', '이 화면에서 감지한 문제가 없습니다.', d);
+    for (const f of current) {
+      const card = tag('div', '', d, f === chosen ? 'selected' : '');
+      button(f.id + ' · ' + name(f.step), card, () => {
+        issueOnly = true;
+        jump(data.findings.indexOf(f));
+      });
+      tag('h3', f.message, card);
+      const value = (x) =>
+        Array.isArray(x) ? x.join(' · ') : typeof x === 'object' ? JSON.stringify(x) : String(x);
+      tag('p', '실측　' + value(f.actual), card);
+      tag('p', '기준　' + value(f.expected) + (f.unit ? ' (' + f.unit + ')' : ''), card);
+      if (f.related) button('비교할 ' + f.related + '장', card, () => select(f.related, s.width));
+      if ((!chosen || chosen === f) && (f.step === step || f.step === 'print')) {
+        const [x, y, r, b] = f.box,
+          mark = tag('i', '', link);
+        const height = shown.image.height || s.height;
+        mark.style.cssText =
+          'left:' +
+          (100 * x) / s.width +
+          '%;top:' +
+          (100 * y) / height +
+          '%;width:' +
+          (100 * (r - x)) / s.width +
+          '%;height:' +
+          (100 * (b - y)) / height +
+          '%';
+      }
+    }
+    if (extras.length)
+      for (const f of [{ step: 'base' }, ...extras]) {
+        const b = button(name(f.step), $('phases'), () => {
+          step = f.step;
+          draw();
+        });
+        b.setAttribute('aria-pressed', String(f.step === step));
+      }
+    if (data.scenes.length > 1)
+      for (const f of data.shots.filter((f) => f.width === s.width && Math.abs(f.n - n) <= 1)) {
+        const b = button(f.n + '장 ' + data.scenes[f.n - 1].title, $('neighbors'), () =>
+          select(f.n, s.width),
+        );
+        const img = new Image();
+        img.src = url(f);
+        img.alt = '';
+        b.prepend(img);
+      }
+    const open = tag('a', '원본 PNG ↗', d);
+    open.href = url(shown);
+    open.target = '_blank';
+  }
+  $('all').onclick = () => select(issueOnly ? list()[idx].n : idx + 1, +$('screen').value);
+  $('issues').onclick = () => {
+    issueOnly = true;
+    jump(0);
+  };
+  $('screen').onchange = () => select(issueOnly ? list()[idx].n : idx + 1, +$('screen').value);
+  $('prev').onclick = () => jump(idx - 1);
+  $('next').onclick = () => jump(idx + 1);
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'SELECT') return;
+    if (e.key === 'ArrowLeft') $('prev').click();
+    if (e.key === 'ArrowRight') $('next').click();
+  });
+  jump(0);
+})({"frames":"frames-2f18ae3b6c668ebe","findings":[{"id":"motion.phase","severity":"error","n":1,"line":1,"role":"paired","mode":"stage","width":1280,"height":720,"step":"before","actual":[true,true,true,true,true,true],"expected":[true,false,true,false,true,false],"unit":"표시 순서","box":[621.63,310.62,689.25,349.63],"message":"축, 이전 값, 두 계열 순으로 공개되는지 확인하세요.","evidence":"before-1.png"}],"scenes":[{"title":"수령까지 걸린 시간","line":1}],"shots":[{"image":{"name":"stage-1280-1.png","sha256":"06fdee133e032936880ba64604670ac8eb2c65e28f199de329304cc257a24e9c","height":720},"n":1,"width":1280,"height":720,"mode":"stage","role":"paired"},{"image":{"name":"stage-1920-1.png","sha256":"5dedaceec3ab7053badc27febb1316c0c7eeddd5a91bb69bfe1b8d1e54231df5","height":1080},"n":1,"width":1920,"height":1080,"mode":"stage","role":"paired"},{"image":{"name":"read-390-1.png","sha256":"162ed0ad1cd1ab3015c3eb296db056e742b2794b279ee5a053b6ed1527ee38ef","height":844},"n":1,"width":390,"height":844,"mode":"read","role":"paired"},{"image":{"name":"read-1440-1.png","sha256":"4dadb9e08028b5f6708e290813be486904158f7b8039fcb4e135b913c8282ff0","height":1000},"n":1,"width":1440,"height":1000,"mode":"read","role":"paired"}],"states":[{"step":"axes","n":1,"image":{"name":"axes-1.png","sha256":"0bc7dc2b9b83f62e7a8f261766505ac70fe348d14da6937d14332329ac5191cf"}},{"step":"before","n":1,"image":{"name":"before-1.png","sha256":"22353040fd40fa89174829a761fb764fb22c28640bd788124d63836dac55f3ca"}},{"step":"both","n":1,"image":{"name":"both-1.png","sha256":"06fdee133e032936880ba64604670ac8eb2c65e28f199de329304cc257a24e9c"}},{"step":"reduced","n":1,"image":{"name":"reduced-1.png","sha256":"06fdee133e032936880ba64604670ac8eb2c65e28f199de329304cc257a24e9c"}}]})</script></body></html>

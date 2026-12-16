@@ -1,0 +1,400 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Second · 디자인 검사</title><style>* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f7f5;
+  color: #191a1c;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  word-break: keep-all;
+}
+main {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 4vw;
+}
+header,
+nav,
+.hero,
+#phases,
+#neighbors {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  height: 64px;
+  border-bottom: 1px solid #d8dad8;
+  font-size: 12px;
+}
+header b {
+  letter-spacing: 0.08em;
+  margin-right: auto;
+}
+header i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #145bfa;
+  margin-right: 6px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  color: #145bfa;
+}
+.hero {
+  justify-content: space-between;
+  margin-top: 32px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+h1 {
+  font-size: clamp(28px, 3.3vw, 50px);
+  font-weight: 590;
+  letter-spacing: -0.05em;
+}
+small,
+header span,
+.stats,
+footer,
+aside p {
+  color: #646669;
+}
+small {
+  font:
+    12px ui-monospace,
+    monospace;
+}
+.stats {
+  margin: 6px 0 26px;
+}
+.status {
+  color: #146842;
+  font-weight: 650;
+}
+.status.issues {
+  color: #b44620;
+}
+button,
+select {
+  font: inherit;
+  background: none;
+  border: 1px solid #cccecc;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 6px 12px;
+  color: inherit;
+}
+button:hover:not(:disabled),
+select:hover {
+  border-color: #101116;
+}
+button:disabled {
+  opacity: 0.38;
+  cursor: default;
+}
+[aria-pressed='true'] {
+  background: #101116;
+  border-color: #101116;
+  color: white;
+}
+#screen {
+  margin-right: auto;
+}
+article {
+  display: grid;
+  grid-template-columns: minmax(0, 2.55fr) minmax(270px, 1fr);
+  gap: 3vw;
+  margin: 16px 0 32px;
+}
+#display {
+  background: #eaeae8;
+  border-radius: 10px;
+  overflow: auto;
+  max-height: 78vh;
+}
+#display a {
+  position: relative;
+  display: block;
+  max-width: 100%;
+  width: fit-content;
+  margin: auto;
+  overflow: hidden;
+}
+#display img {
+  width: 100%;
+  display: block;
+}
+#display i {
+  position: absolute;
+  outline: 3px solid #ff6236;
+  outline-offset: -3px;
+  pointer-events: none;
+}
+#phases,
+#neighbors {
+  margin-top: 14px;
+  font-size: 13px;
+  gap: 6px;
+}
+#neighbors {
+  align-items: flex-start;
+}
+#neighbors button {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  text-align: left;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+#neighbors img {
+  display: block;
+  width: 100%;
+  max-height: 118px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+aside {
+  max-height: 78vh;
+  overflow: auto;
+}
+aside div {
+  border-top: 1px solid #d8dad8;
+  padding: 15px 0;
+}
+aside button {
+  color: #a43518;
+  padding: 0;
+  border: 0;
+}
+aside a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #124db9;
+}
+aside h2 {
+  margin: 8px 0 18px;
+  font-size: 26px;
+  letter-spacing: -0.03em;
+}
+aside h3 {
+  margin: 7px 0 12px;
+  font-size: 18px;
+}
+aside p {
+  font-size: 14px;
+  margin: 6px 0;
+}
+aside .selected {
+  border-color: #fa6438;
+}
+footer,
+details {
+  padding: 20px 0;
+  border-top: 1px solid #d8dad8;
+}
+summary {
+  cursor: pointer;
+}
+.table {
+  overflow-x: auto;
+}
+table {
+  min-width: 680px;
+  width: 100%;
+  font-size: 13px;
+  text-align: right;
+  border-collapse: collapse;
+}
+td,
+th {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+td:first-child,
+th:first-child {
+  text-align: left;
+}
+@media (max-width: 780px) {
+  article {
+    display: flex;
+    flex-direction: column;
+  }
+  header span {
+    display: none;
+  }
+  aside {
+    max-height: none;
+  }
+  nav {
+    gap: 5px;
+  }
+  button,
+  select {
+    padding: 5px 7px;
+    font-size: 13px;
+  }
+  #screen {
+    order: 5;
+    width: 100%;
+  }
+  #prev {
+    margin-left: auto;
+  }
+}
+</style><body><main><header><b><i></i> DESIGN QA</b><span>devday-2026　/　160.0.8195.19</span><a href="report.json">JSON ↗</a></header><section class="hero"><div><small>slides.md</small><h1>A Second</h1></div><div class="status">검사 통과</div></section><p class="stats">20장　 80개 화면　 36개 추가 상태　 ·　 오류 0　 검토 0　 미완료 0</p><nav><button id="all">전체</button><button id="issues">문제만</button><select aria-label="검사한 화면" id="screen"></select><button id="prev" aria-label="이전">←</button><span id="pos"></span><button id="next" aria-label="다음">→</button></nav><article><div><div id="display"></div><div id="phases"></div><div id="neighbors"></div></div><aside id="detail"></aside></article><details><summary>규칙별 검사 내역</summary><div class="table"><table><thead><tr><th>규칙</th><th>판정 수</th><th>통과</th><th>오류</th><th>검토</th><th>미완료</th><th>비대상 화면</th></tr></thead><tbody><tr><td>source.role</td><td>80</td><td>80</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>source.measure</td><td>86</td><td>86</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.content</td><td>420</td><td>420</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.size</td><td>102</td><td>102</td><td>0</td><td>0</td><td>0</td><td>18</td></tr><tr><td>type.break</td><td>20</td><td>20</td><td>0</td><td>0</td><td>0</td><td>64</td></tr><tr><td>type.copy</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>80</td></tr><tr><td>type.ink</td><td>624</td><td>624</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.width</td><td>80</td><td>80</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.clip</td><td>624</td><td>624</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>color.palette</td><td>246</td><td>246</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>type.space</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>78</td></tr><tr><td>type.rows</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>78</td></tr><tr><td>layout.overlap</td><td>288</td><td>288</td><td>0</td><td>0</td><td>0</td><td>48</td></tr><tr><td>layout.align</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>62</td></tr><tr><td>layout.lead</td><td>8</td><td>8</td><td>0</td><td>0</td><td>0</td><td>72</td></tr><tr><td>layout.space</td><td>18</td><td>18</td><td>0</td><td>0</td><td>0</td><td>62</td></tr><tr><td>color.count</td><td>4</td><td>4</td><td>0</td><td>0</td><td>0</td><td>76</td></tr><tr><td>color.topic</td><td>26</td><td>26</td><td>0</td><td>0</td><td>0</td><td>72</td></tr><tr><td>color.accent</td><td>14</td><td>14</td><td>0</td><td>0</td><td>0</td><td>66</td></tr><tr><td>face.count</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>face.cast</td><td>24</td><td>24</td><td>0</td><td>0</td><td>0</td><td>76</td></tr><tr><td>face.cover</td><td>24</td><td>24</td><td>0</td><td>0</td><td>0</td><td>76</td></tr><tr><td>face.anchor</td><td>12</td><td>12</td><td>0</td><td>0</td><td>0</td><td>78</td></tr><tr><td>chart.value</td><td>10</td><td>10</td><td>0</td><td>0</td><td>0</td><td>70</td></tr><tr><td>chart.labels</td><td>8</td><td>8</td><td>0</td><td>0</td><td>0</td><td>72</td></tr><tr><td>chart.axis</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>76</td></tr><tr><td>chart.scale</td><td>36</td><td>36</td><td>0</td><td>0</td><td>0</td><td>72</td></tr><tr><td>chart.gap</td><td>16</td><td>16</td><td>0</td><td>0</td><td>0</td><td>76</td></tr><tr><td>graph.structure</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>graph.export</td><td>6</td><td>6</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>graph.contact</td><td>36</td><td>36</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>graph.node</td><td>22</td><td>22</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>graph.label</td><td>22</td><td>22</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>graph.attach</td><td>38</td><td>38</td><td>0</td><td>0</td><td>0</td><td>74</td></tr><tr><td>graph.order</td><td>8</td><td>8</td><td>0</td><td>0</td><td>0</td><td>78</td></tr><tr><td>graph.event</td><td>2</td><td>2</td><td>0</td><td>0</td><td>0</td><td>78</td></tr><tr><td>motion.reduced</td><td>20</td><td>20</td><td>0</td><td>0</td><td>0</td><td>60</td></tr><tr><td>motion.anchor</td><td>9</td><td>9</td><td>0</td><td>0</td><td>0</td><td>78</td></tr><tr><td>motion.phase</td><td>3</td><td>3</td><td>0</td><td>0</td><td>0</td><td>79</td></tr><tr><td>motion.intro</td><td>7</td><td>7</td><td>0</td><td>0</td><td>0</td><td>79</td></tr><tr><td>motion.print</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>79</td></tr></tbody></table></div></details><footer>실제 화면의 자동 검사 결과입니다. 시각 승인과 별도로 관리합니다.</footer></main><script>(function viewer(data) {
+  const $ = (id) => document.getElementById(id);
+  function tag(kind, text, parent, cls) {
+    const el = document.createElement(kind);
+    el.textContent = text;
+    el.className = cls || '';
+    parent.append(el);
+    return el;
+  }
+  const button = (label, parent, fn) => {
+    const b = tag('button', label, parent);
+    b.onclick = fn;
+    return b;
+  };
+  const url = (f) => data.frames + '/' + f.image.name;
+  const names = {
+    base: '완성',
+    enter: '진입',
+    middle: '중간',
+    end: '전환 끝',
+    axes: '축',
+    before: '이전 값',
+    both: '두 계열',
+    reduced: '동작 줄이기',
+  };
+  const name = (step) =>
+    names[step] || (step.startsWith('intro-') ? '도입 ' + (Number(step.slice(6)) + 1) : step);
+  let issueOnly = data.findings.length > 0,
+    idx = 0,
+    step = 'base';
+  const options = data.shots.filter((s) => s.n === 1);
+  for (const s of options)
+    $('screen').add(
+      new Option((s.mode === 'stage' ? '발표' : '읽기') + '  ' + s.width + ' × ' + s.height, s.width),
+    );
+  const match = (s, f) => s.n === f.n && s.width === f.width && s.mode === f.mode;
+  const list = () => (issueOnly ? data.findings : data.scenes);
+  function jump(i) {
+    idx = i;
+    step = issueOnly ? list()[i].step : 'base';
+    draw();
+  }
+  function select(n, w) {
+    issueOnly = false;
+    $('screen').value = w;
+    jump(n - 1);
+  }
+  function draw() {
+    const chosen = issueOnly ? list()[idx] : null;
+    const n = chosen ? chosen.n : idx + 1;
+    const s = data.shots.find((v) => v.n === n && v.width === (chosen?.width || +$('screen').value));
+    $('screen').value = s.width;
+    const scene = data.scenes[n - 1],
+      current = data.findings.filter((f) => match(s, f));
+    const extras = data.states.filter((f) => f.n === n && s.width === options[0].width);
+    const shown = extras.find((f) => f.step === step) || s;
+    $('issues').disabled = !data.findings.length;
+    for (const id of ['all', 'issues'])
+      $(id).setAttribute('aria-pressed', String((id === 'issues') === issueOnly));
+    $('prev').disabled = idx === 0;
+    $('next').disabled = idx + 1 === list().length;
+    $('pos').textContent = idx + 1 + ' / ' + list().length;
+    for (const id of ['detail', 'phases', 'display', 'neighbors']) $(id).replaceChildren();
+    const d = $('detail');
+    tag('small', n + '장　/　원고 ' + scene.line + '행　/　' + s.role, d);
+    tag('h2', scene.title, d);
+    const link = tag('a', '', $('display'));
+    link.href = url(shown);
+    link.target = '_blank';
+    const img = tag('img', '', link);
+    img.src = link.href;
+    img.alt = scene.title;
+    if (!current.length) tag('p', '이 화면에서 감지한 문제가 없습니다.', d);
+    for (const f of current) {
+      const card = tag('div', '', d, f === chosen ? 'selected' : '');
+      button(f.id + ' · ' + name(f.step), card, () => {
+        issueOnly = true;
+        jump(data.findings.indexOf(f));
+      });
+      tag('h3', f.message, card);
+      const value = (x) =>
+        Array.isArray(x) ? x.join(' · ') : typeof x === 'object' ? JSON.stringify(x) : String(x);
+      tag('p', '실측　' + value(f.actual), card);
+      tag('p', '기준　' + value(f.expected) + (f.unit ? ' (' + f.unit + ')' : ''), card);
+      if (f.related) button('비교할 ' + f.related + '장', card, () => select(f.related, s.width));
+      if ((!chosen || chosen === f) && (f.step === step || f.step === 'print')) {
+        const [x, y, r, b] = f.box,
+          mark = tag('i', '', link);
+        const height = shown.image.height || s.height;
+        mark.style.cssText =
+          'left:' +
+          (100 * x) / s.width +
+          '%;top:' +
+          (100 * y) / height +
+          '%;width:' +
+          (100 * (r - x)) / s.width +
+          '%;height:' +
+          (100 * (b - y)) / height +
+          '%';
+      }
+    }
+    if (extras.length)
+      for (const f of [{ step: 'base' }, ...extras]) {
+        const b = button(name(f.step), $('phases'), () => {
+          step = f.step;
+          draw();
+        });
+        b.setAttribute('aria-pressed', String(f.step === step));
+      }
+    if (data.scenes.length > 1)
+      for (const f of data.shots.filter((f) => f.width === s.width && Math.abs(f.n - n) <= 1)) {
+        const b = button(f.n + '장 ' + data.scenes[f.n - 1].title, $('neighbors'), () =>
+          select(f.n, s.width),
+        );
+        const img = new Image();
+        img.src = url(f);
+        img.alt = '';
+        b.prepend(img);
+      }
+    const open = tag('a', '원본 PNG ↗', d);
+    open.href = url(shown);
+    open.target = '_blank';
+  }
+  $('all').onclick = () => select(issueOnly ? list()[idx].n : idx + 1, +$('screen').value);
+  $('issues').onclick = () => {
+    issueOnly = true;
+    jump(0);
+  };
+  $('screen').onchange = () => select(issueOnly ? list()[idx].n : idx + 1, +$('screen').value);
+  $('prev').onclick = () => jump(idx - 1);
+  $('next').onclick = () => jump(idx + 1);
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'SELECT') return;
+    if (e.key === 'ArrowLeft') $('prev').click();
+    if (e.key === 'ArrowRight') $('next').click();
+  });
+  jump(0);
+})({"frames":"frames-9680a1dc5a45e619","findings":[],"scenes":[{"title":"A Second","line":1},{"title":"다시 쓸 수 있을까요?","line":9},{"title":"서랍 속의 탁상등","line":13},{"title":"한이슬","line":22},{"title":"첫 달의 기록","line":28},{"title":"무엇을 가져왔을까?","line":38},{"title":"상담이 끝난 뒤","line":50},{"title":"수리 카페에서 할 일","line":62},{"title":"탁상등이 돌아온 날","line":70},{"title":"다음 사람을 위한 기록","line":83},{"title":"세 장의 기록","line":97},{"title":"기록을 찾는 시간","line":113},{"title":"탁상등을 포함한 조명 기록","line":125},{"title":"언제 찾아갈 수 있나요?","line":140},{"title":"다시 여는 토요일","line":144},{"title":"방문 준비","line":157},{"title":"두 번째 방문","line":169},{"title":"첫 방문이라면","line":178},{"title":"신청 화면 예시","line":186},{"title":"이제 불이 들어와요.","line":193}],"shots":[{"image":{"name":"stage-1280-1.png","sha256":"06db6ccd84922c2cfd24e07349b0940fa798f0eed79b742e7e4875d280e1804e","height":720},"n":1,"width":1280,"height":720,"mode":"stage","role":"poster"},{"image":{"name":"stage-1280-2.png","sha256":"34d06056942379a8d3a6599007f768cf17449ca1225244fe97c48b359d905bb3","height":720},"n":2,"width":1280,"height":720,"mode":"stage","role":"statement"},{"image":{"name":"stage-1280-3.png","sha256":"1adc614640d62c310d310c858f3770cac94796d5c22c6ec2c800f36ef9ecd1d6","height":720},"n":3,"width":1280,"height":720,"mode":"stage","role":"quote"},{"image":{"name":"stage-1280-4.png","sha256":"34bcc1093a65797da1240c2739e6c31f18e4d38d0ced1acb3a7004b4b0bcc9f4","height":720},"n":4,"width":1280,"height":720,"mode":"stage","role":"speaker"},{"image":{"name":"stage-1280-5.png","sha256":"24b0de189ede104f802927240f908a35c896c62573eb7e0a5047498c38ab5bf3","height":720},"n":5,"width":1280,"height":720,"mode":"stage","role":"metric"},{"image":{"name":"stage-1280-6.png","sha256":"7b420eccfdf4bcb0e37bf113dce91a8c4aa281c94ee9d26be44287e2fddf848c","height":720},"n":6,"width":1280,"height":720,"mode":"stage","role":"magnitude"},{"image":{"name":"stage-1280-7.png","sha256":"0df5986fe5316fedd69308393b35eb6a9b48173637ab439650a1cc0b00e450dc","height":720},"n":7,"width":1280,"height":720,"mode":"stage","role":"share"},{"image":{"name":"stage-1280-8.png","sha256":"5a2b2f2b03f7ecd1458f05587c3720e7c2384d1a20ae9f6b538726eb4c023eb0","height":720},"n":8,"width":1280,"height":720,"mode":"stage","role":"topics"},{"image":{"name":"stage-1280-9.png","sha256":"1fe593c6c78213e3970f24b1e50d3042938ce175314e444813293ddb371543a4","height":720},"n":9,"width":1280,"height":720,"mode":"stage","role":"process"},{"image":{"name":"stage-1280-10.png","sha256":"3bb866a87814bf1c7426c11696109999dfe9a18403b2c169b8a70354a60a75ce","height":720},"n":10,"width":1280,"height":720,"mode":"stage","role":"comparison"},{"image":{"name":"stage-1280-11.png","sha256":"d87f5e2203f3555b8017c9530366660ff108edba4a0635ff497127f3cfc11172","height":720},"n":11,"width":1280,"height":720,"mode":"stage","role":"graph"},{"image":{"name":"stage-1280-12.png","sha256":"dd779cece5b6cb216dea75994a6ecf02686cb21176fead489c25c854132db84a","height":720},"n":12,"width":1280,"height":720,"mode":"stage","role":"paired"},{"image":{"name":"stage-1280-13.png","sha256":"75dfb965b4958f53d795092c5258333f3354a1ad6b5be1a15a88cc773b8c1264","height":720},"n":13,"width":1280,"height":720,"mode":"stage","role":"trend"},{"image":{"name":"stage-1280-14.png","sha256":"9042789e5d0e205c91560d289d2d741d4ec311353009696553e949ab37fa4834","height":720},"n":14,"width":1280,"height":720,"mode":"stage","role":"statement"},{"image":{"name":"stage-1280-15.png","sha256":"03cfae9d21dc61b2e9ba016acae003637ff9b9d519ffd0a1d01001ba8e43f746","height":720},"n":15,"width":1280,"height":720,"mode":"stage","role":"timeline"},{"image":{"name":"stage-1280-16.png","sha256":"a5dc69909668d5b5ad47de8c969107c839fbf5615160dd7d328e6acbe86dc6fe","height":720},"n":16,"width":1280,"height":720,"mode":"stage","role":"matrix"},{"image":{"name":"stage-1280-17.png","sha256":"755990995f6d8eb8234d52b17fc5b796dd31ffef6121b5ebb2effb901d421da2","height":720},"n":17,"width":1280,"height":720,"mode":"stage","role":"quote"},{"image":{"name":"stage-1280-18.png","sha256":"4df26ec68d2d58d04ac67878d098a626e755850dd34bca9d2cc964a7d02800be","height":720},"n":18,"width":1280,"height":720,"mode":"stage","role":"summary"},{"image":{"name":"stage-1280-19.png","sha256":"827bc303f4bbf93bfde291b1703f1ca0e02c00c877a2e884c37e9b2c154e7951","height":720},"n":19,"width":1280,"height":720,"mode":"stage","role":"action"},{"image":{"name":"stage-1280-20.png","sha256":"37b98c36f2c26ce2138428bc758aec6ca21ee8fa2aa71e797f74b06ad9150985","height":720},"n":20,"width":1280,"height":720,"mode":"stage","role":"statement"},{"image":{"name":"stage-1920-1.png","sha256":"3d3b27b79a7295a0eb4e9cdf602e3bf6c9c161c4f95a17e8dae72252113f7646","height":1080},"n":1,"width":1920,"height":1080,"mode":"stage","role":"poster"},{"image":{"name":"stage-1920-2.png","sha256":"2b09a1660e6970a9408f29ef8306d3d11cdeac0c420d37672ec95989b53d5e59","height":1080},"n":2,"width":1920,"height":1080,"mode":"stage","role":"statement"},{"image":{"name":"stage-1920-3.png","sha256":"ce3b29a6288bd3e06e0f99360cec60555a4af8ef330fe4f47ebeb09e8656a817","height":1080},"n":3,"width":1920,"height":1080,"mode":"stage","role":"quote"},{"image":{"name":"stage-1920-4.png","sha256":"ee0d353c78f8b85e635edd6a58ebf280edc98a7952a658a19de13a35f035b9fe","height":1080},"n":4,"width":1920,"height":1080,"mode":"stage","role":"speaker"},{"image":{"name":"stage-1920-5.png","sha256":"f4a5a68c792c337f473fc91dfb3f6788f1c3e4ade597692dbd0f45c60c82f4ad","height":1080},"n":5,"width":1920,"height":1080,"mode":"stage","role":"metric"},{"image":{"name":"stage-1920-6.png","sha256":"a3de0cab7fe2dfa2ebbd842cfe980df098707c187384164b234fe0d14c78708c","height":1080},"n":6,"width":1920,"height":1080,"mode":"stage","role":"magnitude"},{"image":{"name":"stage-1920-7.png","sha256":"5c1c797757e0ae2b89d0eee5b5e7fb95404a172071e09dd140f6a05ce862f31a","height":1080},"n":7,"width":1920,"height":1080,"mode":"stage","role":"share"},{"image":{"name":"stage-1920-8.png","sha256":"b93a7cb240a212e624d48036695aad56071972220f3aaf2ae8841488297dbe2a","height":1080},"n":8,"width":1920,"height":1080,"mode":"stage","role":"topics"},{"image":{"name":"stage-1920-9.png","sha256":"262d3658eb4a4e33cd78d0457198c15f8d7356f5f8bac1e3e8d13a148bcc6687","height":1080},"n":9,"width":1920,"height":1080,"mode":"stage","role":"process"},{"image":{"name":"stage-1920-10.png","sha256":"ca973985ee2e21287f18e884ed35888afcbe36cf9777b631c1b1848f8222a516","height":1080},"n":10,"width":1920,"height":1080,"mode":"stage","role":"comparison"},{"image":{"name":"stage-1920-11.png","sha256":"ff81fa82b143f7743019b48d2746172828304e311e6271f886c7c84b3e87cf66","height":1080},"n":11,"width":1920,"height":1080,"mode":"stage","role":"graph"},{"image":{"name":"stage-1920-12.png","sha256":"5a6cb1d8483b23b4de7c445c7f254dd83c701afccf6107d1ac44c103d14fd1bb","height":1080},"n":12,"width":1920,"height":1080,"mode":"stage","role":"paired"},{"image":{"name":"stage-1920-13.png","sha256":"d0393539ff2287e3492bfd8f02c6c504f8d60765b4263b501f6c68e52af7fe94","height":1080},"n":13,"width":1920,"height":1080,"mode":"stage","role":"trend"},{"image":{"name":"stage-1920-14.png","sha256":"56f7a9097e0cea8de12ce87fe9254ae9b48fbc6604d2ee1b5729f6baed0d0357","height":1080},"n":14,"width":1920,"height":1080,"mode":"stage","role":"statement"},{"image":{"name":"stage-1920-15.png","sha256":"2812a2a94e35503c8c02831af87b11425b96caee27fb2c290cd941f2a335f3e1","height":1080},"n":15,"width":1920,"height":1080,"mode":"stage","role":"timeline"},{"image":{"name":"stage-1920-16.png","sha256":"e9033bb179d5d605a7d42288291966f1fb4ba84496b71007aa904af97fd3bf89","height":1080},"n":16,"width":1920,"height":1080,"mode":"stage","role":"matrix"},{"image":{"name":"stage-1920-17.png","sha256":"6a2b6dda7374783f97898e086559fceb9f2632f73b8e319195b109cfeaff1124","height":1080},"n":17,"width":1920,"height":1080,"mode":"stage","role":"quote"},{"image":{"name":"stage-1920-18.png","sha256":"9fd549cc50209116531ae9160f540222e8ea72682fa48e986f2ff83342b9c10a","height":1080},"n":18,"width":1920,"height":1080,"mode":"stage","role":"summary"},{"image":{"name":"stage-1920-19.png","sha256":"896ab2928e8d1dd4bda28ff2fce7bb0f71ab12bc47f38a3117a8a63461d77d80","height":1080},"n":19,"width":1920,"height":1080,"mode":"stage","role":"action"},{"image":{"name":"stage-1920-20.png","sha256":"f5326b2f84c20a8bd027f616c8ee33b8453ea2616a256ef1bdb51b1681b12b4d","height":1080},"n":20,"width":1920,"height":1080,"mode":"stage","role":"statement"},{"image":{"name":"read-390-1.png","sha256":"247bbc224dec9e7dc19c712b01e63bacd4c1f83d034a74759d561cad8330f834","height":844},"n":1,"width":390,"height":844,"mode":"read","role":"poster"},{"image":{"name":"read-390-2.png","sha256":"5ab10b8617f26d78fd96871af05bfb4ed9c96ed80206c6cc018b3229df8c6d2b","height":844},"n":2,"width":390,"height":844,"mode":"read","role":"statement"},{"image":{"name":"read-390-3.png","sha256":"e68e83f7fb8db810479c20e0dee9f27c5c582b8ea21f8c8600159be6e6614632","height":844},"n":3,"width":390,"height":844,"mode":"read","role":"quote"},{"image":{"name":"read-390-4.png","sha256":"a17c243fa78fda07450ed8b39c37ba4063592b445a78348529d87087f785a353","height":844},"n":4,"width":390,"height":844,"mode":"read","role":"speaker"},{"image":{"name":"read-390-5.png","sha256":"904c52afeb0d0839e10c33d160071a06fb45fad99f421445b36de66272e40c71","height":844},"n":5,"width":390,"height":844,"mode":"read","role":"metric"},{"image":{"name":"read-390-6.png","sha256":"fbc017baf88c0212bcb07e3f54038700483c3cdbe6eb0f79a68734b19cf9e1b4","height":844},"n":6,"width":390,"height":844,"mode":"read","role":"magnitude"},{"image":{"name":"read-390-7.png","sha256":"765136a1138de96a3b027764517713ef23833c95183592aa0dbea208f8c73bf0","height":844},"n":7,"width":390,"height":844,"mode":"read","role":"share"},{"image":{"name":"read-390-8.png","sha256":"194c96a564371526d367455f41ccbd045a3a2bfcf20b04e5481143a9f51dafb7","height":844},"n":8,"width":390,"height":844,"mode":"read","role":"topics"},{"image":{"name":"read-390-9.png","sha256":"fdc50cbc15bccdb7effa49c74ae08c9879175d411c0925c01f8d96a941fafe85","height":844},"n":9,"width":390,"height":844,"mode":"read","role":"process"},{"image":{"name":"read-390-10.png","sha256":"10ff6a9c7accb22dbfa61ee60781c078e93bc07e2d8fda6637b4f80c7ec8310f","height":844},"n":10,"width":390,"height":844,"mode":"read","role":"comparison"},{"image":{"name":"read-390-11.png","sha256":"73abe49e952fc939e7d08eec83f463c2ceb50758abdc743ee19ccb12231a5d11","height":844},"n":11,"width":390,"height":844,"mode":"read","role":"graph"},{"image":{"name":"read-390-12.png","sha256":"fcc16edca3bbbaca85a544b69fd2a97dd7139312ce75f95bb12caafdb6a7e922","height":844},"n":12,"width":390,"height":844,"mode":"read","role":"paired"},{"image":{"name":"read-390-13.png","sha256":"8b52963177d8a58e348487d403659d48387fd3822a733581926149c829e4d9bd","height":844},"n":13,"width":390,"height":844,"mode":"read","role":"trend"},{"image":{"name":"read-390-14.png","sha256":"9cc59e893860a95664a9017135b77c5f6e9b33fe565ea8c82e94e2d64183affb","height":844},"n":14,"width":390,"height":844,"mode":"read","role":"statement"},{"image":{"name":"read-390-15.png","sha256":"57c2069f45aa5ba559a1fa2b008dfda14525642fa9d51ebb68c1cd6854895d1e","height":844},"n":15,"width":390,"height":844,"mode":"read","role":"timeline"},{"image":{"name":"read-390-16.png","sha256":"23d6ffd72383163b728028c5a558b65230148754b32ce823afbdbaa6575baa3c","height":844},"n":16,"width":390,"height":844,"mode":"read","role":"matrix"},{"image":{"name":"read-390-17.png","sha256":"dcdd467d4d4172a87ffbdd7385e77bbcf12da215e757f40c4c7431801ba577b5","height":844},"n":17,"width":390,"height":844,"mode":"read","role":"quote"},{"image":{"name":"read-390-18.png","sha256":"e0fdc46ef78fbf3f6bf3f601a9a6b02d66206b1fdc0c62b8fa32c864070c4e65","height":844},"n":18,"width":390,"height":844,"mode":"read","role":"summary"},{"image":{"name":"read-390-19.png","sha256":"9cb85e50505af60691b7719ea192c2c69573f6d5b30a9a0b38fce148c9bc4861","height":844},"n":19,"width":390,"height":844,"mode":"read","role":"action"},{"image":{"name":"read-390-20.png","sha256":"01b289189eae0d7414b2b858b98791a5ae817e3de5ffe82bc80eb0346a440f87","height":844},"n":20,"width":390,"height":844,"mode":"read","role":"statement"},{"image":{"name":"read-1440-1.png","sha256":"57aa6c8e6440fa48acb41288158d805230bae58edc48ee59dc4fbb1a8443b51d","height":1000},"n":1,"width":1440,"height":1000,"mode":"read","role":"poster"},{"image":{"name":"read-1440-2.png","sha256":"2ce2d1c02361245661ae76d7580860d14edd44c3d4f2f6b9ee926d397dd8a31e","height":1000},"n":2,"width":1440,"height":1000,"mode":"read","role":"statement"},{"image":{"name":"read-1440-3.png","sha256":"d08e0a34eba4dec62346d23c481cef613cb97520c5a5eb7c6ce684a71ed5273c","height":1000},"n":3,"width":1440,"height":1000,"mode":"read","role":"quote"},{"image":{"name":"read-1440-4.png","sha256":"eca7601faaea801ddd4a8b52ff51d5017c042b9ae2c5300c9c4c3b29d4ad6151","height":1000},"n":4,"width":1440,"height":1000,"mode":"read","role":"speaker"},{"image":{"name":"read-1440-5.png","sha256":"85b2f9cb11f2c9423af1cc25d8bb02ee077a177df21d0ccfbbd33bca04df8a57","height":1000},"n":5,"width":1440,"height":1000,"mode":"read","role":"metric"},{"image":{"name":"read-1440-6.png","sha256":"f37970bbc9c7151a8918c46ee32316f9f1a6b11ca2529a79c45db96ce54b54f0","height":1000},"n":6,"width":1440,"height":1000,"mode":"read","role":"magnitude"},{"image":{"name":"read-1440-7.png","sha256":"616cadfebcbaebe9c48fb3cf5c2b9b83d3d920e1a78119b78e5e20e35dab384c","height":1000},"n":7,"width":1440,"height":1000,"mode":"read","role":"share"},{"image":{"name":"read-1440-8.png","sha256":"5890a964fefb424ed6ecba8a3d8d492845d81b340af0e26c5b125ba6ee73979b","height":1000},"n":8,"width":1440,"height":1000,"mode":"read","role":"topics"},{"image":{"name":"read-1440-9.png","sha256":"6ede0e56c58f5b1dda13e871d0f7c874d960b5425193f909711fc19f68e3345e","height":1000},"n":9,"width":1440,"height":1000,"mode":"read","role":"process"},{"image":{"name":"read-1440-10.png","sha256":"809096f186f556f6e55a3807f7a9e5f4376ad95e1c14ea6c205ce13c66af5123","height":1000},"n":10,"width":1440,"height":1000,"mode":"read","role":"comparison"},{"image":{"name":"read-1440-11.png","sha256":"69dbfc9a536f0827958ad58181d262a009066959e3aeafe364f7fcc1345ca71e","height":1000},"n":11,"width":1440,"height":1000,"mode":"read","role":"graph"},{"image":{"name":"read-1440-12.png","sha256":"e491feecb78202fc54afae264521ad2c5b53759c253665edaeec5a34481675ed","height":1000},"n":12,"width":1440,"height":1000,"mode":"read","role":"paired"},{"image":{"name":"read-1440-13.png","sha256":"bd8674d8f058e2ad346aece8742bd11913f106488d4a2f83dd2ed6748b62a809","height":1000},"n":13,"width":1440,"height":1000,"mode":"read","role":"trend"},{"image":{"name":"read-1440-14.png","sha256":"03f7fafc3cf26c1f61c0afb48716fbedb60b191feec796b67df6fdf1d74fab34","height":1000},"n":14,"width":1440,"height":1000,"mode":"read","role":"statement"},{"image":{"name":"read-1440-15.png","sha256":"0c1180c760252413cf57a6f187d513e91b8b1721df77797962fdb0ef3b628730","height":1000},"n":15,"width":1440,"height":1000,"mode":"read","role":"timeline"},{"image":{"name":"read-1440-16.png","sha256":"9fd1b4cdaaafdfba2c0af97e110639504e3e86aa529e418853950becc95edbd8","height":1000},"n":16,"width":1440,"height":1000,"mode":"read","role":"matrix"},{"image":{"name":"read-1440-17.png","sha256":"97833c1472f5a832abb3ebb89461ef42b56a9f4a369ac33a958b2e1beec4cd42","height":1000},"n":17,"width":1440,"height":1000,"mode":"read","role":"quote"},{"image":{"name":"read-1440-18.png","sha256":"3bafd2a0129bcfc08fb9eceac676d82ee900d25523ebc491d9e5702d453b5c66","height":1000},"n":18,"width":1440,"height":1000,"mode":"read","role":"summary"},{"image":{"name":"read-1440-19.png","sha256":"ed98028da66e314244d5ae0d8bc6b2a58ec83cc77207427b38ab0c3da09b218a","height":1000},"n":19,"width":1440,"height":1000,"mode":"read","role":"action"},{"image":{"name":"read-1440-20.png","sha256":"948c3216a16133ad5a785f90d04e026d8c122c88283ab8ecccc541b0aaeff88b","height":1000},"n":20,"width":1440,"height":1000,"mode":"read","role":"statement"}],"states":[{"step":"enter","n":12,"image":{"name":"enter-12.png","sha256":"db634d8f2723b06e3ab97f7049c4c57634717dcdd0040b685f200ac0801766eb"}},{"step":"middle","n":12,"image":{"name":"middle-12.png","sha256":"053216b750a494f2c1073fc9b4ac67f9e3f06287166f58469a2ccba3b9abe751"}},{"step":"end","n":12,"image":{"name":"end-12.png","sha256":"dd779cece5b6cb216dea75994a6ecf02686cb21176fead489c25c854132db84a"}},{"step":"axes","n":12,"image":{"name":"axes-12.png","sha256":"c1f137fe9933f9aee44c4b753b81a761bc477e2ea7761e7f9b3169ef5cff894d"}},{"step":"before","n":12,"image":{"name":"before-12.png","sha256":"f5325c98b325c487a776a2e9500a1dc1ed55e6f6fe61ba711a5c2a1778e0bf2c"}},{"step":"both","n":12,"image":{"name":"both-12.png","sha256":"dd779cece5b6cb216dea75994a6ecf02686cb21176fead489c25c854132db84a"}},{"step":"enter","n":13,"image":{"name":"enter-13.png","sha256":"8fdf2871b10200550dc59d01da3c385da7d685c2cf04ef39fe679b0bd72a5f1c"}},{"step":"middle","n":13,"image":{"name":"middle-13.png","sha256":"ede9d7b26a445b346bada8f869c168f64322f878e4b9c3f09ebcacdecc3202c2"}},{"step":"end","n":13,"image":{"name":"end-13.png","sha256":"75dfb965b4958f53d795092c5258333f3354a1ad6b5be1a15a88cc773b8c1264"}},{"step":"intro-0","n":1,"image":{"name":"intro-0-1.png","sha256":"7003c5de8ea26f841d1583f21a77a213a841a3112a05f52ef73181428b1c3e55"}},{"step":"intro-1","n":1,"image":{"name":"intro-1-1.png","sha256":"dc779410110872fc58af81f0689f3617f3dc8a885481e13fd30223ce2bb9ebbd"}},{"step":"intro-2","n":1,"image":{"name":"intro-2-1.png","sha256":"107f5f9a0da384fa4376710018cb9d8c2012ce5b4aae4e4c965e676d82ea9481"}},{"step":"intro-3","n":1,"image":{"name":"intro-3-1.png","sha256":"3203145ddf01a8144d0e77c7bb5b9c454df3eec1303df1a4cf25f876b06a6e94"}},{"step":"intro-4","n":1,"image":{"name":"intro-4-1.png","sha256":"37f9491f0a0167db730d653dccaadc165b211ef540f2b660b49681507b68e6dd"}},{"step":"intro-5","n":1,"image":{"name":"intro-5-1.png","sha256":"4bfbf46bb515a5cc623aa7bdf0462e72e2a1389904023473d0c2dc34b677bcbd"}},{"step":"intro-6","n":1,"image":{"name":"intro-6-1.png","sha256":"a7a374601f2d90461b27ba5228bdcf0fd8a8b4f99b9934ce3c842145d7f4e314"}},{"step":"reduced","n":1,"image":{"name":"reduced-1.png","sha256":"06db6ccd84922c2cfd24e07349b0940fa798f0eed79b742e7e4875d280e1804e"}},{"step":"reduced","n":2,"image":{"name":"reduced-2.png","sha256":"34d06056942379a8d3a6599007f768cf17449ca1225244fe97c48b359d905bb3"}},{"step":"reduced","n":3,"image":{"name":"reduced-3.png","sha256":"1adc614640d62c310d310c858f3770cac94796d5c22c6ec2c800f36ef9ecd1d6"}},{"step":"reduced","n":4,"image":{"name":"reduced-4.png","sha256":"34bcc1093a65797da1240c2739e6c31f18e4d38d0ced1acb3a7004b4b0bcc9f4"}},{"step":"reduced","n":5,"image":{"name":"reduced-5.png","sha256":"24b0de189ede104f802927240f908a35c896c62573eb7e0a5047498c38ab5bf3"}},{"step":"reduced","n":6,"image":{"name":"reduced-6.png","sha256":"7b420eccfdf4bcb0e37bf113dce91a8c4aa281c94ee9d26be44287e2fddf848c"}},{"step":"reduced","n":7,"image":{"name":"reduced-7.png","sha256":"0df5986fe5316fedd69308393b35eb6a9b48173637ab439650a1cc0b00e450dc"}},{"step":"reduced","n":8,"image":{"name":"reduced-8.png","sha256":"5a2b2f2b03f7ecd1458f05587c3720e7c2384d1a20ae9f6b538726eb4c023eb0"}},{"step":"reduced","n":9,"image":{"name":"reduced-9.png","sha256":"1fe593c6c78213e3970f24b1e50d3042938ce175314e444813293ddb371543a4"}},{"step":"reduced","n":10,"image":{"name":"reduced-10.png","sha256":"3bb866a87814bf1c7426c11696109999dfe9a18403b2c169b8a70354a60a75ce"}},{"step":"reduced","n":11,"image":{"name":"reduced-11.png","sha256":"d87f5e2203f3555b8017c9530366660ff108edba4a0635ff497127f3cfc11172"}},{"step":"reduced","n":12,"image":{"name":"reduced-12.png","sha256":"dd779cece5b6cb216dea75994a6ecf02686cb21176fead489c25c854132db84a"}},{"step":"reduced","n":13,"image":{"name":"reduced-13.png","sha256":"75dfb965b4958f53d795092c5258333f3354a1ad6b5be1a15a88cc773b8c1264"}},{"step":"reduced","n":14,"image":{"name":"reduced-14.png","sha256":"9042789e5d0e205c91560d289d2d741d4ec311353009696553e949ab37fa4834"}},{"step":"reduced","n":15,"image":{"name":"reduced-15.png","sha256":"03cfae9d21dc61b2e9ba016acae003637ff9b9d519ffd0a1d01001ba8e43f746"}},{"step":"reduced","n":16,"image":{"name":"reduced-16.png","sha256":"a5dc69909668d5b5ad47de8c969107c839fbf5615160dd7d328e6acbe86dc6fe"}},{"step":"reduced","n":17,"image":{"name":"reduced-17.png","sha256":"755990995f6d8eb8234d52b17fc5b796dd31ffef6121b5ebb2effb901d421da2"}},{"step":"reduced","n":18,"image":{"name":"reduced-18.png","sha256":"4df26ec68d2d58d04ac67878d098a626e755850dd34bca9d2cc964a7d02800be"}},{"step":"reduced","n":19,"image":{"name":"reduced-19.png","sha256":"827bc303f4bbf93bfde291b1703f1ca0e02c00c877a2e884c37e9b2c154e7951"}},{"step":"reduced","n":20,"image":{"name":"reduced-20.png","sha256":"37b98c36f2c26ce2138428bc758aec6ca21ee8fa2aa71e797f74b06ad9150985"}}]})</script></body></html>

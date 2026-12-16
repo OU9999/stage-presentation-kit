@@ -1,0 +1,1607 @@
+{
+  "expectations": "8bb408b5d674b6d7367daccbcc9795a0c269978f316ca647e35494fea34b06f3",
+  "total": 18,
+  "hits": 18,
+  "cleanControls": 18,
+  "passed": 18,
+  "results": [
+    {
+      "id": "chart.gap",
+      "role": "trend",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "263bb6a3582d16f3d71b67d45b6ae260dc0fbd42f548c8762270e37d5ff093cd",
+          "revision": "848c33ca4f0e7b6724d92a8b9ebc6bc17a3dc2d0eab638871ac21a3640630aa3"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "chart.gap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "trend",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": -8.97,
+              "expected": 5.12,
+              "unit": "px 이상",
+              "box": [
+                99.2,
+                326.16,
+                122.89,
+                345.88
+              ],
+              "message": "축과 첫 값 또는 눈금 사이를 넓히세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.gap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "trend",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": -13.44,
+              "expected": 7.68,
+              "unit": "px 이상",
+              "box": [
+                148.8,
+                489.23,
+                184.31,
+                518.8
+              ],
+              "message": "축과 첫 값 또는 눈금 사이를 넓히세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "116655672b7b35a74e523edc9aa642be3736fe7be40d845ad464bd1a95c2e2f5",
+          "revision": "892849a5d6f96c9c712c5254243b3dcfaf5c9cdff05afc07f0c96f2a2b41ec27"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "263bb6a3582d16f3d71b67d45b6ae260dc0fbd42f548c8762270e37d5ff093cd",
+          "revision": "848c33ca4f0e7b6724d92a8b9ebc6bc17a3dc2d0eab638871ac21a3640630aa3"
+        }
+      ]
+    },
+    {
+      "id": "chart.scale",
+      "role": "magnitude",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "8011eaedc4e2193ba6152bc1c17ac45254ddfff213d0f2d84c871c9974b199f0",
+          "revision": "984fa519daa4ff0a630e15aa20cd6f80250111d74f9b82b8adcc1aefe057c810"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "chart.scale",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 19.5,
+              "expected": 195.07,
+              "unit": "px",
+              "box": [
+                657.91,
+                503.05,
+                756.45,
+                522.55
+              ],
+              "message": "원고 값과 눈금에 맞게 길이 또는 좌표를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.scale",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 29.25,
+              "expected": 292.6,
+              "unit": "px",
+              "box": [
+                986.86,
+                754.58,
+                1134.69,
+                783.83
+              ],
+              "message": "원고 값과 눈금에 맞게 길이 또는 좌표를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "b56f369c7be38bbd2542a55fed87f64f80c69c89ae4c1076b000635c4ee06e9d",
+          "revision": "67043fac0e21226c8da1217c63669bc15479d9a8ca5f41219bdbc2ca5dcc7719"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "8011eaedc4e2193ba6152bc1c17ac45254ddfff213d0f2d84c871c9974b199f0",
+          "revision": "984fa519daa4ff0a630e15aa20cd6f80250111d74f9b82b8adcc1aefe057c810"
+        }
+      ]
+    },
+    {
+      "id": "chart.value",
+      "role": "magnitude",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "8011eaedc4e2193ba6152bc1c17ac45254ddfff213d0f2d84c871c9974b199f0",
+          "revision": "984fa519daa4ff0a630e15aa20cd6f80250111d74f9b82b8adcc1aefe057c810"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "chart.value",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": [
+                "29명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "expected": [
+                "24명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "unit": "값과 단위",
+              "box": [
+                636.78,
+                197.44,
+                1199.97,
+                522.55
+              ],
+              "message": "화면에 표시된 수치와 단위를 원고의 표와 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.value",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": [
+                "29명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "expected": [
+                "24명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "unit": "값과 단위",
+              "box": [
+                955.19,
+                296.16,
+                1799.98,
+                783.83
+              ],
+              "message": "화면에 표시된 수치와 단위를 원고의 표와 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "4bbb6364fffb2436c2cf907bf5d745e7fce7535b9517874b9bec761f813d68b1",
+          "revision": "62ab6f877bcf298c32cd25c53d3f424245549b95922172298bc78891feeec3c8"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "8011eaedc4e2193ba6152bc1c17ac45254ddfff213d0f2d84c871c9974b199f0",
+          "revision": "984fa519daa4ff0a630e15aa20cd6f80250111d74f9b82b8adcc1aefe057c810"
+        }
+      ]
+    },
+    {
+      "id": "color.palette",
+      "role": "metric",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "4e6545d2520b8475249cf8b59b3540a4f95decff1a38a0971d23543a59e64d5b",
+          "revision": "e3242037beaa0889cdb8bac2abe5169521045c3a3c932719d477ce685061d07c"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "color.palette",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "metric",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": "#eb1d78",
+              "expected": [
+                "#000000",
+                "#ffffff",
+                "#232326",
+                "#45454b",
+                "#0085e7",
+                "#319cff",
+                "#5eb771",
+                "#ff793c",
+                "#9066ff",
+                "#acacb1",
+                "#006aff",
+                "#262626",
+                "#924ef8",
+                "#00ab44",
+                "#e0e0e0",
+                "#f26d00"
+              ],
+              "unit": "색",
+              "box": [
+                453.81,
+                166.75,
+                826.17,
+                367.03
+              ],
+              "message": "직접 만든 요소의 색을 스타일 팔레트에 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "color.palette",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "metric",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": "#eb1d78",
+              "expected": [
+                "#000000",
+                "#ffffff",
+                "#232326",
+                "#45454b",
+                "#0085e7",
+                "#319cff",
+                "#5eb771",
+                "#ff793c",
+                "#9066ff",
+                "#acacb1",
+                "#006aff",
+                "#262626",
+                "#924ef8",
+                "#00ab44",
+                "#e0e0e0",
+                "#f26d00"
+              ],
+              "unit": "색",
+              "box": [
+                680.72,
+                250.13,
+                1239.27,
+                550.55
+              ],
+              "message": "직접 만든 요소의 색을 스타일 팔레트에 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "8cfd984fe24c47eba76b5c0f17ada4e7f8a281b520a567432737abab1ea3fd7d",
+          "revision": "c360c9a77085ae300cd4d77c3a42c4e18709156f3f6444ba4a504fc28a1083d3"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "4e6545d2520b8475249cf8b59b3540a4f95decff1a38a0971d23543a59e64d5b",
+          "revision": "e3242037beaa0889cdb8bac2abe5169521045c3a3c932719d477ce685061d07c"
+        }
+      ]
+    },
+    {
+      "id": "color.topic",
+      "role": "topics",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "5ffdde91379f95234ff519801684324975e368fbb12c9ab1c3925ec9219c9f61",
+          "revision": "61be55f562f410a62176997ed8a484e9f18189363e5d5ee5a39ebd6ea5d080c5"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "color.topic",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "topics",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": "#9066ff",
+              "expected": "#319cff",
+              "unit": "색",
+              "box": [
+                247.67,
+                364.89,
+                321.91,
+                439.13
+              ],
+              "message": "주제 번호가 가리키는 색을 소개·요약·도식에 유지하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "color.topic",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "topics",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": "#9066ff",
+              "expected": "#319cff",
+              "unit": "색",
+              "box": [
+                371.52,
+                547.36,
+                482.88,
+                658.72
+              ],
+              "message": "주제 번호가 가리키는 색을 소개·요약·도식에 유지하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "3891598071f8bac7293dcf7313770becd1f492a616f7a05bcc423bf5ffa6ce0f",
+          "revision": "d0023dd5d8152e73f824986326c60f9e02a0dc5ab36df9743a0d160f8aa8c694"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "5ffdde91379f95234ff519801684324975e368fbb12c9ab1c3925ec9219c9f61",
+          "revision": "61be55f562f410a62176997ed8a484e9f18189363e5d5ee5a39ebd6ea5d080c5"
+        }
+      ]
+    },
+    {
+      "id": "face.anchor",
+      "role": "statement",
+      "step": "base",
+      "n": 2,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118",
+          "revision": "72f8ff17a18553548a60d715b81e941a8eecd949034d9528290ab1c0c4c4c9d2"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "face.anchor",
+              "severity": "error",
+              "n": 2,
+              "line": 5,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "related": 1,
+              "actual": 51.2,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                1013.78,
+                542.58,
+                1126.4,
+                655.2
+              ],
+              "message": "되돌아온 주변 얼굴의 위치와 크기를 유지하세요.",
+              "evidence": "stage-1280-2.png"
+            },
+            {
+              "id": "face.anchor",
+              "severity": "error",
+              "n": 2,
+              "line": 5,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "related": 1,
+              "actual": 76.8,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                1520.66,
+                813.86,
+                1689.61,
+                982.81
+              ],
+              "message": "되돌아온 주변 얼굴의 위치와 크기를 유지하세요.",
+              "evidence": "stage-1920-2.png"
+            }
+          ],
+          "image": "4bb4e9103c5bbfc6e03bd7a458be02b670d2daac232d4a8b1fe79d64d5e45b56",
+          "revision": "26e39c7f496627b1866140cc11c0a76e42f7561ee00e35a9f0c5e75ee557205b"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118",
+          "revision": "72f8ff17a18553548a60d715b81e941a8eecd949034d9528290ab1c0c4c4c9d2"
+        }
+      ]
+    },
+    {
+      "id": "graph.attach",
+      "role": "process",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2",
+          "revision": "b8d663f80d2edd9a4637271481e4087387798cbf951c29688f6f708df50e4585"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "graph.attach",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 81.92,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                263.12,
+                451.77,
+                328.72,
+                497.77
+              ],
+              "message": "라벨을 해당 노드 가까이 정렬하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.attach",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 184.32,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                456.11,
+                678.15,
+                554.53,
+                747.15
+              ],
+              "message": "라벨을 해당 노드 가까이 정렬하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "f7d76ec025854a62cef061de5254d0c68f297f64646f9bb33a390da58714909d",
+          "revision": "f5c433aed794adf505426e8df15f0a000100687b15d32a094438b6886d76f6dd"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2",
+          "revision": "b8d663f80d2edd9a4637271481e4087387798cbf951c29688f6f708df50e4585"
+        }
+      ]
+    },
+    {
+      "id": "graph.contact",
+      "role": "process",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2",
+          "revision": "b8d663f80d2edd9a4637271481e4087387798cbf951c29688f6f708df50e4585"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 34.82,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                177.2,
+                339.2,
+                250.8,
+                412.8
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 47.49,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                482,
+                360,
+                514,
+                392
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 93.65,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                265.8,
+                508.8,
+                376.2,
+                619.2
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 116.31,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                723,
+                540,
+                771,
+                588
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "3d71bf5a189e4911ae3ffd979bd0367fbdb1a2c2ac3890ef366798c897102c91",
+          "revision": "1e0e38e42ca4664dde822c089c24d6e7a127d12a7662d366cc209775e7cc862f"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2",
+          "revision": "b8d663f80d2edd9a4637271481e4087387798cbf951c29688f6f708df50e4585"
+        }
+      ]
+    },
+    {
+      "id": "graph.event",
+      "role": "process",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2",
+          "revision": "b8d663f80d2edd9a4637271481e4087387798cbf951c29688f6f708df50e4585"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "graph.event",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 1,
+              "expected": 0.65,
+              "unit": "지름 비율 미만",
+              "box": [
+                461.2,
+                339.2,
+                534.8,
+                412.8
+              ],
+              "message": "번호가 없는 중간 사건을 단계보다 작게 표시하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.event",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 1,
+              "expected": 0.65,
+              "unit": "지름 비율 미만",
+              "box": [
+                691.8,
+                508.8,
+                802.2,
+                619.2
+              ],
+              "message": "번호가 없는 중간 사건을 단계보다 작게 표시하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "5500597589e710a97c3fc5cc121aa4ef68c056c1549f747920f4bab448ec197a",
+          "revision": "a5cf87e17223adcbeb7d40f3b37f7359ce6443743a7cd5b2dfcb035de6b90249"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2",
+          "revision": "b8d663f80d2edd9a4637271481e4087387798cbf951c29688f6f708df50e4585"
+        }
+      ]
+    },
+    {
+      "id": "layout.align",
+      "role": "statement",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118",
+          "revision": "ca0aa1443f319191a3b95753b83c7b441d75d1cba04c23643f2e57a04e1804be"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "layout.align",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 65,
+              "expected": 15.36,
+              "unit": "px 이하",
+              "box": [
+                341,
+                315,
+                1069,
+                402
+              ],
+              "message": "제목의 중심을 발표면의 정렬축에 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.align",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 97.5,
+              "expected": 23.04,
+              "unit": "px 이하",
+              "box": [
+                511,
+                475,
+                1604,
+                605
+              ],
+              "message": "제목의 중심을 발표면의 정렬축에 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "dcad296929562eb79cf118e5306de376dca570fc7e384b1e7aa8bb76107eb72b",
+          "revision": "53ca25d182e0e27b314d585141ddfdbc2e386b53d36e6f8d201bd3c6611188ab"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118",
+          "revision": "ca0aa1443f319191a3b95753b83c7b441d75d1cba04c23643f2e57a04e1804be"
+        }
+      ]
+    },
+    {
+      "id": "layout.lead",
+      "role": "quote",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "2994d7f382fd8b4360ffdea372c390b8c8fddee373a83ab39b676e524e27ab2d",
+          "revision": "b9c7022cf91e3ff5a3ad9124ceda978cdec0c4f6f0f6db4539f1627ecda8ab9c"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0.88,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                432.11,
+                303.75,
+                847.88,
+                470.72
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0.88,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                648.14,
+                455.63,
+                1271.86,
+                706.06
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "b9a87324d8523aad0cc1f509b2eb0cb30c580ffd248a0eb446e6ed062c085273",
+          "revision": "abeb3ffdb13d88ad84870cb22de77147e76b8f69642d881f51f0191d797d8056"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "2994d7f382fd8b4360ffdea372c390b8c8fddee373a83ab39b676e524e27ab2d",
+          "revision": "b9c7022cf91e3ff5a3ad9124ceda978cdec0c4f6f0f6db4539f1627ecda8ab9c"
+        }
+      ]
+    },
+    {
+      "id": "layout.overlap",
+      "role": "quote",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "2994d7f382fd8b4360ffdea372c390b8c8fddee373a83ab39b676e524e27ab2d",
+          "revision": "b9c7022cf91e3ff5a3ad9124ceda978cdec0c4f6f0f6db4539f1627ecda8ab9c"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "layout.overlap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": [
+                "마지막 버스에서",
+                "책은 도착했는데문이 닫혔어요."
+              ],
+              "expected": "문단 사이 겹침 없음",
+              "unit": "",
+              "box": [
+                434,
+                220,
+                844,
+                363
+              ],
+              "message": "글자가 겹칩니다. 제목과 문단 사이 간격을 넓히세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.overlap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": [
+                "마지막 버스에서",
+                "책은 도착했는데문이 닫혔어요."
+              ],
+              "expected": "문단 사이 겹침 없음",
+              "unit": "",
+              "box": [
+                652,
+                331,
+                1265,
+                545
+              ],
+              "message": "글자가 겹칩니다. 제목과 문단 사이 간격을 넓히세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "4c40ed93db8ed80783cdd9ef63d7a26e0dba1cce07741541066ff3287bae1f7f",
+          "revision": "56da95b696e371a2ec6b3bd51e8d7eb6caa261011682f8abdaab2f6f4962675f"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "2994d7f382fd8b4360ffdea372c390b8c8fddee373a83ab39b676e524e27ab2d",
+          "revision": "b9c7022cf91e3ff5a3ad9124ceda978cdec0c4f6f0f6db4539f1627ecda8ab9c"
+        }
+      ]
+    },
+    {
+      "id": "motion.anchor",
+      "role": "paired",
+      "step": "before",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b",
+          "revision": "6e5ca89c13d42bf3cce8559c0f31bc143bcac9b48686f7f1dff97c4cf597b429"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "motion.anchor",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "paired",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "before",
+              "actual": 64,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                467.86,
+                321.3,
+                1146.25,
+                338.96000000000004
+              ],
+              "message": "단계 전환에서 기존 좌표가 움직입니다. 기준선을 고정하세요.",
+              "evidence": "before-1.png"
+            }
+          ],
+          "image": "41c32a1b6462602c170f793526e557c9f3d8d98bba4e1925d34bdb74ab5cbc4b",
+          "revision": "d3bf9441d072852227b6b38aeacb3766ac5471cc3dbcc2f10608c11301e8dede"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b",
+          "revision": "6e5ca89c13d42bf3cce8559c0f31bc143bcac9b48686f7f1dff97c4cf597b429"
+        }
+      ]
+    },
+    {
+      "id": "motion.phase",
+      "role": "paired",
+      "step": "before",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b",
+          "revision": "6e5ca89c13d42bf3cce8559c0f31bc143bcac9b48686f7f1dff97c4cf597b429"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "motion.phase",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "paired",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "before",
+              "actual": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "expected": [
+                true,
+                false,
+                true,
+                false,
+                true,
+                false
+              ],
+              "unit": "표시 순서",
+              "box": [
+                621.63,
+                310.62,
+                689.25,
+                349.63
+              ],
+              "message": "축, 이전 값, 두 계열 순으로 공개되는지 확인하세요.",
+              "evidence": "before-1.png"
+            }
+          ],
+          "image": "22353040fd40fa89174829a761fb764fb22c28640bd788124d63836dac55f3ca",
+          "revision": "93adc42446f7adc84a8605e5944bd2007643e2364dff4e781d0a1a2c09ee26e2"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b",
+          "revision": "6e5ca89c13d42bf3cce8559c0f31bc143bcac9b48686f7f1dff97c4cf597b429"
+        }
+      ]
+    },
+    {
+      "id": "motion.reduced",
+      "role": "action",
+      "step": "reduced",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "6c56dc229e5f315de165390be24f58d2b1df2c558874f20994704450bc71ae6a",
+          "revision": "39c12e0882b8d1ba5a9f96c949dff00a4ea4ec9c79304395a6223439ff180323"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "motion.reduced",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "reduced",
+              "actual": [
+                "오늘의첫걸음·예시",
+                0,
+                false
+              ],
+              "expected": [
+                "오늘의첫걸음·예시예약화면에서정문보관함을찾아보세요.",
+                0,
+                false
+              ],
+              "unit": "내용과 동작",
+              "box": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "message": "동작 줄이기에서도 모든 내용이 즉시 보이게 하세요.",
+              "evidence": "reduced-1.png"
+            }
+          ],
+          "image": "bf4d72b7048f8d5b5dbf5e05a415217d97a2f99f616b4b118bddb07da68be058",
+          "revision": "f78e6b780cdaea803a7df8eee195a676ea198bf37b652a186f045666a63d0686"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "6c56dc229e5f315de165390be24f58d2b1df2c558874f20994704450bc71ae6a",
+          "revision": "39c12e0882b8d1ba5a9f96c949dff00a4ea4ec9c79304395a6223439ff180323"
+        }
+      ]
+    },
+    {
+      "id": "type.break",
+      "role": "action",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "6c56dc229e5f315de165390be24f58d2b1df2c558874f20994704450bc71ae6a",
+          "revision": "39c12e0882b8d1ba5a9f96c949dff00a4ea4ec9c79304395a6223439ff180323"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "type.break",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0,
+              "expected": 39.78,
+              "unit": "px 이상",
+              "box": [
+                769.19,
+                305.64,
+                829.81,
+                391.64
+              ],
+              "message": "지정한 줄바꿈이 실제 행에 반영되도록 하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.break",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0,
+              "expected": 59.66,
+              "unit": "px 이상",
+              "box": [
+                1153.8,
+                458.95,
+                1244.73,
+                587.95
+              ],
+              "message": "지정한 줄바꿈이 실제 행에 반영되도록 하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "f40fec211bf5143b5b1a9f7d08b7bc550b01b083de7522a39ce314774809aa80",
+          "revision": "bd6b320e0afd675fdffb6030a8221d86565a103159982610ba285146df129a29"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "6c56dc229e5f315de165390be24f58d2b1df2c558874f20994704450bc71ae6a",
+          "revision": "39c12e0882b8d1ba5a9f96c949dff00a4ea4ec9c79304395a6223439ff180323"
+        }
+      ]
+    },
+    {
+      "id": "type.size",
+      "role": "action",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "6c56dc229e5f315de165390be24f58d2b1df2c558874f20994704450bc71ae6a",
+          "revision": "39c12e0882b8d1ba5a9f96c949dff00a4ea4ec9c79304395a6223439ff180323"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "type.size",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 9,
+              "expected": 23.04,
+              "unit": "px 이상",
+              "box": [
+                166.39,
+                382.52,
+                1113.58,
+                404.64
+              ],
+              "message": "본문을 키우고 긴 설명을 별도 장으로 나누세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0.29,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                166.39,
+                382.52,
+                1113.58,
+                404.64
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.size",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 9,
+              "expected": 34.56,
+              "unit": "px 이상",
+              "box": [
+                249.59,
+                579.31,
+                1670.39,
+                601.44
+              ],
+              "message": "본문을 키우고 긴 설명을 별도 장으로 나누세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0.19,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                249.59,
+                579.31,
+                1670.39,
+                601.44
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "f2303a683e0ac8ddda2308d7869795447f4726854f69ec5d0b61f9757cd7e414",
+          "revision": "788ec1aafb4e832376323d6adfe15499a8a845fbef1c86ee273942a2864c9167"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "6c56dc229e5f315de165390be24f58d2b1df2c558874f20994704450bc71ae6a",
+          "revision": "39c12e0882b8d1ba5a9f96c949dff00a4ea4ec9c79304395a6223439ff180323"
+        }
+      ]
+    },
+    {
+      "id": "type.space",
+      "role": "poster",
+      "step": "base",
+      "n": 1,
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "findings": [],
+          "image": "a36481aef58661a3e74727b6d0a147f5b991c3d072cbf9e85150789dae820fac",
+          "revision": "6051b498f73618d139b46a4e71d9b43e25d18e8c462f360ee77da9216e636353"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "findings": [
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 8.36,
+              "expected": 11.11,
+              "unit": "px 이상",
+              "box": [
+                761.36,
+                186.04,
+                866.05,
+                363.04
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 4.99,
+              "expected": 11.11,
+              "unit": "px 이상",
+              "box": [
+                154.83,
+                351,
+                211.65,
+                525.35
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 8.36,
+              "expected": 11.11,
+              "unit": "px 이상",
+              "box": [
+                377.91,
+                348.93,
+                479.41,
+                525.93
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 12.55,
+              "expected": 16.66,
+              "unit": "px 이상",
+              "box": [
+                1142.03,
+                280.05,
+                1299.05,
+                546.05
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 7.48,
+              "expected": 16.66,
+              "unit": "px 이상",
+              "box": [
+                232.25,
+                527.49,
+                317.46,
+                789.5
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 12.55,
+              "expected": 16.66,
+              "unit": "px 이상",
+              "box": [
+                566.86,
+                524.39,
+                719.11,
+                790.39
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "image": "79f56f5c6cfcb2de0ad31f98b50d177583cbee8d93a8899199f1279ff44f2618",
+          "revision": "664ca48e084129ed29676dfe36c0d8cae749d537a788c5e788b1c8dcb2be700c"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "findings": [],
+          "image": "a36481aef58661a3e74727b6d0a147f5b991c3d072cbf9e85150789dae820fac",
+          "revision": "6051b498f73618d139b46a4e71d9b43e25d18e8c462f360ee77da9216e636353"
+        }
+      ]
+    }
+  ]
+}

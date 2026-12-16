@@ -2,6 +2,8 @@
 
 ## DevDay 2026
 
+[새 원고의 디자인 자동 검사](../../docs/design-qa.md)는 모델 키나 사전 승인본 없이 네 화면 크기에서 원고를 검사합니다. 설치 후 `node scripts/design-qa.cjs --source examples/devday-markdown/night-library/slides.md --style devday-2026 --out output/design-qa/library`를 실행하고 결과 폴더의 `index.html`을 엽니다.
+
 [2026 작성법](2026/README.md)과 [2026년 무대 대조 및 검수](../../research/devday-2026-visual-20261216/README.md)를 참고하세요. 아래 명령은 Xconverter 7장, 밤도서관 20장, 아침빵집 12장, 합주실 10장, 골목 영화제 7장과 비교 화면을 `output/wiki-order/preview/lab26/`에 만듭니다. 발표에서 F는 화면 채우기, I는 선택형 오프닝입니다.
 
 ```sh

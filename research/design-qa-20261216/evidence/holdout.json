@@ -1,0 +1,688 @@
+{
+  "a": {
+    "name": "holdout",
+    "revision": "17c3a95a0d7a04baf76db5900f98e8e84d37a29bbe51293c518d62287c7b7341",
+    "browser": "160.0.8195.19",
+    "source": "2424109c7f4525ffaa1b814773137c08b19f5d0fe31f7866919b443e52d437ae",
+    "slides": 20,
+    "screens": 80,
+    "states": 36,
+    "findings": 0,
+    "counts": {
+      "source.role": {
+        "checked": 80,
+        "passed": 80,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "source.measure": {
+        "checked": 86,
+        "passed": 86,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.content": {
+        "checked": 420,
+        "passed": 420,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.size": {
+        "checked": 102,
+        "passed": 102,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 18
+      },
+      "type.break": {
+        "checked": 20,
+        "passed": 20,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 64
+      },
+      "type.copy": {
+        "checked": 0,
+        "passed": 0,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 80
+      },
+      "type.ink": {
+        "checked": 624,
+        "passed": 624,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.width": {
+        "checked": 80,
+        "passed": 80,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.clip": {
+        "checked": 624,
+        "passed": 624,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "color.palette": {
+        "checked": 246,
+        "passed": 246,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.space": {
+        "checked": 4,
+        "passed": 4,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "type.rows": {
+        "checked": 2,
+        "passed": 2,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "layout.overlap": {
+        "checked": 288,
+        "passed": 288,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 48
+      },
+      "layout.align": {
+        "checked": 18,
+        "passed": 18,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 62
+      },
+      "layout.lead": {
+        "checked": 8,
+        "passed": 8,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "layout.space": {
+        "checked": 18,
+        "passed": 18,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 62
+      },
+      "color.count": {
+        "checked": 4,
+        "passed": 4,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "color.topic": {
+        "checked": 26,
+        "passed": 26,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "color.accent": {
+        "checked": 14,
+        "passed": 14,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 66
+      },
+      "face.count": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "face.cast": {
+        "checked": 24,
+        "passed": 24,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "face.cover": {
+        "checked": 24,
+        "passed": 24,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "face.anchor": {
+        "checked": 12,
+        "passed": 12,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "chart.value": {
+        "checked": 10,
+        "passed": 10,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 70
+      },
+      "chart.labels": {
+        "checked": 8,
+        "passed": 8,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "chart.axis": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "chart.scale": {
+        "checked": 36,
+        "passed": 36,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "chart.gap": {
+        "checked": 16,
+        "passed": 16,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "graph.structure": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.export": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.contact": {
+        "checked": 36,
+        "passed": 36,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.node": {
+        "checked": 22,
+        "passed": 22,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.label": {
+        "checked": 22,
+        "passed": 22,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.attach": {
+        "checked": 38,
+        "passed": 38,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.order": {
+        "checked": 8,
+        "passed": 8,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "graph.event": {
+        "checked": 2,
+        "passed": 2,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "motion.reduced": {
+        "checked": 20,
+        "passed": 20,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 60
+      },
+      "motion.anchor": {
+        "checked": 9,
+        "passed": 9,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "motion.phase": {
+        "checked": 3,
+        "passed": 3,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 79
+      },
+      "motion.intro": {
+        "checked": 7,
+        "passed": 7,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 79
+      },
+      "motion.print": {
+        "checked": 1,
+        "passed": 1,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 79
+      }
+    },
+    "images": "16ce0e6749af45b8fc5741f3fabc52b619d056cdfaf05bd5a91b2aceb7d72515",
+    "report": "f4f24828dfef87859f286269ba93bf1be5c75541d9a2f26e699c5ebe075d683a"
+  },
+  "b": {
+    "name": "repeat",
+    "revision": "17c3a95a0d7a04baf76db5900f98e8e84d37a29bbe51293c518d62287c7b7341",
+    "browser": "160.0.8195.19",
+    "source": "2424109c7f4525ffaa1b814773137c08b19f5d0fe31f7866919b443e52d437ae",
+    "slides": 20,
+    "screens": 80,
+    "states": 36,
+    "findings": 0,
+    "counts": {
+      "source.role": {
+        "checked": 80,
+        "passed": 80,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "source.measure": {
+        "checked": 86,
+        "passed": 86,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.content": {
+        "checked": 420,
+        "passed": 420,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.size": {
+        "checked": 102,
+        "passed": 102,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 18
+      },
+      "type.break": {
+        "checked": 20,
+        "passed": 20,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 64
+      },
+      "type.copy": {
+        "checked": 0,
+        "passed": 0,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 80
+      },
+      "type.ink": {
+        "checked": 624,
+        "passed": 624,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.width": {
+        "checked": 80,
+        "passed": 80,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.clip": {
+        "checked": 624,
+        "passed": 624,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "color.palette": {
+        "checked": 246,
+        "passed": 246,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 0
+      },
+      "type.space": {
+        "checked": 4,
+        "passed": 4,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "type.rows": {
+        "checked": 2,
+        "passed": 2,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "layout.overlap": {
+        "checked": 288,
+        "passed": 288,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 48
+      },
+      "layout.align": {
+        "checked": 18,
+        "passed": 18,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 62
+      },
+      "layout.lead": {
+        "checked": 8,
+        "passed": 8,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "layout.space": {
+        "checked": 18,
+        "passed": 18,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 62
+      },
+      "color.count": {
+        "checked": 4,
+        "passed": 4,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "color.topic": {
+        "checked": 26,
+        "passed": 26,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "color.accent": {
+        "checked": 14,
+        "passed": 14,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 66
+      },
+      "face.count": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "face.cast": {
+        "checked": 24,
+        "passed": 24,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "face.cover": {
+        "checked": 24,
+        "passed": 24,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "face.anchor": {
+        "checked": 12,
+        "passed": 12,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "chart.value": {
+        "checked": 10,
+        "passed": 10,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 70
+      },
+      "chart.labels": {
+        "checked": 8,
+        "passed": 8,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "chart.axis": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "chart.scale": {
+        "checked": 36,
+        "passed": 36,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 72
+      },
+      "chart.gap": {
+        "checked": 16,
+        "passed": 16,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 76
+      },
+      "graph.structure": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.export": {
+        "checked": 6,
+        "passed": 6,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.contact": {
+        "checked": 36,
+        "passed": 36,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.node": {
+        "checked": 22,
+        "passed": 22,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.label": {
+        "checked": 22,
+        "passed": 22,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.attach": {
+        "checked": 38,
+        "passed": 38,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 74
+      },
+      "graph.order": {
+        "checked": 8,
+        "passed": 8,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "graph.event": {
+        "checked": 2,
+        "passed": 2,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "motion.reduced": {
+        "checked": 20,
+        "passed": 20,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 60
+      },
+      "motion.anchor": {
+        "checked": 9,
+        "passed": 9,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 78
+      },
+      "motion.phase": {
+        "checked": 3,
+        "passed": 3,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 79
+      },
+      "motion.intro": {
+        "checked": 7,
+        "passed": 7,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 79
+      },
+      "motion.print": {
+        "checked": 1,
+        "passed": 1,
+        "error": 0,
+        "review": 0,
+        "incomplete": 0,
+        "notApplicable": 79
+      }
+    },
+    "images": "16ce0e6749af45b8fc5741f3fabc52b619d056cdfaf05bd5a91b2aceb7d72515",
+    "report": "f4f24828dfef87859f286269ba93bf1be5c75541d9a2f26e699c5ebe075d683a"
+  },
+  "metrics": "c2bc5d396cc2d8bcbf6aed59fb8a32e93e501d22d58a1d27bb12a2641d3b1c3b",
+  "identicalPNGs": true
+}

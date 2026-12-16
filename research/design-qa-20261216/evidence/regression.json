@@ -1,0 +1,274 @@
+{
+  "before": {
+    "npm test": {
+      "tests": 455,
+      "pass": 455,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "existing": {
+      "node research/devday-characters-20261216/verify.cjs": [
+        "Verified 51 frames and source links. Matching center colors: 78/80 overall, 59/59 in the face sequence."
+      ],
+      "node research/devday-style-20261215/verify.cjs": [
+        "Reproduced both builds. The 24 stage images match the recorded observations."
+      ],
+      "node research/loop-20261215/verify.cjs": [
+        "Verified the recorded eight-slide scope, the player and all four WAV files."
+      ],
+      "node research/xconverter-20261216/verify.cjs": [
+        "Xconverter 7장과 편집용 도식, 오프라인 HTML 및 현재 판정 기록을 확인했습니다."
+      ],
+      "node research/devday-2026-visual-20261216/verify.cjs": [
+        "xconverter 7장 28개 화면 2개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 7 · 개선 필요 0 · 미확인 0 (7개 장/모드/viewport 범위, 원고 7장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "night-library 20장 80개 화면 3개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 20 · 개선 필요 0 · 미확인 0 (20개 장/모드/viewport 범위, 원고 20장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "morning-bakery 12장 48개 화면 2개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 12 · 개선 필요 0 · 미확인 0 (12개 장/모드/viewport 범위, 원고 12장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "rehearsal 10장 40개 화면 2개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 10 · 개선 필요 0 · 미확인 0 (10개 장/모드/viewport 범위, 원고 10장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "film-festival 7장 28개 화면 1개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 7 · 개선 필요 0 · 미확인 0 (7개 장/모드/viewport 범위, 원고 7장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "garden 7장 28개 화면 1개 도식 OK",
+        "rain 7장 28개 화면 1개 도식 OK",
+        "lake 7장 28개 화면 1개 도식 OK",
+        "bay 7장 28개 화면 1개 도식 OK"
+      ]
+    },
+    "llm-wiki": {
+      "present-1920": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2314,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/present-1920/manifest.json",
+            "sha256": "4b54838905f986ad31cd322c414862e44058dd28e56c6c95e87ff3c615ad5dbb"
+          },
+          "svgMetrics": {
+            "path": "output/devday-studio-20261201/release3/present-1920/svg-metrics.json",
+            "sha256": "3be9b23061efd9f55312a026bc1a75c349860799ed1fcd0e2a05bee0cfce7a13"
+          }
+        },
+        "visualApproval": false
+      },
+      "present-1280": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2314,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/present-1280/manifest.json",
+            "sha256": "cd2e6e8f3a0f16e7b438f13bf732cac5dc38375ba52450bfec647e05e42b8e85"
+          },
+          "svgMetrics": {
+            "path": "output/devday-studio-20261201/release3/present-1280/svg-metrics.json",
+            "sha256": "327909e2e76af8f950aa036a06cde0ca4360740f9a136cd2879b35b2c6d50158"
+          }
+        },
+        "visualApproval": false
+      },
+      "read-1440": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2150,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/read-1440/manifest.json",
+            "sha256": "fe331b27f6488bc0318f26fde3a00aeea2a498758944ad2e3653f81ed0a7d924"
+          },
+          "readingMetrics": {
+            "path": "output/devday-studio-20261201/release3/read-1440/reading-metrics.json",
+            "sha256": "617bf94da67f211fd4386860b2f6c8bfef87f702f76f33e266c2f3332fc90cfe"
+          }
+        },
+        "visualApproval": false
+      },
+      "read-390": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2152,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/read-390/manifest.json",
+            "sha256": "b04dee45c72e9008fff032e3176dcefd2d6242133f0ebc89fd29979ad764f55d"
+          },
+          "readingMetrics": {
+            "path": "output/devday-studio-20261201/release3/read-390/reading-metrics.json",
+            "sha256": "84c444eebbb8d7ad2a8e79da7025dc0e951bce74fa7562dd2bac194f8f9d4d09"
+          }
+        },
+        "visualApproval": false
+      }
+    }
+  },
+  "after": {
+    "npm test": {
+      "tests": 459,
+      "pass": 459,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "existing": {
+      "node research/devday-characters-20261216/verify.cjs": [
+        "Verified 51 frames and source links. Matching center colors: 78/80 overall, 59/59 in the face sequence."
+      ],
+      "node research/devday-style-20261215/verify.cjs": [
+        "Reproduced both builds. The 24 stage images match the recorded observations."
+      ],
+      "node research/loop-20261215/verify.cjs": [
+        "Verified the recorded eight-slide scope, the player and all four WAV files."
+      ],
+      "node research/xconverter-20261216/verify.cjs": [
+        "Xconverter 7장과 편집용 도식, 오프라인 HTML 및 현재 판정 기록을 확인했습니다."
+      ],
+      "node research/devday-2026-visual-20261216/verify.cjs": [
+        "xconverter 7장 28개 화면 2개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 7 · 개선 필요 0 · 미확인 0 (7개 장/모드/viewport 범위, 원고 7장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "night-library 20장 80개 화면 3개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 20 · 개선 필요 0 · 미확인 0 (20개 장/모드/viewport 범위, 원고 20장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "morning-bakery 12장 48개 화면 2개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 12 · 개선 필요 0 · 미확인 0 (12개 장/모드/viewport 범위, 원고 12장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "rehearsal 10장 40개 화면 2개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 10 · 개선 필요 0 · 미확인 0 (10개 장/모드/viewport 범위, 원고 10장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "film-festival 7장 28개 화면 1개 도식 OK",
+        "동일한 장별 화면의 두 검증관 승인 통과",
+        "기록 최신성·범위 유효 · 검토 완료: 승인 7 · 개선 필요 0 · 미확인 0 (7개 장/모드/viewport 범위, 원고 7장)",
+        "제품 시각 승인: 명시 범위 승인",
+        "garden 7장 28개 화면 1개 도식 OK",
+        "rain 7장 28개 화면 1개 도식 OK",
+        "lake 7장 28개 화면 1개 도식 OK",
+        "bay 7장 28개 화면 1개 도식 OK"
+      ]
+    },
+    "llm-wiki": {
+      "present-1920": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2314,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/present-1920/manifest.json",
+            "sha256": "4b54838905f986ad31cd322c414862e44058dd28e56c6c95e87ff3c615ad5dbb"
+          },
+          "svgMetrics": {
+            "path": "output/devday-studio-20261201/release3/present-1920/svg-metrics.json",
+            "sha256": "3be9b23061efd9f55312a026bc1a75c349860799ed1fcd0e2a05bee0cfce7a13"
+          }
+        },
+        "visualApproval": false
+      },
+      "present-1280": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2314,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/present-1280/manifest.json",
+            "sha256": "cd2e6e8f3a0f16e7b438f13bf732cac5dc38375ba52450bfec647e05e42b8e85"
+          },
+          "svgMetrics": {
+            "path": "output/devday-studio-20261201/release3/present-1280/svg-metrics.json",
+            "sha256": "327909e2e76af8f950aa036a06cde0ca4360740f9a136cd2879b35b2c6d50158"
+          }
+        },
+        "visualApproval": false
+      },
+      "read-1440": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2150,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/read-1440/manifest.json",
+            "sha256": "fe331b27f6488bc0318f26fde3a00aeea2a498758944ad2e3653f81ed0a7d924"
+          },
+          "readingMetrics": {
+            "path": "output/devday-studio-20261201/release3/read-1440/reading-metrics.json",
+            "sha256": "617bf94da67f211fd4386860b2f6c8bfef87f702f76f33e266c2f3332fc90cfe"
+          }
+        },
+        "visualApproval": false
+      },
+      "read-390": {
+        "status": "pass",
+        "mode": "current",
+        "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+        "summary": {
+          "checks": 2152,
+          "invalid": 0,
+          "regressions": 0
+        },
+        "evidence": {
+          "manifest": {
+            "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/read-390/manifest.json",
+            "sha256": "b04dee45c72e9008fff032e3176dcefd2d6242133f0ebc89fd29979ad764f55d"
+          },
+          "readingMetrics": {
+            "path": "output/devday-studio-20261201/release3/read-390/reading-metrics.json",
+            "sha256": "84c444eebbb8d7ad2a8e79da7025dc0e951bce74fa7562dd2bac194f8f9d4d09"
+          }
+        },
+        "visualApproval": false
+      }
+    }
+  }
+}
