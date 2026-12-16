@@ -53,6 +53,10 @@ function collectInputs({ repoRoot, source }) {
   }
   // Conservative build-code closure: new build helpers also invalidate old reviews.
   for (const file of ['scripts', 'lib'].flatMap(directory => fs.existsSync(path.join(root, directory)) ? walk(path.join(root, directory)) : [])) {
+    // Only the inert, CLI-only QA launcher is outside the build graph.
+    // Any other content at that path falls back to normal input tracking.
+    if (relative(root, file) === 'scripts/design-qa.cjs' &&
+        fs.readFileSync(file, 'utf8') === "#!/usr/bin/env node\n'use strict';\nif (require.main === module) require('../tools/design-qa/cli.cjs').main();\n") continue;
     if (/\.(?:cjs|mjs|js)$/.test(file) && path.basename(file) !== 'design-review.cjs') files.add(relative(root, file));
   }
   let configFile;
