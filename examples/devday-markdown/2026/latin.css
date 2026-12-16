@@ -1,0 +1,11 @@
+/* Display-size optical alignment only. Keep each character's natural advance. */
+.bill:has(.small-letter) { line-height:1.1; transform:translateY(-.24cqw) }
+.bill :is(.apex,.bowls,.round-stem) { display:inline-block; transform-origin:center 82% }
+.bill .apex { transform:scaleX(1.095); font-weight:425 }
+.bill .bowls { transform:scaleX(1.055); font-weight:432 }
+.bill .round-stem { position:relative; transform:scaleY(.955) }
+/* The stem positions use the font's advance units, independent of tracking. */
+.bill .round-stem::before,.bill .ascender::before {
+  content:""; position:absolute; background:currentColor; height:.048em }
+.bill .round-stem::before { left:.425em; top:.16em; width:.093em }
+.bill .ascender::before { left:.103em; top:.21em; width:.085em }

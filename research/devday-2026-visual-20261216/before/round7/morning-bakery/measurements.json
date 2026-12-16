@@ -1,0 +1,6775 @@
+{
+  "source": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f",
+  "build": "dae09b7195fe4da69d33ceda975b3b20cfc0bd586c94224557750accb4c099ff",
+  "offline": "aaa29a241d2a3e758d9c1c1850187d3c70966f75e79bfa059a873df4930e5d04",
+  "fonts": [
+    {
+      "familyName": "Pretendard Variable",
+      "postScriptName": "PretendardVariable-Regular_wght1B80000",
+      "isCustomFont": true,
+      "glyphCount": 5
+    }
+  ],
+  "shots": [
+    {
+      "index": 0,
+      "role": "poster",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/1/stage",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "DIV",
+          "px": 148.1,
+          "lines": [
+            {
+              "text": "아침빵을",
+              "rect": [
+                37.12,
+                24.17,
+                577.01,
+                200.67
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "px": 148.1,
+          "lines": [
+            {
+              "text": "굽는시간",
+              "rect": [
+                702.99,
+                187.81,
+                1242.88,
+                364.31
+              ]
+            }
+          ]
+        },
+        {
+          "element": "DIV",
+          "px": 148.1,
+          "lines": [
+            {
+              "text": "한판씩",
+              "rect": [
+                37.12,
+                351.45,
+                450.8,
+                527.95
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "px": 148.1,
+          "lines": [
+            {
+              "text": "나눠굽기",
+              "rect": [
+                702.99,
+                515.09,
+                1242.88,
+                691.59
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-1.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 1,
+      "role": "speaker",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/2/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 56.32,
+          "lines": [
+            {
+              "text": "이소담",
+              "rect": [
+                329.12,
+                326.09,
+                472.27,
+                393.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H2",
+          "block": "H2",
+          "px": 47.36,
+          "lines": [
+            {
+              "text": "골목빵집·가상실험",
+              "rect": [
+                574.67,
+                331.43,
+                950.88,
+                387.93
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-2.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 2,
+      "role": "statement",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/3/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 99.2,
+          "lines": [
+            {
+              "text": "무엇이",
+              "rect": [
+                273.09,
+                300.46,
+                522.56,
+                418.96
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 99.2,
+          "lines": [
+            {
+              "text": "남았을까요?",
+              "rect": [
+                544.2,
+                300.46,
+                1006.91,
+                418.96
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [
+        [
+          "blue",
+          "squeeze",
+          962.57,
+          542.57,
+          112.63
+        ],
+        [
+          "dark",
+          "smile",
+          102.4,
+          555.2,
+          179.2
+        ],
+        [
+          "purple",
+          "wink",
+          947.2,
+          -28.8,
+          192
+        ],
+        [
+          "green",
+          "plus",
+          184.31,
+          64.8,
+          147.2
+        ],
+        [
+          "white",
+          "stars",
+          160,
+          187.2,
+          96
+        ],
+        [
+          "orange",
+          "rest",
+          1141.76,
+          454.24,
+          143.36
+        ]
+      ],
+      "filename": "stage-1280-3.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 3,
+      "role": "metric",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/4/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "DIV",
+          "px": 208.64,
+          "lines": [
+            {
+              "text": "24",
+              "rect": [
+                448.88,
+                142.25,
+                689.37,
+                391.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SMALL",
+          "px": 166.91,
+          "lines": [
+            {
+              "text": "개",
+              "rect": [
+                691.87,
+                181.75,
+                831.12,
+                381.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 45.44,
+          "lines": [
+            {
+              "text": "빵집의마감기록",
+              "rect": [
+                496.81,
+                411.62,
+                783.19,
+                466.12
+              ]
+            }
+          ]
+        },
+        {
+          "element": "DIV",
+          "block": "HEADER",
+          "px": 27.9,
+          "lines": [
+            {
+              "text": "저녁까지남은빵",
+              "rect": [
+                550.51,
+                482.37,
+                729.48,
+                515.37
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23.68,
+          "lines": [
+            {
+              "text": "가상실험·첫날120개생산",
+              "rect": [
+                509.24,
+                522.6,
+                770.75,
+                550.6
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-4.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 4,
+      "role": "magnitude",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/5/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23.68,
+          "lines": [
+            {
+              "text": "가상실험·첫날의마감재고",
+              "rect": [
+                80,
+                386.59,
+                338.71,
+                414.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 55.3,
+          "lines": [
+            {
+              "text": "남은빵의종류",
+              "rect": [
+                80,
+                301.76,
+                382.13,
+                367.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.71,
+          "lines": [
+            {
+              "text": "수",
+              "rect": [
+                512.38,
+                377.02,
+                536.38,
+                393.66
+              ]
+            },
+            {
+              "text": "량",
+              "rect": [
+                512.38,
+                360.39,
+                536.38,
+                377.03
+              ]
+            },
+            {
+              "text": "(",
+              "rect": [
+                512.38,
+                349.44,
+                536.38,
+                355.92
+              ]
+            },
+            {
+              "text": "개",
+              "rect": [
+                512.38,
+                332.8,
+                536.38,
+                349.45
+              ]
+            },
+            {
+              "text": ")",
+              "rect": [
+                512.38,
+                326.33,
+                536.38,
+                332.81
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.2,
+          "lines": [
+            {
+              "text": "0개",
+              "rect": [
+                592.44,
+                510.96,
+                620.16,
+                533.96
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.2,
+          "lines": [
+            {
+              "text": "5개",
+              "rect": [
+                592.44,
+                402.59,
+                620.16,
+                425.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.2,
+          "lines": [
+            {
+              "text": "10개",
+              "rect": [
+                580.92,
+                294.21,
+                620.16,
+                317.21
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.2,
+          "lines": [
+            {
+              "text": "15개",
+              "rect": [
+                580.92,
+                185.84,
+                620.16,
+                208.84
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 21.63,
+          "lines": [
+            {
+              "text": "소금빵",
+              "rect": [
+                702.93,
+                544.03,
+                758.37,
+                569.53
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 23.68,
+          "lines": [
+            {
+              "text": "12개",
+              "rect": [
+                705.79,
+                224.66,
+                755.5,
+                252.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 21.63,
+          "lines": [
+            {
+              "text": "단팥빵",
+              "rect": [
+                890.66,
+                544.03,
+                946.09,
+                569.53
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 23.68,
+          "lines": [
+            {
+              "text": "8개",
+              "rect": [
+                900.86,
+                311.37,
+                935.89,
+                339.37
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 21.63,
+          "lines": [
+            {
+              "text": "식빵",
+              "rect": [
+                1087.63,
+                544.03,
+                1124.59,
+                569.53
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 23.68,
+          "lines": [
+            {
+              "text": "4개",
+              "rect": [
+                1088.59,
+                398.06,
+                1123.63,
+                426.06
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-5.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 5,
+      "role": "topics",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/6/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 59.52,
+          "lines": [
+            {
+              "text": "한번에다굽지않기",
+              "rect": [
+                414.57,
+                198.96,
+                865.42,
+                269.96
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 37.76,
+          "lines": [
+            {
+              "text": "1",
+              "rect": [
+                276.48,
+                379.14,
+                293.09,
+                424.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 40.45,
+          "lines": [
+            {
+              "text": "주문",
+              "rect": [
+                250.23,
+                469.58,
+                319.34,
+                518.08
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 37.76,
+          "lines": [
+            {
+              "text": "2",
+              "rect": [
+                628.94,
+                379.14,
+                651.05,
+                424.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 40.45,
+          "lines": [
+            {
+              "text": "첫판",
+              "rect": [
+                600.63,
+                469.58,
+                679.35,
+                518.08
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 37.76,
+          "lines": [
+            {
+              "text": "3",
+              "rect": [
+                983.58,
+                379.14,
+                1006.81,
+                424.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 40.45,
+          "lines": [
+            {
+              "text": "추가생산",
+              "rect": [
+                921.29,
+                469.58,
+                1069.11,
+                518.08
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-6.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 6,
+      "role": "graph",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/7/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "text",
+          "px": 25.6,
+          "lines": [
+            {
+              "text": "주문번호",
+              "rect": [
+                593.22,
+                37.01,
+                686.78,
+                67.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 25.6,
+          "lines": [
+            {
+              "text": "매장재고",
+              "rect": [
+                859.62,
+                465.81,
+                953.18,
+                496.31
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 25.6,
+          "lines": [
+            {
+              "text": "예약물량",
+              "rect": [
+                326.82,
+                465.81,
+                420.38,
+                496.31
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 32.8,
+          "lines": [
+            {
+              "text": "주문서",
+              "rect": [
+                299.54,
+                248.1,
+                383.6,
+                287.1
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 25.6,
+          "lines": [
+            {
+              "text": "예약수량",
+              "rect": [
+                290.04,
+                295.26,
+                383.6,
+                325.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 32.8,
+          "lines": [
+            {
+              "text": "판매표",
+              "rect": [
+                896.4,
+                248.1,
+                980.46,
+                287.1
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 25.6,
+          "lines": [
+            {
+              "text": "팔린수량",
+              "rect": [
+                896.4,
+                295.26,
+                989.96,
+                325.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 36,
+          "lines": [
+            {
+              "text": "작업표",
+              "rect": [
+                593.87,
+                590.42,
+                686.13,
+                633.42
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 25.6,
+          "lines": [
+            {
+              "text": "구울수량",
+              "rect": [
+                593.22,
+                640.21,
+                686.78,
+                670.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 39.94,
+          "lines": [
+            {
+              "text": "세장의주문기록",
+              "rect": [
+                509.82,
+                302.91,
+                770.18,
+                350.41
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-7.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 7,
+      "role": "process",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/8/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "집계",
+              "rect": [
+                215.2,
+                452.27,
+                280.8,
+                498.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 27.2,
+          "lines": [
+            {
+              "text": "주문더하기",
+              "rect": [
+                186.68,
+                514.94,
+                309.32,
+                547.44
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "확인",
+              "rect": [
+                607.2,
+                452.27,
+                672.8,
+                498.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 27.2,
+          "lines": [
+            {
+              "text": "재고빼기",
+              "rect": [
+                590.3,
+                514.94,
+                689.7,
+                547.44
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "생산",
+              "rect": [
+                999.2,
+                452.27,
+                1064.8,
+                498.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 27.2,
+          "lines": [
+            {
+              "text": "부족분굽기",
+              "rect": [
+                970.68,
+                514.94,
+                1093.32,
+                547.44
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 66.56,
+          "lines": [
+            {
+              "text": "두번째판",
+              "rect": [
+                513.95,
+                117.54,
+                766.05,
+                197.04
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 24.83,
+          "lines": [
+            {
+              "text": "가상운영안·오전10시추가생산",
+              "rect": [
+                477.86,
+                210.88,
+                802.13,
+                240.38
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-8.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 8,
+      "role": "trend",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/9/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 53.25,
+          "lines": [
+            {
+              "text": "매주금요일마감",
+              "rect": [
+                80,
+                82.98,
+                415.56,
+                146.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 24.83,
+          "lines": [
+            {
+              "text": "가상실험·주마다같은요일비교",
+              "rect": [
+                80,
+                161.01,
+                400.02,
+                190.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.71,
+          "lines": [
+            {
+              "text": "남",
+              "rect": [
+                45.19,
+                501.18,
+                69.19,
+                517.82
+              ]
+            },
+            {
+              "text": "은",
+              "rect": [
+                45.19,
+                484.55,
+                69.19,
+                501.19
+              ]
+            },
+            {
+              "text": "수",
+              "rect": [
+                45.19,
+                463.44,
+                69.19,
+                480.08
+              ]
+            },
+            {
+              "text": "량",
+              "rect": [
+                45.19,
+                446.81,
+                69.19,
+                463.45
+              ]
+            },
+            {
+              "text": "(",
+              "rect": [
+                45.19,
+                435.86,
+                69.19,
+                442.34
+              ]
+            },
+            {
+              "text": "개",
+              "rect": [
+                45.19,
+                419.22,
+                69.19,
+                435.86
+              ]
+            },
+            {
+              "text": ")",
+              "rect": [
+                45.19,
+                412.75,
+                69.19,
+                419.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.71,
+          "lines": [
+            {
+              "text": "22",
+              "rect": [
+                80.52,
+                323.65,
+                104.2,
+                347.65
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 19.71,
+          "lines": [
+            {
+              "text": "0",
+              "rect": [
+                92.35,
+                582.21,
+                104.2,
+                606.21
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 22.27,
+          "lines": [
+            {
+              "text": "1주",
+              "rect": [
+                157.95,
+                612.98,
+                190.22,
+                639.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 24.96,
+          "lines": [
+            {
+              "text": "22개",
+              "rect": [
+                148.2,
+                286.13,
+                199.96,
+                316.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 22.27,
+          "lines": [
+            {
+              "text": "2주",
+              "rect": [
+                484.34,
+                612.98,
+                516.62,
+                639.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 24.96,
+          "lines": [
+            {
+              "text": "18개",
+              "rect": [
+                474.6,
+                333.13,
+                526.36,
+                363.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 22.27,
+          "lines": [
+            {
+              "text": "3주",
+              "rect": [
+                810.74,
+                612.98,
+                843.02,
+                639.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 24.96,
+          "lines": [
+            {
+              "text": "13개",
+              "rect": [
+                801,
+                391.9,
+                852.76,
+                421.9
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 22.27,
+          "lines": [
+            {
+              "text": "4주",
+              "rect": [
+                1137.15,
+                612.98,
+                1169.42,
+                639.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 24.96,
+          "lines": [
+            {
+              "text": "7개",
+              "rect": [
+                1135.1,
+                462.41,
+                1171.47,
+                492.41
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-9.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 9,
+      "role": "quote",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/10/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 23.81,
+          "lines": [
+            {
+              "text": "아침의변화",
+              "rect": [
+                587.52,
+                210.85,
+                692.47,
+                238.85
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 67.33,
+          "lines": [
+            {
+              "text": "한판을덜구우니",
+              "rect": [
+                416.54,
+                274.78,
+                863.45,
+                354.78
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "P",
+          "px": 67.33,
+          "lines": [
+            {
+              "text": "다음주문",
+              "rect": [
+                387.48,
+                358.27,
+                631.74,
+                438.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 67.33,
+          "lines": [
+            {
+              "text": "이보여요.",
+              "rect": [
+                631.74,
+                358.27,
+                892.52,
+                438.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23.81,
+          "lines": [
+            {
+              "text": "가상제빵사인터뷰",
+              "rect": [
+                552.95,
+                479.15,
+                727.05,
+                507.15
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-10.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 10,
+      "role": "summary",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/11/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 59.52,
+          "lines": [
+            {
+              "text": "내일아침할일·예시",
+              "rect": [
+                400.99,
+                131.01,
+                879,
+                202.01
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 37.76,
+          "lines": [
+            {
+              "text": "1",
+              "rect": [
+                400.77,
+                311.19,
+                417.39,
+                356.19
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 50.56,
+          "lines": [
+            {
+              "text": "주문서를펼치세요",
+              "rect": [
+                482.04,
+                303.72,
+                840.51,
+                363.72
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 37.76,
+          "lines": [
+            {
+              "text": "2",
+              "rect": [
+                398.03,
+                419.34,
+                420.14,
+                464.34
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 50.56,
+          "lines": [
+            {
+              "text": "첫판수량을정하세요",
+              "rect": [
+                482.04,
+                411.87,
+                908.02,
+                471.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 37.76,
+          "lines": [
+            {
+              "text": "3",
+              "rect": [
+                397.47,
+                527.48,
+                420.7,
+                572.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 50.56,
+          "lines": [
+            {
+              "text": "열시에재고를세세요",
+              "rect": [
+                482.04,
+                520.02,
+                908.02,
+                580.02
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1280-11.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 11,
+      "role": "statement",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1280#custom/12/stage/columns",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      },
+      "doc": [
+        1280,
+        720
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 99.2,
+          "lines": [
+            {
+              "text": "내일은",
+              "rect": [
+                262.27,
+                300.46,
+                511.74,
+                418.96
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 99.2,
+          "lines": [
+            {
+              "text": "몇판",
+              "rect": [
+                533.38,
+                300.46,
+                721.34,
+                418.96
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 99.2,
+          "lines": [
+            {
+              "text": "일까요?",
+              "rect": [
+                721.34,
+                300.46,
+                1017.73,
+                418.96
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [
+        [
+          "blue",
+          "squeeze",
+          962.57,
+          542.57,
+          112.63
+        ],
+        [
+          "dark",
+          "smile",
+          102.4,
+          555.2,
+          179.2
+        ],
+        [
+          "purple",
+          "wink",
+          947.2,
+          -28.8,
+          192
+        ],
+        [
+          "green",
+          "plus",
+          184.31,
+          64.8,
+          147.2
+        ],
+        [
+          "white",
+          "stars",
+          160,
+          187.2,
+          96
+        ],
+        [
+          "orange",
+          "rest",
+          1141.76,
+          454.24,
+          143.36
+        ]
+      ],
+      "filename": "stage-1280-12.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 0,
+      "role": "poster",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/1/stage",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "DIV",
+          "px": 222.14,
+          "lines": [
+            {
+              "text": "아침빵을",
+              "rect": [
+                55.68,
+                36.01,
+                865.51,
+                301.01
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "px": 222.14,
+          "lines": [
+            {
+              "text": "굽는시간",
+              "rect": [
+                1054.49,
+                281.47,
+                1864.32,
+                546.47
+              ]
+            }
+          ]
+        },
+        {
+          "element": "DIV",
+          "px": 222.14,
+          "lines": [
+            {
+              "text": "한판씩",
+              "rect": [
+                55.68,
+                526.93,
+                676.19,
+                791.93
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "px": 222.14,
+          "lines": [
+            {
+              "text": "나눠굽기",
+              "rect": [
+                1054.49,
+                772.39,
+                1864.32,
+                1037.39
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-1.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 1,
+      "role": "speaker",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/2/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 84.48,
+          "lines": [
+            {
+              "text": "이소담",
+              "rect": [
+                493.68,
+                489.38,
+                708.41,
+                590.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H2",
+          "block": "H2",
+          "px": 71.04,
+          "lines": [
+            {
+              "text": "골목빵집·가상실험",
+              "rect": [
+                862.01,
+                497.64,
+                1426.32,
+                582.14
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-2.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 2,
+      "role": "statement",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/3/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 148.8,
+          "lines": [
+            {
+              "text": "무엇이",
+              "rect": [
+                409.64,
+                451.2,
+                783.84,
+                628.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 148.8,
+          "lines": [
+            {
+              "text": "남았을까요?",
+              "rect": [
+                816.3,
+                451.2,
+                1510.36,
+                628.7
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [
+        [
+          "blue",
+          "squeeze",
+          1443.85,
+          813.85,
+          168.95
+        ],
+        [
+          "dark",
+          "smile",
+          153.59,
+          832.8,
+          268.8
+        ],
+        [
+          "purple",
+          "wink",
+          1420.8,
+          -43.2,
+          288
+        ],
+        [
+          "green",
+          "plus",
+          276.48,
+          97.2,
+          220.8
+        ],
+        [
+          "white",
+          "stars",
+          240,
+          280.8,
+          144
+        ],
+        [
+          "orange",
+          "rest",
+          1712.64,
+          681.37,
+          215.04
+        ]
+      ],
+      "filename": "stage-1920-3.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 3,
+      "role": "metric",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/4/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "DIV",
+          "px": 312.96,
+          "lines": [
+            {
+              "text": "24",
+              "rect": [
+                673.31,
+                213.11,
+                1034.05,
+                586.61
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SMALL",
+          "px": 250.37,
+          "lines": [
+            {
+              "text": "개",
+              "rect": [
+                1037.8,
+                272.61,
+                1246.68,
+                571.61
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 68.16,
+          "lines": [
+            {
+              "text": "빵집의마감기록",
+              "rect": [
+                745.22,
+                617.66,
+                1174.77,
+                699.16
+              ]
+            }
+          ]
+        },
+        {
+          "element": "DIV",
+          "block": "HEADER",
+          "px": 41.86,
+          "lines": [
+            {
+              "text": "저녁까지남은빵",
+              "rect": [
+                825.74,
+                723.04,
+                1094.24,
+                773.04
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 35.52,
+          "lines": [
+            {
+              "text": "가상실험·첫날120개생산",
+              "rect": [
+                763.86,
+                783.66,
+                1156.13,
+                826.16
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-4.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 4,
+      "role": "magnitude",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/5/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "P",
+          "block": "P",
+          "px": 35.52,
+          "lines": [
+            {
+              "text": "가상실험·첫날의마감재고",
+              "rect": [
+                120,
+                579.63,
+                508.07,
+                622.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 82.94,
+          "lines": [
+            {
+              "text": "남은빵의종류",
+              "rect": [
+                120,
+                453.14,
+                573.18,
+                552.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 29.57,
+          "lines": [
+            {
+              "text": "수",
+              "rect": [
+                769.57,
+                565.54,
+                804.57,
+                590.49
+              ]
+            },
+            {
+              "text": "량",
+              "rect": [
+                769.57,
+                540.59,
+                804.57,
+                565.54
+              ]
+            },
+            {
+              "text": "(",
+              "rect": [
+                769.57,
+                524.16,
+                804.57,
+                533.89
+              ]
+            },
+            {
+              "text": "개",
+              "rect": [
+                769.57,
+                499.21,
+                804.57,
+                524.17
+              ]
+            },
+            {
+              "text": ")",
+              "rect": [
+                769.57,
+                489.5,
+                804.57,
+                499.22
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 28.8,
+          "lines": [
+            {
+              "text": "0개",
+              "rect": [
+                888.67,
+                766.2,
+                930.24,
+                800.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 28.8,
+          "lines": [
+            {
+              "text": "5개",
+              "rect": [
+                888.67,
+                603.64,
+                930.24,
+                638.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 28.8,
+          "lines": [
+            {
+              "text": "10개",
+              "rect": [
+                871.39,
+                441.08,
+                930.24,
+                475.58
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 28.8,
+          "lines": [
+            {
+              "text": "15개",
+              "rect": [
+                871.39,
+                278.52,
+                930.24,
+                313.02
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 32.45,
+          "lines": [
+            {
+              "text": "소금빵",
+              "rect": [
+                1054.41,
+                816.05,
+                1137.57,
+                855.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 35.52,
+          "lines": [
+            {
+              "text": "12개",
+              "rect": [
+                1058.7,
+                336.5,
+                1133.27,
+                379
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 32.45,
+          "lines": [
+            {
+              "text": "단팥빵",
+              "rect": [
+                1336.01,
+                816.05,
+                1419.16,
+                855.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 35.52,
+          "lines": [
+            {
+              "text": "8개",
+              "rect": [
+                1351.31,
+                466.55,
+                1403.86,
+                509.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 32.45,
+          "lines": [
+            {
+              "text": "식빵",
+              "rect": [
+                1631.47,
+                816.05,
+                1686.91,
+                855.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 35.52,
+          "lines": [
+            {
+              "text": "4개",
+              "rect": [
+                1632.91,
+                596.59,
+                1685.46,
+                639.09
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-5.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 5,
+      "role": "topics",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/6/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 89.28,
+          "lines": [
+            {
+              "text": "한번에다굽지않기",
+              "rect": [
+                621.86,
+                298.68,
+                1298.13,
+                405.18
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 56.64,
+          "lines": [
+            {
+              "text": "1",
+              "rect": [
+                414.73,
+                569.21,
+                439.66,
+                636.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 60.67,
+          "lines": [
+            {
+              "text": "주문",
+              "rect": [
+                375.37,
+                704.37,
+                479.03,
+                776.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 56.64,
+          "lines": [
+            {
+              "text": "2",
+              "rect": [
+                943.41,
+                569.21,
+                976.58,
+                636.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 60.67,
+          "lines": [
+            {
+              "text": "첫판",
+              "rect": [
+                900.96,
+                704.37,
+                1019.04,
+                776.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 56.64,
+          "lines": [
+            {
+              "text": "3",
+              "rect": [
+                1475.37,
+                569.21,
+                1510.22,
+                636.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 60.67,
+          "lines": [
+            {
+              "text": "추가생산",
+              "rect": [
+                1381.93,
+                704.37,
+                1603.66,
+                776.87
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-6.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 6,
+      "role": "graph",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/7/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "주문번호",
+              "rect": [
+                889.83,
+                55.77,
+                1030.17,
+                101.77
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "매장재고",
+              "rect": [
+                1289.43,
+                698.97,
+                1429.77,
+                744.97
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "예약물량",
+              "rect": [
+                490.23,
+                698.97,
+                630.57,
+                744.97
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 49.2,
+          "lines": [
+            {
+              "text": "주문서",
+              "rect": [
+                449.31,
+                371.66,
+                575.4,
+                430.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "예약수량",
+              "rect": [
+                435.06,
+                443.14,
+                575.4,
+                489.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 49.2,
+          "lines": [
+            {
+              "text": "판매표",
+              "rect": [
+                1344.6,
+                371.66,
+                1470.69,
+                430.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "팔린수량",
+              "rect": [
+                1344.6,
+                443.14,
+                1484.94,
+                489.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 54,
+          "lines": [
+            {
+              "text": "작업표",
+              "rect": [
+                890.8,
+                885.88,
+                1029.2,
+                950.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 38.4,
+          "lines": [
+            {
+              "text": "구울수량",
+              "rect": [
+                889.83,
+                960.57,
+                1030.17,
+                1006.57
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 59.9,
+          "lines": [
+            {
+              "text": "세장의주문기록",
+              "rect": [
+                764.74,
+                454.37,
+                1155.25,
+                525.87
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-7.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 7,
+      "role": "process",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/8/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "text",
+          "px": 57.6,
+          "lines": [
+            {
+              "text": "집계",
+              "rect": [
+                322.79,
+                678.15,
+                421.21,
+                747.15
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 40.8,
+          "lines": [
+            {
+              "text": "주문더하기",
+              "rect": [
+                280.02,
+                772.42,
+                463.98,
+                821.42
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 57.6,
+          "lines": [
+            {
+              "text": "확인",
+              "rect": [
+                910.79,
+                678.15,
+                1009.21,
+                747.15
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 40.8,
+          "lines": [
+            {
+              "text": "재고빼기",
+              "rect": [
+                885.45,
+                772.42,
+                1034.55,
+                821.42
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 57.6,
+          "lines": [
+            {
+              "text": "생산",
+              "rect": [
+                1498.79,
+                678.15,
+                1597.21,
+                747.15
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "px": 40.8,
+          "lines": [
+            {
+              "text": "부족분굽기",
+              "rect": [
+                1456.02,
+                772.42,
+                1639.98,
+                821.42
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 99.84,
+          "lines": [
+            {
+              "text": "두번째판",
+              "rect": [
+                770.93,
+                176.05,
+                1149.06,
+                295.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 37.25,
+          "lines": [
+            {
+              "text": "가상운영안·오전10시추가생산",
+              "rect": [
+                716.8,
+                316.07,
+                1203.2,
+                360.57
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-8.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 8,
+      "role": "trend",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/9/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 79.87,
+          "lines": [
+            {
+              "text": "매주금요일마감",
+              "rect": [
+                120,
+                124.72,
+                623.35,
+                220.22
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 37.25,
+          "lines": [
+            {
+              "text": "가상실험·주마다같은요일비교",
+              "rect": [
+                120,
+                241.27,
+                600.03,
+                285.77
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 29.57,
+          "lines": [
+            {
+              "text": "남",
+              "rect": [
+                68.77,
+                751.77,
+                103.77,
+                776.72
+              ]
+            },
+            {
+              "text": "은",
+              "rect": [
+                68.77,
+                726.82,
+                103.77,
+                751.78
+              ]
+            },
+            {
+              "text": "수",
+              "rect": [
+                68.77,
+                695.16,
+                103.77,
+                720.12
+              ]
+            },
+            {
+              "text": "량",
+              "rect": [
+                68.77,
+                670.21,
+                103.77,
+                695.17
+              ]
+            },
+            {
+              "text": "(",
+              "rect": [
+                68.77,
+                653.79,
+                103.77,
+                663.51
+              ]
+            },
+            {
+              "text": "개",
+              "rect": [
+                68.77,
+                628.84,
+                103.77,
+                653.79
+              ]
+            },
+            {
+              "text": ")",
+              "rect": [
+                68.77,
+                619.12,
+                103.77,
+                628.85
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 29.57,
+          "lines": [
+            {
+              "text": "22",
+              "rect": [
+                120.77,
+                486.22,
+                156.29,
+                521.22
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "px": 29.57,
+          "lines": [
+            {
+              "text": "0",
+              "rect": [
+                138.52,
+                874.06,
+                156.29,
+                909.06
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 33.41,
+          "lines": [
+            {
+              "text": "1주",
+              "rect": [
+                236.91,
+                919.72,
+                285.33,
+                959.72
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 37.44,
+          "lines": [
+            {
+              "text": "22개",
+              "rect": [
+                222.3,
+                429.43,
+                299.94,
+                473.93
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 33.41,
+          "lines": [
+            {
+              "text": "2주",
+              "rect": [
+                726.52,
+                919.72,
+                774.93,
+                959.72
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 37.44,
+          "lines": [
+            {
+              "text": "18개",
+              "rect": [
+                711.91,
+                499.95,
+                789.54,
+                544.45
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 33.41,
+          "lines": [
+            {
+              "text": "3주",
+              "rect": [
+                1216.12,
+                919.72,
+                1264.53,
+                959.72
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 37.44,
+          "lines": [
+            {
+              "text": "13개",
+              "rect": [
+                1201.51,
+                588.09,
+                1279.14,
+                632.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 33.41,
+          "lines": [
+            {
+              "text": "4주",
+              "rect": [
+                1705.72,
+                919.72,
+                1754.13,
+                959.72
+              ]
+            }
+          ]
+        },
+        {
+          "element": "B",
+          "block": "LI",
+          "px": 37.44,
+          "lines": [
+            {
+              "text": "7개",
+              "rect": [
+                1702.65,
+                693.87,
+                1757.2,
+                738.37
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-9.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 9,
+      "role": "quote",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/10/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 35.71,
+          "lines": [
+            {
+              "text": "아침의변화",
+              "rect": [
+                881.28,
+                316.03,
+                1038.71,
+                358.53
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 100.99,
+          "lines": [
+            {
+              "text": "한판을덜구우니",
+              "rect": [
+                624.8,
+                411.93,
+                1295.19,
+                532.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "P",
+          "px": 100.99,
+          "lines": [
+            {
+              "text": "다음주문",
+              "rect": [
+                581.2,
+                537.16,
+                947.61,
+                657.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 100.99,
+          "lines": [
+            {
+              "text": "이보여요.",
+              "rect": [
+                947.61,
+                537.16,
+                1338.79,
+                657.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 35.71,
+          "lines": [
+            {
+              "text": "가상제빵사인터뷰",
+              "rect": [
+                829.42,
+                718.98,
+                1090.58,
+                761.48
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-10.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 10,
+      "role": "summary",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/11/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 89.28,
+          "lines": [
+            {
+              "text": "내일아침할일·예시",
+              "rect": [
+                601.49,
+                196.75,
+                1318.51,
+                303.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 56.64,
+          "lines": [
+            {
+              "text": "1",
+              "rect": [
+                601.18,
+                467.28,
+                626.11,
+                534.78
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 75.84,
+          "lines": [
+            {
+              "text": "주문서를펼치세요",
+              "rect": [
+                723.09,
+                455.82,
+                1260.75,
+                546.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 56.64,
+          "lines": [
+            {
+              "text": "2",
+              "rect": [
+                597.06,
+                629.52,
+                630.23,
+                697.02
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 75.84,
+          "lines": [
+            {
+              "text": "첫판수량을정하세요",
+              "rect": [
+                723.09,
+                618.05,
+                1362.02,
+                708.55
+              ]
+            }
+          ]
+        },
+        {
+          "element": "SPAN",
+          "block": "LI",
+          "px": 56.64,
+          "lines": [
+            {
+              "text": "3",
+              "rect": [
+                596.22,
+                791.75,
+                631.07,
+                859.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 75.84,
+          "lines": [
+            {
+              "text": "열시에재고를세세요",
+              "rect": [
+                723.09,
+                780.29,
+                1362.02,
+                870.79
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "stage-1920-11.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 11,
+      "role": "statement",
+      "view": "stage",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1920#custom/12/stage/columns",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1920,
+        "height": 1080
+      },
+      "doc": [
+        1920,
+        1080
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 148.8,
+          "lines": [
+            {
+              "text": "내일은",
+              "rect": [
+                393.41,
+                451.2,
+                767.61,
+                628.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 148.8,
+          "lines": [
+            {
+              "text": "몇판",
+              "rect": [
+                800.07,
+                451.2,
+                1082,
+                628.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 148.8,
+          "lines": [
+            {
+              "text": "일까요?",
+              "rect": [
+                1082,
+                451.2,
+                1526.59,
+                628.7
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [
+        [
+          "blue",
+          "squeeze",
+          1443.85,
+          813.85,
+          168.95
+        ],
+        [
+          "dark",
+          "smile",
+          153.59,
+          832.8,
+          268.8
+        ],
+        [
+          "purple",
+          "wink",
+          1420.8,
+          -43.2,
+          288
+        ],
+        [
+          "green",
+          "plus",
+          276.48,
+          97.2,
+          220.8
+        ],
+        [
+          "white",
+          "stars",
+          240,
+          280.8,
+          144
+        ],
+        [
+          "orange",
+          "rest",
+          1712.64,
+          681.37,
+          215.04
+        ]
+      ],
+      "filename": "stage-1920-12.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 0,
+      "role": "poster",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/1/read",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 142.6171875
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "아침빵을",
+              "rect": [
+                15.6,
+                373.69,
+                138.9,
+                414.19
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "굽는시간",
+              "rect": [
+                15.6,
+                436.16,
+                77.89,
+                456.16
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "한판씩",
+              "rect": [
+                15.6,
+                464.21,
+                63.35,
+                484.21
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "나눠굽기",
+              "rect": [
+                15.6,
+                492.26,
+                77.89,
+                512.26
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-1.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 1,
+      "role": "speaker",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/2/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 84.8671875
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "이소담",
+              "rect": [
+                15.6,
+                402.56,
+                102.23,
+                443.06
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H2",
+          "block": "H2",
+          "px": 19.55,
+          "lines": [
+            {
+              "text": "골목빵집·가상실험",
+              "rect": [
+                15.6,
+                463.59,
+                163.53,
+                486.59
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-2.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 2,
+      "role": "statement",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/3/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 41.4765625
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "무엇이",
+              "rect": [
+                15.6,
+                424.26,
+                102.23,
+                464.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "남았을까요?",
+              "rect": [
+                110.02,
+                424.26,
+                271.26,
+                464.76
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-3.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 3,
+      "role": "metric",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/4/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 197.4453125
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "빵집의마감기록",
+              "rect": [
+                15.6,
+                346.27,
+                233.31,
+                386.77
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "가상실험·첫날120개생산",
+              "rect": [
+                15.6,
+                408.75,
+                198.34,
+                428.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "지표",
+              "rect": [
+                15.6,
+                460.8,
+                41.23,
+                478.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "값",
+              "rect": [
+                259.02,
+                460.8,
+                271.84,
+                478.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "저녁까지남은빵",
+              "rect": [
+                15.6,
+                508.26,
+                112.53,
+                526.26
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 19.5,
+          "lines": [
+            {
+              "text": "24개",
+              "rect": [
+                259.02,
+                506.05,
+                300.23,
+                529.05
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-4.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 4,
+      "role": "magnitude",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/5/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 277.5234375
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "남은빵의종류",
+              "rect": [
+                15.6,
+                306.23,
+                204.44,
+                346.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "가상실험·첫날의마감재고",
+              "rect": [
+                15.6,
+                368.71,
+                200.32,
+                388.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "항목",
+              "rect": [
+                15.6,
+                420.76,
+                41.23,
+                438.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "수량",
+              "rect": [
+                210.39,
+                420.76,
+                236.02,
+                438.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "소금빵",
+              "rect": [
+                15.6,
+                464.51,
+                54.05,
+                482.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "12개",
+              "rect": [
+                210.39,
+                464.51,
+                241.34,
+                482.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "단팥빵",
+              "rect": [
+                15.6,
+                508.26,
+                54.05,
+                526.26
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "8개",
+              "rect": [
+                210.39,
+                508.26,
+                232.27,
+                526.26
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "식빵",
+              "rect": [
+                15.6,
+                552.01,
+                41.23,
+                570.01
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "4개",
+              "rect": [
+                210.39,
+                552.01,
+                232.59,
+                570.01
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-5.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 5,
+      "role": "topics",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/6/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 146.0078125
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "한번에다굽지않기",
+              "rect": [
+                15.6,
+                368.59,
+                277.77,
+                409.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "주문",
+              "rect": [
+                38.55,
+                420.87,
+                67.63,
+                440.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "첫판",
+              "rect": [
+                38.55,
+                455.71,
+                71.75,
+                475.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "추가생산",
+              "rect": [
+                38.55,
+                490.55,
+                100.84,
+                510.55
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-6.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 6,
+      "role": "graph",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/7/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 423.4765625
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "세장의주문기록",
+              "rect": [
+                15.6,
+                233.26,
+                241.1,
+                273.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "문서",
+              "rect": [
+                15.6,
+                302.73,
+                41.23,
+                320.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "내용",
+              "rect": [
+                168.52,
+                302.73,
+                194.15,
+                320.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "주문서",
+              "rect": [
+                15.6,
+                346.48,
+                54.05,
+                364.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "예약수량",
+              "rect": [
+                168.52,
+                346.48,
+                223.39,
+                364.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "판매표",
+              "rect": [
+                15.6,
+                390.23,
+                54.05,
+                408.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "팔린수량",
+              "rect": [
+                168.52,
+                390.23,
+                223.39,
+                408.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "작업표",
+              "rect": [
+                15.6,
+                433.98,
+                54.05,
+                451.98
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "구울수량",
+              "rect": [
+                168.52,
+                433.98,
+                223.39,
+                451.98
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "연결",
+              "rect": [
+                15.6,
+                493.73,
+                41.23,
+                511.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "의미",
+              "rect": [
+                244.31,
+                493.73,
+                269.95,
+                511.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "주문서↔판매표",
+              "rect": [
+                15.6,
+                537.48,
+                118.91,
+                555.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "주문번호",
+              "rect": [
+                244.31,
+                537.48,
+                299.19,
+                555.48
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "판매표↔작업표",
+              "rect": [
+                15.6,
+                581.23,
+                118.91,
+                599.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "매장재고",
+              "rect": [
+                244.31,
+                581.23,
+                299.19,
+                599.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "작업표↔주문서",
+              "rect": [
+                15.6,
+                624.98,
+                118.91,
+                642.98
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "예약물량",
+              "rect": [
+                244.31,
+                624.98,
+                299.19,
+                642.98
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-7.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 7,
+      "role": "process",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/8/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 277.5234375
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "두번째판",
+              "rect": [
+                15.6,
+                306.23,
+                146.69,
+                346.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "가상운영안·오전10시추가생산",
+              "rect": [
+                15.6,
+                368.71,
+                236.26,
+                388.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "단계",
+              "rect": [
+                15.6,
+                420.76,
+                41.23,
+                438.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "작업",
+              "rect": [
+                127.23,
+                420.76,
+                152.86,
+                438.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "집계",
+              "rect": [
+                15.6,
+                464.51,
+                41.23,
+                482.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "주문더하기",
+              "rect": [
+                127.23,
+                464.51,
+                194.91,
+                482.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "확인",
+              "rect": [
+                15.6,
+                508.26,
+                41.23,
+                526.26
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "재고빼기",
+              "rect": [
+                127.23,
+                508.26,
+                182.1,
+                526.26
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "생산",
+              "rect": [
+                15.6,
+                552.01,
+                41.23,
+                570.01
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "부족분굽기",
+              "rect": [
+                127.23,
+                552.01,
+                194.91,
+                570.01
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-8.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 8,
+      "role": "trend",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/9/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 321.2734375
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "매주금요일마감",
+              "rect": [
+                15.6,
+                284.36,
+                233.31,
+                324.86
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "가상실험·주마다같은요일비교",
+              "rect": [
+                15.6,
+                346.84,
+                233.52,
+                366.84
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "주차",
+              "rect": [
+                15.6,
+                398.88,
+                41.23,
+                416.88
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 15,
+          "lines": [
+            {
+              "text": "남은수량",
+              "rect": [
+                141.84,
+                398.88,
+                196.64,
+                416.88
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "1주",
+              "rect": [
+                15.6,
+                442.63,
+                37.48,
+                460.63
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "22개",
+              "rect": [
+                141.84,
+                442.63,
+                172.79,
+                460.63
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "2주",
+              "rect": [
+                15.6,
+                486.38,
+                37.48,
+                504.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "18개",
+              "rect": [
+                141.84,
+                486.38,
+                172.79,
+                504.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "3주",
+              "rect": [
+                15.6,
+                530.13,
+                37.48,
+                548.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "13개",
+              "rect": [
+                141.84,
+                530.13,
+                172.79,
+                548.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "4주",
+              "rect": [
+                15.6,
+                573.88,
+                37.48,
+                591.88
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 15,
+          "lines": [
+            {
+              "text": "7개",
+              "rect": [
+                141.84,
+                573.88,
+                164.05,
+                591.88
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-9.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 9,
+      "role": "quote",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/10/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 217.5703125
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "아침의변화",
+              "rect": [
+                15.6,
+                336.21,
+                167.77,
+                376.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 22.1,
+          "lines": [
+            {
+              "text": "한판을덜구우니",
+              "rect": [
+                15.6,
+                419.75,
+                164.45,
+                446.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "P",
+          "px": 22.1,
+          "lines": [
+            {
+              "text": "다음주문",
+              "rect": [
+                15.6,
+                456.21,
+                96.56,
+                482.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 22.1,
+          "lines": [
+            {
+              "text": "이보여요.",
+              "rect": [
+                96.56,
+                456.21,
+                183.23,
+                482.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "가상제빵사인터뷰",
+              "rect": [
+                15.6,
+                529.73,
+                140.18,
+                549.73
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-10.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 10,
+      "role": "summary",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/11/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 156.2109375
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "내일아침할일·예시",
+              "rect": [
+                15.6,
+                358.39,
+                293.99,
+                398.89
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "주문서를펼치세요",
+              "rect": [
+                38.55,
+                420.87,
+                159.01,
+                440.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "첫판수량을정하세요",
+              "rect": [
+                38.55,
+                455.71,
+                181.78,
+                475.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 17,
+          "lines": [
+            {
+              "text": "열시에재고를세세요",
+              "rect": [
+                38.55,
+                490.55,
+                181.78,
+                510.55
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-11.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 11,
+      "role": "statement",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-390#custom/12/read/columns",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 358.796875,
+        "height": 41.4765625
+      },
+      "doc": [
+        390,
+        844
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "내일은",
+              "rect": [
+                15.6,
+                424.26,
+                102.23,
+                464.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "몇판",
+              "rect": [
+                110.02,
+                424.26,
+                175.44,
+                464.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 34,
+          "lines": [
+            {
+              "text": "일까요?",
+              "rect": [
+                175.44,
+                424.26,
+                278.52,
+                464.76
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-390-12.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 0,
+      "role": "poster",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/1/read",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 192.953125
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "아침빵을",
+              "rect": [
+                310,
+                404.02,
+                476.8,
+                459.02
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "굽는시간",
+              "rect": [
+                310,
+                487.64,
+                394.54,
+                515.14
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "한판씩",
+              "rect": [
+                310,
+                525.59,
+                374.81,
+                553.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "EM",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "나눠굽기",
+              "rect": [
+                310,
+                563.53,
+                394.54,
+                591.03
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-1.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 1,
+      "role": "speaker",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/2/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 114.828125
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "이소담",
+              "rect": [
+                310,
+                443.09,
+                427.2,
+                498.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H2",
+          "block": "H2",
+          "px": 26.45,
+          "lines": [
+            {
+              "text": "골목빵집·가상실험",
+              "rect": [
+                310,
+                525.15,
+                510.2,
+                556.65
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-2.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 2,
+      "role": "statement",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/3/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 56.1171875
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "무엇이",
+              "rect": [
+                310,
+                472.44,
+                427.2,
+                527.44
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "남았을까요?",
+              "rect": [
+                437.74,
+                472.44,
+                655.88,
+                527.44
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-3.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 3,
+      "role": "metric",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/4/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 284.5234375
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "빵집의마감기록",
+              "rect": [
+                310,
+                358.23,
+                604.55,
+                413.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "가상실험·첫날120개생산",
+              "rect": [
+                310,
+                441.85,
+                558.2,
+                469.35
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "지표",
+              "rect": [
+                310,
+                516.59,
+                349.46,
+                544.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "값",
+              "rect": [
+                866.58,
+                516.59,
+                886.31,
+                544.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "저녁까지남은빵",
+              "rect": [
+                310,
+                588.82,
+                459.34,
+                616.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 29.9,
+          "lines": [
+            {
+              "text": "24개",
+              "rect": [
+                866.58,
+                584.63,
+                929.99,
+                620.13
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-4.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 4,
+      "role": "magnitude",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/5/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 406.21875
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "남은빵의종류",
+              "rect": [
+                310,
+                297.39,
+                565.48,
+                352.39
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "가상실험·첫날의마감재고",
+              "rect": [
+                310,
+                381.01,
+                560.81,
+                408.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "항목",
+              "rect": [
+                310,
+                455.75,
+                349.46,
+                483.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "수량",
+              "rect": [
+                755.06,
+                455.75,
+                794.52,
+                483.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "소금빵",
+              "rect": [
+                310,
+                522.29,
+                369.19,
+                549.79
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "12개",
+              "rect": [
+                755.06,
+                522.29,
+                802.75,
+                549.79
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "단팥빵",
+              "rect": [
+                310,
+                588.83,
+                369.19,
+                616.33
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "8개",
+              "rect": [
+                755.06,
+                588.83,
+                788.77,
+                616.33
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "식빵",
+              "rect": [
+                310,
+                655.37,
+                349.46,
+                682.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "4개",
+              "rect": [
+                755.06,
+                655.37,
+                789.27,
+                682.87
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-5.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 5,
+      "role": "topics",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/6/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 197.5390625
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "한번에다굽지않기",
+              "rect": [
+                310,
+                397.13,
+                664.7,
+                452.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주문",
+              "rect": [
+                341.05,
+                466.95,
+                380.51,
+                494.45
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "첫판",
+              "rect": [
+                341.05,
+                514.09,
+                386.13,
+                541.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "추가생산",
+              "rect": [
+                341.05,
+                561.23,
+                425.59,
+                588.73
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-6.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 6,
+      "role": "graph",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/7/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 634.4296875
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "세장의주문기록",
+              "rect": [
+                310,
+                183.28,
+                615.09,
+                238.28
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "문서",
+              "rect": [
+                310,
+                280.7,
+                349.46,
+                308.2
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "내용",
+              "rect": [
+                659.33,
+                280.7,
+                698.79,
+                308.2
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주문서",
+              "rect": [
+                310,
+                347.23,
+                369.19,
+                374.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "예약수량",
+              "rect": [
+                659.33,
+                347.23,
+                743.87,
+                374.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "판매표",
+              "rect": [
+                310,
+                413.77,
+                369.19,
+                441.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "팔린수량",
+              "rect": [
+                659.33,
+                413.77,
+                743.87,
+                441.27
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "작업표",
+              "rect": [
+                310,
+                480.31,
+                369.19,
+                507.81
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "구울수량",
+              "rect": [
+                659.33,
+                480.31,
+                743.87,
+                507.81
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "연결",
+              "rect": [
+                310,
+                569.85,
+                349.46,
+                597.35
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "의미",
+              "rect": [
+                832.72,
+                569.85,
+                872.18,
+                597.35
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주문서↔판매표",
+              "rect": [
+                310,
+                636.39,
+                469.12,
+                663.89
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주문번호",
+              "rect": [
+                832.72,
+                636.39,
+                917.26,
+                663.89
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "판매표↔작업표",
+              "rect": [
+                310,
+                702.93,
+                469.12,
+                730.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "매장재고",
+              "rect": [
+                832.72,
+                702.93,
+                917.26,
+                730.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "작업표↔주문서",
+              "rect": [
+                310,
+                769.47,
+                469.12,
+                796.97
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "예약물량",
+              "rect": [
+                832.72,
+                769.47,
+                917.26,
+                796.97
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-7.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 7,
+      "role": "process",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/8/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 406.21875
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "두번째판",
+              "rect": [
+                310,
+                297.39,
+                487.35,
+                352.39
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "가상운영안·오전10시추가생산",
+              "rect": [
+                310,
+                381.01,
+                609.65,
+                408.51
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "단계",
+              "rect": [
+                310,
+                455.75,
+                349.46,
+                483.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "작업",
+              "rect": [
+                564.91,
+                455.75,
+                604.37,
+                483.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "집계",
+              "rect": [
+                310,
+                522.29,
+                349.46,
+                549.79
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주문더하기",
+              "rect": [
+                564.91,
+                522.29,
+                669.17,
+                549.79
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "확인",
+              "rect": [
+                310,
+                588.83,
+                349.46,
+                616.33
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "재고빼기",
+              "rect": [
+                564.91,
+                588.83,
+                649.45,
+                616.33
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "생산",
+              "rect": [
+                310,
+                655.37,
+                349.46,
+                682.87
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "부족분굽기",
+              "rect": [
+                564.91,
+                655.37,
+                669.17,
+                682.87
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-8.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 8,
+      "role": "trend",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/9/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 472.7578125
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "매주금요일마감",
+              "rect": [
+                310,
+                264.12,
+                604.55,
+                319.12
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "가상실험·주마다같은요일비교",
+              "rect": [
+                310,
+                347.73,
+                605.89,
+                375.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주차",
+              "rect": [
+                310,
+                422.48,
+                349.46,
+                449.98
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TH",
+          "px": 23,
+          "lines": [
+            {
+              "text": "남은수량",
+              "rect": [
+                598.31,
+                422.48,
+                682.73,
+                449.98
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "1주",
+              "rect": [
+                310,
+                489.02,
+                343.71,
+                516.52
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "22개",
+              "rect": [
+                598.31,
+                489.02,
+                646,
+                516.52
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "2주",
+              "rect": [
+                310,
+                555.55,
+                343.71,
+                583.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "18개",
+              "rect": [
+                598.31,
+                555.55,
+                646,
+                583.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "3주",
+              "rect": [
+                310,
+                622.09,
+                343.71,
+                649.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "13개",
+              "rect": [
+                598.31,
+                622.09,
+                646,
+                649.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "TD",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "4주",
+              "rect": [
+                310,
+                688.63,
+                343.71,
+                716.13
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "TD",
+          "px": 23,
+          "lines": [
+            {
+              "text": "7개",
+              "rect": [
+                598.31,
+                688.63,
+                632.52,
+                716.13
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-9.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 9,
+      "role": "quote",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/10/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 294.375
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "아침의변화",
+              "rect": [
+                310,
+                353.31,
+                515.88,
+                408.31
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 29.9,
+          "lines": [
+            {
+              "text": "한판을덜구우니",
+              "rect": [
+                310,
+                466.26,
+                511.91,
+                501.76
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "P",
+          "px": 29.9,
+          "lines": [
+            {
+              "text": "다음주문",
+              "rect": [
+                310,
+                515.59,
+                419.8,
+                551.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 29.9,
+          "lines": [
+            {
+              "text": "이보여요.",
+              "rect": [
+                419.8,
+                515.59,
+                537.37,
+                551.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "가상제빵사인터뷰",
+              "rect": [
+                310,
+                614.24,
+                479.07,
+                641.74
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-10.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 10,
+      "role": "summary",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/11/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 211.34375
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "내일아침할일·예시",
+              "rect": [
+                310,
+                383.33,
+                686.65,
+                438.33
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "주문서를펼치세요",
+              "rect": [
+                341.05,
+                466.95,
+                504.5,
+                494.45
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "첫판수량을정하세요",
+              "rect": [
+                341.05,
+                514.09,
+                535.47,
+                541.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "P",
+          "block": "P",
+          "px": 23,
+          "lines": [
+            {
+              "text": "열시에재고를세세요",
+              "rect": [
+                341.05,
+                561.23,
+                535.47,
+                588.73
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-11.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    },
+    {
+      "index": 11,
+      "role": "statement",
+      "view": "read",
+      "url": "http://127.0.0.1:4322/lab26/morning-bakery/?v=dae09b7195fe-1440#custom/12/read/columns",
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 820,
+        "height": 56.1171875
+      },
+      "doc": [
+        1440,
+        1000
+      ],
+      "overflow": [],
+      "glyphs": [
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "내일은",
+              "rect": [
+                310,
+                472.44,
+                427.2,
+                527.44
+              ]
+            }
+          ]
+        },
+        {
+          "element": "STRONG",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "몇판",
+              "rect": [
+                437.74,
+                472.44,
+                526.24,
+                527.44
+              ]
+            }
+          ]
+        },
+        {
+          "element": "H1",
+          "block": "H1",
+          "px": 46,
+          "lines": [
+            {
+              "text": "일까요?",
+              "rect": [
+                526.24,
+                472.44,
+                665.71,
+                527.44
+              ]
+            }
+          ]
+        }
+      ],
+      "surround": [],
+      "filename": "read-1440-12.png",
+      "revision": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+    }
+  ],
+  "transition": [
+    {
+      "n": 9,
+      "t": 0,
+      "total": 240,
+      "filename": "move-9-0.png"
+    },
+    {
+      "n": 9,
+      "t": 120,
+      "total": 240,
+      "filename": "move-9-120.png"
+    },
+    {
+      "n": 9,
+      "t": 240,
+      "total": 240,
+      "filename": "move-9-240.png"
+    }
+  ],
+  "phases": [],
+  "introFrames": [
+    {
+      "t": 500,
+      "current": [
+        [
+          0,
+          "blue",
+          "squeeze",
+          108.53857421875
+        ]
+      ],
+      "filename": "intro-500.png"
+    },
+    {
+      "t": 1140,
+      "current": [
+        [
+          1000,
+          "dark",
+          "smile",
+          111.09375
+        ]
+      ],
+      "filename": "intro-1140.png"
+    },
+    {
+      "t": 1550,
+      "current": [
+        [
+          1350,
+          "purple",
+          "wink",
+          111.09375
+        ]
+      ],
+      "filename": "intro-1550.png"
+    },
+    {
+      "t": 1850,
+      "current": [
+        [
+          1700,
+          "green",
+          "plus",
+          111.09375
+        ]
+      ],
+      "filename": "intro-1850.png"
+    },
+    {
+      "t": 2150,
+      "current": [
+        [
+          2000,
+          "white",
+          "stars",
+          111.09375
+        ]
+      ],
+      "filename": "intro-2150.png"
+    },
+    {
+      "t": 2500,
+      "current": [
+        [
+          2350,
+          "orange",
+          "rest",
+          111.09375
+        ]
+      ],
+      "filename": "intro-2500.png"
+    },
+    {
+      "t": 2870,
+      "current": [
+        [
+          2800,
+          "orange",
+          "look",
+          108.53857421875
+        ]
+      ],
+      "filename": "intro-2870.png"
+    }
+  ],
+  "links": [
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom-7.excalidraw",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom-8.excalidraw",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ],
+    [
+      "custom.md",
+      true
+    ]
+  ],
+  "runtime": {
+    "images": [],
+    "resources": [],
+    "markdown": 12,
+    "embedded": true
+  },
+  "actions": [],
+  "intro": [
+    false,
+    7
+  ],
+  "reduced": [
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ],
+    [
+      0,
+      true
+    ]
+  ],
+  "proof": {
+    "mode": "stage",
+    "last": "12"
+  },
+  "print": {
+    "stages": 12,
+    "buttons": 0
+  }
+}

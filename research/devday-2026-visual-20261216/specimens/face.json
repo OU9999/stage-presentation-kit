@@ -1,0 +1,9 @@
+{
+  "opening": true,
+  "format": "branches",
+  "accent": "orange",
+  "prompts": ["blue", "purple"],
+  "steps": "rows",
+  "introduce": { "role": "copy", "tone": "orange", "expression": "look" },
+  "nodes": { "returns": { "node": "work-0", "expression": "smile" } }
+}

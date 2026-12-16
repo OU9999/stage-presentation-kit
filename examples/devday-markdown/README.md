@@ -1,5 +1,21 @@
 # Markdown으로 만드는 DevDay 발표 실험
 
+## DevDay 2026
+
+[2026 작성법](2026/README.md)과 [2026년 무대 대조 및 검수](../../research/devday-2026-visual-20261216/README.md)를 참고하세요. 아래 명령은 Xconverter 7장, 밤도서관 20장, 아침빵집 12장, 합주실 10장, 골목 영화제 7장과 비교 화면을 `output/wiki-order/preview/lab26/`에 만듭니다. 발표에서 F는 화면 채우기, I는 선택형 오프닝입니다.
+
+```sh
+node research/devday-2026-visual-20261216/preview.cjs
+```
+
+## 이전 판 재현
+
+[Xconverter 작업 안내](../../research/xconverter-20261216/README.md)는 복사본이 쌓이는 방식과 PR을 거쳐 팀 원본에 반영하는 방식을 비교합니다. `node examples/devday-markdown/xconverter/build.cjs`로 편집용 도식과 요청문 복사 기능이 담긴 오프라인 HTML을 만듭니다.
+
+이 예제는 [역할 순서와 명칭](xconverter/roles.json)을 [DevDay 색상 선택 함수](color-roles.cjs)에 전달합니다. 파랑·주황으로 원본과 복사본을 소개한 뒤 보라·초록으로 PR과 병합을 구별합니다. 인용문에는 강조 구절을 하나 지정하며, 지시문의 단순 강조는 흰 글자와 굵기로 처리합니다. [초판과 개정판](../../research/xconverter-20261216/compare.html#5)을 같은 장에서 비교할 수 있습니다.
+
+새 발표 [한 소절](../../research/loop-20261215/README.md)은 원곡 16초에서 두 마디를 골라 따라 치는 8장짜리 시연입니다. `node examples/devday-markdown/loop/build.cjs`로 음원까지 함께 만듭니다.
+
 [시각자료 12종](visuals/slides.md)과 짧은 원고 세 벌을 같은 규칙으로 그립니다. 저장소의 Markdown 파서와 Excalidraw 렌더러를 사용합니다. 빌드와 보기에는 모델 호출이나 API 키가 필요 없습니다. 이 실험은 별도로 실행하며 기존 발표 빌드는 그대로 유지합니다.
 
 [![시각자료 12종 미리보기](../../research/devday-style-20261215/frames/board.png)](../../research/devday-style-20261215/README.md)

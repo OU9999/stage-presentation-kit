@@ -1,0 +1,144 @@
+/* The 16:9 canvas owns placement. Reading and source stay in document flow. */
+.scene { font-weight:450; letter-spacing:-.015em; line-height:1.26 }
+.scene :is(h1,h2,p) { text-wrap:balance; word-break:keep-all }
+.scene h1 { font-weight:520; letter-spacing:-.026em }
+.scene svg.face { position:static; display:block; flex:none; overflow:visible }
+.welcome h1 { color:var(--muted); font-size:2.1cqw; font-weight:460; margin-bottom:4.35cqw }
+.welcome p:first-of-type { font-size:4.04cqw; font-weight:450; letter-spacing:-.02em }
+.welcome p:first-of-type strong { color:var(--accent); font-size:7.85cqw; margin-top:.58cqw; font-weight:500 }
+.welcome p:last-child { font-size:2.26cqw; margin-top:4.2cqw; color:var(--muted) }
+.terms,.duo { display:grid; grid-template-columns:repeat(2,1fr); padding:11cqw 10cqw 0;
+  align-content:start; align-items:start; row-gap:7cqw; text-align:center }
+:is(.terms,.duo) h1 { grid-column:span 2; font-size:4.67cqw; letter-spacing:-.025em }
+:is(.terms,.duo) h2 { font-size:3.05cqw; font-weight:485; line-height:1.18; letter-spacing:-.017em }
+:is(.terms,.duo) section p { margin:1cqw auto 0; color:var(--ink); font-size:2.2cqw;
+  font-weight:400; line-height:1.34; letter-spacing:-.014em; max-width:32cqw }
+.terms :is(.glyph,svg.face) { width:6.45cqw; height:6.45cqw; margin:0 auto 2.25cqw }
+.terms .glyph svg { width:56%; height:56%; inset:22% }
+.terms .glyph.numeral { font-size:3.15cqw }
+[data-steps=rows] .steps { display:flex; flex-direction:column; align-items:flex-start;
+  justify-content:center; width:max-content; margin:auto; padding:0; gap:4.25cqw; text-align:left }
+[data-steps=rows] .steps h1 { margin:0 auto .8cqw }
+[data-steps=rows] .steps section { display:grid; grid-template-columns:7.25cqw 1fr;
+  column-gap:3.1cqw; row-gap:.7cqw; align-items:center }
+[data-steps=rows] .steps .glyph { width:7.25cqw; height:7.25cqw; margin:0; grid-row:span 2 }
+[data-steps=rows] .steps section p { color:var(--muted); margin:0; max-width:none; font-size:2.45cqw }
+[data-steps=rows] .steps section h2 { font-size:3.6cqw }
+.branching h1 { top:6.6cqw; font-size:4.08cqw; font-weight:500 }
+.branching p { top:auto; bottom:5.05cqw; font-size:2.22cqw; line-height:1.31; letter-spacing:-.018em }
+.branching svg { transform:scale(.98) translateY(-.25cqw) }
+.branching text { font-weight:445 }
+.branching p strong { font-weight:495 }
+.request { padding-top:0 }
+.request h1 { color:var(--muted); font-size:2.2cqw; font-weight:400; letter-spacing:-.013em }
+.request h1 strong { font-size:inherit; font-weight:500 }
+.request blockquote { margin:4cqw 0 3.45cqw; font-weight:465; font-size:4.55cqw; letter-spacing:-.028em; line-height:1.26 }
+.request>p { font-size:2.18cqw; letter-spacing:-.01em }
+.request .copy-prompt { position:absolute; bottom:2.3cqw; padding:.48em 1.13em; margin:0; font-size:1.33cqw }
+.request strong { font-weight:500 }
+.statement,.speaker,.topics,.summary { display:flex; flex-direction:column; justify-content:center;
+  align-items:center; padding:0 9cqw; text-align:center; overflow:hidden }
+.statement h1 { font-size:7.75cqw; font-weight:500; line-height:1.16; max-width:76cqw }
+.statement strong { color:var(--accent) }
+.speaker h1 { color:var(--session) }
+.crowd { position:absolute; inset:0; pointer-events:none }
+.scene .crowd svg.face { position:absolute; inset:auto; height:auto }
+.scene .crowd svg.face:nth-child(1) { width:8.8%; bottom:9%; right:16% }
+.scene .crowd svg.face:nth-child(2) { width:14%; bottom:-2%; left:8% }
+.scene .crowd svg.face:nth-child(3) { width:15%; right:11%; top:-4% }
+.scene .crowd svg.face:nth-child(4) { width:11.5%; left:14.4%; top:9% }
+.scene .crowd svg.face:nth-child(5) { width:7.5%; top:26%; left:12.5% }
+.scene .crowd svg.face:nth-child(6) { width:11.2%; bottom:17%; right:-.4% }
+.poster { padding:2.55cqw 2.9cqw; display:grid; align-content:center; overflow:hidden }
+.bill { font-size:11.57cqw; line-height:1.105; font-weight:440; letter-spacing:-.012em; transform:translateY(-.16cqw) }
+.bill>div { display:flex; white-space:nowrap; align-items:baseline }
+.bill :is(strong,em) { font-style:normal; font-weight:inherit }
+.bill em,.bill strong:has(>em:only-child) { margin-left:auto }
+.bill.solid,.bill strong { color:var(--session) }
+.topics,.summary { gap:7.5cqw }
+.topics h1,.summary h1 { font-size:4.65cqw }
+:is(.topics,.summary) :is(ul,ol) { padding:0; margin:0; list-style:none; display:flex; gap:3cqw }
+.topics ul { width:100%; justify-content:space-evenly }
+.topics li { width:23cqw; font-size:3.16cqw }
+:is(.topics,.summary) li>span { display:grid; place-items:center; border-radius:50%; color:black;
+  background:var(--item); width:5.8cqw; height:5.8cqw; font-size:2.95cqw; line-height:1; font-weight:520 }
+.topics li>span { margin:0 auto 2.3cqw }
+.summary ol { flex-direction:column; gap:2.65cqw; text-align:left }
+.summary li { display:flex; align-items:center; gap:2.8cqw; font-size:3.95cqw }
+body:not(.gallery)[data-view=stage].focus-view main { min-height:100dvh }
+[data-view=stage].focus-view :is(nav,footer) { display:none }
+[data-view=stage].focus-view article { width:min(100vw,100dvh * 16 / 9) }
+.leave { position:fixed; right:18px; top:12px; opacity:0 }
+.leave:is(:focus-visible,:hover) { opacity:1 }
+.reading :is(ol,ul) { padding-inline-start:1.35em }
+.reading li p { margin:.4em 0 }
+@media(max-width:600px) {
+  .focus-mode,.play-intro { padding:0 5px; font-size:14px }
+  footer { height:auto; min-height:58px; flex-wrap:wrap }
+}
+@media print {
+  @page { size:1280px 720px; margin:0 }
+  html,body { margin:0; padding:0; print-color-adjust:exact; -webkit-print-color-adjust:exact }
+  body :is(nav,footer,.leave,.opening,.reading,.source,.copy-prompt) { display:none!important }
+  body main { display:block!important; margin:0!important; padding:0!important; width:1280px!important }
+  main article[hidden],main article { display:block!important; width:1280px!important; margin:0!important; padding:0!important; break-after:page; outline:none!important }
+  article .paired :is(.point,.rail i),article .graph text { visibility:visible!important }
+  article .graph text { display:block!important }
+  main article:last-child { break-after:auto }
+  main article::after { display:none!important }
+  article .stage { display:block!important; outline:none!important }
+}
+.opening { position:fixed; inset:0; z-index:4; display:grid; place-items:center; background:#000 }
+.opening>div { grid-area:1/1; width:min(8.68vw,15.43dvh); opacity:0 }
+.opening svg { display:block; width:100% }
+.opening svg:is([data-eyes=squeeze],[data-eyes=look]) { transform:scale(.977) }
+.bill .hyphen { display:inline-block; transform:scaleX(.88); margin-inline:-.055em }
+.bill .hyphen.caps { transform:translateX(-.055em) scaleX(.9); margin-right:-.025em }
+.bill .caps + .after-hyphen { display:inline-block; transform:translateX(-.01em) scaleX(1.16) }
+.bill :is(.ascender,.descender,.small-letter,.dotted) { display:inline-block; transform-origin:50% 80% }
+.bill .dotted { transform:scale(.99,.975) }
+.bill .ascender { font-weight:400; transform:translateX(.005em) scale(1.17,.985); position:relative }
+.bill .ascender::after { content:""; position:absolute; background:currentColor; right:.026em; bottom:.197em;
+  width:.165em; height:.085em; border-bottom-left-radius:.072em }
+.bill strong>.hyphen:last-child { transform:translateX(-.028em) scaleX(.88) }
+/* Pretendard's alternate capital G has a short vertical spur. */
+.bill>div { font-kerning:normal; font-feature-settings:"cv10" 1 }
+.bill>div:last-child { margin-inline-start:-.028em }
+.bill>div:has(.hyphen) { letter-spacing:-.013em }
+.speaker { display:flex; flex-direction:row; padding:3cqw 4.2cqw; gap:8cqw;
+  align-items:center; justify-content:center; text-align:left }
+.speaker h1,.speaker h2 { margin:0; font-size:4.4cqw; font-weight:445; line-height:1.08; letter-spacing:-.017em }
+.speaker h2 { max-width:43cqw; font-size:3.7cqw }
+.statement:has(.crowd) h1 { max-width:64cqw }
+:is(.trend,.paired,.magnitude) { --action:var(--series) }
+.magnitude .axes { width:100%; position:relative; padding-left:7.5cqw }
+article[data-chart=columns] .axes .plot { height:25.4cqw }
+article[data-chart=columns] .axes .plot::before { height:100% }
+.ticks span { position:absolute; right:calc(100% - 6.2cqw); transform:translateY(50%);
+  font-size:1.5cqw; color:var(--muted); font-variant-numeric:tabular-nums; white-space:nowrap }
+.ticks span::after { content:''; position:absolute; top:50%; right:-1.3cqw; width:.6cqw; height:.09cqw; background:var(--muted) }
+article[data-chart=columns] .axes .bar { width:min(9cqw,70%) }
+article[data-chart=columns] .axes .bar.focus:not(.zero) { background:var(--series); box-shadow:inset 0 0 0 .095cqw #fff7 }
+article[data-chart=columns] .axes .bar .label { width:calc(41cqw / var(--count)) }
+.quote strong { color:var(--accent) }
+.series::after { content:''; position:absolute; bottom:0; left:-4.7cqw; height:100%; width:.095cqw; background:var(--muted) }
+.series::before { left:-4.7cqw; background:var(--muted) }
+.series .axis-name,.axes .axis-name { position:absolute; left:-9.1cqw; top:50%; transform:translate(-50%,-50%) rotate(-90deg);
+  color:var(--ink); font-size:1.54cqw; white-space:nowrap }
+.axes .axis-name { left:-1.25cqw }
+.bill .spread>span { letter-spacing:-.005em }
+.bill .spread>em { letter-spacing:-.004em; word-spacing:-.032em }
+article[data-chart=columns] .axes .bar.focus:not(.short,.zero) { background:var(--panel); box-shadow:inset 0 0 0 .23cqw var(--series) }
+.trend .series { left:13.6cqw }
+.series .bound { position:absolute; right:calc(100% + 5.46cqw); white-space:nowrap; font-size:1.54cqw;
+  line-height:1; font-variant-numeric:tabular-nums; color:var(--muted) }
+.bound.ceiling { top:0; transform:translateY(-50%) }
+.bound.zero { bottom:0; transform:translateY(50%) }
+.bill .descender { transform-origin:50% 90%; transform:scaleY(.978) }
+.bill .lower-loop { display:inline-block; transform:translate(-.013em,.019em) scale(1.03,.992); font-weight:441 }
+.bill .crossbar { display:inline-block; font-weight:400; transform:scaleX(1.12) }
+.bill .crossbar:has(+.hyphen) { transform-origin:left center }
+.bill .small-letter { transform:scaleY(.954) }
+.action h1 { font-size:2.43cqw; font-weight:440; color:var(--muted) }
+.action header p { max-width:74cqw; font-size:5.65cqw; font-weight:475; letter-spacing:-.026em; line-height:1.23 }
+.action strong { color:var(--accent) }

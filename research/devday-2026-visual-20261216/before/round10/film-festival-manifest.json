@@ -1,0 +1,228 @@
+{
+  "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+  "captureMode": "presentation-stage-only",
+  "observations": [
+    {
+      "index": 0,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-1.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 1,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-2.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 2,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-3.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 3,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-4.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 4,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-5.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 5,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-6.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 6,
+      "revision": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "filename": "stage-1280-7.png",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    }
+  ],
+  "hashes": {
+    "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+    "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+    "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "examples/devday-markdown/film-festival/ou.config.json": "0c1b0768e97e5e9fb7de8b385c49c87daf1c7ad4993bdcea7619e5aa91f79f15",
+    "examples/devday-markdown/film-festival/slides.md": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+    "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+    "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+    "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+    "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+    "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+    "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+    "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+    "examples/devday-markdown/film-festival/devday.json": "56ae76a2bcd785143838f0f90db09124ed0190953b01b953340ad3296271848c",
+    "research/devday-2026-visual-20261216/capture.mjs": "60bd9f8af39f0bbefffa974849d3d1cc722c9692c8ed0bdeee97360e638cd9c3",
+    "research/devday-2026-visual-20261216/playback.cjs": "c2cfd99856487c5b47eba56ab601f23564e2b1a56f8154268ebd1c54382a2fa5",
+    "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+    "examples/devday-markdown/color-roles.cjs": "ab503c9b6d2f1419264dc1d8d8a43809e4c489e9f462a3ad1b26a4c99793a361",
+    "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+    "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+    "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+    "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+    "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+    "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+    "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+    "examples/devday-markdown/2026/build.cjs": "4bdc0be37acd1bd3b15545f4e105981a1107a1ba3f844d1f4d9b0966751e33db",
+    "examples/devday-markdown/2026/drawing.cjs": "23ae1966790fa93b60ba562d12154fe86e48750feaa2dab989351113a056cbea",
+    "examples/devday-markdown/2026/faces.cjs": "ecf117c6d1b5eb0891a5d3a4d5f8314e71635a5df6739f2726a56335f009d48e",
+    "examples/devday-markdown/2026/motion.js": "341373457c36b7c356438038c3e725d478554a96642255d3f4be915cd62e0c50",
+    "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+    "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "examples/devday-markdown/xconverter/branches.cjs": "6729cd22b19801ddb7d41f1b1947912271ca60c741198a6eb8fb55ff93feafe2",
+    "examples/devday-markdown/xconverter/build.cjs": "94dfe72df8577d28d7d95b60257d73e86adf7c35db05a36e72f1b9177a84a964",
+    "examples/devday-markdown/xconverter/devday.json": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+    "examples/devday-markdown/xconverter/guide.css": "6a27ddf1cedb253d1ea24157ba218cbc21705ea685dce3e93bace083f047bb65",
+    "examples/devday-markdown/xconverter/guide.js": "e9408490540e40066866e33626a8717139dfafd5174ddb3acf75e8f93bcd534d",
+    "examples/devday-markdown/xconverter/ou.config.json": "fb6d2c83c40873628d94584e9f3909fb5c945d52484b47a2696854fe4e941a02",
+    "examples/devday-markdown/xconverter/roles.json": "32e2128ae45fa65025b342e7c0df08e218fbcc73b5aef1164ad0d17f3aaf132c",
+    "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "built": {
+    "OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "custom-6.excalidraw": "4797dfead6f784dd9ab3eca2f667c5566c3c889c33f616eb8bcf2de0bc439ca0",
+    "custom-6.svg": "c3bded7a0951c28a3a329a4fdee80179ecb67036751272897410cd039972da4d",
+    "custom.md": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+    "deck.html": "e2e54eb0631431c0006ae5a24247a90503f2168c8b0c667562db79d3a4362dd6",
+    "index.html": "dd80b8af844ceb9b7a7a8aa0f63053b98cbfe659e553989282bce627f70f3d99"
+  },
+  "proof": {
+    "research/devday-2026-visual-20261216/film-festival/frames/board.png": "e1af5deee83461569eb1b69429170f0b4c76997743a46485fcf5f2396b05a422",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-1140.png": "864e85289dbe3a6a2a749ee8269c5d9f4005349fae165a836d703f7a6c523f7a",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-1550.png": "022d8aabea761f119f85ff7b5628d569f61e952ffbc45fdc7fe275b427d2715a",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-1850.png": "b8e44c8a49e1f44146940ba58e6243415388589a208c13df3f302afaf6ab5f18",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-2150.png": "df328557f28e0e9d3fac1168e3d8d32a3e50346627ebbe5e7fbe5bff66cf2cb5",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-2500.png": "9306924dd441ce9c501b5264d2fa273f25e7f7ed94768d5fa7a579182799aa88",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-2870.png": "b95d75599d05f654f43e1d6756105abfe6273890b56b0487267adc3420b3efa6",
+    "research/devday-2026-visual-20261216/film-festival/frames/intro-500.png": "b7fa7210c6cd546d4271cf6c088cceac5fbfd360efb8a0d97ad1ed57c78e96d6",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-1.png": "40a6c58c684f9a8dcd1f598d4f4989c368a4b3e6bf90a1505b3d1ab892f568a1",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-2.png": "285cacbf43145eb179becfd1120be4841bb91ef6e567fce6f1eef5f5c3e3832d",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-3.png": "91770ce372092aafdd2a81c52f3050db3f60e2e13735ef824d8dc16a32b532b2",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-4.png": "c1fefd2c80f6f583e0c695d8c3db29430f5a2c0ef1754aa374796ae5a618877c",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-5.png": "35088226879969215810c5db2020819cb56b087037a753664e3f8c475dc3e82c",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-6.png": "421ca0e598df78cf1c33e53b818b0c7859789952e77b7e31a3fc516ff9b15b01",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-1440-7.png": "02d3a10e49e1daf52ceda9fab3aeef8d7271d122d68b59dfb3961aebfb3b22f6",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-1.png": "220cd54ce69b7f48084780a08f7ee823928e78c98d3870e5c55258840a774dad",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-2.png": "da7afc19c8d9eb43388723dd24f542a1a7eed28f13aa82cdf07d187967467634",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-3.png": "b5623f3676bddc54276cb688eb855f370941943aae0fc779c28ef54d790e88e8",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-4.png": "e379d78617b281af76a17bc52942eb4426d44781117515d771b89259173a3c2f",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-5.png": "d20b199028f877c1744e6e38ccdd0a4d215772b8ee2912f9f34e1bc38589b12f",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-6.png": "5f4647a3beb1e8618dbb091e5d40594ff2f49a317e5d5a4558b0475735465e25",
+    "research/devday-2026-visual-20261216/film-festival/frames/read-390-7.png": "2226d4b228157be835dc09d480f5bef579e9bda5f56c6dcd9c6a69a68f3f9015",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-1.png": "9f858f63caca22374486d9127b58cde05463525b9b6bb7eb3efd3bf6b18f6d3a",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-2.png": "3eb66fabbd56e9d543673f0fdfbf980b1a30da68bcfabdfc118bc2dcce24a3cc",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-3.png": "5f00d2e9ba76306235575eafef39f82048ed3eda62f2d966284ef366082fe6fc",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-4.png": "733d482c3ab477198aa3c96a15d47ae8dd192c631ae10f45a85bb86a298ba05a",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-5.png": "3f1ccd44959de7ba5ad81073aeee8687d03bde2cbc4ec29faa1b92e548b5e5cb",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-6.png": "694169cec90b1e2ba23674c9ef80d083ad0884946a46c13c34e05326b0241d32",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1280-7.png": "e72fb0380a8401834056d7fa086e86175f3af2a868fd6d35fa23e6e92d8ce4e9",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-1.png": "f3b8675238039f8b23843cfbdb5539872129dca3fd455e5e53c600009e4e056d",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-2.png": "09f58d96792199096e1a59a1b1af97765ce2bb3dcd5b57f515c19d6bd3e4b9f5",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-3.png": "fc92329c7cf77f92cf71bf94b3470dbd1a6e7cea1dbddcfe739e944d42d045db",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-4.png": "ee6ccd03fc20547c68ee3d0dee9fe5b4ebc0d38772b82d897f264e967abbff8c",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-5.png": "7f5de0a49ce38884e1dfa1c7abac12d85d3b2ecf55ba88b35ccd41cbc0a19217",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-6.png": "67e6f19ddc1a9f2ea5608fafd6475ccbca4fe788c6193477c97b90ecf22a2a78",
+    "research/devday-2026-visual-20261216/film-festival/frames/stage-1920-7.png": "2b50f4451e3c907878b3216d973534fa075440d6bde7594e9a005a28030be0a4",
+    "research/devday-2026-visual-20261216/film-festival/frames/measurements.json": "f8c9913b36f49ed727cab57f5d15bcb5049615872f27d6f3919d95ae67158daf",
+    "research/devday-2026-visual-20261216/film-festival/sequence.mp4": "23697e912fd37b170c31852dc0d56248e6f7e3def1072bc4e51d0ce2d385fc33"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "format": "stage-design-review-v1",
+  "source": {
+    "path": "examples/devday-markdown/morning-bakery/slides.md",
+    "sha256": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f"
+  },
+  "design": {
+    "path": "DESIGN.md",
+    "sha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "inputs": {
+    "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+    "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+    "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "examples/devday-markdown/morning-bakery/ou.config.json": "e09d1c9bf8455396cc7bdb1fc6bfa285910d9a08e9e8a4eae8073055c4d229f3",
+    "examples/devday-markdown/morning-bakery/slides.md": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f",
+    "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+    "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+    "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+    "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+    "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+    "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+    "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+    "examples/devday-markdown/morning-bakery/devday.json": "4a6795e77882780a3ab2082f88d52f93635462f0c9aedba64aa49930361a062d",
+    "research/devday-2026-visual-20261216/capture.mjs": "60bd9f8af39f0bbefffa974849d3d1cc722c9692c8ed0bdeee97360e638cd9c3",
+    "research/devday-2026-visual-20261216/playback.cjs": "c2cfd99856487c5b47eba56ab601f23564e2b1a56f8154268ebd1c54382a2fa5",
+    "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+    "examples/devday-markdown/color-roles.cjs": "ab503c9b6d2f1419264dc1d8d8a43809e4c489e9f462a3ad1b26a4c99793a361",
+    "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+    "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+    "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+    "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+    "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+    "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+    "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+    "examples/devday-markdown/2026/build.cjs": "d4423df5fcff49a1e9a4c6a6bf85f9a145abcbc25afb3d44e4b5169046af253a",
+    "examples/devday-markdown/2026/drawing.cjs": "23ae1966790fa93b60ba562d12154fe86e48750feaa2dab989351113a056cbea",
+    "examples/devday-markdown/2026/faces.cjs": "ecf117c6d1b5eb0891a5d3a4d5f8314e71635a5df6739f2726a56335f009d48e",
+    "examples/devday-markdown/2026/latin.css": "c62e54f165240685a8cbf54e51f9427e36b70812f704955194e2b68659d77ad4",
+    "examples/devday-markdown/2026/motion.js": "341373457c36b7c356438038c3e725d478554a96642255d3f4be915cd62e0c50",
+    "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+    "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "examples/devday-markdown/xconverter/branches.cjs": "6729cd22b19801ddb7d41f1b1947912271ca60c741198a6eb8fb55ff93feafe2",
+    "examples/devday-markdown/xconverter/build.cjs": "94dfe72df8577d28d7d95b60257d73e86adf7c35db05a36e72f1b9177a84a964",
+    "examples/devday-markdown/xconverter/devday.json": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+    "examples/devday-markdown/xconverter/guide.css": "6a27ddf1cedb253d1ea24157ba218cbc21705ea685dce3e93bace083f047bb65",
+    "examples/devday-markdown/xconverter/guide.js": "e9408490540e40066866e33626a8717139dfafd5174ddb3acf75e8f93bcd534d",
+    "examples/devday-markdown/xconverter/ou.config.json": "fb6d2c83c40873628d94584e9f3909fb5c945d52484b47a2696854fe4e941a02",
+    "examples/devday-markdown/xconverter/roles.json": "32e2128ae45fa65025b342e7c0df08e218fbcc73b5aef1164ad0d17f3aaf132c",
+    "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "scope": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "capture": {
+    "designSha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae",
+    "manifest": {
+      "path": "research/devday-2026-visual-20261216/morning-bakery/frames/manifest.json",
+      "sha256": "4b5abb918a32a26e2b106cbb02aedd6a290b55da40699e0aa29eba2df8c44a33"
+    },
+    "inputs": {
+      "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+      "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+      "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+      "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+      "examples/devday-markdown/morning-bakery/ou.config.json": "e09d1c9bf8455396cc7bdb1fc6bfa285910d9a08e9e8a4eae8073055c4d229f3",
+      "examples/devday-markdown/morning-bakery/slides.md": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f",
+      "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+      "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+      "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+      "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+      "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+      "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+      "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+      "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+      "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+      "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+      "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+      "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+      "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+      "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+      "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+      "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+      "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+      "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+      "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+      "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+      "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+      "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+      "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+      "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+      "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+      "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+      "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+      "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+      "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+      "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+      "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+      "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+      "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+      "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+      "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+      "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+      "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+      "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+      "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+      "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+      "examples/devday-markdown/morning-bakery/devday.json": "4a6795e77882780a3ab2082f88d52f93635462f0c9aedba64aa49930361a062d",
+      "research/devday-2026-visual-20261216/capture.mjs": "60bd9f8af39f0bbefffa974849d3d1cc722c9692c8ed0bdeee97360e638cd9c3",
+      "research/devday-2026-visual-20261216/playback.cjs": "c2cfd99856487c5b47eba56ab601f23564e2b1a56f8154268ebd1c54382a2fa5",
+      "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+      "examples/devday-markdown/color-roles.cjs": "ab503c9b6d2f1419264dc1d8d8a43809e4c489e9f462a3ad1b26a4c99793a361",
+      "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+      "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+      "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+      "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+      "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+      "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+      "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+      "examples/devday-markdown/2026/build.cjs": "d4423df5fcff49a1e9a4c6a6bf85f9a145abcbc25afb3d44e4b5169046af253a",
+      "examples/devday-markdown/2026/drawing.cjs": "23ae1966790fa93b60ba562d12154fe86e48750feaa2dab989351113a056cbea",
+      "examples/devday-markdown/2026/faces.cjs": "ecf117c6d1b5eb0891a5d3a4d5f8314e71635a5df6739f2726a56335f009d48e",
+      "examples/devday-markdown/2026/latin.css": "c62e54f165240685a8cbf54e51f9427e36b70812f704955194e2b68659d77ad4",
+      "examples/devday-markdown/2026/motion.js": "341373457c36b7c356438038c3e725d478554a96642255d3f4be915cd62e0c50",
+      "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+      "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+      "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+      "examples/devday-markdown/xconverter/branches.cjs": "6729cd22b19801ddb7d41f1b1947912271ca60c741198a6eb8fb55ff93feafe2",
+      "examples/devday-markdown/xconverter/build.cjs": "94dfe72df8577d28d7d95b60257d73e86adf7c35db05a36e72f1b9177a84a964",
+      "examples/devday-markdown/xconverter/devday.json": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+      "examples/devday-markdown/xconverter/guide.css": "6a27ddf1cedb253d1ea24157ba218cbc21705ea685dce3e93bace083f047bb65",
+      "examples/devday-markdown/xconverter/guide.js": "e9408490540e40066866e33626a8717139dfafd5174ddb3acf75e8f93bcd534d",
+      "examples/devday-markdown/xconverter/ou.config.json": "fb6d2c83c40873628d94584e9f3909fb5c945d52484b47a2696854fe4e941a02",
+      "examples/devday-markdown/xconverter/roles.json": "32e2128ae45fa65025b342e7c0df08e218fbcc73b5aef1164ad0d17f3aaf132c",
+      "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+    },
+    "evidence": [
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-1.png",
+        "sha256": "2ab7381830c78d024dd52bb822ea47bfa0e797d296fe9260aa8b10d875672f5c",
+        "slides": [
+          1
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-2.png",
+        "sha256": "0f1e23e85a58b530bd62be3270955d9a66fd95036417031afa07e88b5a273f30",
+        "slides": [
+          2
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-3.png",
+        "sha256": "91de4336ef22c2433052c217f8b8076bcef723616f68d6d17938ebe5ae5d6752",
+        "slides": [
+          3
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-4.png",
+        "sha256": "2e1cd2ce340422911089cd2a609931dbf2144c4edc831585d88b2ae9473fd54f",
+        "slides": [
+          4
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-5.png",
+        "sha256": "52a45c2b55dc6ebd7bf557634b4804991903df8fb61ec84f8e623253e3365120",
+        "slides": [
+          5
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-6.png",
+        "sha256": "c239e7ec2da6ac8726df669d5396618d685ee1af8aa4f74a0c285cc63b0dc347",
+        "slides": [
+          6
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-7.png",
+        "sha256": "18ed5279e217789b517989887c6fbbeaac2d11e08e52d5b18f943b99713b0df9",
+        "slides": [
+          7
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-8.png",
+        "sha256": "e84caa10dda1fa57f9870af3e79a572dd7a8a0ea88a082a1a396dd13ef75ec06",
+        "slides": [
+          8
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-9.png",
+        "sha256": "e7bc7dbcc0d3f491d59047279e552ca9b3d8b58c50ccaf5797a98240a103ca16",
+        "slides": [
+          9
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-10.png",
+        "sha256": "18d887c660223e0310b7765ae5bc7b99613fb5e6a5fc91f0c2719464e5cb4fd6",
+        "slides": [
+          10
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-11.png",
+        "sha256": "7dbe046c6d2122e152005e5368d051e42e43fd6ec8125a16852888359f749e02",
+        "slides": [
+          11
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-12.png",
+        "sha256": "e3344f4026cf1cd826aa709a1a6ea9fd339407ac6668a9c9a28035a925f85a9a",
+        "slides": [
+          12
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      }
+    ],
+    "supportingEvidence": [
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/frames/measurements.json",
+        "sha256": "9961caa8803e76da11111d4e63fd1b7506e9eeeedb5757b9cd6cd43bdb0bdf3c"
+      },
+      {
+        "path": "research/devday-2026-visual-20261216/morning-bakery/sequence.mp4",
+        "sha256": "95b0c75d7f6f7b05040aa5a6f5b2fd40b1af718b829c47f327ccbde5cf2c6d14"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "slide": 1,
+      "status": "approved",
+      "reason": "마지막 주황 얼굴에서 왼쪽 위 ‘아침 빵을’로 색이 이어진다. 네 행이 양쪽에 고르게 걸리고 ‘한 판씩’과 ‘나눠 굽기’가 분리되어도 한 문장으로 읽힌다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-1.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "status": "approved",
+      "reason": "주황 이소담에서 흰 골목 빵집과 가상 실험으로 짧게 이동한다. 표지에 가득했던 색이 이름에만 남고 중앙 한 줄이 다음 질문의 자리를 잡는다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-2.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "status": "approved",
+      "reason": "주황 ‘남았을까요?’와 흰 앞 구절이 한 줄이다. 모서리 얼굴의 눈과 물음표 사이에 여백이 있어 화면 중앙에서 다음 장 24개를 기다리게 한다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-3.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "status": "approved",
+      "reason": "24개가 먼저 읽히고 아래의 마감 기록과 저녁까지 남은 빵이 그 뜻을 정한다. 가상 생산량 120개를 회색으로 내려 다음 세 품목으로 나눌 값이 분명하다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-4.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "status": "approved",
+      "reason": "초록으로 채운 식빵 4개에 눈이 간다. 소금빵·단팥빵과 같은 바닥에서 높이가 12·8·4개에 비례하고 품목명이 막대와 맞는다. 큰 두 막대는 차분해 다음 생산 방식으로 넘어가기 쉽다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-5.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "status": "approved",
+      "reason": "초록 1에서 보라 2와 주황 3을 따라간다. 주문·첫 판·추가 생산이 같은 높이의 한 행으로 붙어 다음 주문서와 작업표를 읽을 색 기준을 세운다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-6.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "status": "approved",
+      "reason": "가운데 ‘세 장의 주문 기록’ 주위로 초록 주문서와 파란 판매표가 갈리고 아래 보라 작업표로 모인다. 예약 물량과 매장 재고가 각 호의 바깥에 붙어 다음 장의 더할 양과 뺄 양을 구분한다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-7.png"
+      ]
+    },
+    {
+      "slide": 8,
+      "status": "approved",
+      "reason": "파란 확인과 재고 빼기가 한 쌍이다. 양쪽 화살촉이 확인과 생산의 원에 닿고 세 원 모두 번호를 비워 6장의 전체 순서와 두 번째 판의 계산을 구분한다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-8.png"
+      ]
+    },
+    {
+      "slide": 9,
+      "status": "approved",
+      "reason": "첫값 22개에서 4주차 7개 고리까지 초록선을 따라간다. 흰 값이 회색 눈금과 떨어지고 네 점의 위치가 고정돼 금요일끼리의 변화에서 다음 제빵사 대사로 넘어간다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-9.png"
+      ]
+    },
+    {
+      "slide": 10,
+      "status": "approved",
+      "reason": "둘째 행 주황 ‘다음 주문’이 먼저 남는다. 한 판 덜 구운 조건과 결과가 두 행으로 맞물리며 가상 제빵사 인터뷰가 본문과 떨어져 다음 주문서 행동을 준비한다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-10.png"
+      ]
+    },
+    {
+      "slide": 11,
+      "status": "approved",
+      "reason": "‘내일 아침 할 일 · 예시’가 한 줄을 유지하고 바로 아래 초록 1과 주문서로 눈이 간다. 6장의 세 색을 세로로 되살려 첫 판 수량과 열 시 재고까지 한 줄씩 읽고 내일 구울 양을 생각하게 한다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-11.png"
+      ]
+    },
+    {
+      "slide": 12,
+      "status": "approved",
+      "reason": "중앙의 주황 ‘몇 판’이 첫 초점이다. 3장과 같은 자리의 얼굴이 가운데 문장의 변화만 돋보이게 해 마감에 남은 빵에서 내일의 생산량으로 질문을 돌린다.",
+      "reviewer": "deck-eye-ou",
+      "reviewedAt": "2026-12-16",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-2026-visual-20261216/morning-bakery/frames/stage-1280-12.png"
+      ]
+    }
+  ],
+  "recordAuthor": "root",
+  "reviewSource": {
+    "path": "research/devday-2026-visual-20261216/review/art-direction-final.json",
+    "sha256": "b6e18a6ef36b766da730a1dbb00d81baf9168d25cffcc69a85cef592fcf3645f"
+  }
+}
