@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Xconverter · 개정 전후</title>
+  <link rel="icon" href="data:,">
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0;background:#101012;color:white;font:16px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;word-break:keep-all}
+    main {width:min(96vw,2640px);margin:auto;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:2.2rem;padding:2rem 0}
+    header,nav,footer,div {display:flex;align-items:center;gap:.4rem;flex-wrap:wrap}
+    header,footer {justify-content:space-between;gap:1.1rem}
+    h1 {font-size:1.15rem;letter-spacing:-.02em;font-weight:530;margin:0}
+    button {appearance:none;color:#c5c5c8;border:0;border-radius:.55rem;background:none;min-width:2.55rem;padding:.55rem .8rem;font:inherit;cursor:pointer}
+    button[aria-pressed=true],button:hover {color:white;background:#303035}
+    button:focus-visible {outline:2px solid #319cff}
+    figure,p {margin:0}
+    section {display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    section.single {grid-template-columns:min(100%,calc((100svh - 280px)*16/9));justify-content:center}
+    img {display:block;width:100%;aspect-ratio:16/9;background:black;outline:1px solid #343438}
+    figcaption {font-size:.94rem;color:#c5c5c8;margin-bottom:.75rem}
+    p {flex:1 1 32rem}
+    @media(max-width:820px) {
+      main {gap:1.2rem;padding:1.25rem 0;width:93vw}
+      section,section.single {grid-template-columns:100%}
+      section.single {align-content:center}
+      figcaption {margin-bottom:.35rem}
+      button {min-width:2.1rem;padding:.45rem .55rem}
+      footer {flex-direction:column-reverse;align-items:start}
+      p {flex:auto}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Xconverter 작업 안내</h1>
+    <nav aria-label="판 선택">
+      <button data-mode="both">나란히</button>
+      <button data-mode="first">초판</button>
+      <button data-mode="final">개정판</button>
+    </nav>
+  </header>
+  <section>
+    <figure id="first"><figcaption>초판</figcaption><img alt=""></figure>
+    <figure id="final"><figcaption>개정판</figcaption><img alt=""></figure>
+  </section>
+  <footer>
+    <p aria-live="polite"></p>
+    <div role="group" aria-label="장 선택"></div>
+  </footer>
+</main>
+<script>
+const notes = [
+  '첫 장에서는 보존 지시가 먼저 읽히도록 글자 크기로 강조했습니다.',
+  '파란 원본과 주황 복사본을 문서 기호와 이름으로 짝지었습니다.',
+  '파란 팀 원본과 주황 복사본 사이가 점점 벌어집니다.',
+  '보라색 1은 PR 요청, 초록색 2는 병합입니다. 2장 기호와 자리를 맞췄습니다.',
+  'A의 PR에서 병합을 거쳐 B를 시작하는 선까지 따라가 보세요.',
+  '파란 구절은 새 작업의 출발점입니다. 요청문 바로 아래에서 갱신 조건을 확인할 수 있습니다.',
+  '보라색 구절로 PR을 짚고, 아래에 추가 수정 위치를 붙였습니다.'
+];
+const $ = selector=>document.querySelector(selector);
+let n = 5;
+for (let i=1;i<=notes.length;i++){
+  const b=document.createElement('button');
+  b.textContent=i;b.setAttribute('aria-label',i+'장');b.onclick=()=>location.hash=i;
+  $('footer div').append(b);
+}
+function show(){
+  n = Math.min(notes.length,Math.max(1,parseInt(location.hash.slice(1),10)||5));
+  for(const [name,prefix] of [['first','first/'],['final','']]){
+    const img=$('#'+name+' img');
+    img.src=prefix+'frames/stage-1280-'+n+'.png';
+    img.alt=img.previousElementSibling.textContent+' '+n+'장';
+  }
+  document.querySelectorAll('footer button').forEach((b,i)=>b.setAttribute('aria-pressed',String(n===i+1)));
+  $('p').textContent=n+' / 7　'+notes[n-1];
+}
+function mode(value){
+  $('section').classList.toggle('single',value!=='both');
+  $('#first').hidden=value==='final';
+  $('#final').hidden=value==='first';
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',String(value===b.dataset.mode)));
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>mode(b.dataset.mode));
+addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.key==='ArrowLeft' && n>1)location.hash=n-1;
+  if(e.key==='ArrowRight' && n<notes.length)location.hash=n+1;
+});
+addEventListener('hashchange',show);
+show();mode('both');
+</script>
+</body>
+</html>

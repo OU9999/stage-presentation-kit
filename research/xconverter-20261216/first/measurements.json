@@ -1,0 +1,4458 @@
+{
+  "measurements": [
+    {
+      "path": "output/xconverter-review/f/stage-1280-1.png",
+      "sha256": "34af8adcfa99901ffb2bfa70d279566f18da17a60f32880e34ffac725218e7a5",
+      "mode": "stage",
+      "n": 1,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "Xconverter 작업 안내",
+          "count": 1,
+          "px": 34.56,
+          "rows": [
+            {
+              "text": "Xconverter작업안내",
+              "rect": [
+                489.68,
+                196.08,
+                790.31,
+                237.58
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "상현님, 기존 2.0.5 작업 폴더는그대로 두세요.",
+          "count": 2,
+          "px": 69.76,
+          "rows": [
+            {
+              "text": "상현님,기존2.0.5작업폴더는",
+              "rect": [
+                238.34,
+                282.61,
+                1041.66,
+                366.11
+              ]
+            },
+            {
+              "text": "그대로두세요.",
+              "rect": [
+                450.35,
+                369.1,
+                829.63,
+                452.6
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "아직 GitHub에 올리지 않은 수정이 있으면 알려 주세요.",
+          "count": 1,
+          "px": 29.18,
+          "rows": [
+            {
+              "text": "아직GitHub에올리지않은수정이있으면알려주세요.",
+              "rect": [
+                333.63,
+                484.47,
+                946.37,
+                519.47
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1280-2.png",
+      "sha256": "5b2f5a9e44f902a70f554910c3c8e5409482213b643f55155035ba7a7310ef0e",
+      "mode": "stage",
+      "n": 2,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "문서에 비유하면",
+          "count": 1,
+          "px": 38.4,
+          "rows": [
+            {
+              "text": "문서에비유하면",
+              "rect": [
+                94.72,
+                216.66,
+                331.88,
+                262.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "develop",
+          "count": 1,
+          "px": 64.64,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                94.72,
+                351.91,
+                318.12,
+                428.91
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "팀이 함께 쓰는 원본 문서",
+          "count": 1,
+          "px": 38.14,
+          "rows": [
+            {
+              "text": "팀이함께쓰는원본문서",
+              "rect": [
+                94.72,
+                452.18,
+                449.29,
+                497.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "작업 브랜치",
+          "count": 1,
+          "px": 64.64,
+          "rows": [
+            {
+              "text": "작업브랜치",
+              "rect": [
+                665.59,
+                351.91,
+                950.95,
+                428.91
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "내가 수정할 복사본",
+          "count": 1,
+          "px": 38.14,
+          "rows": [
+            {
+              "text": "내가수정할복사본",
+              "rect": [
+                665.59,
+                452.18,
+                938.91,
+                497.68
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1280-3.png",
+      "sha256": "28dc3e992e20c065ddad9739784f7a7a9dc58177b4eb69222387ba66470169f3",
+      "mode": "stage",
+      "n": 3,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "기존에는 복사본에서 또 복사했어요",
+          "count": 1,
+          "px": 51.2,
+          "rows": [
+            {
+              "text": "기존에는복사본에서또복사했어요",
+              "rect": [
+                92.16,
+                75.3,
+                779.88,
+                136.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "develop",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                113.43,
+                218.64,
+                229.13,
+                257.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "1.9.51",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "1.9.51",
+              "rect": [
+                364.8,
+                264.77,
+                446.48,
+                303.83
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "2.0.4",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "2.0.4",
+              "rect": [
+                603.01,
+                310.9,
+                676.99,
+                349.96
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "2.0.5",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "2.0.5",
+              "rect": [
+                838.02,
+                357.03,
+                910.7,
+                396.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "2.0.6 (예시)",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "2.0.6(예시)",
+              "rect": [
+                1029.27,
+                403.16,
+                1188.17,
+                442.22
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "복사본에서만 계속 작업하면 새로 고친 내용이 팀 원본에 반영되지 않아요.",
+          "count": 1,
+          "px": 31.1,
+          "rows": [
+            {
+              "text": "복사본에서만계속작업하면새로고친내용이팀원본에반영되지않아요.",
+              "rect": [
+                92.16,
+                601.26,
+                954.27,
+                638.26
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1280-4.png",
+      "sha256": "c1265a1e75be9d16ebedb7cb2c07d794e3819d58cb43448074424aeed9b8a91c",
+      "mode": "stage",
+      "n": 4,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "팀 원본에 반영하는 두 단계",
+          "count": 1,
+          "px": 46.08,
+          "rows": [
+            {
+              "text": "팀원본에반영하는두단계",
+              "rect": [
+                94.72,
+                203.11,
+                567.79,
+                258.11
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "PR",
+          "count": 1,
+          "px": 55.04,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                94.72,
+                327.85,
+                159.64,
+                393.85
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "수정한 내용을 원본에 반영해 달라는 요청이에요.",
+          "count": 1,
+          "px": 36.74,
+          "rows": [
+            {
+              "text": "수정한내용을원본에반영해달라는요청이에요.",
+              "rect": [
+                350.72,
+                338.84,
+                1017.24,
+                382.84
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "병합",
+          "count": 1,
+          "px": 55.04,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                94.72,
+                448.75,
+                187.11,
+                514.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "요청한 수정이 실제로 원본에 들어가는 거예요.",
+          "count": 1,
+          "px": 36.74,
+          "rows": [
+            {
+              "text": "요청한수정이실제로원본에들어가는거예요.",
+              "rect": [
+                350.72,
+                459.74,
+                986.41,
+                503.74
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1280-5.png",
+      "sha256": "22ededacae81bcc5b36f974a19226e72485fafbc98156fff64c070e1cbae5cda",
+      "mode": "stage",
+      "n": 5,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "이제는 작업마다 팀 원본에 반영해요",
+          "count": 1,
+          "px": 51.2,
+          "rows": [
+            {
+              "text": "이제는작업마다팀원본에반영해요",
+              "rect": [
+                92.16,
+                75.3,
+                791.72,
+                136.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "develop",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                113.43,
+                218.64,
+                229.13,
+                257.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "feature/A",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "feature/A",
+              "rect": [
+                259.47,
+                452.26,
+                395.57,
+                491.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "병합",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                455.79,
+                218.64,
+                511.73,
+                257.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "PR",
+          "count": 1,
+          "px": 30.5,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                414.8,
+                323.78,
+                451.54,
+                360.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "feature/B",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "feature/B",
+              "rect": [
+                572.63,
+                452.26,
+                707.37,
+                491.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "병합",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                768.27,
+                218.64,
+                824.21,
+                257.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "PR",
+          "count": 1,
+          "px": 30.5,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                727.28,
+                323.78,
+                764.02,
+                360.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "feature/C",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "feature/C",
+              "rect": [
+                883.83,
+                452.26,
+                1021.13,
+                491.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "병합",
+          "count": 1,
+          "px": 32.74,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                1080.75,
+                218.64,
+                1136.69,
+                257.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "PR",
+          "count": 1,
+          "px": 30.5,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                1039.76,
+                323.78,
+                1076.5,
+                360.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "A가 병합되면, A가 반영된 최신 develop을 받아 와서 B를 시작해 주세요.",
+          "count": 1,
+          "px": 31.1,
+          "rows": [
+            {
+              "text": "A가병합되면,A가반영된최신develop을받아와서B를시작해주세요.",
+              "rect": [
+                92.16,
+                601.26,
+                949.02,
+                638.26
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1280-6.png",
+      "sha256": "df5443885e0bf1973fb8e19e352e634dd330ea591bd9e49dd908f330360d4c4e",
+      "mode": "stage",
+      "n": 6,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 시작할 때 AI에게 이렇게 요청하세요",
+          "count": 1,
+          "px": 33.92,
+          "rows": [
+            {
+              "text": "작업을시작할때AI에게이렇게요청하세요",
+              "rect": [
+                360.61,
+                73.23,
+                919.39,
+                113.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+          "count": 3,
+          "px": 58.11,
+          "rows": [
+            {
+              "text": "기존작업은그대로두고,",
+              "rect": [
+                371.15,
+                212.45,
+                908.84,
+                281.95
+              ]
+            },
+            {
+              "text": "최신origin/develop에서",
+              "rect": [
+                359.23,
+                289.15,
+                920.77,
+                358.65
+              ]
+            },
+            {
+              "text": "이번작업용feature/브랜치를만들어줘.",
+              "rect": [
+                188.16,
+                365.85,
+                1091.84,
+                435.35
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 19.84,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                583.15,
+                516.62,
+                696.85,
+                540.62
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "origin/develop은 마지막으로 받아 온 팀 원본이에요. 시작 전에 갱신해 주세요.",
+          "count": 1,
+          "px": 27.26,
+          "rows": [
+            {
+              "text": "origin/develop은마지막으로받아온팀원본이에요.시작전에갱신해주세요.",
+              "rect": [
+                233.17,
+                608.77,
+                1046.82,
+                641.27
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1280-7.png",
+      "sha256": "cd613583a792337ee739d34e439e990775d87a23a5d8a9cd2b253a79feaac731",
+      "mode": "stage",
+      "n": 7,
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 720,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 마쳤을 때 AI에게 이렇게 요청하세요",
+          "count": 1,
+          "px": 33.92,
+          "rows": [
+            {
+              "text": "작업을마쳤을때AI에게이렇게요청하세요",
+              "rect": [
+                360.61,
+                73.23,
+                919.39,
+                113.73
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+          "count": 3,
+          "px": 58.11,
+          "rows": [
+            {
+              "text": "pr스킬로검사하고",
+              "rect": [
+                431.38,
+                212.45,
+                848.63,
+                281.95
+              ]
+            },
+            {
+              "text": "develop에PR을올린뒤",
+              "rect": [
+                366.58,
+                289.15,
+                913.42,
+                358.65
+              ]
+            },
+            {
+              "text": "링크를알려줘.",
+              "rect": [
+                474.79,
+                365.85,
+                805.2,
+                435.35
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 19.84,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                583.15,
+                516.62,
+                696.85,
+                540.62
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "PR을 올린 뒤 추가 수정은 같은 브랜치에서 해 주세요.",
+          "count": 1,
+          "px": 27.26,
+          "rows": [
+            {
+              "text": "PR을올린뒤추가수정은같은브랜치에서해주세요.",
+              "rect": [
+                364.64,
+                608.77,
+                915.35,
+                641.27
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-1.png",
+      "sha256": "48b839461411bb99ae7157a41401163a9849de6d4d3385c1fa75c14471a002a8",
+      "mode": "stage",
+      "n": 1,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "Xconverter 작업 안내",
+          "count": 1,
+          "px": 51.84,
+          "rows": [
+            {
+              "text": "Xconverter작업안내",
+              "rect": [
+                734.52,
+                294.11,
+                1185.48,
+                356.11
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "상현님, 기존 2.0.5 작업 폴더는그대로 두세요.",
+          "count": 2,
+          "px": 104.64,
+          "rows": [
+            {
+              "text": "상현님,기존2.0.5작업폴더는",
+              "rect": [
+                357.51,
+                424.91,
+                1562.48,
+                549.41
+              ]
+            },
+            {
+              "text": "그대로두세요.",
+              "rect": [
+                675.53,
+                554.66,
+                1244.45,
+                679.16
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "아직 GitHub에 올리지 않은 수정이 있으면 알려 주세요.",
+          "count": 1,
+          "px": 43.78,
+          "rows": [
+            {
+              "text": "아직GitHub에올리지않은수정이있으면알려주세요.",
+              "rect": [
+                500.4,
+                727.23,
+                1419.6,
+                779.23
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-2.png",
+      "sha256": "e07195bf4eca47e80e03a5970f4756dc29d02ac45ee3afbeca4170d6a70c9f9f",
+      "mode": "stage",
+      "n": 2,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "문서에 비유하면",
+          "count": 1,
+          "px": 57.6,
+          "rows": [
+            {
+              "text": "문서에비유하면",
+              "rect": [
+                142.08,
+                324.98,
+                497.81,
+                393.98
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "develop",
+          "count": 1,
+          "px": 96.96,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                142.08,
+                528.11,
+                477.17,
+                644.11
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "팀이 함께 쓰는 원본 문서",
+          "count": 1,
+          "px": 57.22,
+          "rows": [
+            {
+              "text": "팀이함께쓰는원본문서",
+              "rect": [
+                142.08,
+                678.27,
+                673.98,
+                746.77
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "작업 브랜치",
+          "count": 1,
+          "px": 96.96,
+          "rows": [
+            {
+              "text": "작업브랜치",
+              "rect": [
+                998.4,
+                528.11,
+                1426.43,
+                644.11
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "내가 수정할 복사본",
+          "count": 1,
+          "px": 57.22,
+          "rows": [
+            {
+              "text": "내가수정할복사본",
+              "rect": [
+                998.4,
+                678.27,
+                1408.41,
+                746.77
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-3.png",
+      "sha256": "0ec8f1c25cc2eb87674796ddb83d6df7b0162cf3f17378e8dcc1a2bb70d0920f",
+      "mode": "stage",
+      "n": 3,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "기존에는 복사본에서 또 복사했어요",
+          "count": 1,
+          "px": 76.8,
+          "rows": [
+            {
+              "text": "기존에는복사본에서또복사했어요",
+              "rect": [
+                138.23,
+                113.2,
+                1169.83,
+                204.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "develop",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                170.15,
+                327.73,
+                343.69,
+                386.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "1.9.51",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "1.9.51",
+              "rect": [
+                547.2,
+                396.93,
+                669.72,
+                455.52
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "2.0.4",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "2.0.4",
+              "rect": [
+                904.52,
+                466.12,
+                1015.48,
+                524.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "2.0.5",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "2.0.5",
+              "rect": [
+                1257.03,
+                535.31,
+                1366.05,
+                593.9
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "2.0.6 (예시)",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "2.0.6(예시)",
+              "rect": [
+                1543.91,
+                604.5,
+                1782.25,
+                663.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "복사본에서만 계속 작업하면 새로 고친 내용이 팀 원본에 반영되지 않아요.",
+          "count": 1,
+          "px": 46.66,
+          "rows": [
+            {
+              "text": "복사본에서만계속작업하면새로고친내용이팀원본에반영되지않아요.",
+              "rect": [
+                138.23,
+                901.63,
+                1431.53,
+                957.63
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-4.png",
+      "sha256": "fa2d058c0da1d9c6de169eb9da6a99b5bba7f77d3fbfcb88d4e38bd4df0090d9",
+      "mode": "stage",
+      "n": 4,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "팀 원본에 반영하는 두 단계",
+          "count": 1,
+          "px": 69.12,
+          "rows": [
+            {
+              "text": "팀원본에반영하는두단계",
+              "rect": [
+                142.08,
+                304.91,
+                851.68,
+                387.41
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "PR",
+          "count": 1,
+          "px": 82.56,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                142.08,
+                492.02,
+                239.46,
+                590.52
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "수정한 내용을 원본에 반영해 달라는 요청이에요.",
+          "count": 1,
+          "px": 55.1,
+          "rows": [
+            {
+              "text": "수정한내용을원본에반영해달라는요청이에요.",
+              "rect": [
+                526.08,
+                508.26,
+                1525.81,
+                574.26
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "병합",
+          "count": 1,
+          "px": 82.56,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                142.08,
+                673.38,
+                280.66,
+                771.88
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "요청한 수정이 실제로 원본에 들어가는 거예요.",
+          "count": 1,
+          "px": 55.1,
+          "rows": [
+            {
+              "text": "요청한수정이실제로원본에들어가는거예요.",
+              "rect": [
+                526.08,
+                689.61,
+                1479.57,
+                755.61
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-5.png",
+      "sha256": "25419a1d2fed40d4678822953b35c678137bcd771155d012f171db6e49489758",
+      "mode": "stage",
+      "n": 5,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "이제는 작업마다 팀 원본에 반영해요",
+          "count": 1,
+          "px": 76.8,
+          "rows": [
+            {
+              "text": "이제는작업마다팀원본에반영해요",
+              "rect": [
+                138.23,
+                113.2,
+                1187.58,
+                204.7
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "develop",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                170.15,
+                327.73,
+                343.69,
+                386.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "feature/A",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "feature/A",
+              "rect": [
+                389.21,
+                678.16,
+                593.35,
+                736.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "병합",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                683.69,
+                327.73,
+                767.59,
+                386.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "PR",
+          "count": 1,
+          "px": 45.76,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                622.2,
+                485.21,
+                677.3,
+                540.08
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "feature/B",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "feature/B",
+              "rect": [
+                858.95,
+                678.16,
+                1061.05,
+                736.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "병합",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                1152.41,
+                327.73,
+                1236.31,
+                386.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "PR",
+          "count": 1,
+          "px": 45.76,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                1090.92,
+                485.21,
+                1146.02,
+                540.08
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "feature/C",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "feature/C",
+              "rect": [
+                1325.75,
+                678.16,
+                1531.69,
+                736.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "병합",
+          "count": 1,
+          "px": 49.1,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                1621.13,
+                327.73,
+                1705.03,
+                386.32
+              ]
+            }
+          ]
+        },
+        {
+          "element": "text",
+          "text": "PR",
+          "count": 1,
+          "px": 45.76,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                1559.64,
+                485.21,
+                1614.74,
+                540.08
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "A가 병합되면, A가 반영된 최신 develop을 받아 와서 B를 시작해 주세요.",
+          "count": 1,
+          "px": 46.66,
+          "rows": [
+            {
+              "text": "A가병합되면,A가반영된최신develop을받아와서B를시작해주세요.",
+              "rect": [
+                138.23,
+                901.63,
+                1423.67,
+                957.63
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-6.png",
+      "sha256": "bc899f03d0d643cf0e7d9001776c2bfe9bb41f27a8a8c8aff13db648cf3d18d1",
+      "mode": "stage",
+      "n": 6,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 시작할 때 AI에게 이렇게 요청하세요",
+          "count": 1,
+          "px": 50.88,
+          "rows": [
+            {
+              "text": "작업을시작할때AI에게이렇게요청하세요",
+              "rect": [
+                540.85,
+                109.86,
+                1379.15,
+                170.86
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+          "count": 3,
+          "px": 87.17,
+          "rows": [
+            {
+              "text": "기존작업은그대로두고,",
+              "rect": [
+                556.73,
+                318.91,
+                1363.27,
+                422.91
+              ]
+            },
+            {
+              "text": "최신origin/develop에서",
+              "rect": [
+                538.85,
+                433.97,
+                1381.14,
+                537.97
+              ]
+            },
+            {
+              "text": "이번작업용feature/브랜치를만들어줘.",
+              "rect": [
+                282.24,
+                549.03,
+                1637.75,
+                653.03
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 29.76,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                874.73,
+                775.44,
+                1045.27,
+                810.94
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "origin/develop은 마지막으로 받아 온 팀 원본이에요. 시작 전에 갱신해 주세요.",
+          "count": 1,
+          "px": 40.9,
+          "rows": [
+            {
+              "text": "origin/develop은마지막으로받아온팀원본이에요.시작전에갱신해주세요.",
+              "rect": [
+                349.69,
+                913.16,
+                1570.31,
+                962.16
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/stage-1920-7.png",
+      "sha256": "4553140c038f21aaa68dea45f7e4d334a7145cdaae7c53590bd13ba3dc8090ac",
+      "mode": "stage",
+      "n": 7,
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1080,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 마쳤을 때 AI에게 이렇게 요청하세요",
+          "count": 1,
+          "px": 50.88,
+          "rows": [
+            {
+              "text": "작업을마쳤을때AI에게이렇게요청하세요",
+              "rect": [
+                540.85,
+                109.86,
+                1379.15,
+                170.86
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+          "count": 3,
+          "px": 87.17,
+          "rows": [
+            {
+              "text": "pr스킬로검사하고",
+              "rect": [
+                647.06,
+                318.91,
+                1272.94,
+                422.91
+              ]
+            },
+            {
+              "text": "develop에PR을올린뒤",
+              "rect": [
+                549.86,
+                433.97,
+                1370.13,
+                537.97
+              ]
+            },
+            {
+              "text": "링크를알려줘.",
+              "rect": [
+                712.19,
+                549.03,
+                1207.81,
+                653.03
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 29.76,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                874.73,
+                775.44,
+                1045.27,
+                810.94
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "PR을 올린 뒤 추가 수정은 같은 브랜치에서 해 주세요.",
+          "count": 1,
+          "px": 40.9,
+          "rows": [
+            {
+              "text": "PR을올린뒤추가수정은같은브랜치에서해주세요.",
+              "rect": [
+                546.91,
+                913.16,
+                1373.08,
+                962.16
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-1.png",
+      "sha256": "0b69e53cbd470bca95a5d9a155b64d478ee2870e1cb512306bc83678c96e1551",
+      "mode": "read",
+      "n": 1,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "Xconverter 작업 안내",
+          "count": 1,
+          "px": 34,
+          "rows": [
+            {
+              "text": "Xconverter작업안내",
+              "rect": [
+                15.6,
+                351.16,
+                312.22,
+                391.66
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "상현님, 기존 2.0.5 작업 폴더는그대로 두세요.",
+          "count": 2,
+          "px": 17,
+          "rows": [
+            {
+              "text": "상현님,기존2.0.5작업폴더는",
+              "rect": [
+                15.6,
+                413.64,
+                220.35,
+                433.64
+              ]
+            },
+            {
+              "text": "그대로두세요.",
+              "rect": [
+                15.6,
+                441.69,
+                111.14,
+                461.69
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "아직 GitHub에 올리지 않은 수정이 있으면 알려 주세요.",
+          "count": 2,
+          "px": 17,
+          "rows": [
+            {
+              "text": "아직GitHub에올리지않은수정이있으면알려",
+              "rect": [
+                15.6,
+                486.73,
+                325.81,
+                506.73
+              ]
+            },
+            {
+              "text": "주세요.",
+              "rect": [
+                15.6,
+                514.78,
+                63.4,
+                534.78
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-2.png",
+      "sha256": "ad5f9ac7f51c0cd7687dd776383acfb92ffe8af5ff9ede10b26e6ed49be11d6e",
+      "mode": "read",
+      "n": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "문서에 비유하면",
+          "count": 1,
+          "px": 34,
+          "rows": [
+            {
+              "text": "문서에비유하면",
+              "rect": [
+                15.6,
+                347.73,
+                225.52,
+                388.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "develop",
+          "count": 1,
+          "px": 19.55,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                15.6,
+                408.75,
+                80.16,
+                431.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "팀이 함께 쓰는 원본 문서",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "팀이함께쓰는원본문서",
+              "rect": [
+                15.6,
+                441.69,
+                177.49,
+                461.69
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "작업 브랜치",
+          "count": 1,
+          "px": 19.55,
+          "rows": [
+            {
+              "text": "작업브랜치",
+              "rect": [
+                15.6,
+                485.28,
+                99.55,
+                508.28
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "내가 수정할 복사본",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "내가수정할복사본",
+              "rect": [
+                15.6,
+                518.22,
+                140.18,
+                538.22
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-3.png",
+      "sha256": "93e35f90a8eae5fee976c7a98f41a19cf146bdcaf8c279c0bc8c710828f54e4d",
+      "mode": "read",
+      "n": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "기존에는 복사본에서 또 복사했어요",
+          "count": 2,
+          "px": 34,
+          "rows": [
+            {
+              "text": "기존에는복사본에서",
+              "rect": [
+                15.6,
+                249.6,
+                283.27,
+                290.1
+              ]
+            },
+            {
+              "text": "또복사했어요",
+              "rect": [
+                15.6,
+                291.08,
+                196.65,
+                331.58
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "출발점",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "출발점",
+              "rect": [
+                15.6,
+                360.55,
+                54.05,
+                378.55
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "새 복사본",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "새복사본",
+              "rect": [
+                165.87,
+                360.55,
+                220.66,
+                378.55
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                15.6,
+                404.3,
+                67.86,
+                422.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "1.9.51",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "1.9.51",
+              "rect": [
+                165.87,
+                404.3,
+                209.45,
+                422.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "1.9.51",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "1.9.51",
+              "rect": [
+                15.6,
+                448.05,
+                59.18,
+                466.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.4",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "2.0.4",
+              "rect": [
+                165.87,
+                448.05,
+                200.38,
+                466.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.4",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "2.0.4",
+              "rect": [
+                15.6,
+                491.8,
+                50.12,
+                509.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.5",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "2.0.5",
+              "rect": [
+                165.87,
+                491.8,
+                200.38,
+                509.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.5",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "2.0.5",
+              "rect": [
+                15.6,
+                535.55,
+                50.12,
+                553.55
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.6 (예시)",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "2.0.6(예시)",
+              "rect": [
+                165.87,
+                535.55,
+                239.55,
+                553.55
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "복사본에서만 계속 작업하면 새로 고친 내용이 팀 원본에 반영되지 않아요.",
+          "count": 2,
+          "px": 17,
+          "rows": [
+            {
+              "text": "복사본에서만계속작업하면새로고친내용이팀",
+              "rect": [
+                15.6,
+                588.3,
+                331.16,
+                608.3
+              ]
+            },
+            {
+              "text": "원본에반영되지않아요.",
+              "rect": [
+                15.6,
+                616.35,
+                173.43,
+                636.35
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-4.png",
+      "sha256": "a5a7c6432227be172754f90507b522942588f213600c1606331aca7f2f466c20",
+      "mode": "read",
+      "n": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "팀 원본에 반영하는 두 단계",
+          "count": 1,
+          "px": 34,
+          "rows": [
+            {
+              "text": "팀원본에반영하는두단계",
+              "rect": [
+                15.6,
+                347.73,
+                364.39,
+                388.23
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "PR",
+          "count": 1,
+          "px": 19.55,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                15.6,
+                408.75,
+                37.83,
+                431.75
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "수정한 내용을 원본에 반영해 달라는 요청이에요.",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "수정한내용을원본에반영해달라는요청이에요.",
+              "rect": [
+                15.6,
+                441.69,
+                331.2,
+                461.69
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "병합",
+          "count": 1,
+          "px": 19.55,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                15.6,
+                485.28,
+                47.63,
+                508.28
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "요청한 수정이 실제로 원본에 들어가는 거예요.",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "요청한수정이실제로원본에들어가는거예요.",
+              "rect": [
+                15.6,
+                518.22,
+                316.66,
+                538.22
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-5.png",
+      "sha256": "c3815ae26cb1e44d14fb70a1762a10a6fccd16ae4f67d5ed411a9f0cf203b8d7",
+      "mode": "read",
+      "n": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "이제는 작업마다 팀 원본에 반영해요",
+          "count": 2,
+          "px": 34,
+          "rows": [
+            {
+              "text": "이제는작업마다",
+              "rect": [
+                15.6,
+                271.48,
+                225.52,
+                311.98
+              ]
+            },
+            {
+              "text": "팀원본에반영해요",
+              "rect": [
+                15.6,
+                312.95,
+                262.19,
+                353.45
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "작업 브랜치",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "작업브랜치",
+              "rect": [
+                15.6,
+                382.43,
+                83.21,
+                400.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "요청",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "요청",
+              "rect": [
+                144.49,
+                382.43,
+                170.13,
+                400.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "반영",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "반영",
+              "rect": [
+                196.76,
+                382.43,
+                222.39,
+                400.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "feature/A",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "feature/A",
+              "rect": [
+                15.6,
+                426.18,
+                76.66,
+                444.18
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "PR",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                144.49,
+                426.18,
+                162.39,
+                444.18
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop에 병합",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "develop에병합",
+              "rect": [
+                196.76,
+                426.18,
+                291.07,
+                444.18
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "feature/B",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "feature/B",
+              "rect": [
+                15.6,
+                469.93,
+                76.27,
+                487.93
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "PR",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                144.49,
+                469.93,
+                162.39,
+                487.93
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop에 병합",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "develop에병합",
+              "rect": [
+                196.76,
+                469.93,
+                291.07,
+                487.93
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "feature/C",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "feature/C",
+              "rect": [
+                15.6,
+                513.68,
+                77.38,
+                531.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "PR",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                144.49,
+                513.68,
+                162.39,
+                531.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop에 병합",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "develop에병합",
+              "rect": [
+                196.76,
+                513.68,
+                291.07,
+                531.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "A가 병합되면, A가 반영된 최신 develop을 받아 와서 B를 시작해 주세요.",
+          "count": 2,
+          "px": 17,
+          "rows": [
+            {
+              "text": "A가병합되면,A가반영된최신develop을받아와서",
+              "rect": [
+                15.6,
+                566.43,
+                363.87,
+                586.43
+              ]
+            },
+            {
+              "text": "B를시작해주세요.",
+              "rect": [
+                15.6,
+                594.48,
+                140.18,
+                614.48
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-6.png",
+      "sha256": "9410e712ff404c232b96206c2974c34034e33ce3dde244ea44e75827c8fbc575",
+      "mode": "read",
+      "n": 6,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 시작할 때 AI에게 이렇게 요청하세요",
+          "count": 2,
+          "px": 34,
+          "rows": [
+            {
+              "text": "작업을시작할때AI에게",
+              "rect": [
+                15.6,
+                273.73,
+                329.14,
+                314.23
+              ]
+            },
+            {
+              "text": "이렇게요청하세요",
+              "rect": [
+                15.6,
+                315.21,
+                254.39,
+                355.71
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+          "count": 3,
+          "px": 22.1,
+          "rows": [
+            {
+              "text": "기존작업은그대로두고,최신",
+              "rect": [
+                15.6,
+                385.1,
+                267.02,
+                411.6
+              ]
+            },
+            {
+              "text": "origin/develop에서이번작업용feature/",
+              "rect": [
+                15.6,
+                418.25,
+                373.92,
+                444.75
+              ]
+            },
+            {
+              "text": "브랜치를만들어줘.",
+              "rect": [
+                15.6,
+                451.4,
+                181.46,
+                477.9
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                36,
+                510.62,
+                133.42,
+                530.62
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "origin/develop은 마지막으로 받아 온 팀 원본이에요. 시작 전에 갱신해 주세요.",
+          "count": 2,
+          "px": 17,
+          "rows": [
+            {
+              "text": "origin/develop은마지막으로받아온팀원본이에요.",
+              "rect": [
+                15.6,
+                564.16,
+                364.76,
+                584.16
+              ]
+            },
+            {
+              "text": "시작전에갱신해주세요.",
+              "rect": [
+                15.6,
+                592.21,
+                177.26,
+                612.21
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-390-7.png",
+      "sha256": "ccf5e555835d63950211c14b181684291a95c622fec5fabb7751f1a65e3864ea",
+      "mode": "read",
+      "n": 7,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 마쳤을 때 AI에게 이렇게 요청하세요",
+          "count": 2,
+          "px": 34,
+          "rows": [
+            {
+              "text": "작업을마쳤을때AI에게",
+              "rect": [
+                15.6,
+                304.34,
+                329.14,
+                344.84
+              ]
+            },
+            {
+              "text": "이렇게요청하세요",
+              "rect": [
+                15.6,
+                345.81,
+                254.39,
+                386.31
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+          "count": 2,
+          "px": 22.1,
+          "rows": [
+            {
+              "text": "pr스킬로검사하고develop에PR을올린",
+              "rect": [
+                15.6,
+                415.7,
+                370.35,
+                442.2
+              ]
+            },
+            {
+              "text": "뒤링크를알려줘.",
+              "rect": [
+                15.6,
+                448.85,
+                167.91,
+                475.35
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                36,
+                508.07,
+                133.42,
+                528.07
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "PR을 올린 뒤 추가 수정은 같은 브랜치에서 해 주세요.",
+          "count": 1,
+          "px": 17,
+          "rows": [
+            {
+              "text": "PR을올린뒤추가수정은같은브랜치에서해주세요.",
+              "rect": [
+                15.6,
+                561.62,
+                363.7,
+                581.62
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-1.png",
+      "sha256": "789c73937788853a7014278a6c359ab80292db0c63eae34a8a4d814408bc3e25",
+      "mode": "read",
+      "n": 1,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "Xconverter 작업 안내",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "Xconverter작업안내",
+              "rect": [
+                310,
+                392.52,
+                711.3,
+                447.52
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "상현님, 기존 2.0.5 작업 폴더는그대로 두세요.",
+          "count": 2,
+          "px": 23,
+          "rows": [
+            {
+              "text": "상현님,기존2.0.5작업폴더는",
+              "rect": [
+                310,
+                476.14,
+                588.07,
+                503.64
+              ]
+            },
+            {
+              "text": "그대로두세요.",
+              "rect": [
+                310,
+                514.09,
+                439.69,
+                541.59
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "아직 GitHub에 올리지 않은 수정이 있으면 알려 주세요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "아직GitHub에올리지않은수정이있으면알려주세요.",
+              "rect": [
+                310,
+                575.03,
+                801.68,
+                602.53
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-2.png",
+      "sha256": "50b6c732f9e6f8f834b2d5fc395f4121845b4c0759a220ce5ce207d370ac03fd",
+      "mode": "read",
+      "n": 2,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "문서에 비유하면",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "문서에비유하면",
+              "rect": [
+                310,
+                368.88,
+                594.01,
+                423.88
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "develop",
+          "count": 1,
+          "px": 26.45,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                310,
+                450.95,
+                397.36,
+                482.45
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "팀이 함께 쓰는 원본 문서",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "팀이함께쓰는원본문서",
+              "rect": [
+                310,
+                495.11,
+                529.77,
+                522.61
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "작업 브랜치",
+          "count": 1,
+          "px": 26.45,
+          "rows": [
+            {
+              "text": "작업브랜치",
+              "rect": [
+                310,
+                554.5,
+                423.62,
+                586
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "내가 수정할 복사본",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "내가수정할복사본",
+              "rect": [
+                310,
+                598.66,
+                479.07,
+                626.16
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-3.png",
+      "sha256": "8345519c7d0a55e865ec0d042e8452e47b4c103cf1cb357ef19a514c37845348",
+      "mode": "read",
+      "n": 3,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "기존에는 복사본에서 또 복사했어요",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "기존에는복사본에서또복사했어요",
+              "rect": [
+                310,
+                264.12,
+                927.61,
+                319.12
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "출발점",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "출발점",
+              "rect": [
+                310,
+                361.53,
+                369.19,
+                389.03
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "새 복사본",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "새복사본",
+              "rect": [
+                658.91,
+                361.53,
+                743.32,
+                389.03
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "develop",
+              "rect": [
+                310,
+                428.07,
+                390.69,
+                455.57
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "1.9.51",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "1.9.51",
+              "rect": [
+                658.91,
+                428.07,
+                726.2,
+                455.57
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "1.9.51",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "1.9.51",
+              "rect": [
+                310,
+                494.61,
+                377.3,
+                522.11
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.4",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "2.0.4",
+              "rect": [
+                658.91,
+                494.61,
+                712.23,
+                522.11
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.4",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "2.0.4",
+              "rect": [
+                310,
+                561.15,
+                363.32,
+                588.65
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.5",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "2.0.5",
+              "rect": [
+                658.91,
+                561.15,
+                712.23,
+                588.65
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.5",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "2.0.5",
+              "rect": [
+                310,
+                627.69,
+                363.32,
+                655.19
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "2.0.6 (예시)",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "2.0.6(예시)",
+              "rect": [
+                658.91,
+                627.69,
+                772.68,
+                655.19
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "복사본에서만 계속 작업하면 새로 고친 내용이 팀 원본에 반영되지 않아요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "복사본에서만계속작업하면새로고친내용이팀원본에반영되지않아요.",
+              "rect": [
+                310,
+                703.43,
+                958.13,
+                730.93
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-4.png",
+      "sha256": "6046d4708a299c2f0d3d0b813a90d521727b4124bb9a2fe150ca889aa356cd35",
+      "mode": "read",
+      "n": 4,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "팀 원본에 반영하는 두 단계",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "팀원본에반영하는두단계",
+              "rect": [
+                310,
+                368.88,
+                781.89,
+                423.88
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "PR",
+          "count": 1,
+          "px": 26.45,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                310,
+                450.95,
+                340.08,
+                482.45
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "수정한 내용을 원본에 반영해 달라는 요청이에요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "수정한내용을원본에반영해달라는요청이에요.",
+              "rect": [
+                310,
+                495.11,
+                738.37,
+                522.61
+              ]
+            }
+          ]
+        },
+        {
+          "element": "h2",
+          "text": "병합",
+          "count": 1,
+          "px": 26.45,
+          "rows": [
+            {
+              "text": "병합",
+              "rect": [
+                310,
+                554.5,
+                353.34,
+                586
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "요청한 수정이 실제로 원본에 들어가는 거예요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "요청한수정이실제로원본에들어가는거예요.",
+              "rect": [
+                310,
+                598.66,
+                718.64,
+                626.16
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-5.png",
+      "sha256": "12fcb392676da5901017713340bcd1f16704baa6631bd10b1aaa30cbe9bb7fa4",
+      "mode": "read",
+      "n": 5,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "이제는 작업마다 팀 원본에 반영해요",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "이제는작업마다팀원본에반영해요",
+              "rect": [
+                310,
+                297.39,
+                938.16,
+                352.39
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "작업 브랜치",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "작업브랜치",
+              "rect": [
+                310,
+                394.8,
+                414.14,
+                422.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "요청",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "요청",
+              "rect": [
+                602.63,
+                394.8,
+                642.09,
+                422.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "th",
+          "text": "반영",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "반영",
+              "rect": [
+                734.77,
+                394.8,
+                774.23,
+                422.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "feature/A",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "feature/A",
+              "rect": [
+                310,
+                461.34,
+                404.34,
+                488.84
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "PR",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                602.63,
+                461.34,
+                630.23,
+                488.84
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop에 병합",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "develop에병합",
+              "rect": [
+                734.77,
+                461.34,
+                880.26,
+                488.84
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "feature/B",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "feature/B",
+              "rect": [
+                310,
+                527.88,
+                403.73,
+                555.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "PR",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                602.63,
+                527.88,
+                630.23,
+                555.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop에 병합",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "develop에병합",
+              "rect": [
+                734.77,
+                527.88,
+                880.26,
+                555.38
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "feature/C",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "feature/C",
+              "rect": [
+                310,
+                594.42,
+                405.44,
+                621.92
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "PR",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "PR",
+              "rect": [
+                602.63,
+                594.42,
+                630.23,
+                621.92
+              ]
+            }
+          ]
+        },
+        {
+          "element": "td",
+          "text": "develop에 병합",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "develop에병합",
+              "rect": [
+                734.77,
+                594.42,
+                880.26,
+                621.92
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "A가 병합되면, A가 반영된 최신 develop을 받아 와서 B를 시작해 주세요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "A가병합되면,A가반영된최신develop을받아와서B를시작해주세요.",
+              "rect": [
+                310,
+                670.16,
+                957.69,
+                697.66
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-6.png",
+      "sha256": "c422ad66d5af08e0ba9353b4b857d1768394b319366df0a7ba623f1c71ff8ac3",
+      "mode": "read",
+      "n": 6,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 시작할 때 AI에게 이렇게 요청하세요",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "작업을시작할때AI에게이렇게요청하세요",
+              "rect": [
+                310,
+                338.25,
+                1067.8,
+                393.25
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+          "count": 2,
+          "px": 29.9,
+          "rows": [
+            {
+              "text": "기존작업은그대로두고,최신origin/develop에서이번작업용",
+              "rect": [
+                310,
+                432.75,
+                1033.44,
+                468.25
+              ]
+            },
+            {
+              "text": "feature/브랜치를만들어줘.",
+              "rect": [
+                310,
+                477.59,
+                642.95,
+                513.09
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                337.59,
+                556.86,
+                469.4,
+                584.36
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "origin/develop은 마지막으로 받아 온 팀 원본이에요. 시작 전에 갱신해 주세요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "origin/develop은마지막으로받아온팀원본이에요.시작전에갱신해주세요.",
+              "rect": [
+                310,
+                629.3,
+                1009.3,
+                656.8
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/read-1440-7.png",
+      "sha256": "d006e9fcd7c4e9c1ead291500b0fe511bcf6ea88385a4b74a28f962d76f19a46",
+      "mode": "read",
+      "n": 7,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 1000,
+      "lines": [
+        {
+          "element": "h1",
+          "text": "작업을 마쳤을 때 AI에게 이렇게 요청하세요",
+          "count": 1,
+          "px": 46,
+          "rows": [
+            {
+              "text": "작업을마쳤을때AI에게이렇게요청하세요",
+              "rect": [
+                310,
+                360.67,
+                1067.8,
+                415.67
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+          "count": 1,
+          "px": 29.9,
+          "rows": [
+            {
+              "text": "pr스킬로검사하고develop에PR을올린뒤링크를알려줘.",
+              "rect": [
+                310,
+                455.17,
+                1003.08,
+                490.67
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "AI 요청문 복사",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "AI요청문복사",
+              "rect": [
+                337.59,
+                534.44,
+                469.4,
+                561.94
+              ]
+            }
+          ]
+        },
+        {
+          "element": "p",
+          "text": "PR을 올린 뒤 추가 수정은 같은 브랜치에서 해 주세요.",
+          "count": 1,
+          "px": 23,
+          "rows": [
+            {
+              "text": "PR을올린뒤추가수정은같은브랜치에서해주세요.",
+              "rect": [
+                310,
+                606.88,
+                782.59,
+                634.38
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-1.png",
+      "sha256": "3751e017e16b468567887a56ef350d5cf58734a20af414e4d8310ea4b7f9fba0",
+      "mode": "source",
+      "n": 1,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# Xconverter 작업 안내\n\n상현님, 기존 **2.0.5** 작업 폴더는\\\n그대로 두세요.\n\n아직 GitHub에 올리지 않은 수정이 있으면 알려 주세요.",
+          "count": 4,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#Xconverter작업안내",
+              "rect": [
+                15.6,
+                324.43,
+                179.34,
+                340.93
+              ]
+            },
+            {
+              "text": "상현님,기존**2.0.5**작업폴더는\\",
+              "rect": [
+                15.6,
+                373.43,
+                259.38,
+                389.93
+              ]
+            },
+            {
+              "text": "그대로두세요.",
+              "rect": [
+                15.6,
+                397.93,
+                103.92,
+                414.43
+              ]
+            },
+            {
+              "text": "아직GitHub에올리지않은수정이있으면알려주세요.",
+              "rect": [
+                15.6,
+                446.93,
+                358.75,
+                463.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                496.05,
+                85.78,
+                514.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                546.52,
+                132.55,
+                565.52
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-2.png",
+      "sha256": "e8d890e53ee96fdadc65f9d3c81d0c1a523db683bf4a7c1919b2679275a2428a",
+      "mode": "source",
+      "n": 2,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# 문서에 비유하면\n\n## develop\n\n팀이 함께 쓰는 원본 문서\n\n## 작업 브랜치\n\n내가 수정할 복사본",
+          "count": 5,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#문서에비유하면",
+              "rect": [
+                15.6,
+                287.68,
+                124.16,
+                304.18
+              ]
+            },
+            {
+              "text": "##develop",
+              "rect": [
+                15.6,
+                336.68,
+                98.39,
+                353.18
+              ]
+            },
+            {
+              "text": "팀이함께쓰는원본문서",
+              "rect": [
+                15.6,
+                385.68,
+                168.32,
+                402.18
+              ]
+            },
+            {
+              "text": "##작업브랜치",
+              "rect": [
+                15.6,
+                434.68,
+                108.52,
+                451.18
+              ]
+            },
+            {
+              "text": "내가수정할복사본",
+              "rect": [
+                15.6,
+                483.68,
+                127.84,
+                500.18
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                532.8,
+                85.78,
+                550.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                583.27,
+                132.55,
+                602.27
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-3.png",
+      "sha256": "8649c5480c2d0d257a1247810efb9e9ea3b148faf0ea0da45bdd6940d3c08e1d",
+      "mode": "source",
+      "n": 3,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# 기존에는 복사본에서 또 복사했어요\n\n| 출발점 | 새 복사본 |\n| --- | --- |\n| develop | 1.9.51 |\n| 1.9.51 | 2.0.4 |\n| 2.0.4 | 2.0.5 |\n| 2.0.5 | 2.0.6 (예시) |\n\n복사본에서만 계속 작업하면 새로 고친 내용이 팀 원본에 반영되지 않아요.",
+          "count": 9,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#기존에는복사본에서또복사했어요",
+              "rect": [
+                15.6,
+                263.18,
+                236.4,
+                279.68
+              ]
+            },
+            {
+              "text": "|출발점|새복사본|",
+              "rect": [
+                15.6,
+                312.18,
+                165.55,
+                328.68
+              ]
+            },
+            {
+              "text": "|---|---|",
+              "rect": [
+                15.6,
+                336.68,
+                123.23,
+                353.18
+              ]
+            },
+            {
+              "text": "|develop|1.9.51|",
+              "rect": [
+                15.6,
+                361.18,
+                181.18,
+                377.68
+              ]
+            },
+            {
+              "text": "|1.9.51|2.0.4|",
+              "rect": [
+                15.6,
+                385.68,
+                164.63,
+                402.18
+              ]
+            },
+            {
+              "text": "|2.0.4|2.0.5|",
+              "rect": [
+                15.6,
+                410.18,
+                156.34,
+                426.68
+              ]
+            },
+            {
+              "text": "|2.0.5|2.0.6(예시)|",
+              "rect": [
+                15.6,
+                434.68,
+                205.1,
+                451.18
+              ]
+            },
+            {
+              "text": "복사본에서만계속작업하면새로고친내용이팀원본에반",
+              "rect": [
+                15.6,
+                483.68,
+                368.88,
+                500.18
+              ]
+            },
+            {
+              "text": "영되지않아요.",
+              "rect": [
+                15.6,
+                508.18,
+                103.92,
+                524.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                557.3,
+                85.78,
+                575.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                607.77,
+                132.55,
+                626.77
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "도식 원본 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "도식원본다운로드",
+              "rect": [
+                152.55,
+                607.77,
+                269.49,
+                626.77
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-4.png",
+      "sha256": "c3b77b66beb663159c5107e5f52f3fc58bc10efffb7e2f44eb270b492af2b2ae",
+      "mode": "source",
+      "n": 4,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# 팀 원본에 반영하는 두 단계\n\n## PR\n\n수정한 내용을 원본에 반영해 달라는 요청이에요.\n\n## 병합\n\n요청한 수정이 실제로 원본에 들어가는 거예요.",
+          "count": 5,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#팀원본에반영하는두단계",
+              "rect": [
+                15.6,
+                287.68,
+                196.84,
+                304.18
+              ]
+            },
+            {
+              "text": "##PR",
+              "rect": [
+                15.6,
+                336.68,
+                57,
+                353.18
+              ]
+            },
+            {
+              "text": "수정한내용을원본에반영해달라는요청이에요.",
+              "rect": [
+                15.6,
+                385.68,
+                304.48,
+                402.18
+              ]
+            },
+            {
+              "text": "##병합",
+              "rect": [
+                15.6,
+                434.68,
+                64.36,
+                451.18
+              ]
+            },
+            {
+              "text": "요청한수정이실제로원본에들어가는거예요.",
+              "rect": [
+                15.6,
+                483.68,
+                292.52,
+                500.18
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                532.8,
+                85.78,
+                550.8
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                583.27,
+                132.55,
+                602.27
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-5.png",
+      "sha256": "d355aef691ed6abd235efe52c7b00c322974bc77ebeb08d5d24f9057a67dbe22",
+      "mode": "source",
+      "n": 5,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# 이제는 작업마다 팀 원본에 반영해요\n\n| 작업 브랜치 | 요청 | 반영 |\n| --- | --- | --- |\n| feature/A | PR | develop에 병합 |\n| feature/B | PR | develop에 병합 |\n| feature/C | PR | develop에 병합 |\n\nA가 병합되면, A가 반영된 **최신 develop**을 받아 와서 B를 시작해 주세요.",
+          "count": 8,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#이제는작업마다팀원본에반영해요",
+              "rect": [
+                15.6,
+                275.43,
+                244.68,
+                291.93
+              ]
+            },
+            {
+              "text": "|작업브랜치|요청|반영|",
+              "rect": [
+                15.6,
+                324.43,
+                214.31,
+                340.93
+              ]
+            },
+            {
+              "text": "|---|---|---|",
+              "rect": [
+                15.6,
+                348.93,
+                172.9,
+                365.43
+              ]
+            },
+            {
+              "text": "|feature/A|PR|develop에병합|",
+              "rect": [
+                15.6,
+                373.43,
+                291.57,
+                389.93
+              ]
+            },
+            {
+              "text": "|feature/B|PR|develop에병합|",
+              "rect": [
+                15.6,
+                397.93,
+                291.57,
+                414.43
+              ]
+            },
+            {
+              "text": "|feature/C|PR|develop에병합|",
+              "rect": [
+                15.6,
+                422.43,
+                291.57,
+                438.93
+              ]
+            },
+            {
+              "text": "A가병합되면,A가반영된**최신develop**을받아와",
+              "rect": [
+                15.6,
+                471.43,
+                368.86,
+                487.93
+              ]
+            },
+            {
+              "text": "서B를시작해주세요.",
+              "rect": [
+                15.6,
+                495.93,
+                152.68,
+                512.43
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                545.05,
+                85.78,
+                563.05
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                595.52,
+                132.55,
+                614.52
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "도식 원본 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "도식원본다운로드",
+              "rect": [
+                152.55,
+                595.52,
+                269.49,
+                614.52
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-6.png",
+      "sha256": "bca18f90a423743c5b7497dff4ccc6844411c028102a764caa5bc4ef0174d642",
+      "mode": "source",
+      "n": 6,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# 작업을 시작할 때 AI에게 이렇게 요청하세요\n\n> 기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.\n\norigin/develop은 마지막으로 받아 온 팀 원본이에요. **시작 전에 갱신해 주세요.**",
+          "count": 5,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#작업을시작할때AI에게이렇게요청하세요",
+              "rect": [
+                15.6,
+                312.18,
+                293.44,
+                328.68
+              ]
+            },
+            {
+              "text": ">기존작업은그대로두고,최신origin/develop에서",
+              "rect": [
+                15.6,
+                361.18,
+                365.18,
+                377.68
+              ]
+            },
+            {
+              "text": "이번작업용feature/브랜치를만들어줘.",
+              "rect": [
+                15.6,
+                385.68,
+                286.98,
+                402.18
+              ]
+            },
+            {
+              "text": "origin/develop은마지막으로받아온팀원본이에요.",
+              "rect": [
+                15.6,
+                434.68,
+                360.58,
+                451.18
+              ]
+            },
+            {
+              "text": "**시작전에갱신해주세요.**",
+              "rect": [
+                15.6,
+                459.18,
+                201.44,
+                475.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                508.3,
+                85.78,
+                526.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                558.77,
+                132.55,
+                577.77
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    {
+      "path": "output/xconverter-review/f/source-390-7.png",
+      "sha256": "9ca73246bb1f6df9d933dd3ea68796422e1e906b3e1945d4b7f84aff638a311d",
+      "mode": "source",
+      "n": 7,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "devicePixelRatio": 1
+      },
+      "pageHeight": 844,
+      "lines": [
+        {
+          "element": "pre",
+          "text": "# 작업을 마쳤을 때 AI에게 이렇게 요청하세요\n\n> pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.\n\nPR을 올린 뒤 추가 수정은 **같은 브랜치**에서 해 주세요.",
+          "count": 5,
+          "px": 14,
+          "rows": [
+            {
+              "text": "#작업을마쳤을때AI에게이렇게요청하세요",
+              "rect": [
+                15.6,
+                312.18,
+                293.44,
+                328.68
+              ]
+            },
+            {
+              "text": ">pr스킬로검사하고develop에PR을올린뒤링크를",
+              "rect": [
+                15.6,
+                361.18,
+                360.58,
+                377.68
+              ]
+            },
+            {
+              "text": "알려줘.",
+              "rect": [
+                15.6,
+                385.68,
+                68.04,
+                402.18
+              ]
+            },
+            {
+              "text": "PR을올린뒤추가수정은**같은브랜치**에서해주세",
+              "rect": [
+                15.6,
+                434.68,
+                358.75,
+                451.18
+              ]
+            },
+            {
+              "text": "요.",
+              "rect": [
+                15.6,
+                459.18,
+                35.84,
+                475.68
+              ]
+            }
+          ]
+        },
+        {
+          "element": "button",
+          "text": "이 장 복사",
+          "count": 1,
+          "px": 15,
+          "rows": [
+            {
+              "text": "이장복사",
+              "rect": [
+                26.6,
+                508.3,
+                85.78,
+                526.3
+              ]
+            }
+          ]
+        },
+        {
+          "element": "a",
+          "text": "원고 전체 다운로드",
+          "count": 1,
+          "px": 16,
+          "rows": [
+            {
+              "text": "원고전체다운로드",
+              "rect": [
+                15.6,
+                558.77,
+                132.55,
+                577.77
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "offline": {
+    "result": {
+      "font": true,
+      "requests": [],
+      "offline": "file:"
+    },
+    "identical": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "copy": [
+      {
+        "mode": "stage",
+        "n": 6,
+        "text": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+        "rendered": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+        "success": "복사했어요",
+        "fallback": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+        "exact": true
+      },
+      {
+        "mode": "stage",
+        "n": 7,
+        "text": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+        "rendered": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+        "success": "복사했어요",
+        "fallback": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+        "exact": true
+      },
+      {
+        "mode": "read",
+        "n": 6,
+        "text": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+        "rendered": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+        "success": "복사했어요",
+        "fallback": "기존 작업은 그대로 두고, 최신 origin/develop에서 이번 작업용 feature/ 브랜치를 만들어 줘.",
+        "exact": true
+      },
+      {
+        "mode": "read",
+        "n": 7,
+        "text": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+        "rendered": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+        "success": "복사했어요",
+        "fallback": "pr 스킬로 검사하고 develop에 PR을 올린 뒤 링크를 알려 줘.",
+        "exact": true
+      }
+    ]
+  },
+  "pdf": {
+    "path": "research/xconverter-20261216/Xconverter.pdf",
+    "sha256": "71461dba6f9bae2565ea35db21167d2e8fe5f2369aa3a0e968215d91e3d9a41f"
+  }
+}
