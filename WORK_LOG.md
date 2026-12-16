@@ -1,5 +1,11 @@
 # ou-presentation 작업 로그
 
+## 2026-12-16 — 상현님께 전달할 Xconverter 안내
+
+- root가 [메시지](examples/devday-markdown/xconverter-guide/message.txt)와 [7장 원고](examples/devday-markdown/xconverter-guide/slides.md)를 따로 작성했다. 기존 Xconverter 원고와 승인 기록, 공통 스타일은 보존했다. 기존 2.0.5 폴더와 미게시 수정 확인을 먼저 안내하고, 시작 요청에 `git fetch`를 명시했다. PR의 추가 수정은 병합 전까지 같은 브랜치에서 한다. 수신자에게 직접 전송하지 않았다.
+- DESIGN 050aca03 기준으로 [발표 전체](http://127.0.0.1:4322/xconverter-guide/qa/stage-1280-board.png)와 [모바일 읽기](http://127.0.0.1:4322/xconverter-guide/qa/read-390-board.png)를 비교했다. 1장 보충 문장과 5장 제목을 줄였다. 1280에서 5장의 A 병합점에서 B로 이어지는 화살표와 6장의 파란 시작점을 확인했다. 390에서 7장의 복사문과 같은 브랜치 안내가 분리돼 읽힌다.
+- [실측 보고서](http://127.0.0.1:4322/xconverter-guide/qa/)의 판본은 `81281c55b4c7aac861032dabbe751fab2334fdcb4a13790c7dc3ee9b2ea5fdea`다. 네 크기의 28개 화면과 추가 상태 20개가 엄격 검사와 저장본 재검사를 통과했다. 단일 HTML의 로컬 파일 및 서버에서 발표·읽기 복사 버튼이 전달한 두 문장을 대조했다. 기존 DevDay 9편 및 LLM Wiki 네 범위도 통과했다. 독립 시각 승인은 발급하지 않았다.
+
 ## 2026-12-16 — 디자인 검증기 게시
 
 - 사용자 요청에 따라 root가 검증기와 단위 테스트를 한 커밋으로, 실험 코드·원고·증거와 안내 문서를 다음 커밋으로 나눠 `origin/main`에 게시한다. 고정한 파일 63개의 해시와 수리 카페 20장 보관본의 기본 화면 80개·추가 상태 36개를 재확인했다. 로컬 미리보기와 설치한 의존성은 게시 범위에서 제외했다.
