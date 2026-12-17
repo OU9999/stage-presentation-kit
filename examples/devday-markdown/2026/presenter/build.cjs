@@ -23,7 +23,7 @@ function validate(plan) {
   if (new Set(all).size !== all.length) throw Error('한 자료에 두 진행 방식을 지정할 수 없습니다.');
   return { advance: [], entrance: [], explain: [], ...plan };
 }
-function build(out, source, motion) {
+function build(out, source, motion, render = make) {
   const folder = path.dirname(source);
   const plan = validate(JSON.parse(read(motion || path.join(folder, 'motion.json'))));
   const config = path.join(folder, 'devday.json');
@@ -31,7 +31,7 @@ function build(out, source, motion) {
   if (style.format && style.format !== 'markdown') throw Error('일반 DevDay Markdown 원고가 필요합니다.');
   const css = read(path.join(__dirname, 'presenter.css'));
   const script = read(path.join(__dirname, 'presenter.js'));
-  make(out, source, style);
+  render(out, source, style);
   for (const name of ['index.html', 'deck.html']) {
     const file = path.join(out, name);
     const html = read(file);

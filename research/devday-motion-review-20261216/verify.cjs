@@ -6,13 +6,16 @@ const path = require('node:path');
 const { pathToFileURL } = require('node:url');
 const { createHash } = require('node:crypto');
 const { chromium } = require('../../tools/design-qa/node_modules/playwright-core');
-const { build, validate } = require('../../examples/devday-markdown/2026/presenter/build.cjs');
+const legacy = require('../../examples/devday-markdown/2026/presenter/build.cjs');
+const { validate } = legacy;
+const stage = process.argv.includes('--stage');
+const { build, make } = stage ? require('../../examples/devday-markdown/2026/presenter/stage/build.cjs') : legacy;
 const { run } = require('../../tools/design-qa/cli.cjs');
 const root = 'examples/devday-markdown/';
 const source = root + 'llm-wiki/slides.md', plan = root + 'llm-wiki/talk.json';
-const out = 'output/wiki-order/preview/llm-wiki-motion', qa = out + '/qa';
+const out = stage ? 'output/wiki-order/preview/wiki-stage' : 'output/wiki-order/preview/llm-wiki-motion', qa = out + '/qa';
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
-const check = {source,style:'devday-2026',out:'output/wiki-interaction/base'};
+const check = {source,style:'devday-2026',out:stage ? 'output/wiki-interaction/stage' : 'output/wiki-interaction/base'};
 const builds = {5:2,8:3,13:2};
 
 async function inspect(p, base, report) {
@@ -204,13 +207,15 @@ async function inspect(p, base, report) {
 async function main() {
   assert.throws(()=>validate({advance:['graph'],explain:['graph']}));
   assert.throws(()=>validate({explain:['process']}));
-  const base = await run({...check,check:process.argv.includes('--reuse')});
+  const base = await run({...check,check:process.argv.includes('--reuse')},make);
   assert.equal(base.findings.length,0);
   assert.equal(base.shots.length,64);
   build(path.resolve(out),path.resolve(source),plan);
   fs.mkdirSync(qa,{recursive:true});
   const files = ['DESIGN.md',source,plan,out+'/index.html',out+'/deck.html',
     ...['build.cjs','presenter.js','presenter.css'].map(n=>root+'2026/presenter/'+n)];
+  if (stage) for (const name of ['build.cjs','direction.js','layout.css'])
+    files.push(root+'2026/presenter/stage/'+name);
   const browser = await chromium.launch();
   const report = {browser:browser.version(),baseline:base.revision,
     files:Object.fromEntries(files.map(f=>[f,hash(fs.readFileSync(f))])),images:{},identical:0,reverse:0,restore:0,reduced:0};
