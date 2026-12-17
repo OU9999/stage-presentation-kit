@@ -1,0 +1,168 @@
+{
+  "reviewer": "text-composition",
+  "valid": true,
+  "videoControl": true,
+  "stillControl": true,
+  "damage": [
+    4
+  ],
+  "videoRole": "title",
+  "video": {
+    "actual": 2,
+    "detected": 1,
+    "unchanged": 2,
+    "falseCalls": 2
+  },
+  "byRole": {
+    "poster": {
+      "presented": 1,
+      "excluded": 0,
+      "answered": 1,
+      "correct": 1,
+      "abstained": 0,
+      "noChoice": 0,
+      "confidentCorrect": 1
+    },
+    "title": {
+      "presented": 4,
+      "excluded": 0,
+      "answered": 4,
+      "correct": 4,
+      "abstained": 1,
+      "noChoice": 0,
+      "confidentCorrect": 3
+    }
+  },
+  "boundaries": [
+    {
+      "cut": 2,
+      "start": 2,
+      "id": "14_11",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": true
+    },
+    {
+      "cut": 3,
+      "start": 4,
+      "id": "13_11",
+      "from": "source",
+      "to": "render",
+      "change": true,
+      "marked": true
+    },
+    {
+      "cut": 4,
+      "start": 6,
+      "id": "8_963",
+      "from": "render",
+      "to": "fault",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 5,
+      "start": 8,
+      "id": "12_11",
+      "from": "fault",
+      "to": "render",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 6,
+      "start": 10,
+      "id": "10_1070",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 7,
+      "start": 12,
+      "id": "15_11",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": true
+    }
+  ],
+  "observations": [
+    {
+      "pair": 1,
+      "id": "13_11",
+      "role": "title",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "fi 가로획이 끊겨 두 세로획으로 보인다. 중간.",
+      "fault": false
+    },
+    {
+      "pair": 2,
+      "id": "8_963",
+      "role": "control",
+      "control": true,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "가운데 가로막대 변형이 확실하다. 서체 판단은 보류.",
+      "fault": true
+    },
+    {
+      "pair": 3,
+      "id": "10_1070",
+      "role": "title",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": true,
+      "correct": true,
+      "reason": "f 윗끝이 짧고 두 쪽 모두 떨어진다. 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 4,
+      "id": "15_11",
+      "role": "title",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "R 다리의 각도, 굵은 i와 좁은 폭. 높음.",
+      "fault": false
+    },
+    {
+      "pair": 5,
+      "id": "12_11",
+      "role": "title",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "fl의 연결과 S의 굵기, 좁은 폭. 높음.",
+      "fault": false
+    },
+    {
+      "pair": 6,
+      "id": "6_11",
+      "role": "poster",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "ft 사이 검은 틈, T 가로폭과 The 시작점. 중간.",
+      "fault": false
+    }
+  ]
+}

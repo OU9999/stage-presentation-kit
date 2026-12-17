@@ -1,0 +1,147 @@
+{
+  "reviewer": "source-composition",
+  "valid": true,
+  "videoControl": true,
+  "stillControl": true,
+  "damage": [
+    2
+  ],
+  "videoRole": "poster",
+  "video": {
+    "actual": 3,
+    "detected": 0,
+    "unchanged": 1,
+    "falseCalls": 0
+  },
+  "byRole": {
+    "poster": {
+      "presented": 4,
+      "excluded": 0,
+      "answered": 4,
+      "correct": 4,
+      "abstained": 3,
+      "noChoice": 0,
+      "confidentCorrect": 1
+    }
+  },
+  "boundaries": [
+    {
+      "cut": 2,
+      "start": 2,
+      "id": "10_12",
+      "from": "source",
+      "to": "fault",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 3,
+      "start": 4,
+      "id": "5_12",
+      "from": "fault",
+      "to": "render",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 4,
+      "start": 6,
+      "id": "7_11",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 5,
+      "start": 8,
+      "id": "2_12",
+      "from": "source",
+      "to": "render",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 6,
+      "start": 10,
+      "id": "3_11",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 7,
+      "start": 12,
+      "id": "8_13",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": false
+    }
+  ],
+  "observations": [
+    {
+      "pair": 1,
+      "id": "5_12",
+      "role": "poster",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": true,
+      "correct": true,
+      "reason": "of의 f 높이와 Web Apps 너비 차이. 확신 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 2,
+      "id": "2_12",
+      "role": "poster",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "첫째 줄의 끝이 들어와서 셋째 줄에 더 집중됨. 아포스트로피도 다름. 확신 중간.",
+      "fault": false
+    },
+    {
+      "pair": 3,
+      "id": "7_11",
+      "role": "poster",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": true,
+      "correct": true,
+      "reason": "Codex 시작점, y 끝과 Multiplayer 폭 차이. 확신 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 4,
+      "id": "10_12",
+      "role": "poster",
+      "control": true,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "자홍색 띠가 둘째 행을 가림. 하단에 문구가 몰림. 확신 매우 높음.",
+      "fault": true
+    },
+    {
+      "pair": 5,
+      "id": "8_13",
+      "role": "poster",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": true,
+      "correct": true,
+      "reason": "After의 f와 What Comes 간격, Architecture 폭 차이. 확신 낮음.",
+      "fault": false
+    }
+  ]
+}

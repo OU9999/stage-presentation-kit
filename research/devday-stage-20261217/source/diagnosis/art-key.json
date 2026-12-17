@@ -1,0 +1,234 @@
+{
+  "seed": "14ad2e066de4d5aa66ae843a95bfd7fd",
+  "film": [
+    {
+      "id": "10_12",
+      "origin": "fault"
+    },
+    {
+      "id": "3_11",
+      "origin": "source"
+    },
+    {
+      "id": "5_12",
+      "origin": "source"
+    },
+    {
+      "id": "9_11",
+      "origin": "source"
+    },
+    {
+      "id": "2_12",
+      "origin": "render"
+    },
+    {
+      "id": "7_11",
+      "origin": "source"
+    },
+    {
+      "id": "8_13",
+      "origin": "render"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "5_12",
+      "answer": "L"
+    },
+    {
+      "id": "2_12",
+      "answer": "R"
+    },
+    {
+      "id": "7_11",
+      "answer": "L"
+    },
+    {
+      "id": "8_13",
+      "answer": "R"
+    },
+    {
+      "id": "10_12",
+      "answer": "R"
+    }
+  ],
+  "hashes": {
+    "research/devday-stage-20261217/source/trial.cjs": "207c0c9a3b2dac4f0266037531e1320e9adc2113fe2fc80a24ea93f85ece980c",
+    "research/devday-stage-20261217/source/cases.json": "ff662951e497a7c669eaf91dae1e456931f68d0f011061ab2618b827797b704f",
+    "research/devday-stage-20261217/source/viewer.md": "a889871075fe01d81de45739dc415ac923fd28341c4666e52f70d2fa3a1a70af",
+    "research/devday-stage-20261217/source/protocol.md": "7aaaebf5c241de1153004ad1d50012046648a5b68e342cec7fc916ebea7c1c9b",
+    "research/devday-stage-20261217/source/sessions.json": "8ec671b0cb5428a77388ce99c36fdb20c4c6bfe1cd0e8eca8fbbfe66685e95a0",
+    "research/devday-stage-20261217/source/posters/10_12.png": "3d927871f7356d8e06a9a045cffba726f71f73a7e3a089221ba5273bf637a284",
+    "research/devday-stage-20261217/source/posters/3_11.png": "0b9213713ea99913ad02c3fd343d3febc3c51a61c9b2f6f20c8f585c79438005",
+    "research/devday-stage-20261217/source/posters/5_12.png": "53bec34dc2f04239fbfb7512241ab62c60b3f940c45d6849dc2d96b5a19859c2",
+    "research/devday-stage-20261217/source/posters/9_11.png": "b16e1f7c1b407e98f7e91fbfb047465430194be2e20ccf38a1106041189460df",
+    "research/devday-stage-20261217/source/posters/2_12.png": "613b065f4068c168c96e069f3301b730872c5321c8b1cace91e652f7a680a40e",
+    "research/devday-stage-20261217/source/posters/7_11.png": "35294c6db7ea23f1042fd4e607dd203aefaf86de8fd1eadc6fd9b9d966353d5b",
+    "research/devday-stage-20261217/source/posters/8_13.png": "7b7ce652d935e8bd7039a614642707d158d6fe47db0de2730d25efbf8f0ee05a",
+    "examples/devday-markdown/2026/presenter/stage/build.cjs": "16e0cfd872afe59200157e7a01ada7cdb8b1141c58cbd1bcdf01e403e488ae38"
+  },
+  "browser": "160.0.8195.19",
+  "records": [
+    {
+      "id": "2_12",
+      "original": "613b065f4068c168c96e069f3301b730872c5321c8b1cace91e652f7a680a40e",
+      "md": "17308fd6ee78f05e7c0690c0563e15c38e320694f443045563be3fbaa8b7d80a",
+      "deck": "3770fcd19984d24b355949a410c606611560e0cefd1379e4842b29429e4792d9",
+      "render": "136680600a46679e838361cebeed03f0ed5f80d4c748bd147e4b167b16920612",
+      "actual": [
+        {
+          "text": "BuildWhat’sNext",
+          "x": 51.950782775878906,
+          "y": 35.704498291015625,
+          "width": 1731.0689697265625,
+          "height": 266
+        },
+        {
+          "text": "onthe",
+          "x": 55.671875,
+          "y": 280.0482482910156,
+          "width": 1808.65625,
+          "height": 265.9999694824219
+        },
+        {
+          "text": "ChatGPTPlatform",
+          "x": 55.671875,
+          "y": 524.3919677734375,
+          "width": 1766.109375,
+          "height": 266
+        },
+        {
+          "text": "withPlugins",
+          "x": 49.453125,
+          "y": 768.7357177734375,
+          "width": 1814.875,
+          "height": 269.1580810546875
+        }
+      ]
+    },
+    {
+      "id": "5_12",
+      "original": "53bec34dc2f04239fbfb7512241ab62c60b3f940c45d6849dc2d96b5a19859c2",
+      "md": "a854220afc737684e4013a1210a668ab14c0b8856721644914619d665a1daca7",
+      "deck": "029374d21238f61a87aaff284e9c04742d966bb648cd6073d36fbe5261bb6079",
+      "render": "bfa9e663577149ad8aaf37e0d3a839818e765a9eb1886f564a0e2a2cc5d4564f",
+      "actual": [
+        {
+          "text": "Sitesandthe",
+          "x": 55.671875,
+          "y": 35.704498291015625,
+          "width": 1808.65625,
+          "height": 266
+        },
+        {
+          "text": "Next",
+          "x": 1401.828125,
+          "y": 280.0482482910156,
+          "width": 469.8011474609375,
+          "height": 265.9999694824219
+        },
+        {
+          "text": "Generation",
+          "x": 55.671875,
+          "y": 524.3919677734375,
+          "width": 1079.78125,
+          "height": 266
+        },
+        {
+          "text": "ofWebApps",
+          "x": 49.453125,
+          "y": 768.7357177734375,
+          "width": 1814.875,
+          "height": 266
+        }
+      ]
+    },
+    {
+      "id": "7_11",
+      "original": "35294c6db7ea23f1042fd4e607dd203aefaf86de8fd1eadc6fd9b9d966353d5b",
+      "md": "71f5ab32841045ef857fc246933a06972c7bd31293728c58dc95c4f5bd5c95fb",
+      "deck": "8863f0f058683589c421c04a779e9f1fada0517306021a139535084217f6fb6d",
+      "render": "394eceba6263187c2342379a69003b1f920f17ef96d319d6246c02509012078d",
+      "actual": [
+        {
+          "text": "From",
+          "x": 55.671875,
+          "y": 35.704498291015625,
+          "width": 505.359375,
+          "height": 266
+        },
+        {
+          "text": "SinglePlayer",
+          "x": 606.421875,
+          "y": 280.0482482910156,
+          "width": 1257.90625,
+          "height": 269.1581115722656
+        },
+        {
+          "text": "toMultiplayer",
+          "x": 50.59220886230469,
+          "y": 524.3919677734375,
+          "width": 1333.6422119140625,
+          "height": 266
+        },
+        {
+          "text": "withCodex",
+          "x": 49.453125,
+          "y": 768.7357177734375,
+          "width": 1814.875,
+          "height": 266
+        }
+      ]
+    },
+    {
+      "id": "8_13",
+      "original": "7b7ce652d935e8bd7039a614642707d158d6fe47db0de2730d25efbf8f0ee05a",
+      "md": "7b890d34f93fdd66cbee95392823cdb505ac0b768c2977f64cfc3e96201e5d2d",
+      "deck": "91eec8bb9a81e7475839fc72729ad4b9b90427b08c454ee53de86bc617bb7f61",
+      "render": "1ab11c9b9867903ead11de33e47251b4c3a5e16ea38608d389c2dba1b5b5e749",
+      "actual": [
+        {
+          "text": "WhatComesAfter",
+          "x": 55.671875,
+          "y": 35.704498291015625,
+          "width": 1795.953125,
+          "height": 266
+        },
+        {
+          "text": "Loops?DeepDive",
+          "x": 55.671875,
+          "y": 280.0482482910156,
+          "width": 1808.65625,
+          "height": 265.9999694824219
+        },
+        {
+          "text": "IntoAgentic",
+          "x": 55.671875,
+          "y": 524.3919677734375,
+          "width": 1808.65625,
+          "height": 269.1580810546875
+        },
+        {
+          "text": "Architecture",
+          "x": 42.706642150878906,
+          "y": 768.7357177734375,
+          "width": 1211.8870849609375,
+          "height": 266
+        }
+      ]
+    }
+  ],
+  "media": {
+    "film.mp4": "6fdec52ff37dccaada75efc5de72a91ad1917b7cc1bdfdd0b9084cdc5d4be403",
+    "pairs/1L.png": "73ee1629a9d40b74f9acb070e7bdad5e1cff4d7fa8b9a47de9e694d7f3f6b6c8",
+    "pairs/1R.png": "451733243e9d6847bd3ff3ea2e352b85c184900c583b6ae015136ce0ea376851",
+    "pairs/2L.png": "6994e7d4ee6db5e9a3974299b0dbb6057ff1abca6525659cd227cb4b3d45cda7",
+    "pairs/2R.png": "f8df154a63f308b00d3733c3c13c7114cea8a4e98bed2daa15f7ceacc6f0aa98",
+    "pairs/3L.png": "87a25ab7bbd19ec2e18784f4564191343991c0758370375380c1ad6456fab231",
+    "pairs/3R.png": "f6d4b425fa899d006e123e97e450e48fa928d1e5afe27091e10224102f8052cc",
+    "pairs/4L.png": "35301c24b40d9793e2b1ce627230c29b8afa072e330023b5fb2d3565a19fa4fc",
+    "pairs/4R.png": "057071f650937db1249f940b2b4a244beddcf93dd76c2d5782015d6490d2529b",
+    "pairs/5L.png": "62928c0700fb40586d2b5926081f7982405144f2006eed11dc4e0d511d184a54",
+    "pairs/5R.png": "00bdf8de1b8ed50253d3dcd3746c53d141bb965e6d8f1eb576d9208a83417275"
+  }
+}

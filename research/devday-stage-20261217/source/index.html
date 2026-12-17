@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>2026년 DevDay에서 장면이 이어지는 방식</title>
+  <style>
+    :root{color-scheme:dark;background:#080808;color:#f5f5f5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    *{box-sizing:border-box}
+    body{max-width:1430px;margin:auto;padding:clamp(20px,5vw,88px);word-break:keep-all;overflow-wrap:break-word}
+    h1,h2,h3,p,figure{margin:0}
+    h1{font-size:clamp(39px,6vw,85px);font-weight:530;letter-spacing:-.055em;line-height:1.12;margin:44px 0 30px}
+    h2{font-size:clamp(27px,3.25vw,48px);letter-spacing:-.045em;font-weight:500;margin-bottom:22px}
+    h3{font-weight:500;font-size:24px;letter-spacing:-.025em;line-height:1.3;margin-bottom:12px}
+    p,figcaption,header a{font-size:17px;line-height:1.65;color:#bbb;letter-spacing:-.01em}
+    header p{font-size:20px;max-width:44em}
+    a{color:inherit;text-underline-offset:.3em}
+    h1 span,nav a:hover,figcaption a:hover{color:#ff7a3d}
+    nav{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:32px}
+    section{border-top:1px solid #393939;padding:38px 0 12px;margin-top:68px}
+    .move{display:grid;grid-template-columns:1.8fr 1fr;gap:4%;align-items:center;margin:36px 0 48px}
+    img,video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+    video{margin-bottom:12px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px 22px;margin-top:32px}
+    small{display:block;color:#bcbcbc;font-size:14px;line-height:1.6;font-variant-numeric:tabular-nums}
+    strong{display:block;color:#eee;font-size:20px;margin:12px 0 4px;font-weight:510}
+    .grid a:first-child{display:block}
+    footer{margin:52px 0 12px;color:#bbb}
+    @media(max-width:740px){nav{gap:10px 14px}nav a{font-size:15px}.grid,.move{grid-template-columns:1fr}.move{gap:14px;margin:30px 0}.grid{gap:32px}}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="https://openai.com/devday/2026/">OpenAI DevDay 2026</a>
+    <h1>한 장면에서<br><span>무엇이 움직였나</span></h1>
+    <p>공식 세션의 영상에서 발췌한 세 구간과 16개 정지 화면입니다. 연속 영상에서만 변화의 순서와 시간을 확인했습니다. 정지 이미지를 누르면 1920×1080으로 열립니다.</p>
+    <nav><a href="#motion">영상</a><a href="#relations">관계</a><a href="#reading">메모·질문</a><a href="#steps">단계·시연</a><a href="#charts">차트</a><a href="roles.html">영문 표지 교정</a></nav>
+  </header>
+  <section id="motion">
+    <h2>다음 정보를 여는 세 가지 방법</h2>
+    <figure class="move">
+      <video poster="claw.jpg" src="claw.mp4" controls muted playsinline preload="metadata" aria-label="주황 점이 표지 글자의 윤곽을 지나 채워지는 모습"></video>
+      <figcaption><h3>점에서 윤곽으로, 윤곽에서 글자로</h3>
+        첫 줄을 따라 점이 움직이고, 그 자리에 남은 선이 굵어집니다. 두 번째 줄부터는 한 줄이 완성되기 전에 다음 줄이 시작합니다.
+        <small><a href="https://player.vimeo.com/video/1232506360?h=1569fc5ac4#t=7s">Claw Labs · 00:07.80</a> · <a href="claw.csv">204프레임 측정</a></small>
+      </figcaption>
+    </figure>
+    <figure class="move">
+      <video poster="arc.jpg" src="arc.mp4" controls muted playsinline preload="metadata" aria-label="두 번째 자료가 사라진 뒤 곡선 위의 빨강 점이 위로 옮겨가며 세 번째 자료가 보이는 모습"></video>
+      <figcaption><h3>점이 다음 번호의 자리로 이동합니다</h3>
+        커다란 창이 사라져도 왼쪽 궤도는 남습니다. 빨강 점이 위로 옮겨가는 사이 새 설명과 두 창이 들어옵니다.
+        <small><a href="https://player.vimeo.com/video/1232502839?h=b1312317da#t=546s">Codex Security · 09:06</a> · <a href="arc.csv">95프레임 측정</a></small>
+      </figcaption>
+    </figure>
+    <figure class="move">
+      <video poster="expression.jpg" src="expression.mp4" controls muted playsinline preload="metadata" aria-label="고정된 제목 아래 오른쪽 담당자와 이름이 등장하고 왼쪽 흰 얼굴의 표정이 바뀌는 모습"></video>
+      <figcaption><h3>관계도는 남고 표정이 바뀝니다</h3>
+        오른쪽의 네 담당자가 나타나고 이름이 뒤따릅니다. 왼쪽 얼굴은 한 번 더 내려와 별 모양 눈에서 웃는 눈으로 바뀝니다.
+        <small><a href="https://player.vimeo.com/video/1232501229?h=a397e875b7#t=1004s">What Comes After Loops? · 16:44</a> · <a href="expression.csv">255프레임 측정</a></small>
+      </figcaption>
+    </figure>
+  </section>
+  <main></main>
+  <footer>영상은 1920×1080, 초당 약 59.94프레임의 무음 발췌본입니다. <a href="geometry.csv">글자 실측</a> · <a href="sessions.json">공식 세션 연결 정보</a></footer>
+<script>
+const sessions = {
+  8:['What Comes After Loops?', '1232501229?h=a397e875b7'],
+  9:['How OpenAI Puts ChatGPT to Work', '1232501228?h=34bd5537b9'],
+  10:['Codex Security','1232502839?h=b1312317da']
+};
+const chapters = [
+  ['relations','관계의 중심과 선의 양끝',[
+    [8,684,'과제와 결과 사이의 한 얼굴','과제와 결과가 같은 수평선에 놓입니다.'],
+    [8,732,'조력자가 더해진 지도','같은 가운데 초록 원 아래로 세 개의 원이 더 보입니다. 두 장면 사이에는 발표자를 비춘 컷이 있습니다.'],
+    [8,816,'점선과 실선의 방향','세 역할의 이름 바로 밑에 기호가 있고 아래의 결과로 실선이 모입니다.'],
+    [8,1020,'가로 한 줄에서 세로 네 갈래로','왼쪽 담당자와 네 분야가 점선으로 연결됩니다. 각 분야의 색과 위치가 다릅니다.']
+  ]],
+  ['reading','밀도가 다른 메모와 질문',[
+    [8,936,'긴 지시문 한 면','제목과 인용문은 같은 왼쪽 선에서 시작합니다. 본문 두 행의 잉크 높이는 각 44px입니다.'],
+    [8,1044,'메시지 입력창 한 개','보내기 버튼과 입력문이 한 화면의 주역입니다.'],
+    [9,484,'시연한 문서와 일부 확대','밝은 문서의 색을 지키고 오른쪽 아래에 작은 발췌를 겹칩니다.'],
+    [9,718,'같은 무게의 질문 두 개','질문마다 별도 기호와 배경이 있어 두 질문을 분리해 읽습니다.']
+  ]],
+  ['steps','단계와 실제 작업 화면',[
+    [9,455,'세 항목의 같은 출발점','초록 원이 줄마다 같은 자리에 옵니다. 세 개의 제목이 같은 열에서 시작합니다.'],
+    [10,275,'다섯 단계의 색과 번호','다섯 가지 이름과 번호가 함께 있을 때 먼저 순서를 읽습니다.'],
+    [10,545,'두 번째 단계의 작업','단계명을 덜어내고 번호 옆의 자료를 크게 보여 줍니다.'],
+    [10,582,'세 번째 단계의 작업','같은 궤도 안에서 단계와 설명을 읽고 그 오른쪽으로 넘어갑니다.']
+  ]],
+  ['charts','비교와 데이터의 위치',[
+    [8,1380,'왼쪽 네 줄과 오른쪽 두 계열','제목과 범례를 왼쪽에 묶고, 오른쪽 두 계열의 그래프는 같은 좌표축을 씁니다.'],
+    [10,992,'단계가 있는 두 계열','왼쪽에 단계가 남아 있고 그래프 이름은 위쪽에 있습니다.'],
+    [10,138,'각기 다른 단위의 수치','같은 높이의 세 칸에 숫자와 설명이 있습니다. 단위가 다른 값에 한 축을 쓰지 않습니다.'],
+    [8,300,'넓은 관계도의 예외','중심 상자 안팎에 있는 이름과 경계를 보존합니다. 연결 개수가 많은 구조입니다.']
+  ]]
+];
+const clock=t=>[Math.floor(t/60),t%60].map(n=>String(n).padStart(2,'0')).join(':');
+for (const [id,name,entries] of chapters) {
+  const section = document.createElement('section');
+  section.id=id;
+  section.innerHTML='<h2>'+name+'</h2><div class="grid">'+entries.map(([session,t,title,desc])=>{
+    const [label,key]=sessions[session], file='frames/'+session+'_'+t+'.jpg';
+    return '<figure><a href="'+file+'"><img loading="lazy" src="'+file+'" alt="'+title+'"></a><figcaption><strong>'+title+'</strong>'+desc+
+      '<small><a href="https://player.vimeo.com/video/'+key+'#t='+t+'s">'+label+' · '+clock(t)+'</a></small></figcaption></figure>';
+  }).join('')+'</div>';
+  document.querySelector('main').append(section);
+}
+</script>
+</body>
+</html>

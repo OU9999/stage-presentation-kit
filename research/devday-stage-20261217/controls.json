@@ -1,0 +1,570 @@
+{
+  "html": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+  "script": "2ddc34d402630d30c2967c5d0c44eebaeb3c3680a06198895a81467207d286c9",
+  "browser": "160.0.8195.19",
+  "errors": [],
+  "rows": [
+    {
+      "id": "pause",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "end": 2126.3039999999996
+      },
+      "found": []
+    },
+    {
+      "id": "pause",
+      "phase": "fault",
+      "hash": "299de75ef5749d8ecbcac4c36cde5fb18783810fe698e751183a26b7a4b89988",
+      "data": {
+        "end": 3149.712
+      },
+      "found": [
+        "pause"
+      ]
+    },
+    {
+      "id": "pause",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "end": 2126.3039999999996
+      },
+      "found": []
+    },
+    {
+      "id": "flush",
+      "phase": "normal",
+      "hash": "e3cda61ce6f4d3fc4acae1678c1bcb5517f413bfbeed413672902dbec612ed46",
+      "data": [
+        32,
+        37,
+        37,
+        37
+      ],
+      "found": []
+    },
+    {
+      "id": "flush",
+      "phase": "fault",
+      "hash": "73653558858ab1cc7ab3f4791863a635ed023b906a841ecc2f5db6d1c8f74bff",
+      "data": [
+        85,
+        37,
+        65,
+        37
+      ],
+      "found": [
+        "flush"
+      ]
+    },
+    {
+      "id": "flush",
+      "phase": "repair",
+      "hash": "e3cda61ce6f4d3fc4acae1678c1bcb5517f413bfbeed413672902dbec612ed46",
+      "data": [
+        32,
+        37,
+        37,
+        37
+      ],
+      "found": []
+    },
+    {
+      "id": "compare",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "alpha": [
+          0.410876,
+          0.410876,
+          0.410876,
+          0.410876
+        ],
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "found": []
+    },
+    {
+      "id": "compare",
+      "phase": "fault",
+      "hash": "ccff3e12859208327e1d3eee20acab5a7c6b0db2602557d1583c64d4f10d744b",
+      "data": {
+        "alpha": [
+          1,
+          0.410876,
+          0.410876,
+          0.410876
+        ],
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "found": [
+        "compare"
+      ]
+    },
+    {
+      "id": "compare",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "alpha": [
+          0.410876,
+          0.410876,
+          0.410876,
+          0.410876
+        ],
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "found": []
+    },
+    {
+      "id": "border",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "alpha": [
+          0.410876,
+          0.410876,
+          0.410876,
+          0.410876
+        ],
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "found": []
+    },
+    {
+      "id": "border",
+      "phase": "fault",
+      "hash": "12fb65c4357b9e1e708bb61efbd6d77c190c32cbd62b6dcb3b40bd832c22da6f",
+      "data": {
+        "alpha": [
+          0.410876,
+          0.410876,
+          0.410876,
+          0.410876
+        ],
+        "border": "rgb(94, 183, 113)"
+      },
+      "found": [
+        "border"
+      ]
+    },
+    {
+      "id": "border",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "alpha": [
+          0.410876,
+          0.410876,
+          0.410876,
+          0.410876
+        ],
+        "border": "rgba(0, 0, 0, 0)"
+      },
+      "found": []
+    },
+    {
+      "id": "return",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 0,
+      "found": []
+    },
+    {
+      "id": "return",
+      "phase": "fault",
+      "hash": "a36711dee3f4432e0236f1f54d5667df673fbd51e059a07ef4006c1a9f3970fb",
+      "data": 2,
+      "found": [
+        "return"
+      ]
+    },
+    {
+      "id": "return",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 0,
+      "found": []
+    },
+    {
+      "id": "scale",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 92.16,
+      "found": []
+    },
+    {
+      "id": "scale",
+      "phase": "fault",
+      "hash": "aad5e2d325ef872138aa00065cb495b89647a488a78fe0c7acc670ecaaf7b761",
+      "data": 71.04,
+      "found": [
+        "scale"
+      ]
+    },
+    {
+      "id": "scale",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 92.16,
+      "found": []
+    },
+    {
+      "id": "opacity",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": []
+    },
+    {
+      "id": "opacity",
+      "phase": "fault",
+      "hash": "4f2fa2a018f10710b8fe4b132de2ee9a551e8b8847f1d1b9bfd3d727cfde40ee",
+      "data": {
+        "opacity": 0.33,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": [
+        "opacity"
+      ]
+    },
+    {
+      "id": "opacity",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": []
+    },
+    {
+      "id": "last",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": []
+    },
+    {
+      "id": "last",
+      "phase": "fault",
+      "hash": "fd2002f0666843ecac1a84156cda2c1483e5759aef119f9b8c4a45ece9978868",
+      "data": {
+        "opacity": 1,
+        "weight": 1.7,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": [
+        "last"
+      ]
+    },
+    {
+      "id": "last",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": []
+    },
+    {
+      "id": "pin",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": []
+    },
+    {
+      "id": "pin",
+      "phase": "fault",
+      "hash": "eceed4b4c334835a516bf0308f5f7f2e89f7ba41922c3431cefc134d759cddb8",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "9",
+          ""
+        ],
+        "forward": [
+          "9",
+          ""
+        ],
+        "return": [
+          "9",
+          ""
+        ]
+      },
+      "found": [
+        "pin"
+      ]
+    },
+    {
+      "id": "pin",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": {
+        "opacity": 1,
+        "weight": 4,
+        "focus": [
+          "8",
+          "3 / 3 단계",
+          "source",
+          "plan"
+        ],
+        "forward": [
+          "8",
+          "3 / 3 단계",
+          "concepts",
+          "plan"
+        ],
+        "return": [
+          "8",
+          "3 / 3 단계"
+        ]
+      },
+      "found": []
+    },
+    {
+      "id": "align",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 0,
+      "found": []
+    },
+    {
+      "id": "align",
+      "phase": "fault",
+      "hash": "559435206f11c4425ba3bbb3d69809564aa87698d6373d99bb3a64a00efb00db",
+      "data": -153.59999084472656,
+      "found": [
+        "align"
+      ]
+    },
+    {
+      "id": "align",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 0,
+      "found": []
+    },
+    {
+      "id": "bar",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": [
+        "rgb(35, 35, 38)",
+        "rgb(35, 35, 38)",
+        "rgb(144, 102, 255)",
+        "rgb(35, 35, 38)"
+      ],
+      "found": []
+    },
+    {
+      "id": "bar",
+      "phase": "fault",
+      "hash": "c4c506b89e2aecf6ab2576ee9d7ab23f1100e1406a079947d8bb0cdd1b0c5f01",
+      "data": [
+        "rgb(35, 35, 38)",
+        "rgb(35, 35, 38)",
+        "rgb(35, 35, 38)",
+        "rgb(35, 35, 38)"
+      ],
+      "found": [
+        "bar"
+      ]
+    },
+    {
+      "id": "bar",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": [
+        "rgb(35, 35, 38)",
+        "rgb(35, 35, 38)",
+        "rgb(144, 102, 255)",
+        "rgb(35, 35, 38)"
+      ],
+      "found": []
+    },
+    {
+      "id": "answer",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": [
+        39.936,
+        40.32,
+        27.904
+      ],
+      "found": []
+    },
+    {
+      "id": "answer",
+      "phase": "fault",
+      "hash": "418fc2971ac71d1972ac9b4c070082d66d40e5affdcd04117d4e8fef94a0601d",
+      "data": [
+        24.576,
+        40.32,
+        27.904
+      ],
+      "found": [
+        "answer"
+      ]
+    },
+    {
+      "id": "answer",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": [
+        39.936,
+        40.32,
+        27.904
+      ],
+      "found": []
+    },
+    {
+      "id": "prompt",
+      "phase": "normal",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 34.816,
+      "found": []
+    },
+    {
+      "id": "prompt",
+      "phase": "fault",
+      "hash": "3d450db2da095fd84374acba0ca45d1118aa8d89d09998b9997232b4366c8f57",
+      "data": 23.808,
+      "found": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "prompt",
+      "phase": "repair",
+      "hash": "c66fb06a568b6890533d8bcab0672384f451a041dd45d53bad6886b713e43f3c",
+      "data": 34.816,
+      "found": []
+    }
+  ]
+}

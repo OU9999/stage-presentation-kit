@@ -1,0 +1,108 @@
+[
+  {
+    "name": "6_11",
+    "before": {
+      "rel": "fresh/6_11.png",
+      "hash": "fcc8e7b3b4c347f97301b6ab9966c64be34e5bdd6a7be4fe9ae0042c72f78e41",
+      "lines": [
+        [
+          87,
+          249
+        ],
+        [
+          334,
+          494
+        ],
+        [
+          580,
+          783
+        ]
+      ]
+    },
+    "after": {
+      "rel": "alignment/6_11.png",
+      "hash": "f3144084ad29845b15d81ade10775f2c1787aa32c441a78edae61331f768c4be",
+      "lines": [
+        [
+          87,
+          248
+        ],
+        [
+          328,
+          495
+        ],
+        [
+          580,
+          781
+        ]
+      ]
+    },
+    "lineNumber": 2,
+    "shiftToMatchCrossbar": [
+      5,
+      5
+    ],
+    "bottomDifference": 1,
+    "bottomDifferenceIfShifted": [
+      6,
+      6
+    ]
+  },
+  {
+    "name": "8_13",
+    "before": {
+      "rel": "posters/8_13.png",
+      "hash": "7b7ce652d935e8bd7039a614642707d158d6fe47db0de2730d25efbf8f0ee05a",
+      "lines": [
+        [
+          86,
+          249
+        ],
+        [
+          332,
+          537
+        ],
+        [
+          577,
+          787
+        ],
+        [
+          822,
+          984
+        ]
+      ]
+    },
+    "after": {
+      "rel": "alignment/8_13.png",
+      "hash": "2c4fb077c37f07cbdcdf35d80268af2615abe5c7ea37153817cb47b9d92c7657",
+      "lines": [
+        [
+          82,
+          249
+        ],
+        [
+          332,
+          535
+        ],
+        [
+          577,
+          785
+        ],
+        [
+          821,
+          981
+        ]
+      ]
+    },
+    "lineNumber": 1,
+    "shiftToMatchCrossbar": [
+      5,
+      4
+    ],
+    "bottomDifference": 0,
+    "bottomDifferenceIfShifted": [
+      5,
+      4
+    ]
+  }
+]

@@ -1,0 +1,216 @@
+{
+  "script": "3c47d2429a0b7274e1bf28f0f112968e264cd6f18dee7a61f241deb7ca9bd149",
+  "browser": "160.0.8195.19",
+  "reports": [
+    {
+      "id": "market",
+      "width": 1280,
+      "normal": {
+        "broken": false,
+        "text": "내일은 무슨 소리가 날까요?",
+        "lines": [
+          "내일은",
+          "무슨 소리가 날까요?"
+        ],
+        "wraps": true,
+        "left": 262.265625,
+        "right": 616.53125
+      },
+      "fault": {
+        "broken": true,
+        "text": "내일은 무슨 소리가 날까요?",
+        "lines": [
+          "내일은 무슨",
+          "소리가 날까요?"
+        ],
+        "wraps": true,
+        "left": 356.25,
+        "right": 858.703125
+      },
+      "repair": {
+        "broken": false,
+        "text": "내일은 무슨 소리가 날까요?",
+        "lines": [
+          "내일은",
+          "무슨 소리가 날까요?"
+        ],
+        "wraps": true,
+        "left": 262.265625,
+        "right": 616.53125
+      }
+    },
+    {
+      "id": "market",
+      "width": 1920,
+      "normal": {
+        "broken": false,
+        "text": "내일은 무슨 소리가 날까요?",
+        "lines": [
+          "내일은",
+          "무슨 소리가 날까요?"
+        ],
+        "wraps": true,
+        "left": 393.40625,
+        "right": 924.796875
+      },
+      "fault": {
+        "broken": true,
+        "text": "내일은 무슨 소리가 날까요?",
+        "lines": [
+          "내일은 무슨",
+          "소리가 날까요?"
+        ],
+        "wraps": true,
+        "left": 534.359375,
+        "right": 1288.0625
+      },
+      "repair": {
+        "broken": false,
+        "text": "내일은 무슨 소리가 날까요?",
+        "lines": [
+          "내일은",
+          "무슨 소리가 날까요?"
+        ],
+        "wraps": true,
+        "left": 393.40625,
+        "right": 924.796875
+      }
+    },
+    {
+      "id": "other",
+      "width": 1280,
+      "normal": {
+        "broken": false,
+        "text": "올해는 어떤 계절이 올까요?",
+        "lines": [
+          "올해는",
+          "어떤 계절이 올까요?"
+        ],
+        "wraps": true,
+        "left": 262.265625,
+        "right": 616.53125
+      },
+      "fault": {
+        "broken": true,
+        "text": "올해는 어떤 계절이 올까요?",
+        "lines": [
+          "올해는 어떤",
+          "계절이 올까요?"
+        ],
+        "wraps": true,
+        "left": 356.25,
+        "right": 858.703125
+      },
+      "repair": {
+        "broken": false,
+        "text": "올해는 어떤 계절이 올까요?",
+        "lines": [
+          "올해는",
+          "어떤 계절이 올까요?"
+        ],
+        "wraps": true,
+        "left": 262.265625,
+        "right": 616.53125
+      }
+    },
+    {
+      "id": "other",
+      "width": 1920,
+      "normal": {
+        "broken": false,
+        "text": "올해는 어떤 계절이 올까요?",
+        "lines": [
+          "올해는",
+          "어떤 계절이 올까요?"
+        ],
+        "wraps": true,
+        "left": 393.40625,
+        "right": 924.796875
+      },
+      "fault": {
+        "broken": true,
+        "text": "올해는 어떤 계절이 올까요?",
+        "lines": [
+          "올해는 어떤",
+          "계절이 올까요?"
+        ],
+        "wraps": true,
+        "left": 534.359375,
+        "right": 1288.0625
+      },
+      "repair": {
+        "broken": false,
+        "text": "올해는 어떤 계절이 올까요?",
+        "lines": [
+          "올해는",
+          "어떤 계절이 올까요?"
+        ],
+        "wraps": true,
+        "left": 393.40625,
+        "right": 924.796875
+      }
+    },
+    {
+      "id": "break",
+      "width": 1280,
+      "normal": {
+        "broken": false,
+        "text": "내일은 어떤계절이 올까요?",
+        "lines": [
+          "내일은 어떤",
+          "계절이 올까요?"
+        ],
+        "wraps": false,
+        "left": 692.390625,
+        "right": 858.703125
+      }
+    },
+    {
+      "id": "break",
+      "width": 1920,
+      "normal": {
+        "broken": false,
+        "text": "내일은 어떤계절이 올까요?",
+        "lines": [
+          "내일은 어떤",
+          "계절이 올까요?"
+        ],
+        "wraps": false,
+        "left": 1038.59375,
+        "right": 1288.0625
+      }
+    },
+    {
+      "id": "long",
+      "width": 1280,
+      "normal": {
+        "broken": true,
+        "text": "내일은 해가 뜨기 직전의 바닷가에 갈까요?",
+        "lines": [
+          "내일은",
+          "해가 뜨기 직전의",
+          "바닷가에 갈까요?"
+        ],
+        "wraps": true,
+        "left": 314.671875,
+        "right": 952.6875
+      }
+    },
+    {
+      "id": "long",
+      "width": 1920,
+      "normal": {
+        "broken": true,
+        "text": "내일은 해가 뜨기 직전의 바닷가에 갈까요?",
+        "lines": [
+          "내일은",
+          "해가 뜨기 직전의",
+          "바닷가에 갈까요?"
+        ],
+        "wraps": true,
+        "left": 472,
+        "right": 1429.015625
+      }
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "format": "stage-design-review-v1",
+  "source": {
+    "path": "research/devday-stage-20261217/new/slides.md",
+    "sha256": "8ea0140da99de80dd9c47aa2bfb4f91b544c0a1b01c1f0d09d3c4f96e492c0b7"
+  },
+  "design": {
+    "path": "DESIGN.md",
+    "sha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "inputs": {
+    "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+    "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+    "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+    "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+    "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+    "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+    "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+    "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "research/devday-stage-20261217/new/ou.config.json": "85a3aa18fa910f6efefe489ea40929343de44eb7e6ae665a8ae9241feda34172",
+    "research/devday-stage-20261217/new/slides.md": "8ea0140da99de80dd9c47aa2bfb4f91b544c0a1b01c1f0d09d3c4f96e492c0b7",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+    "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+    "examples/devday-markdown/2026/build.cjs": "d4423df5fcff49a1e9a4c6a6bf85f9a145abcbc25afb3d44e4b5169046af253a",
+    "examples/devday-markdown/2026/drawing.cjs": "23ae1966790fa93b60ba562d12154fe86e48750feaa2dab989351113a056cbea",
+    "examples/devday-markdown/2026/faces.cjs": "ecf117c6d1b5eb0891a5d3a4d5f8314e71635a5df6739f2726a56335f009d48e",
+    "examples/devday-markdown/2026/latin.css": "c62e54f165240685a8cbf54e51f9427e36b70812f704955194e2b68659d77ad4",
+    "examples/devday-markdown/2026/motion.js": "341373457c36b7c356438038c3e725d478554a96642255d3f4be915cd62e0c50",
+    "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+    "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+    "examples/devday-markdown/color-roles.cjs": "ab503c9b6d2f1419264dc1d8d8a43809e4c489e9f462a3ad1b26a4c99793a361",
+    "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+    "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+    "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+    "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+    "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+    "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+    "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+    "examples/devday-markdown/xconverter/branches.cjs": "6729cd22b19801ddb7d41f1b1947912271ca60c741198a6eb8fb55ff93feafe2",
+    "examples/devday-markdown/xconverter/build.cjs": "94dfe72df8577d28d7d95b60257d73e86adf7c35db05a36e72f1b9177a84a964",
+    "examples/devday-markdown/xconverter/devday.json": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+    "examples/devday-markdown/xconverter/guide.css": "6a27ddf1cedb253d1ea24157ba218cbc21705ea685dce3e93bace083f047bb65",
+    "examples/devday-markdown/xconverter/guide.js": "e9408490540e40066866e33626a8717139dfafd5174ddb3acf75e8f93bcd534d",
+    "examples/devday-markdown/xconverter/ou.config.json": "fb6d2c83c40873628d94584e9f3909fb5c945d52484b47a2696854fe4e941a02",
+    "examples/devday-markdown/xconverter/roles.json": "32e2128ae45fa65025b342e7c0df08e218fbcc73b5aef1164ad0d17f3aaf132c",
+    "research/devday-graphics-20261215/silk.excalidraw": "41eebc783b5afd3407ed1075c589e9a847b205c326b8669c985b03a07d943afa",
+    "scripts/design-qa.cjs": "ecc5bd045be20fce632c84eb39490c4ff4ad963fe4ed25466b4c5c83f5cc8cfd",
+    "tools/design-qa/browser.cjs": "af0d0206ec1a0f399a387705b73e877029f09ab723f333ad29cb2ab67f4911e3",
+    "tools/design-qa/cli.cjs": "6601107e26c05699bcbc06cfd11984badc788f8b2cb47d77a6f3b632f927d7fd",
+    "tools/design-qa/graphics.cjs": "a09bf46c33f2d1433a501ba52cd20eb4f197f48c038c837aeac96a11a17d6001",
+    "tools/design-qa/ink.cjs": "6ed6132ccfe4381dd1c099d7cc3680bfe3e8dd44792848f7ea4c58666b36a1f1",
+    "tools/design-qa/integrity.cjs": "31130ec6b704554d88c3fbdd1c87277197dab76554225d6e1a72c3b3e96e261c",
+    "tools/design-qa/motion.cjs": "f11c63a065128a48178d4e7dff6832ba5c8658da0dc5464f7ecc3b7cea1b247a",
+    "tools/design-qa/observe.cjs": "6081b02ef80c8b0c72af9fa8ff3f08df194f2f1ab1ee9c9bab9b4b81ee98cda7",
+    "tools/design-qa/package-lock.json": "1accdadabbfa9f8805fd565818ba98a0925b5093e2ab829cd861d8152d2c3265",
+    "tools/design-qa/package.json": "43a1083c5fa1a2fce2adf698d4c58d758ed57744ffaa4c4cfff25bb4fd91dbbf",
+    "tools/design-qa/profile.cjs": "675c774373422424541fa61325ff575b3250de0e853c36cab298fe1f81f3163a",
+    "tools/design-qa/registry.cjs": "821d1a01402907829c99dd32b020ed3caef3ae98d6c0d77b7b1d480866f27794",
+    "tools/design-qa/report.cjs": "dc3b07b1c0ff665852f54018a3275baf3280c7935db8d46e7efa33f80e0c1b8c",
+    "tools/design-qa/report.css": "5410f45ea6fce8a08d7937d7466a6e386773c5df1c88ff7181cc06421519e681",
+    "tools/design-qa/rules.cjs": "9759f4842d5d4f44382749d75f72b2691fe00f5be5e12972f064d78dd3265bc9",
+    "tools/design-qa/source.cjs": "313cece29bcb1bb3b026052afa12b5d8969805408ee2ccc587267764fd019b68",
+    "examples/devday-markdown/2026/presenter/build.cjs": "53343b8024c6a650a5e96f41b64f6332889323898c63a7ba16f6be93a3f64cf3",
+    "examples/devday-markdown/2026/presenter/presenter.js": "b0bdd962ae3c34196290fda58014efdbf206be36a64c45f77c42dad63fd9818f",
+    "examples/devday-markdown/2026/presenter/presenter.css": "d4ab267b3db96f319ae77e10feb557ec802bb19f2820c713e3a1bf9866edd3ea",
+    "examples/devday-markdown/2026/presenter/stage/build.cjs": "39f0b62b523eeb4e7009386ecb8963b6ff8b02edd9526e26fec11754494ea1c8",
+    "examples/devday-markdown/2026/presenter/stage/direction.js": "8c165493e86048c863697f54dfc40b1cdbbab7c33307f236c2abd386b27317a3",
+    "examples/devday-markdown/2026/presenter/stage/layout.css": "00d3ea9976ccfcd24ff5a75d3c21ed612e4d94db14bdf33395b7d851e2aeefb0",
+    "research/devday-stage-20261217/new/devday.json": "1bbf6cb226418ba0ca9eaaf216b12b4bdfdc1ab650fe6571b06ae06b89e32196",
+    "research/devday-stage-20261217/new/talk.json": "4b8965cfa11f0ead58cd89fbe26f35b4c8db2b4cd5091dfb2c60417316a1b2c1",
+    "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "scope": [
+    {
+      "slides": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "capture": {
+    "designSha256": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae",
+    "manifest": {
+      "path": "research/devday-stage-20261217/review/new-06/manifest.json",
+      "sha256": "58262ba8c6a4f527258ba9a6aa66401d514640286664d561a95a6b6d0d22f86e"
+    },
+    "inputs": {
+      "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+      "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+      "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+      "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+      "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+      "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+      "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+      "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+      "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+      "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+      "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+      "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+      "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+      "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+      "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+      "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+      "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+      "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+      "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+      "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+      "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+      "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+      "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+      "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+      "research/devday-stage-20261217/new/ou.config.json": "85a3aa18fa910f6efefe489ea40929343de44eb7e6ae665a8ae9241feda34172",
+      "research/devday-stage-20261217/new/slides.md": "8ea0140da99de80dd9c47aa2bfb4f91b544c0a1b01c1f0d09d3c4f96e492c0b7",
+      "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+      "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+      "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+      "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+      "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+      "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+      "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+      "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+      "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+      "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+      "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+      "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+      "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+      "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+      "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+      "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+      "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+      "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+      "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+      "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+      "examples/devday-markdown/2026/build.cjs": "d4423df5fcff49a1e9a4c6a6bf85f9a145abcbc25afb3d44e4b5169046af253a",
+      "examples/devday-markdown/2026/drawing.cjs": "23ae1966790fa93b60ba562d12154fe86e48750feaa2dab989351113a056cbea",
+      "examples/devday-markdown/2026/faces.cjs": "ecf117c6d1b5eb0891a5d3a4d5f8314e71635a5df6739f2726a56335f009d48e",
+      "examples/devday-markdown/2026/latin.css": "c62e54f165240685a8cbf54e51f9427e36b70812f704955194e2b68659d77ad4",
+      "examples/devday-markdown/2026/motion.js": "341373457c36b7c356438038c3e725d478554a96642255d3f4be915cd62e0c50",
+      "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+      "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+      "examples/devday-markdown/color-roles.cjs": "ab503c9b6d2f1419264dc1d8d8a43809e4c489e9f462a3ad1b26a4c99793a361",
+      "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+      "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+      "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+      "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+      "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+      "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+      "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+      "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+      "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+      "examples/devday-markdown/xconverter/branches.cjs": "6729cd22b19801ddb7d41f1b1947912271ca60c741198a6eb8fb55ff93feafe2",
+      "examples/devday-markdown/xconverter/build.cjs": "94dfe72df8577d28d7d95b60257d73e86adf7c35db05a36e72f1b9177a84a964",
+      "examples/devday-markdown/xconverter/devday.json": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+      "examples/devday-markdown/xconverter/guide.css": "6a27ddf1cedb253d1ea24157ba218cbc21705ea685dce3e93bace083f047bb65",
+      "examples/devday-markdown/xconverter/guide.js": "e9408490540e40066866e33626a8717139dfafd5174ddb3acf75e8f93bcd534d",
+      "examples/devday-markdown/xconverter/ou.config.json": "fb6d2c83c40873628d94584e9f3909fb5c945d52484b47a2696854fe4e941a02",
+      "examples/devday-markdown/xconverter/roles.json": "32e2128ae45fa65025b342e7c0df08e218fbcc73b5aef1164ad0d17f3aaf132c",
+      "research/devday-graphics-20261215/silk.excalidraw": "41eebc783b5afd3407ed1075c589e9a847b205c326b8669c985b03a07d943afa",
+      "scripts/design-qa.cjs": "ecc5bd045be20fce632c84eb39490c4ff4ad963fe4ed25466b4c5c83f5cc8cfd",
+      "tools/design-qa/browser.cjs": "af0d0206ec1a0f399a387705b73e877029f09ab723f333ad29cb2ab67f4911e3",
+      "tools/design-qa/cli.cjs": "6601107e26c05699bcbc06cfd11984badc788f8b2cb47d77a6f3b632f927d7fd",
+      "tools/design-qa/graphics.cjs": "a09bf46c33f2d1433a501ba52cd20eb4f197f48c038c837aeac96a11a17d6001",
+      "tools/design-qa/ink.cjs": "6ed6132ccfe4381dd1c099d7cc3680bfe3e8dd44792848f7ea4c58666b36a1f1",
+      "tools/design-qa/integrity.cjs": "31130ec6b704554d88c3fbdd1c87277197dab76554225d6e1a72c3b3e96e261c",
+      "tools/design-qa/motion.cjs": "f11c63a065128a48178d4e7dff6832ba5c8658da0dc5464f7ecc3b7cea1b247a",
+      "tools/design-qa/observe.cjs": "6081b02ef80c8b0c72af9fa8ff3f08df194f2f1ab1ee9c9bab9b4b81ee98cda7",
+      "tools/design-qa/package-lock.json": "1accdadabbfa9f8805fd565818ba98a0925b5093e2ab829cd861d8152d2c3265",
+      "tools/design-qa/package.json": "43a1083c5fa1a2fce2adf698d4c58d758ed57744ffaa4c4cfff25bb4fd91dbbf",
+      "tools/design-qa/profile.cjs": "675c774373422424541fa61325ff575b3250de0e853c36cab298fe1f81f3163a",
+      "tools/design-qa/registry.cjs": "821d1a01402907829c99dd32b020ed3caef3ae98d6c0d77b7b1d480866f27794",
+      "tools/design-qa/report.cjs": "dc3b07b1c0ff665852f54018a3275baf3280c7935db8d46e7efa33f80e0c1b8c",
+      "tools/design-qa/report.css": "5410f45ea6fce8a08d7937d7466a6e386773c5df1c88ff7181cc06421519e681",
+      "tools/design-qa/rules.cjs": "9759f4842d5d4f44382749d75f72b2691fe00f5be5e12972f064d78dd3265bc9",
+      "tools/design-qa/source.cjs": "313cece29bcb1bb3b026052afa12b5d8969805408ee2ccc587267764fd019b68",
+      "examples/devday-markdown/2026/presenter/build.cjs": "53343b8024c6a650a5e96f41b64f6332889323898c63a7ba16f6be93a3f64cf3",
+      "examples/devday-markdown/2026/presenter/presenter.js": "b0bdd962ae3c34196290fda58014efdbf206be36a64c45f77c42dad63fd9818f",
+      "examples/devday-markdown/2026/presenter/presenter.css": "d4ab267b3db96f319ae77e10feb557ec802bb19f2820c713e3a1bf9866edd3ea",
+      "examples/devday-markdown/2026/presenter/stage/build.cjs": "39f0b62b523eeb4e7009386ecb8963b6ff8b02edd9526e26fec11754494ea1c8",
+      "examples/devday-markdown/2026/presenter/stage/direction.js": "8c165493e86048c863697f54dfc40b1cdbbab7c33307f236c2abd386b27317a3",
+      "examples/devday-markdown/2026/presenter/stage/layout.css": "00d3ea9976ccfcd24ff5a75d3c21ed612e4d94db14bdf33395b7d851e2aeefb0",
+      "research/devday-stage-20261217/new/devday.json": "1bbf6cb226418ba0ca9eaaf216b12b4bdfdc1ab650fe6571b06ae06b89e32196",
+      "research/devday-stage-20261217/new/talk.json": "4b8965cfa11f0ead58cd89fbe26f35b4c8db2b4cd5091dfb2c60417316a1b2c1",
+      "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+    },
+    "evidence": [
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-1.png",
+        "sha256": "9b39c0340199f85309fd892585c4e1bc255c8c77da3c32d0493ec335c0e5748d",
+        "slides": [
+          1
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-2.png",
+        "sha256": "37eeccbd120d9ff61b3773e223a42dd5baa7228e17b2b3cd062b46227d365f08",
+        "slides": [
+          2
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-3.png",
+        "sha256": "6273271273be77a974c50a02a77d98ab104bb9ebf6a1fdaf9a964684dc9a8d36",
+        "slides": [
+          3
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-4.png",
+        "sha256": "b4aadd34e561d11fc12932139b593e4f25b0a16a9d14f101fd4c211b17690761",
+        "slides": [
+          4
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-5.png",
+        "sha256": "c4b2dcc46f501d30f1b14b1ed667e1ba2e05987aee85be04ba8cd29629fb24b4",
+        "slides": [
+          5
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-6.png",
+        "sha256": "63f4486722dba801830fe37272a772da2598c802d422e1d773bd9d89bf3ca967",
+        "slides": [
+          6
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-7.png",
+        "sha256": "5b6e9f57ad9b443d9b311f6475a3326a46bda05222bbe2fb40b4e33c432202c4",
+        "slides": [
+          7
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-8.png",
+        "sha256": "72ff7d8d13e0baf78a92af93eedc8910737c73cb3444fe8dca70601e67a528b5",
+        "slides": [
+          8
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-9.png",
+        "sha256": "541a608e9c6892d214e4f866decca688ed9625ecc0ed81c184a03a7a5325af98",
+        "slides": [
+          9
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-10.png",
+        "sha256": "cf332e1942089352223c61567d48ac6602ba505cdf20ebb35ccbc95bb8c0a71c",
+        "slides": [
+          10
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-11.png",
+        "sha256": "479f50bed518575f72596ff212ebf2e7fd6c9bdf775fa715c0c59ddd377c689d",
+        "slides": [
+          11
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-12.png",
+        "sha256": "d6c21e4fe1d571ed964188d08d1e0a327b3ee4474d18d52e0e2b8c92c11cff1f",
+        "slides": [
+          12
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-13.png",
+        "sha256": "65048b2b4f563a95b6e1e86735bb350ac9404fc15ce3c7733db214ea5dca7933",
+        "slides": [
+          13
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-14.png",
+        "sha256": "49f64255a0ac3be8c2ac4a90b7979c14a63db1b19c495874971c8dc600ee1b9b",
+        "slides": [
+          14
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-15.png",
+        "sha256": "3c3fa5bc285a1213b53b5a67ece70fbbdb0b452fcd3c864fb1a5c2236441dab9",
+        "slides": [
+          15
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-16.png",
+        "sha256": "bdef702e9492080c8106c2ef69764db586971209df67a4a221f3c7e341918efc",
+        "slides": [
+          16
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-17.png",
+        "sha256": "e2dd727afb57f53a020da5a4e43fbe9a7026292d31fec9ceedcbfc453cd20d40",
+        "slides": [
+          17
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-18.png",
+        "sha256": "0a87c8942323a1eb48e7cd8cd92e95c714aa18652940f6ba0bee45404849ae38",
+        "slides": [
+          18
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-19.png",
+        "sha256": "1c97fa75d7e8e581122d1272cd89e6a9c3a2412cb04b344f673cb74151c5e22e",
+        "slides": [
+          19
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      },
+      {
+        "path": "research/devday-stage-20261217/review/new-06/stage-1280-20.png",
+        "sha256": "738887fc6eac54297bbf0af36661cca72fc0b38c8ebacc8aa4262d721bc38474",
+        "slides": [
+          20
+        ],
+        "mode": "presentation-stage-only",
+        "viewport": {
+          "width": 1280,
+          "height": 720,
+          "devicePixelRatio": 1
+        }
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "slide": 1,
+      "status": "approved",
+      "reason": "왼쪽 위 ‘시장의’가 먼저 보인다. 영상에서 ‘아침을’은 오른쪽, ‘소리로’는 왼쪽, ‘남기다’는 오른쪽 아래에서 차례로 채워진다. 2.5초의 완성 화면에도 각 어절이 별도 높이를 차지해 넓은 가운데를 건너며 위에서 아래로 읽을 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-1.png"
+      ]
+    },
+    {
+      "slide": 2,
+      "status": "approved",
+      "reason": "표지 오른쪽 아래에서 중앙의 파란 ‘딸랑.’으로 시선이 돌아온다. 마침표 뒤 흰 ‘들리나요?’가 같은 줄에서 이어진다. 모서리의 표정들이 비운 공간에 짧은 소리와 질문이 한 번에 들어오고 마지막 장에서도 이 구도를 알아볼 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-2.png"
+      ]
+    },
+    {
+      "slide": 3,
+      "status": "approved",
+      "reason": "파란 ‘첫 두부가 나왔다는 뜻이에요.’가 먼저 읽힌다. 바로 위 흰 행에 셔터를 올리고 종을 두 번 치는 행동이 있어 소리와 의미를 함께 이해할 수 있다. 위의 ‘매일 아침 일곱 시’와 아래의 가상 인터뷰 표기가 새봄시장 두부 가게 주인의 말을 감싼다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-3.png"
+      ]
+    },
+    {
+      "slide": 4,
+      "status": "approved",
+      "reason": "파란 ‘그 소리를 낸 사람의 말’에서 흰 조사와 ‘붙입니다.’까지 긴 둘째 줄을 따라간다. 양끝 여백이 남고 바로 윗줄 ‘소리를 녹음한 자리에’에서 어디에 붙이는지 확인할 수 있다. 작은 회색 지도 이름보다 두 행의 설명이 먼저 읽힌다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-4.png"
+      ]
+    },
+    {
+      "slide": 5,
+      "status": "approved",
+      "reason": "크게 붙여 쓴 ‘40건’에 눈이 멈춘다. 아래 같은 축에서 한 달이라는 기간, 녹음이라는 대상, 새봄시장의 가상 수집 일지를 확인한다. 주변을 비워 전체 건수가 다음 두 장의 기준으로 남는다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-5.png"
+      ]
+    },
+    {
+      "slide": 6,
+      "status": "approved",
+      "reason": "초록 막대 위의 18건에서 아래 ‘가게 안’으로 내려간 뒤 골목 14건, 시장 입구 8건을 읽었다. 세 막대가 0건에서 출발하고 수치마다 단위가 있어 합계 40건을 확인하기 쉽다. 왼쪽 질문 아래에 가상 수집 일지의 장소별 집계임이 보인다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-6.png"
+      ]
+    },
+    {
+      "slide": 7,
+      "status": "approved",
+      "reason": "가로 막대의 긴 파란 부분에서 ‘75% 설명 있음’을 읽고 초록 구간이 시작되는 곳에서 ‘25% 설명 없음’을 짚었다. 수치와 설명이 각각 구간 왼쪽 끝에 맞는다. 제목 바로 아래 가상 수집 일지의 녹음 40건이 두 비율의 공통 기준을 정한다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-7.png"
+      ]
+    },
+    {
+      "slide": 8,
+      "status": "approved",
+      "reason": "가운데 큰 제목의 ‘종소리 한 건’이 먼저 보여 전체 집계에서 한 사례로 넘어간다. 아래 보라 1과 녹음, 주황 2와 위치, 파랑 3과 이야기가 세로로 짝을 이룬다. 좌우 간격이 넓고 순서가 일정해 뒤의 관계도와 산책 순서에서 같은 대상을 찾기 쉽다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-8.png"
+      ]
+    },
+    {
+      "slide": 9,
+      "status": "approved",
+      "reason": "45.8초에는 녹음 파일의 ‘미기록’ 두 칸이 보이고 46.3초에는 초록색 ‘소리 지도’ 열로 눈이 간다. 같은 높이의 ‘종 두 번’을 기준으로 아래 두 행을 가로질러 장소는 동문 옆, 의미는 첫 두부 완성으로 읽는다. 제목 밑의 새봄시장 두부 가게 예시가 표 전체에 적용된다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-9.png"
+      ]
+    },
+    {
+      "slide": 10,
+      "status": "approved",
+      "reason": "첫 행의 굵은 ‘녹음한 사람’ 옆에서 일곱 시와 종 두 번을 확인한다. 다음 행 ‘가게 주인’ 옆에는 첫 두부가 나왔음을 손님에게 알리는 말이 붙는다. 화자마다 두 줄짜리 발화의 중앙이 맞고 행 사이에 여백이 충분해 들은 사실과 주인의 설명이 나뉜다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-10.png"
+      ]
+    },
+    {
+      "slide": 11,
+      "status": "approved",
+      "reason": "완성 화면에서 파란 이중 원 아래 ‘가게 노트’와 ‘첫 두부 완성’이 먼저 잡힌다. 영상 62초에는 소리 파일과 지도 핀이 녹음 위치로, 66초에는 소리 파일과 가게 노트가 녹음 번호로, 70초에는 지도 핀과 가게 노트가 가게 이름으로 이어진다. 세 설명이 각 호 바깥에 붙어 양끝의 점을 따라가며 관계를 확인할 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-11.png"
+      ]
+    },
+    {
+      "slide": 12,
+      "status": "approved",
+      "reason": "파란 ‘어떻게 찾을까요?’가 중앙을 차지하고 바로 위 흰 줄에서 찾을 대상이 종을 울린 가게임을 확인한다. 위의 ‘지도를 처음 여는 사람’과 아래의 ‘가상 청취자 질문’이 발화자를 정해 준다. 기록 사이의 관계에서 지도를 쓸 사람의 행동으로 관심이 옮겨 간다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-12.png"
+      ]
+    },
+    {
+      "slide": 13,
+      "status": "approved",
+      "reason": "주황색 2와 ‘찾기’가 먼저 보인다. 77.5초에는 두 화살표가 번호 원을 1에서 2로, 2에서 3으로 잇고 각 동사 아래에 종 두 번, 동문 옆 핀, 가게 이야기가 붙는다. 8장의 색 순서로 듣기, 찾기, 읽기를 따라갈 수 있고 위쪽의 가상 산책 코스 설명은 출발점을 동문으로 명시한다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-13.png"
+      ]
+    },
+    {
+      "slide": 14,
+      "status": "approved",
+      "reason": "오른쪽 이중 원 위의 48초가 먼저 보인다. 점 위 숫자와 아래 주차를 맞추면 1주 90초, 2주 72초, 3주 78초, 4주 48초로 중간에 늘어난 구간도 읽힌다. 제목 아래 ‘가상 산책 기록 · 매주 새 참가자 5명의 중앙값’이 한 줄에 들어가 4주 값의 대상과 집계 방식을 확인할 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-14.png"
+      ]
+    },
+    {
+      "slide": 15,
+      "status": "approved",
+      "reason": "89초에 왼쪽 제목의 ‘한 참가자’를 먼저 읽고 89.5초에는 초록색으로 채워진 핀 찾기 28초에 시선이 닿는다. 같은 축의 듣기 8초와 이야기 읽기 12초를 더하면 동문에서 보낸 48초가 된다. 가상 기록의 대상이 제목 한 행을 차지해 앞 장의 중앙값과 한 사람의 합계를 구별할 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-15.png"
+      ]
+    },
+    {
+      "slide": 16,
+      "status": "approved",
+      "reason": "98.5초에 가운데 있던 ‘왜 핀을 두 번 눌렀을까?’가 100초에는 오른쪽 노트 첫 줄에 있다. 그 아래에서 가게 이름이 안 보여 맞은편을 먼저 누르고 두 번째에 두부 가게를 찾은 순서가 읽힌다. 초록색 [산책 기록](walk.md)은 답 아래에 정렬되고 왼쪽의 가상 산책 노트 설명과 28초가 이 발화를 앞 장의 핀 찾기에 연결한다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-16.png"
+      ]
+    },
+    {
+      "slide": 17,
+      "status": "approved",
+      "reason": "오른쪽의 주황색 ‘두부 가게’가 먼저 보인다. 같은 높이에 놓인 두 ‘동문 옆’을 대조하면 다음 산책에서 붙여 볼 이름만 눈에 남는다. 열 사이에 간격이 넓고 제목 아래 가상 지도와 시험 시점이 명시돼 지금의 표기와 제안을 구별할 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-17.png"
+      ]
+    },
+    {
+      "slide": 18,
+      "status": "approved",
+      "reason": "파란 마지막 줄 ‘길을 건너지 않았을 거예요.’가 먼저 읽힌다. 바로 위에 ‘핀 옆에 가게 이름이 보였다면’이 같은 크기로 있고 첫 줄은 맞은편 가게를 먼저 누른 경험을 전한다. 아래 가상 산책 기록의 화자 표시까지 한데 묶여 마지막 주 참가자의 가정으로 읽힌다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-18.png"
+      ]
+    },
+    {
+      "slide": 19,
+      "status": "approved",
+      "reason": "119초부터 가운데 파란 ‘누구에게 보내는 신호인지’가 먼저 보인다. 위에는 ‘내일 아침 시장에 간다면’과 ‘늘 듣던 소리 하나를 골라’가 있고 바로 밑에 ‘물어보세요.’가 앞줄과 같은 크기와 행간으로 놓여 요청이 완성된다. 124초에 ‘내일 아침’이 다음 질문의 ‘내일은’으로 이어진다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-19.png"
+      ]
+    },
+    {
+      "slide": 20,
+      "status": "approved",
+      "reason": "124초에 먼저 눈에 들어온 파란 ‘무슨 소리’에서 흰 조사와 ‘날까요?’까지 한 줄로 읽힌다. 직전 판에서 ‘무슨’과 ‘소리’ 사이에 필요했던 오른쪽 위에서 왼쪽 아래로의 시선 이동이 사라졌다. 짧은 ‘내일은’이 윗줄 중앙에 남고 아랫줄 양끝과 표정 사이에도 여백이 충분해 2장의 질문을 떠올리며 마칠 수 있다.",
+      "reviewer": "stage-flow",
+      "reviewedAt": "2026-12-17",
+      "mode": "presentation-stage-only",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "evidence": [
+        "research/devday-stage-20261217/review/new-06/stage-1280-20.png"
+      ]
+    }
+  ],
+  "recordAuthor": "root",
+  "reviewSource": {
+    "path": "research/devday-stage-20261217/review/new-06/composition.json",
+    "sha256": "4aec881bb8f9eb737e0fc89869807619d1c2e008000f491a2730106aad689e85"
+  }
+}

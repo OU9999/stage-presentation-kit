@@ -1,0 +1,126 @@
+[
+  {
+    "id": "present-1280",
+    "format": "llm-wiki-keynote-result-v1",
+    "mode": "current",
+    "status": "pass",
+    "visualApproval": false,
+    "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+    "summary": {
+      "checks": 2314,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "contract": {
+      "path": "talks/llm-wiki/qa/keynote-current.json",
+      "sha256": "9f2d8f316cad6d240948581bc0545605b70795469bd5e75f79110ab9cf28329b",
+      "coverage": {
+        "path": "talks/llm-wiki/qa/keynote-coverage.json",
+        "sha256": "2fb45ec138b5932e6cc5d34475847405b8616006003cf8cf23cf68ced92fbf17"
+      }
+    },
+    "evidence": {
+      "manifest": {
+        "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/present-1280/manifest.json",
+        "sha256": "cd2e6e8f3a0f16e7b438f13bf732cac5dc38375ba52450bfec647e05e42b8e85"
+      },
+      "svgMetrics": {
+        "path": "output/devday-studio-20261201/release3/present-1280/svg-metrics.json",
+        "sha256": "327909e2e76af8f950aa036a06cde0ca4360740f9a136cd2879b35b2c6d50158"
+      }
+    }
+  },
+  {
+    "id": "present-1920",
+    "format": "llm-wiki-keynote-result-v1",
+    "mode": "current",
+    "status": "pass",
+    "visualApproval": false,
+    "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+    "summary": {
+      "checks": 2314,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "contract": {
+      "path": "talks/llm-wiki/qa/keynote-current.json",
+      "sha256": "9f2d8f316cad6d240948581bc0545605b70795469bd5e75f79110ab9cf28329b",
+      "coverage": {
+        "path": "talks/llm-wiki/qa/keynote-coverage.json",
+        "sha256": "2fb45ec138b5932e6cc5d34475847405b8616006003cf8cf23cf68ced92fbf17"
+      }
+    },
+    "evidence": {
+      "manifest": {
+        "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/present-1920/manifest.json",
+        "sha256": "4b54838905f986ad31cd322c414862e44058dd28e56c6c95e87ff3c615ad5dbb"
+      },
+      "svgMetrics": {
+        "path": "output/devday-studio-20261201/release3/present-1920/svg-metrics.json",
+        "sha256": "3be9b23061efd9f55312a026bc1a75c349860799ed1fcd0e2a05bee0cfce7a13"
+      }
+    }
+  },
+  {
+    "id": "read-1440",
+    "format": "llm-wiki-keynote-result-v1",
+    "mode": "current",
+    "status": "pass",
+    "visualApproval": false,
+    "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+    "summary": {
+      "checks": 2150,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "contract": {
+      "path": "talks/llm-wiki/qa/keynote-current.json",
+      "sha256": "9f2d8f316cad6d240948581bc0545605b70795469bd5e75f79110ab9cf28329b",
+      "coverage": {
+        "path": "talks/llm-wiki/qa/keynote-coverage.json",
+        "sha256": "2fb45ec138b5932e6cc5d34475847405b8616006003cf8cf23cf68ced92fbf17"
+      }
+    },
+    "evidence": {
+      "manifest": {
+        "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/read-1440/manifest.json",
+        "sha256": "fe331b27f6488bc0318f26fde3a00aeea2a498758944ad2e3653f81ed0a7d924"
+      },
+      "readingMetrics": {
+        "path": "output/devday-studio-20261201/release3/read-1440/reading-metrics.json",
+        "sha256": "617bf94da67f211fd4386860b2f6c8bfef87f702f76f33e266c2f3332fc90cfe"
+      }
+    }
+  },
+  {
+    "id": "read-390",
+    "format": "llm-wiki-keynote-result-v1",
+    "mode": "current",
+    "status": "pass",
+    "visualApproval": false,
+    "revision": "4d4ade76b7d83c0ac938bdb34f81425cb5db8b74d37d2f934790cd0fceb19c2e",
+    "summary": {
+      "checks": 2152,
+      "invalid": 0,
+      "regressions": 0
+    },
+    "contract": {
+      "path": "talks/llm-wiki/qa/keynote-current.json",
+      "sha256": "9f2d8f316cad6d240948581bc0545605b70795469bd5e75f79110ab9cf28329b",
+      "coverage": {
+        "path": "talks/llm-wiki/qa/keynote-coverage.json",
+        "sha256": "2fb45ec138b5932e6cc5d34475847405b8616006003cf8cf23cf68ced92fbf17"
+      }
+    },
+    "evidence": {
+      "manifest": {
+        "path": "research/devday-rebuild-20261117/../../output/devday-studio-20261201/release3/read-390/manifest.json",
+        "sha256": "b04dee45c72e9008fff032e3176dcefd2d6242133f0ebc89fd29979ad764f55d"
+      },
+      "readingMetrics": {
+        "path": "output/devday-studio-20261201/release3/read-390/reading-metrics.json",
+        "sha256": "84c444eebbb8d7ad2a8e79da7025dc0e951bce74fa7562dd2bac194f8f9d4d09"
+      }
+    }
+  }
+]

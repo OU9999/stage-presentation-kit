@@ -1,0 +1,357 @@
+{
+  "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+  "captureMode": "presentation-stage-only",
+  "hashes": {
+    "app.js": "8e97c3723203af3a161e105967462cafce90bdd3abe9c7e790400457acb81155",
+    "blocks.css": "d161ab96aa366d6a4da8ae76f993812b294634a5cb3e87d1900af3339b081ee9",
+    "blocks.js": "83881f8b89e35b44d5efb8f03209803f42243e34610406f107595d4a622518d8",
+    "deck-model.js": "47839080d1a8f9a6c2c1ea9ea94c07dbfe4f20234ca98344b33805f0269e168f",
+    "examples/devday-markdown/llm-wiki/ou.config.json": "dd17a59e710a7ab38869898f10d9b72b2b9f69f7ba00df54fbc0c3e251c240ca",
+    "examples/devday-markdown/llm-wiki/slides.md": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+    "lib/cli.cjs": "2d29f6222008885f25ed59eace3fe0d52b9d134c5237f23b2e46e2ed97b43f43",
+    "lib/config.cjs": "5819c28492869f79beb50791d38b25f8c2519cd495b0651f41b27ef43d50161f",
+    "lib/direct-deck.cjs": "eafd0a08c64f7817af847d5d949a560401ab3f76427017b2db3e509cfc1ec26e",
+    "lib/excalidraw.cjs": "7186d00fe02d75cc874d3c5fd7688207d2addb6d3881a18c1d82ab011f796384",
+    "lib/generated-files.cjs": "8788d4e635bb228aff5f980f6247f8d807be43c3b3f365246a3b57efac216131",
+    "lib/index.cjs": "89a291177bd446c0f57de982e78e8c819008afd91dfad3ed78f73caa3cf0a40a",
+    "lib/markdown-deck.cjs": "8bc98a47a5471b75eb74e40b830d2caa073733412d1b6a0e0eacc8c42a15609b",
+    "lib/markdown-document.cjs": "85a983b00431fa1387a9917d701a4a8cd42d47a132e04fb09b53e2061ef614e9",
+    "lib/materials.cjs": "c14747fafa6a8cdf2a63b56185163c55205612b16deb41199e57a559615d73ab",
+    "lib/personal-assets.cjs": "cc35bdebc2d09a3ca3fec0eeb975f5f5c226f39ec478e3c8d1cecdf4725e948a",
+    "lib/personal-legacy-svgs.cjs": "12db5cc845a9577e69d1cb01acdbebecae67d81ae6398aa376cab8b6ef6d1386",
+    "lib/personal-palette.cjs": "5ef98417144c568beb84523e2c35be0fdecd876da408908bff9b822461d713a5",
+    "lib/personal-runtime-paint.cjs": "b09ebc612af84d50ddf22176006ed2ce22ca5fa5ae257a260346537714375638",
+    "lib/personal-shared-style-contract.cjs": "ce22e53c0e06a47319ea4a13603eb2d7f66328b5659fa97ce2f724ba14668c73",
+    "lib/personal-shared-styles.cjs": "9b5c16021049cb448372439472ae794d98da1b4b1e29e97f05e629810a6f7024",
+    "lib/personal-styles.cjs": "97e754406902b63680b33b383c9d098b565cd9bd0153b2351517bf7b49033755",
+    "lib/project.cjs": "852cd9f1dcc1e1d197e1acf2c87da71e54f7aee8a8605f6c14802089653a2c02",
+    "lib/runtime.cjs": "768d08cbbf531b8364dacb3e2820a00dce183c5be0d0929138fe06693024a3bb",
+    "lib/scaffold.cjs": "bd32e6788fc55a0481673a45ab8bbee226d2c66765ccc6912926ae1e0e440418",
+    "package-lock.json": "83ae0d778aefce7adfbb252e0d1c0dac30c1854c9779ba55221b6481484250f9",
+    "scripts/build-examples.cjs": "6d7e93368dd0e4cc5694e297c63949f7f3cb9531f9bdae48514cbc186b7356ec",
+    "scripts/build-site.cjs": "25d3da35a2fe6f4fdc07b96caef04c6b06f66469f0028dbb250efba7c42f639c",
+    "scripts/direct-deck.cjs": "719479de1e02cec7ea9e44d6447601b26ecec1721d836dbaf552117bcc2495d4",
+    "scripts/generated-files.cjs": "afd4eacae0e43425f13b6d61fa5f403359dd7c50ec1209d0beaecb01c73a2fe7",
+    "scripts/llm-wiki-geometry-qa.cjs": "d91c81698e173d6a40ef8e4169a6ff0eec23514aae93520cde32d06c8665967f",
+    "scripts/llm-wiki-keynote-qa.cjs": "3d82921e74847fa66e4689b33eb94770773a8ef0a4572c9a2ea6566ad04227bf",
+    "scripts/llm-wiki-reading-qa.cjs": "44841cc55f57f1e999cf03315652683cef01ad7e06553b0f0159daa40ddba470",
+    "scripts/llm-wiki-typography-qa.cjs": "2a713f0730ff03e47eba3aa9af900ca0c54561ddc3347e62b567c73b090dec7d",
+    "scripts/markdown-deck.cjs": "14bfed4e87683aca843ee77f52596a43d830e36a9942c592651850625dd12423",
+    "scripts/markdown-document.cjs": "3b5a61bfe3230a8594b43947a67915efa3973719be7f9276c21af0e4219f812e",
+    "scripts/materials.cjs": "bf4f328e51204fab6573a2f57799245bebd6d0678a3d97205f9ff03a62e415ff",
+    "scripts/personal-palette-loop.cjs": "5cd641a29d56e7427eb298e8a784f6f69d813442988f50f8f3264c361989b496",
+    "scripts/runtime.cjs": "3e18063867f2894474f2ee450520f30527e4fa2466b3777a6718dfe30704d51d",
+    "scripts/stage.cjs": "757680390130eca40694cceb877cbe2626848789c6ba00f3c88efacddb25ef99",
+    "styles.css": "fcc73456b7bbc629cd32c3d34fc7e6565a2e0671b8a2754787c81062c4b7268b",
+    "templates/material.html": "1896787c8fcd4f86c6fb7ed6ca42a57bd5133ad0a3ef11d3b55f55b47318fbda",
+    "templates/materials.css": "fcfcfc998d9fb3870c5fb1908bd4bea11bcaef58f7ff2d22c102306c9e7208fe",
+    "templates/presentation.html": "45b254ae5899f0a7921a0fabc6e004d7abcd1bfa42a04136a30e8b85df558eca",
+    "visual.css": "a5c43cb2ed5c6e1ebdcd6d39b9513df984671a26956d2f415020dafb42029eb5",
+    "visual.js": "d4a672b895635d1a97bf67c271d63a2f8309e964e17f3e9e4b2f4ace023e1c7c",
+    "examples/devday-markdown/2026/build.cjs": "d4423df5fcff49a1e9a4c6a6bf85f9a145abcbc25afb3d44e4b5169046af253a",
+    "examples/devday-markdown/2026/drawing.cjs": "23ae1966790fa93b60ba562d12154fe86e48750feaa2dab989351113a056cbea",
+    "examples/devday-markdown/2026/faces.cjs": "ecf117c6d1b5eb0891a5d3a4d5f8314e71635a5df6739f2726a56335f009d48e",
+    "examples/devday-markdown/2026/latin.css": "c62e54f165240685a8cbf54e51f9427e36b70812f704955194e2b68659d77ad4",
+    "examples/devday-markdown/2026/motion.js": "341373457c36b7c356438038c3e725d478554a96642255d3f4be915cd62e0c50",
+    "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+    "examples/devday-markdown/build.cjs": "0497ea9149de2eb63105598a1717c50118259f48ce16a449302cfe1c2d01d18b",
+    "examples/devday-markdown/color-roles.cjs": "ab503c9b6d2f1419264dc1d8d8a43809e4c489e9f462a3ad1b26a4c99793a361",
+    "examples/devday-markdown/devday.cjs": "2860e584cbf7acca17c059e5fc3210c908cfd1816d6a52b6aefb690e6bf731bb",
+    "examples/devday-markdown/devday.css": "64ce6cb859c6b8e4de5df2ca36e51d4eb34c55fbb751280a9636c14477ce7cec",
+    "examples/devday-markdown/fonts/OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "examples/devday-markdown/fonts/PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "examples/devday-markdown/preview.css": "3f9495587d355f89cb9ad685a91e1a66d26f26513341b704ae3d301f0357a5a1",
+    "examples/devday-markdown/preview.html": "fa7990d49fe5088951ad1c364b676540e33d7428bbf34e81463695cd588da166",
+    "examples/devday-markdown/sequence.cjs": "7bd743837730e89ed282844e3b5d82194e6cc89f1e9a5a844f649df83c5c92f1",
+    "examples/devday-markdown/visuals.cjs": "e1960d4315119b925501ea06d1c4426b9499dd71c51d17137c67a8e60f81b5fa",
+    "examples/devday-markdown/visuals.css": "b3b34422bef46b84e952ae15bd3b0990ab735c1a3bcb22ff9d91f2bb2a238586",
+    "examples/devday-markdown/xconverter/branches.cjs": "6729cd22b19801ddb7d41f1b1947912271ca60c741198a6eb8fb55ff93feafe2",
+    "examples/devday-markdown/xconverter/build.cjs": "94dfe72df8577d28d7d95b60257d73e86adf7c35db05a36e72f1b9177a84a964",
+    "examples/devday-markdown/xconverter/devday.json": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+    "examples/devday-markdown/xconverter/guide.css": "6a27ddf1cedb253d1ea24157ba218cbc21705ea685dce3e93bace083f047bb65",
+    "examples/devday-markdown/xconverter/guide.js": "e9408490540e40066866e33626a8717139dfafd5174ddb3acf75e8f93bcd534d",
+    "examples/devday-markdown/xconverter/ou.config.json": "fb6d2c83c40873628d94584e9f3909fb5c945d52484b47a2696854fe4e941a02",
+    "examples/devday-markdown/xconverter/roles.json": "32e2128ae45fa65025b342e7c0df08e218fbcc73b5aef1164ad0d17f3aaf132c",
+    "research/devday-graphics-20261215/silk.excalidraw": "41eebc783b5afd3407ed1075c589e9a847b205c326b8669c985b03a07d943afa",
+    "scripts/design-qa.cjs": "ecc5bd045be20fce632c84eb39490c4ff4ad963fe4ed25466b4c5c83f5cc8cfd",
+    "tools/design-qa/browser.cjs": "af0d0206ec1a0f399a387705b73e877029f09ab723f333ad29cb2ab67f4911e3",
+    "tools/design-qa/cli.cjs": "6601107e26c05699bcbc06cfd11984badc788f8b2cb47d77a6f3b632f927d7fd",
+    "tools/design-qa/graphics.cjs": "a09bf46c33f2d1433a501ba52cd20eb4f197f48c038c837aeac96a11a17d6001",
+    "tools/design-qa/ink.cjs": "6ed6132ccfe4381dd1c099d7cc3680bfe3e8dd44792848f7ea4c58666b36a1f1",
+    "tools/design-qa/integrity.cjs": "31130ec6b704554d88c3fbdd1c87277197dab76554225d6e1a72c3b3e96e261c",
+    "tools/design-qa/motion.cjs": "f11c63a065128a48178d4e7dff6832ba5c8658da0dc5464f7ecc3b7cea1b247a",
+    "tools/design-qa/observe.cjs": "6081b02ef80c8b0c72af9fa8ff3f08df194f2f1ab1ee9c9bab9b4b81ee98cda7",
+    "tools/design-qa/package-lock.json": "1accdadabbfa9f8805fd565818ba98a0925b5093e2ab829cd861d8152d2c3265",
+    "tools/design-qa/package.json": "43a1083c5fa1a2fce2adf698d4c58d758ed57744ffaa4c4cfff25bb4fd91dbbf",
+    "tools/design-qa/profile.cjs": "675c774373422424541fa61325ff575b3250de0e853c36cab298fe1f81f3163a",
+    "tools/design-qa/registry.cjs": "821d1a01402907829c99dd32b020ed3caef3ae98d6c0d77b7b1d480866f27794",
+    "tools/design-qa/report.cjs": "dc3b07b1c0ff665852f54018a3275baf3280c7935db8d46e7efa33f80e0c1b8c",
+    "tools/design-qa/report.css": "5410f45ea6fce8a08d7937d7466a6e386773c5df1c88ff7181cc06421519e681",
+    "tools/design-qa/rules.cjs": "9759f4842d5d4f44382749d75f72b2691fe00f5be5e12972f064d78dd3265bc9",
+    "tools/design-qa/source.cjs": "313cece29bcb1bb3b026052afa12b5d8969805408ee2ccc587267764fd019b68",
+    "examples/devday-markdown/2026/presenter/build.cjs": "53343b8024c6a650a5e96f41b64f6332889323898c63a7ba16f6be93a3f64cf3",
+    "examples/devday-markdown/2026/presenter/presenter.js": "184cdbbacb73bd494e154ac4a9ed47d83a440189a707946dbde111509cfeaa8e",
+    "examples/devday-markdown/2026/presenter/presenter.css": "d4ab267b3db96f319ae77e10feb557ec802bb19f2820c713e3a1bf9866edd3ea",
+    "examples/devday-markdown/2026/presenter/stage/build.cjs": "39f0b62b523eeb4e7009386ecb8963b6ff8b02edd9526e26fec11754494ea1c8",
+    "examples/devday-markdown/2026/presenter/stage/direction.js": "5ca72aac379047eb39664e960092cacc7395bd8cd5ca3694a6cdb3a03f8942c3",
+    "examples/devday-markdown/2026/presenter/stage/layout.css": "f3c2c676af6374a410b0c56bb69c7f0f1be9d90ed0e33e667b4394b833461c31",
+    "examples/devday-markdown/llm-wiki/devday.json": "cbae164a472dcc97ae4ee6f0172969d801522f270a88794b2c384fca41fe0093",
+    "examples/devday-markdown/llm-wiki/talk.json": "d25b4bfcb11ea61b27fb734b5bab6fd68472d436f5197852fe0dc7d3aaf84796",
+    "DESIGN.md": "050aca031e4cccad20d628500dade7c491ee25cec51ae6289314b1783fe95bae"
+  },
+  "observations": [
+    {
+      "index": 0,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-1.png",
+      "sha256": "eb8f187caed51383a9188018eeea2c2176ed5040b2def86dd4a2c86f88c61f87",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 1,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-2.png",
+      "sha256": "3f96522a703ba93b124e4c22668f87b46721c66433eb2f6d05f6f2b90448ccb1",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 2,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-3.png",
+      "sha256": "077d5140e660bdf4cdc3c84427ffa8b41c267245e3ac762d119214e41b6cae76",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 3,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-4.png",
+      "sha256": "67b795d6810894336532a824268a76e0f02269040d4f720a8815cd5b6dc9c41f",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 4,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-5.png",
+      "sha256": "1d99ef8cc336902d5746688de1952eb07178af1f5eddb9bfaa09632abdfa953d",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 5,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-6.png",
+      "sha256": "613b741db082348e0c3297632bbb4966dfa3418b81fd837eaa7f4698c637c1db",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 6,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-7.png",
+      "sha256": "3e47c5ec9fad8668d5dd11e8a6c9e5d9bed30017790c0f3b6e24dea619f652bb",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 7,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-8.png",
+      "sha256": "eef9bc45728a53e053c346cb0804ef25c905304f3263fc061adaa874815b5375",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 8,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-9.png",
+      "sha256": "a3ed1fb7fd3303f709ccef37acffceabceceb20af062e0cb3ba7fd8cec81340f",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 9,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-10.png",
+      "sha256": "b88d8b18680b6e481bd36ed1d58b4c3ecea81bd05507de0f1785d6e7a7d784d5",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 10,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-11.png",
+      "sha256": "5df8888ce71d363e3a5587ccb768238b76ad1f7f84162c6f21d2212b6b8e4954",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 11,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-12.png",
+      "sha256": "6d1de5a0f8453251f7061c425a836496845fde1576b68789bf486721ca4aa637",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 12,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-13.png",
+      "sha256": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 13,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-14.png",
+      "sha256": "234a65f3804d756417df8cf0b7e6474db727d93ac8ef0b6d7798b3890d95e317",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 14,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-15.png",
+      "sha256": "9f5253da61968a8dd0732ba76743b835a3836db718a44df0c11d1d3348bb696a",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "index": 15,
+      "revision": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "filename": "stage-1280-16.png",
+      "sha256": "44edecd6871195627fac7b19c4c345342bf4b7a1c941c1b61aa6aa80a781f785",
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "devicePixelRatio": 1
+      },
+      "stage": {
+        "width": 1280,
+        "height": 720
+      }
+    }
+  ],
+  "built": {
+    "OFL.txt": "85fce85e25260b03777bf10373d3bd9363b9da96d9e0ca86a280dd37ed7667a0",
+    "PretendardVariable.woff2": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+    "custom-14.excalidraw": "2553338f726c1428f79caa7fc958c9c3bc4c59f1e11de5e6f1481d8936a01864",
+    "custom-14.svg": "180c02cb93dbbc0eab1d2ebe805138669c318fb7d51126d08acf0e7c1718c3cc",
+    "custom-8.excalidraw": "20cd357fb76073aead477e14bea81732bd130dd01cb5429406a938c391de6a74",
+    "custom-8.svg": "64551987eb152e6fc4f901a91282cc4b9898f09d93f439629c265148ffbd318f",
+    "custom.md": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+    "deck.html": "d6e977083f27192b5156a4f134824d51058d7d57e135507cd24d6a78c40ddfe7",
+    "index.html": "4fe9241a6b2e4850f9fe2de221095e1ff11d81cc8b000611fa6b5e9f81f79716"
+  },
+  "presentation": "7d7f254a6727408acea8f9fd4f44536fc461371bf2f5ca3155eca9683bf2b3d2",
+  "report": "b38384cd1aec60381ad796ac48c370580ccd0e6e9723b6e44e8b9c2c6a6be65c"
+}

@@ -1,0 +1,228 @@
+{
+  "reviewer": "letters-composition",
+  "valid": true,
+  "videoControl": true,
+  "stillControl": true,
+  "damage": [
+    7
+  ],
+  "videoRole": "contrast",
+  "video": {
+    "actual": 4,
+    "detected": 2,
+    "unchanged": 3,
+    "falseCalls": 1
+  },
+  "byRole": {
+    "body": {
+      "presented": 4,
+      "excluded": 0,
+      "answered": 4,
+      "correct": 3,
+      "abstained": 2,
+      "noChoice": 0,
+      "confidentCorrect": 2
+    },
+    "ui": {
+      "presented": 2,
+      "excluded": 0,
+      "answered": 2,
+      "correct": 2,
+      "abstained": 1,
+      "noChoice": 0,
+      "confidentCorrect": 1
+    },
+    "terminal": {
+      "presented": 1,
+      "excluded": 0,
+      "answered": 1,
+      "correct": 1,
+      "abstained": 1,
+      "noChoice": 0,
+      "confidentCorrect": 0
+    }
+  },
+  "boundaries": [
+    {
+      "cut": 2,
+      "start": 2,
+      "id": "10_489",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": true
+    },
+    {
+      "cut": 3,
+      "start": 4,
+      "id": "8_1090",
+      "from": "source",
+      "to": "render",
+      "change": true,
+      "marked": true
+    },
+    {
+      "cut": 4,
+      "start": 6,
+      "id": "8_1298",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 5,
+      "start": 8,
+      "id": "8_1060",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": false
+    },
+    {
+      "cut": 6,
+      "start": 10,
+      "id": "9_674",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": true
+    },
+    {
+      "cut": 7,
+      "start": 12,
+      "id": "10_1243",
+      "from": "source",
+      "to": "fault",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 8,
+      "start": 14,
+      "id": "9_858",
+      "from": "fault",
+      "to": "render",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 9,
+      "start": 16,
+      "id": "8_985",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 10,
+      "start": 18,
+      "id": "8_1129",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": false
+    }
+  ],
+  "observations": [
+    {
+      "pair": 1,
+      "id": "10_1243",
+      "role": "control",
+      "control": true,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "자홍색 띠의 손상. 변형에 확신 높음. 바탕 글자의 출처는 보류.",
+      "fault": true
+    },
+    {
+      "pair": 2,
+      "id": "10_489",
+      "role": "terminal",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": true,
+      "correct": true,
+      "reason": "고정폭 글자 역할상 유보, fi와 i의 점 반복. 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 3,
+      "id": "8_985",
+      "role": "body",
+      "control": false,
+      "answer": "R",
+      "choice": "L",
+      "abstain": true,
+      "correct": false,
+      "reason": "R 구조는 같고 굵기와 폭으로 판단. 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 4,
+      "id": "8_853",
+      "role": "body",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "fi 짧은 단차 후 이어짐. 중간.",
+      "fault": false
+    },
+    {
+      "pair": 5,
+      "id": "8_1090",
+      "role": "body",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "두 f 사이가 떨어지고 다음 fl과 fi가 붙음. 중간.",
+      "fault": false
+    },
+    {
+      "pair": 6,
+      "id": "8_1129",
+      "role": "body",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": true,
+      "correct": true,
+      "reason": "ft 양쪽 모두 붙으나 높이 차이. 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 7,
+      "id": "9_674",
+      "role": "ui",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "짧은 fi와 높이가 달라지는 ft 반복. 중간.",
+      "fault": false
+    },
+    {
+      "pair": 8,
+      "id": "9_858",
+      "role": "ui",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": true,
+      "correct": true,
+      "reason": "fl 윗부분의 좁은 곡선, 양쪽 다 연결. 낮음.",
+      "fault": false
+    }
+  ]
+}

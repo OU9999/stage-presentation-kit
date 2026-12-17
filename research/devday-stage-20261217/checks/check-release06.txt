@@ -1,0 +1,49 @@
+night-library 20 80 36 0 findings
+morning-bakery 12 48 22 0 findings
+rehearsal 10 40 17 0 findings
+xconverter 7 28 20 0 findings
+film-festival 7 28 14 0 findings
+garden 7 28 14 0 findings
+rain 7 28 14 0 findings
+lake 7 28 14 0 findings
+bay 7 28 14 0 findings
+holdout 20 80 36 0 findings
+llm-wiki 16 64 23 0 findings
+new 20 80 30 0 findings
+base type.size 0→1→0 OK
+base type.break 0→1→0 OK
+base type.space 0→1→0 OK
+base layout.lead 0→1→0 OK
+base layout.overlap 0→1→0 OK
+base layout.align 0→1→0 OK
+base color.topic 0→1→0 OK
+base color.palette 0→1→0 OK
+base face.anchor 0→1→0 OK
+base chart.value 0→1→0 OK
+base chart.scale 0→1→0 OK
+base chart.gap 0→1→0 OK
+base graph.contact 0→1→0 OK
+base graph.event 0→1→0 OK
+base graph.attach 0→1→0 OK
+base motion.phase 0→1→0 OK
+base motion.anchor 0→1→0 OK
+base motion.reduced 0→1→0 OK
+fresh type.break 0→1→0 OK
+fresh layout.align 0→1→0 OK
+fresh color.palette 0→1→0 OK
+fresh chart.scale 0→1→0 OK
+fresh graph.contact 0→1→0 OK
+fresh motion.phase 0→1→0 OK
+release-06 {
+  slides: 140,
+  screens: 560,
+  states: 254,
+  checks: 20042,
+  findings: 0,
+  controls: 24,
+  hits: 24,
+  missed: 0,
+  normalAlerts: 0,
+  repairedAlerts: 0,
+  passed: 24
+}

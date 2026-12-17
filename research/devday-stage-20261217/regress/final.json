@@ -1,0 +1,2980 @@
+{
+  "renderer": "examples/devday-markdown/2026/presenter/stage/build.cjs",
+  "lock": "d6efe6d0f0d2512cc64f9fff79e3b943ee715cd42c00cf4c9eda83e159070f2b",
+  "scope": "final",
+  "inputs": "91185b66614e6426daef0a35e1da1b54de0ace204c28ddc45c0d1873c40ab083",
+  "visualApproval": false,
+  "offline": true,
+  "boundary": "sandbox-exec",
+  "totals": {
+    "slides": 140,
+    "screens": 560,
+    "states": 251,
+    "checks": 20317,
+    "findings": 0,
+    "controls": 24,
+    "hits": 24,
+    "missed": 0,
+    "normalAlerts": 0,
+    "repairedAlerts": 0,
+    "passed": 24
+  },
+  "decks": [
+    {
+      "id": "night-library",
+      "path": "examples/devday-markdown/night-library/slides.md",
+      "slides": 20,
+      "screens": 80,
+      "states": 36,
+      "extra": {
+        "enter": 2,
+        "middle": 2,
+        "end": 2,
+        "axes": 1,
+        "before": 1,
+        "both": 1,
+        "intro": 7,
+        "reduced": 20
+      },
+      "print": {
+        "stages": 20,
+        "controls": 0
+      },
+      "checked": 2946,
+      "exit": 0,
+      "revision": "8bd02755dec2b0826b8219fa2ccb99a3d59c94cd6a1483e79b7492dd90f14397",
+      "report": "1e4c11a87e7fcdb3cbaae84820d67a980f51ff952bbae45a8f9f3784601d0884",
+      "browser": "160.0.8195.19",
+      "source": "a5160433da885212b19b7ca399d9d16b2f1181a086c64788b15b8f1c798a55a1",
+      "plan": "6c10b17f07be89d14fd867b9a9075758316c674ba94fc67c70717ead2b6b26aa",
+      "html": "33dc5fe608618e2a821159c6f2562ac5a19b747afc6a14b9a62f5e63c84a0b25",
+      "images": "3b2ab57b4b333e90b42df3deb42dcd023b265ec96c66bb65d05de8bce124c721",
+      "findings": []
+    },
+    {
+      "id": "morning-bakery",
+      "path": "examples/devday-markdown/morning-bakery/slides.md",
+      "slides": 12,
+      "screens": 48,
+      "states": 22,
+      "extra": {
+        "enter": 1,
+        "middle": 1,
+        "end": 1,
+        "intro": 7,
+        "reduced": 12
+      },
+      "print": {
+        "stages": 12,
+        "controls": 0
+      },
+      "checked": 1565,
+      "exit": 0,
+      "revision": "3ec7396ef8415375c75940a44916990877c4508df9d8037dbaf82e50cc7a0a86",
+      "report": "b8e14c9321f349d755b45e49088f394fcc3fa8eeab8d3b0240836576366e35a5",
+      "browser": "160.0.8195.19",
+      "source": "4837d83107ffa9b061ecce6f71b4efa65eb50dc3018af0cf0cce09a913145d5f",
+      "plan": "4a6795e77882780a3ab2082f88d52f93635462f0c9aedba64aa49930361a062d",
+      "html": "8e739f40f9cd6427efa0f7d907119ade479058117abb38fd3c01e1c73fcd4dd6",
+      "images": "905e4ee3d80ffd1232dcbcbc54ff221740ded47ed2dc604c933c1673bd659ae7",
+      "findings": []
+    },
+    {
+      "id": "rehearsal",
+      "path": "examples/devday-markdown/rehearsal/slides.md",
+      "slides": 10,
+      "screens": 40,
+      "states": 17,
+      "extra": {
+        "intro": 7,
+        "reduced": 10
+      },
+      "print": {
+        "stages": 10,
+        "controls": 0
+      },
+      "checked": 1364,
+      "exit": 0,
+      "revision": "7a0e64c5e576b26bde366c30d14475f4e3bb901a2aaf133bbb5fdda720378fd1",
+      "report": "f208dbe8122b3565200827895e1958d404958eb5eedfd65b0719dcd4620ba661",
+      "browser": "160.0.8195.19",
+      "source": "407a06beb08bd2a490f648fa930e30f0d5c2475633a456e6e90e7671f18d3d9e",
+      "plan": "15160ed81ca2bda9ae928495b043c0f1caa8ffdf9730b88a3b71db613385307d",
+      "html": "d4eba5942d7fb285f6d74a00ba01877c73f6d1d3a8446e2d76837e8857887ba3",
+      "images": "b6664bf230b16725d83560a252138e9d66007bd025a87a09d638f38644093aaa",
+      "findings": []
+    },
+    {
+      "id": "xconverter",
+      "path": "examples/devday-markdown/xconverter/slides.md",
+      "slides": 7,
+      "screens": 28,
+      "states": 20,
+      "extra": {
+        "enter": 2,
+        "middle": 2,
+        "end": 2,
+        "intro": 7,
+        "reduced": 7
+      },
+      "print": {
+        "stages": 7,
+        "controls": 0
+      },
+      "checked": 1033,
+      "exit": 0,
+      "revision": "153ca628e9c6e8a974477f47810eead3f505362171e4d5653e8f7ab74ab48233",
+      "report": "8f26b75a8abf0e19371f9da771557311f1a61af8a411ebe7c45e8fc68364bc22",
+      "browser": "160.0.8195.19",
+      "source": "3154da650dcad829329505cc9d867879ecfb50480d2681d9bfa50ebf1b503ab3",
+      "plan": "0df9127f8331ccefc8f9635771796603b2aea7cc806ce4db130a0cda5859a4e8",
+      "html": "c67a48784210228bfab1d6d278dc5ba9560ec13fa7086349b214cafc5678f4b9",
+      "images": "aed738b7d83ab183d9d6a10643a2ea14c7eba3e8217adf6b10aaff41ac2a2c49",
+      "findings": []
+    },
+    {
+      "id": "film-festival",
+      "path": "examples/devday-markdown/film-festival/slides.md",
+      "slides": 7,
+      "screens": 28,
+      "states": 14,
+      "extra": {
+        "intro": 7,
+        "reduced": 7
+      },
+      "print": {
+        "stages": 7,
+        "controls": 0
+      },
+      "checked": 917,
+      "exit": 0,
+      "revision": "dc366236de874eba3ca9c3dbcd6533ff8bd1b5af329bf692dd7d0f48fa8f2b4e",
+      "report": "87ba0240e95c2d0f1105f5e04bca8b233731e81ad8f7258c30f11537841475c3",
+      "browser": "160.0.8195.19",
+      "source": "b736604ff185740aa1c2ad26279e18f5fb91b460c4efa32f6738808c24a102db",
+      "plan": "56ae76a2bcd785143838f0f90db09124ed0190953b01b953340ad3296271848c",
+      "html": "3e5a79c9688095d32290308dd465b303502a2bd3c1cc4a88801cc6f0bb3e25ac",
+      "images": "910f4a832576b0e2cc1be6982b100fedd096625f10aff96cc5f14284c5ede2bb",
+      "findings": []
+    },
+    {
+      "id": "garden",
+      "path": "research/devday-2026-visual-20261216/specimens/garden/slides.md",
+      "slides": 7,
+      "screens": 28,
+      "states": 14,
+      "extra": {
+        "intro": 7,
+        "reduced": 7
+      },
+      "print": {
+        "stages": 7,
+        "controls": 0
+      },
+      "checked": 1033,
+      "exit": 0,
+      "revision": "c268dfc65cbf74dadb6b0214c0eef4983a5209ed2b3379fe7c20a892af14ca42",
+      "report": "e20f145b4149d59104f40e928665d7e156b44e80bddf0857cacc0c900c406f00",
+      "browser": "160.0.8195.19",
+      "source": "13bff1c2878ecbf153e516c0be3c7e15e3e166d19484459b4b251fd218917286",
+      "plan": "6dec17941601a9c0535bcdb02a88a91a397e55b1c27389dab4993d158ee46fa2",
+      "html": "a92376da3b06777806719faf3616fd3e9e58ce3133f5cd264753d3321fe2a62b",
+      "images": "cd274a35e5b54ed0e3ffbc23a7481603e127e10a0f1c2b7e3454992d16ebf03d",
+      "findings": []
+    },
+    {
+      "id": "rain",
+      "path": "research/devday-2026-visual-20261216/specimens/rain/slides.md",
+      "slides": 7,
+      "screens": 28,
+      "states": 14,
+      "extra": {
+        "intro": 7,
+        "reduced": 7
+      },
+      "print": {
+        "stages": 7,
+        "controls": 0
+      },
+      "checked": 1039,
+      "exit": 0,
+      "revision": "c46dce764927e8500c1833b249cad560d35c2c752f789c5a20cdfcbdb5e2ca94",
+      "report": "06b3135ad24ba0369a36cf8b4f5a3909764e7011f59670f95f161748f817cd70",
+      "browser": "160.0.8195.19",
+      "source": "96be034ba8c8e6964f29a750f4417b3d4de2a47b5ce6eed20cd5e2b17425d7f9",
+      "plan": "d8a6eed3d46984ae581dbaedaefa4de4b0ea16a9a77a48812936ea9172174c39",
+      "html": "649ca448d22a3fc49c49c217f3caa2e11e66396b8049c75eadeeeb5c423e7caa",
+      "images": "b55019c64d3afe78380293f04dd24572ccd531a33cf8c1312db401ee111a4f00",
+      "findings": []
+    },
+    {
+      "id": "lake",
+      "path": "research/devday-2026-visual-20261216/specimens/lake/slides.md",
+      "slides": 7,
+      "screens": 28,
+      "states": 14,
+      "extra": {
+        "intro": 7,
+        "reduced": 7
+      },
+      "print": {
+        "stages": 7,
+        "controls": 0
+      },
+      "checked": 1027,
+      "exit": 0,
+      "revision": "1133fce4236657ca2e366c380ae3215a3b3894664a85cb61f530889dc91084c5",
+      "report": "e1876539f872a76d1b7f1b7a8461432749f783aa1458a372267c5d3d71470242",
+      "browser": "160.0.8195.19",
+      "source": "d5435d5cd48c23a956eecc1c76e4f49d5be2c67b23052382e78a190ded091319",
+      "plan": "742391f93dd303ef68c8cae701e9aa008ee5fb97f93b5942e0fab186b03128be",
+      "html": "b8c4080467aa2014040254c64babeca83a1441dc92fb70e2a203fdea15a8fdc0",
+      "images": "4832324b6ea421a4e93691d68410aa5164993a6ad486a5b1cb9c08898b4b8789",
+      "findings": []
+    },
+    {
+      "id": "bay",
+      "path": "research/devday-2026-visual-20261216/specimens/bay/slides.md",
+      "slides": 7,
+      "screens": 28,
+      "states": 14,
+      "extra": {
+        "intro": 7,
+        "reduced": 7
+      },
+      "print": {
+        "stages": 7,
+        "controls": 0
+      },
+      "checked": 1019,
+      "exit": 0,
+      "revision": "a1b0167045de0b49e7a0da9fdeb3e0109a6f3afa19905d3bd3e04850566fba49",
+      "report": "f3113dc22932fb67d102b9f2188f6ebf78e09459adcf78a22c4cddf403878a24",
+      "browser": "160.0.8195.19",
+      "source": "03aa185214a45136ccc6c291d1ace3c70e36d396eb305ffc6ca4518484f4b2a2",
+      "plan": "104fff6ff0866a02e3cc15a05d7bcfd3099277d7ff11627708891723b3a39abc",
+      "html": "d2af44ccad240730ecbf55cc1fcb1fad4c6495e15589546d5c2d9070cbf4be2b",
+      "images": "a8ec01829a7d4445dc8f7cf130e0213e044a6632513d6a625f50494df6d9b52c",
+      "findings": []
+    },
+    {
+      "id": "holdout",
+      "path": "research/design-qa-20261216/holdout/slides.md",
+      "slides": 20,
+      "screens": 80,
+      "states": 36,
+      "extra": {
+        "enter": 2,
+        "middle": 2,
+        "end": 2,
+        "axes": 1,
+        "before": 1,
+        "both": 1,
+        "intro": 7,
+        "reduced": 20
+      },
+      "print": {
+        "stages": 20,
+        "controls": 0
+      },
+      "checked": 2988,
+      "exit": 0,
+      "revision": "ad70e47e65c6a0483f3700d1f1bb830af809fc2a11d13a3b64fd51bde41b9c6d",
+      "report": "4513435eb83e8a4bc7d9b3c7f0ee46dc56be385321fd939a99c7ea118b049f6a",
+      "browser": "160.0.8195.19",
+      "source": "2424109c7f4525ffaa1b814773137c08b19f5d0fe31f7866919b443e52d437ae",
+      "plan": "44589a89d91ea632d51eeec6d243e3162f7f236627a6d22cc7cfb157aa429d01",
+      "html": "598f607dbe7a6bfec031b7da7d7c3fca56f1a755de55363d5194f0dbb3480c31",
+      "images": "5be7793e254f5008edefdc4548b2c1c09428c294e5b01acceb8dac10f9e5028b",
+      "findings": []
+    },
+    {
+      "id": "llm-wiki",
+      "path": "examples/devday-markdown/llm-wiki/slides.md",
+      "slides": 16,
+      "screens": 64,
+      "states": 23,
+      "extra": {
+        "intro": 7,
+        "reduced": 16
+      },
+      "print": {
+        "stages": 16,
+        "controls": 0
+      },
+      "checked": 2358,
+      "exit": 0,
+      "revision": "a8b0441453168cec4b2e7ee692c9370a4bbaf6404038ed50246700b2d5a1353d",
+      "report": "5ef834c1b6fd7afb48ed317160ce9bf79d90e128339131092f69a4ff75484f2e",
+      "browser": "160.0.8195.19",
+      "source": "1d47c5672ca1ba819424c55091a51c2e915a4e43ae1dd381ff6341dd4a8c15fa",
+      "plan": "cbae164a472dcc97ae4ee6f0172969d801522f270a88794b2c384fca41fe0093",
+      "html": "dcdea0b7825519ceb0b8439cf1976828a4ae35ed7792571b164e0aa8dca2b463",
+      "images": "854f58d77d543584dd5f1131c6b0dfba0fa6cdf11a1c1fa1c29abb9ed0ca5cd6",
+      "findings": []
+    },
+    {
+      "id": "new",
+      "path": "research/devday-stage-20261217/encore/slides.md",
+      "slides": 20,
+      "screens": 80,
+      "states": 27,
+      "extra": {
+        "intro": 7,
+        "reduced": 20
+      },
+      "print": {
+        "stages": 20,
+        "controls": 0
+      },
+      "checked": 3028,
+      "exit": 0,
+      "revision": "eb7aabcee8da1ad338e4b855377c7d7b73781bc604a6f55403b1138af0617ef5",
+      "report": "6f151f3f2f3cfcbc45857759e37083773257dfd9db28628a8fc08fe0df436310",
+      "browser": "160.0.8195.19",
+      "source": "05ddbdbcd8b5a4400c9b878f79bf9a3f378bc26a798629aed0cacca010b15d61",
+      "plan": "1dc04642f283482a1109bf832584360de40af7d550513fcec65bc226c643adc7",
+      "html": "a3fc4fe60f2f45510e4dcb484a0ac53264bbb95c3015c13d23e1e17374fc2f81",
+      "images": "7577e1124dfbdd63ad883aa7b03cab0c0c815f8d330d20755bf95710076de432",
+      "findings": []
+    }
+  ],
+  "trials": [
+    {
+      "group": "base",
+      "id": "type.size",
+      "role": "action",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "b94e23423f22c69aaaf3febd58465cdef3ca465a13f2a35dfd181f8f8c75dfa5",
+          "report": "6e68559f6cbca92108d1e15fa4f517d143c97b63e691948c9cfa386b429558b0",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "1f0ba07129c33cadb6cfb5c9807875d978b94d129e7fc3cb33d47571a577928e",
+          "images": "92ef831cd79c64d6ea50507257c3ec3f569872e119f417829f9bb6a5a18c53a2",
+          "findings": [],
+          "target": "4e808c5362ca4ac4d8040d2c180a56c632ecc5bfb311aaef7e15dd156758e686"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "93e64c78ef22474b1b5708a47ef435f831d574be523f106fb9e450d4842f2ca8",
+          "report": "0303eadeb64d65f77cee0b6d28489a803618d45022c05629fc19c5499885ec96",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "2272341d4f62c24c644babb16194228afaa3ec53f51b0d3777da15f932724fca",
+          "images": "d7957b9f13c61114c0ecb7408ac1ef8710de82c7eee0ebb69e5372341603ef1c",
+          "findings": [
+            {
+              "id": "type.size",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 9,
+              "expected": 23.04,
+              "unit": "px 이상",
+              "box": [
+                76.8,
+                382.7,
+                1203.19,
+                404.45
+              ],
+              "message": "본문을 키우고 긴 설명을 별도 장으로 나누세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0.29,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                76.8,
+                382.7,
+                1203.19,
+                404.45
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.size",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 9,
+              "expected": 34.56,
+              "unit": "px 이상",
+              "box": [
+                115.2,
+                579.5,
+                1804.8,
+                601.25
+              ],
+              "message": "본문을 키우고 긴 설명을 별도 장으로 나누세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0.19,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                115.2,
+                579.5,
+                1804.8,
+                601.25
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "44be52212fc253bfa2833eefa5e319c7e8d19d8a0f74214fb4409090cd99675d"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "b94e23423f22c69aaaf3febd58465cdef3ca465a13f2a35dfd181f8f8c75dfa5",
+          "report": "6e68559f6cbca92108d1e15fa4f517d143c97b63e691948c9cfa386b429558b0",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "1f0ba07129c33cadb6cfb5c9807875d978b94d129e7fc3cb33d47571a577928e",
+          "images": "92ef831cd79c64d6ea50507257c3ec3f569872e119f417829f9bb6a5a18c53a2",
+          "findings": [],
+          "target": "4e808c5362ca4ac4d8040d2c180a56c632ecc5bfb311aaef7e15dd156758e686"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "type.break",
+      "role": "action",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "b94e23423f22c69aaaf3febd58465cdef3ca465a13f2a35dfd181f8f8c75dfa5",
+          "report": "6e68559f6cbca92108d1e15fa4f517d143c97b63e691948c9cfa386b429558b0",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "1f0ba07129c33cadb6cfb5c9807875d978b94d129e7fc3cb33d47571a577928e",
+          "images": "92ef831cd79c64d6ea50507257c3ec3f569872e119f417829f9bb6a5a18c53a2",
+          "findings": [],
+          "target": "4e808c5362ca4ac4d8040d2c180a56c632ecc5bfb311aaef7e15dd156758e686"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "a7a152d4d06aa1756da1ce8b212fb261dd60767c943b58368cf50bceb2aa3a96",
+          "report": "98c370dc6b7c4a8b08851ecb93ac13c571b088f87b31a515da9578f15cbdbfc1",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "d8ce5ecc3f7a407c7f0ca624902995aff29a632e31e392502d996deb13e04a75",
+          "images": "4036a20cfd9d45fcadf32b7b4c2d1c46755ed03704f0c49cca3d98636c376715",
+          "findings": [
+            {
+              "id": "type.break",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0,
+              "expected": 44.78,
+              "unit": "px 이상",
+              "box": [
+                785.42,
+                295.08,
+                853.66,
+                393.08
+              ],
+              "message": "지정한 줄바꿈이 실제 행에 반영되도록 하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.break",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0,
+              "expected": 67.16,
+              "unit": "px 이상",
+              "box": [
+                1178.16,
+                443.63,
+                1280.53,
+                588.63
+              ],
+              "message": "지정한 줄바꿈이 실제 행에 반영되도록 하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "16846d0c07e4e4b1ea28ce54b05ac0469686512e8456110e277528b56c39ebf5"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "b94e23423f22c69aaaf3febd58465cdef3ca465a13f2a35dfd181f8f8c75dfa5",
+          "report": "6e68559f6cbca92108d1e15fa4f517d143c97b63e691948c9cfa386b429558b0",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "1f0ba07129c33cadb6cfb5c9807875d978b94d129e7fc3cb33d47571a577928e",
+          "images": "92ef831cd79c64d6ea50507257c3ec3f569872e119f417829f9bb6a5a18c53a2",
+          "findings": [],
+          "target": "4e808c5362ca4ac4d8040d2c180a56c632ecc5bfb311aaef7e15dd156758e686"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "type.space",
+      "role": "poster",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "6ca88279817efb6aba22c8bd9f9b0a9d8a6373f7243e5949543cad4f9b594704",
+          "report": "eab5b356c9ef9b8ea218364cc179060cc9c309ef116a1cb318c734cb35ba2022",
+          "browser": "160.0.8195.19",
+          "source": "6379af633e622fb70a325117cb13fde8f34db7346fb221cf9370a30ad982cab7",
+          "plan": "f0ffb0de6f0a4c5b3fded3ad997059b8667ad6b73d7499476ace3c54499d91e6",
+          "html": "3f8632d746698365f0be4425df65d7d3c21d55e8260faee9f87cfc19cb2f9cdc",
+          "images": "e7f08982a36bc3dceadb989a1f449a570d7cd1731c26c44479530a317569cef8",
+          "findings": [],
+          "target": "a36481aef58661a3e74727b6d0a147f5b991c3d072cbf9e85150789dae820fac"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "8eed593bd1a963e37c79d96d0734bf8a581c24051073dca03975adf804debd68",
+          "report": "ecd224ea5318b00bf9b69be2397f1934fed3b3827bb2124ad453171b013d6b6e",
+          "browser": "160.0.8195.19",
+          "source": "6379af633e622fb70a325117cb13fde8f34db7346fb221cf9370a30ad982cab7",
+          "plan": "f0ffb0de6f0a4c5b3fded3ad997059b8667ad6b73d7499476ace3c54499d91e6",
+          "html": "f811fff7ea1b7299cfad30ca408a2dc632709f1b3e2a0f2ec2891c2366bf138e",
+          "images": "1f3bf0596d916d88f6784df9d9e278bc8225f402b4c8522449467c71f7e4d1a3",
+          "findings": [
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 8.36,
+              "expected": 11.11,
+              "unit": "px 이상",
+              "box": [
+                761.36,
+                186.04,
+                866.05,
+                363.04
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 4.99,
+              "expected": 11.11,
+              "unit": "px 이상",
+              "box": [
+                154.83,
+                351,
+                211.65,
+                525.35
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 8.36,
+              "expected": 11.11,
+              "unit": "px 이상",
+              "box": [
+                377.91,
+                348.93,
+                479.41,
+                525.93
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 12.55,
+              "expected": 16.66,
+              "unit": "px 이상",
+              "box": [
+                1142.03,
+                280.05,
+                1299.05,
+                546.05
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 7.48,
+              "expected": 16.66,
+              "unit": "px 이상",
+              "box": [
+                232.25,
+                527.49,
+                317.46,
+                789.5
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "type.space",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "poster",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 12.55,
+              "expected": 16.66,
+              "unit": "px 이상",
+              "box": [
+                566.86,
+                524.39,
+                719.11,
+                790.39
+              ],
+              "message": "영문 단어 사이 공백을 유지하세요. 단어를 한 구절로 묶어 보세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "79f56f5c6cfcb2de0ad31f98b50d177583cbee8d93a8899199f1279ff44f2618"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "6ca88279817efb6aba22c8bd9f9b0a9d8a6373f7243e5949543cad4f9b594704",
+          "report": "eab5b356c9ef9b8ea218364cc179060cc9c309ef116a1cb318c734cb35ba2022",
+          "browser": "160.0.8195.19",
+          "source": "6379af633e622fb70a325117cb13fde8f34db7346fb221cf9370a30ad982cab7",
+          "plan": "f0ffb0de6f0a4c5b3fded3ad997059b8667ad6b73d7499476ace3c54499d91e6",
+          "html": "3f8632d746698365f0be4425df65d7d3c21d55e8260faee9f87cfc19cb2f9cdc",
+          "images": "e7f08982a36bc3dceadb989a1f449a570d7cd1731c26c44479530a317569cef8",
+          "findings": [],
+          "target": "a36481aef58661a3e74727b6d0a147f5b991c3d072cbf9e85150789dae820fac"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "layout.lead",
+      "role": "quote",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "ecd526b32b72d85cba99bd9bac37f3dd23064834433fd5b1578800222ce35b69",
+          "report": "b023d0b0d88375ed91d360caa1c1fcb909676704fc228466d3607146bbcee743",
+          "browser": "160.0.8195.19",
+          "source": "400dacb8b2ee5383dbd97e9c443800f6019a8c594ee4bfec3ac1f23dad9192fa",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "b6e0e70534c829129ed6ff94ca8aea8e3d2cc467ca1962eb96bcbb4bf7fde728",
+          "images": "6812eb31937fe80d3209ae5cfd8320cd260ca092fe59b5c912458e475d3fad45",
+          "findings": [],
+          "target": "dd899b2a4d6353e3390d975376faa68de4bc1a597a98ec93e44d7b58d5c51687"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "a23bf12c5b180071cff75faa0614d3814f0dbe7284eacc9c866b048c9071af0f",
+          "report": "c549400877966ee4d403ba298f5faac420b946cdbdcaaee0789324cd3c09d1e1",
+          "browser": "160.0.8195.19",
+          "source": "400dacb8b2ee5383dbd97e9c443800f6019a8c594ee4bfec3ac1f23dad9192fa",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "c847dafeceef27715e5dc34ad3f5626d0a6b88f74942df674ec68d482f27c202",
+          "images": "fc77e8869e74fdee5fad0c86cc0dd03a98f0870cab528a9922db9babe5c0d741",
+          "findings": [
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0.77,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                456.59,
+                305.59,
+                823.39,
+                467.13
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.lead",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0.77,
+              "expected": 1.25,
+              "unit": "배 이상",
+              "box": [
+                684.92,
+                458.36,
+                1235.08,
+                700.67
+              ],
+              "message": "핵심 수치나 행동이 제목보다 작아졌습니다. 위계를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "0b33bfaca57c8350528e53a8863e0462e9f8a597f5a6478535324ada1e297905"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "ecd526b32b72d85cba99bd9bac37f3dd23064834433fd5b1578800222ce35b69",
+          "report": "b023d0b0d88375ed91d360caa1c1fcb909676704fc228466d3607146bbcee743",
+          "browser": "160.0.8195.19",
+          "source": "400dacb8b2ee5383dbd97e9c443800f6019a8c594ee4bfec3ac1f23dad9192fa",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "b6e0e70534c829129ed6ff94ca8aea8e3d2cc467ca1962eb96bcbb4bf7fde728",
+          "images": "6812eb31937fe80d3209ae5cfd8320cd260ca092fe59b5c912458e475d3fad45",
+          "findings": [],
+          "target": "dd899b2a4d6353e3390d975376faa68de4bc1a597a98ec93e44d7b58d5c51687"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "layout.overlap",
+      "role": "quote",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "ecd526b32b72d85cba99bd9bac37f3dd23064834433fd5b1578800222ce35b69",
+          "report": "b023d0b0d88375ed91d360caa1c1fcb909676704fc228466d3607146bbcee743",
+          "browser": "160.0.8195.19",
+          "source": "400dacb8b2ee5383dbd97e9c443800f6019a8c594ee4bfec3ac1f23dad9192fa",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "b6e0e70534c829129ed6ff94ca8aea8e3d2cc467ca1962eb96bcbb4bf7fde728",
+          "images": "6812eb31937fe80d3209ae5cfd8320cd260ca092fe59b5c912458e475d3fad45",
+          "findings": [],
+          "target": "dd899b2a4d6353e3390d975376faa68de4bc1a597a98ec93e44d7b58d5c51687"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "167707110d44d35a35395f6e40148bb705c5e1b1264e3b6d1b73f36c8765324d",
+          "report": "45a882c142526e9b41a2cfd01ffe3eb322f5cd435994141ceb6f2bdf663304f5",
+          "browser": "160.0.8195.19",
+          "source": "400dacb8b2ee5383dbd97e9c443800f6019a8c594ee4bfec3ac1f23dad9192fa",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "15c01bb7941f80345bbb12073ba7d6791b4b802ad15cbbae7760b820c526857c",
+          "images": "565b294c1a452dbb282f46f536cbb36a681a727801941e8f99f167f95e0b3ef2",
+          "findings": [
+            {
+              "id": "layout.overlap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": [
+                "마지막 버스에서",
+                "책은 도착했는데문이 닫혔어요."
+              ],
+              "expected": "문단 사이 겹침 없음",
+              "unit": "",
+              "box": [
+                459,
+                224,
+                820,
+                358
+              ],
+              "message": "글자가 겹칩니다. 제목과 문단 사이 간격을 넓히세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.overlap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": [
+                "마지막 버스에서",
+                "책은 도착했는데문이 닫혔어요."
+              ],
+              "expected": "문단 사이 겹침 없음",
+              "unit": "",
+              "box": [
+                688,
+                338,
+                1229,
+                537
+              ],
+              "message": "글자가 겹칩니다. 제목과 문단 사이 간격을 넓히세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "a47812c529788429f58767528efa469a723178ddb45a57cec62fa8699be7b3f0"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "ecd526b32b72d85cba99bd9bac37f3dd23064834433fd5b1578800222ce35b69",
+          "report": "b023d0b0d88375ed91d360caa1c1fcb909676704fc228466d3607146bbcee743",
+          "browser": "160.0.8195.19",
+          "source": "400dacb8b2ee5383dbd97e9c443800f6019a8c594ee4bfec3ac1f23dad9192fa",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "b6e0e70534c829129ed6ff94ca8aea8e3d2cc467ca1962eb96bcbb4bf7fde728",
+          "images": "6812eb31937fe80d3209ae5cfd8320cd260ca092fe59b5c912458e475d3fad45",
+          "findings": [],
+          "target": "dd899b2a4d6353e3390d975376faa68de4bc1a597a98ec93e44d7b58d5c51687"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "layout.align",
+      "role": "statement",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "f375f1221c7be8bd554afadec34367f11eb9b216f2b463955f3c4d2c67bdce92",
+          "report": "54be506d91a7a923b780428662db63fc21da905453bdb927ced90212a7070cd8",
+          "browser": "160.0.8195.19",
+          "source": "d2a69f515741ce48c149aa4d5f4ad1212278b69321d18ef0d1e83b997e734b66",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "125967b03300d3a167da6284804b0cf493a511e02a0b41fba9098819d14c32a5",
+          "images": "78faf2550e24951b660271260520841976c746657128c4c7489bcd54540271ec",
+          "findings": [],
+          "target": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "3f4e5da9e963506efa25764dce201899832c97f888313dcc40542325787906ca",
+          "report": "0680df5ba74337df180a38a79d5fd351cb3e2ba89a181a1cc285fe1579f390c2",
+          "browser": "160.0.8195.19",
+          "source": "d2a69f515741ce48c149aa4d5f4ad1212278b69321d18ef0d1e83b997e734b66",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "f0b62145b00e08d281993201b73eae370fffeba202cf0baf3b9b48174be0b4fc",
+          "images": "97488865918337363d57511651073c57314e6381c33c213d7a88b2bdc89cee33",
+          "findings": [
+            {
+              "id": "layout.align",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 65,
+              "expected": 15.36,
+              "unit": "px 이하",
+              "box": [
+                341,
+                315,
+                1069,
+                402
+              ],
+              "message": "제목의 중심을 발표면의 정렬축에 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.align",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 97.5,
+              "expected": 23.04,
+              "unit": "px 이하",
+              "box": [
+                511,
+                475,
+                1604,
+                605
+              ],
+              "message": "제목의 중심을 발표면의 정렬축에 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "dcad296929562eb79cf118e5306de376dca570fc7e384b1e7aa8bb76107eb72b"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "f375f1221c7be8bd554afadec34367f11eb9b216f2b463955f3c4d2c67bdce92",
+          "report": "54be506d91a7a923b780428662db63fc21da905453bdb927ced90212a7070cd8",
+          "browser": "160.0.8195.19",
+          "source": "d2a69f515741ce48c149aa4d5f4ad1212278b69321d18ef0d1e83b997e734b66",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "125967b03300d3a167da6284804b0cf493a511e02a0b41fba9098819d14c32a5",
+          "images": "78faf2550e24951b660271260520841976c746657128c4c7489bcd54540271ec",
+          "findings": [],
+          "target": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "color.topic",
+      "role": "topics",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "921c2babaf3c4f302c2f0e78fa58bd0700ae3047c38d671a6464d3829eaea663",
+          "report": "f4a17b4f695a14154f0259f11963912e645c7aa4e3d02a050192441719e142b7",
+          "browser": "160.0.8195.19",
+          "source": "221cec8f509df548c9a2b0b06791eaa99afcf4baca70c2a04fbfe760083a359e",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "d53fab353a33d89213353b89e1bfd2b870b9e6f3e96dc894d2b8b08cdf421b75",
+          "images": "15f9313fe2bf830ca4451281319a8cab3ccaa1c08eb02a0fb46d1f154a4591d3",
+          "findings": [],
+          "target": "5ffdde91379f95234ff519801684324975e368fbb12c9ab1c3925ec9219c9f61"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "6b7d226ce3f81f63602feda63e91b2d4745bd855dd7a1e3c69e7d4733ebc82df",
+          "report": "9256101e267425a410845a1aab66175986c843750906df335c575ff2274c30b3",
+          "browser": "160.0.8195.19",
+          "source": "221cec8f509df548c9a2b0b06791eaa99afcf4baca70c2a04fbfe760083a359e",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "ac3a8af884e88b63381b0ab527abe3aca42c4bbc9a7317cb2dfca48415547ecd",
+          "images": "71010f8fcdaada10f37ac21ed36aae7a04e64c84661bd773066d259f88e55b25",
+          "findings": [
+            {
+              "id": "color.topic",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "topics",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": "#9066ff",
+              "expected": "#319cff",
+              "unit": "색",
+              "box": [
+                247.67,
+                364.89,
+                321.91,
+                439.13
+              ],
+              "message": "주제 번호가 가리키는 색을 소개·요약·도식에 유지하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "color.topic",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "topics",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": "#9066ff",
+              "expected": "#319cff",
+              "unit": "색",
+              "box": [
+                371.52,
+                547.36,
+                482.88,
+                658.72
+              ],
+              "message": "주제 번호가 가리키는 색을 소개·요약·도식에 유지하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "3891598071f8bac7293dcf7313770becd1f492a616f7a05bcc423bf5ffa6ce0f"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "921c2babaf3c4f302c2f0e78fa58bd0700ae3047c38d671a6464d3829eaea663",
+          "report": "f4a17b4f695a14154f0259f11963912e645c7aa4e3d02a050192441719e142b7",
+          "browser": "160.0.8195.19",
+          "source": "221cec8f509df548c9a2b0b06791eaa99afcf4baca70c2a04fbfe760083a359e",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "d53fab353a33d89213353b89e1bfd2b870b9e6f3e96dc894d2b8b08cdf421b75",
+          "images": "15f9313fe2bf830ca4451281319a8cab3ccaa1c08eb02a0fb46d1f154a4591d3",
+          "findings": [],
+          "target": "5ffdde91379f95234ff519801684324975e368fbb12c9ab1c3925ec9219c9f61"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "color.palette",
+      "role": "metric",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "ff76f18a15f16227f41c81f69e786abc3c06a8fb342b32964d3a68bc645ac3c1",
+          "report": "154b0bda33b15a638342603f8e7b49cacb189778c9d1651b22a69e4d4f1cc46d",
+          "browser": "160.0.8195.19",
+          "source": "632bfd921108145a8b2c08952310d4f010c53772de40cb83425b465cf414ca1e",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "c91aaa20a29d1309849be7b4d5bc3d19ea79362a9bcd9fb7e41e6a22af8d6f39",
+          "images": "100c86c497dec4c44ef4b161e661a3e4b8bd0758542e1891a0312ace4bed0b1a",
+          "findings": [],
+          "target": "4e6545d2520b8475249cf8b59b3540a4f95decff1a38a0971d23543a59e64d5b"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "448ef32d0939f2bedcd2372b86a5e1576d410acee28f840c140bbf846d6da2bc",
+          "report": "13ae398f07b65cdabd9cea863d9fd266816750bd9c4a0558eb398c05092a2357",
+          "browser": "160.0.8195.19",
+          "source": "632bfd921108145a8b2c08952310d4f010c53772de40cb83425b465cf414ca1e",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "181dd7b5ca366175af17b95cb93913bf04a6c22265e21b4231423a127701e8d3",
+          "images": "b88196f410b3163edc07bcfdfebd3d2be8dd6d0f6598e9d7b579cc32eb7719ba",
+          "findings": [
+            {
+              "id": "color.palette",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "metric",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": "#eb1d78",
+              "expected": [
+                "#000000",
+                "#ffffff",
+                "#232326",
+                "#45454b",
+                "#0085e7",
+                "#319cff",
+                "#5eb771",
+                "#ff793c",
+                "#9066ff",
+                "#acacb1",
+                "#006aff",
+                "#262626",
+                "#924ef8",
+                "#00ab44",
+                "#e0e0e0",
+                "#f26d00"
+              ],
+              "unit": "색",
+              "box": [
+                453.81,
+                166.75,
+                826.17,
+                367.03
+              ],
+              "message": "직접 만든 요소의 색을 스타일 팔레트에 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "color.palette",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "metric",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": "#eb1d78",
+              "expected": [
+                "#000000",
+                "#ffffff",
+                "#232326",
+                "#45454b",
+                "#0085e7",
+                "#319cff",
+                "#5eb771",
+                "#ff793c",
+                "#9066ff",
+                "#acacb1",
+                "#006aff",
+                "#262626",
+                "#924ef8",
+                "#00ab44",
+                "#e0e0e0",
+                "#f26d00"
+              ],
+              "unit": "색",
+              "box": [
+                680.72,
+                250.13,
+                1239.27,
+                550.55
+              ],
+              "message": "직접 만든 요소의 색을 스타일 팔레트에 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "8cfd984fe24c47eba76b5c0f17ada4e7f8a281b520a567432737abab1ea3fd7d"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "ff76f18a15f16227f41c81f69e786abc3c06a8fb342b32964d3a68bc645ac3c1",
+          "report": "154b0bda33b15a638342603f8e7b49cacb189778c9d1651b22a69e4d4f1cc46d",
+          "browser": "160.0.8195.19",
+          "source": "632bfd921108145a8b2c08952310d4f010c53772de40cb83425b465cf414ca1e",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "c91aaa20a29d1309849be7b4d5bc3d19ea79362a9bcd9fb7e41e6a22af8d6f39",
+          "images": "100c86c497dec4c44ef4b161e661a3e4b8bd0758542e1891a0312ace4bed0b1a",
+          "findings": [],
+          "target": "4e6545d2520b8475249cf8b59b3540a4f95decff1a38a0971d23543a59e64d5b"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "face.anchor",
+      "role": "statement",
+      "n": 2,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "67311a39d2fbeaa52b2bafd6b736df1d0224bed89d4cf71001a6a973fce0a878",
+          "report": "88d7c80be76dbcfc28f60b83bc0b60b5786f59fe69fdd465db23c22159e552e1",
+          "browser": "160.0.8195.19",
+          "source": "aee5d47cf409864ed9018ffaa822d8d16161f5e4f4ce6d560b486488eb6a7ec8",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "835fd8b7cc0a3d49f7e6497df730114ed3d63f0044dd90b720382042f69aca52",
+          "images": "6132b13d27e5f8d64f663a0f2e2a73e677c0f7e4cefb30e13edeb1fbdec8ffa6",
+          "findings": [],
+          "target": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "6a060b83c9787973a64472add1d65ff2ac305ff173220e3b0575c386ef734f69",
+          "report": "16ff21c769abf15a7b5335faaf7b9ab27e35334709aa071369e72c8c698a3d2e",
+          "browser": "160.0.8195.19",
+          "source": "aee5d47cf409864ed9018ffaa822d8d16161f5e4f4ce6d560b486488eb6a7ec8",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "16a39ceb7ae8a6546642d49e09bcac13f092d883f1b1968af96fa9dc5ce181c1",
+          "images": "95e988228fdae82d2a261d6ed21c6a901469cd1c50d3fa44515b6a4baaf4ee93",
+          "findings": [
+            {
+              "id": "face.anchor",
+              "severity": "error",
+              "n": 2,
+              "line": 5,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "related": 1,
+              "actual": 51.2,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                1013.78,
+                542.58,
+                1126.4,
+                655.2
+              ],
+              "message": "되돌아온 주변 얼굴의 위치와 크기를 유지하세요.",
+              "evidence": "stage-1280-2.png"
+            },
+            {
+              "id": "face.anchor",
+              "severity": "error",
+              "n": 2,
+              "line": 5,
+              "role": "statement",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "related": 1,
+              "actual": 76.8,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                1520.66,
+                813.86,
+                1689.61,
+                982.81
+              ],
+              "message": "되돌아온 주변 얼굴의 위치와 크기를 유지하세요.",
+              "evidence": "stage-1920-2.png"
+            }
+          ],
+          "target": "4bb4e9103c5bbfc6e03bd7a458be02b670d2daac232d4a8b1fe79d64d5e45b56"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "67311a39d2fbeaa52b2bafd6b736df1d0224bed89d4cf71001a6a973fce0a878",
+          "report": "88d7c80be76dbcfc28f60b83bc0b60b5786f59fe69fdd465db23c22159e552e1",
+          "browser": "160.0.8195.19",
+          "source": "aee5d47cf409864ed9018ffaa822d8d16161f5e4f4ce6d560b486488eb6a7ec8",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "835fd8b7cc0a3d49f7e6497df730114ed3d63f0044dd90b720382042f69aca52",
+          "images": "6132b13d27e5f8d64f663a0f2e2a73e677c0f7e4cefb30e13edeb1fbdec8ffa6",
+          "findings": [],
+          "target": "a8edec583c438ecc7e58aab69c7dc751a17d28e93bc94800e57711e0d2224118"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "chart.value",
+      "role": "magnitude",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "4d12195029b08994bdab9a5f64a860b3c225de363833ef67756e6cf033241b80",
+          "report": "d1d04c4bef0abaa71300024ae0a0874ef6fa63afe80a163b5240942d31353f15",
+          "browser": "160.0.8195.19",
+          "source": "f7644c096bdcce23ddaaee4e5ed1d493b686cff1d413dbfc39eef92a2ce7abd3",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "4f0baba9c2dd2f1b8b671be5ae5b4fb0e52121571a3161eda8bedfab0a0ba146",
+          "images": "d517059b4361496e020f66851d2fab342d9c92154efb808f79849a844562333f",
+          "findings": [],
+          "target": "35b3862c0197eff3d9894f15dc612aca8712a1c91e70caade14835f3e2fcfa35"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "66cf716745bf238c3317ce0eaedf9c69cf0a4731cf953725bed257e42f28fac4",
+          "report": "b06adcd952753664e1210d0d7d9983343cf9910ffd663f88923d6b8a40ac039a",
+          "browser": "160.0.8195.19",
+          "source": "f7644c096bdcce23ddaaee4e5ed1d493b686cff1d413dbfc39eef92a2ce7abd3",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "058ada282fe4aec56ee2320d4d5705f395b62db1fabb7a7ebfae9ad53cda65ef",
+          "images": "a8141a79c2b6daccabc4e454b245751fdadbb080a36a419100ca1fdfd343e08e",
+          "findings": [
+            {
+              "id": "chart.value",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": [
+                "29명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "expected": [
+                "24명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "unit": "값과 단위",
+              "box": [
+                636.78,
+                197.44,
+                1199.97,
+                522.55
+              ],
+              "message": "화면에 표시된 수치와 단위를 원고의 표와 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.value",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": [
+                "29명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "expected": [
+                "24명",
+                "28명",
+                "32명",
+                "16명"
+              ],
+              "unit": "값과 단위",
+              "box": [
+                955.19,
+                296.16,
+                1799.98,
+                783.83
+              ],
+              "message": "화면에 표시된 수치와 단위를 원고의 표와 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "fae0e7a6c5f512118f29ec0725a76b44d8ae36d4f764f00aea48b3fe20688a73"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "4d12195029b08994bdab9a5f64a860b3c225de363833ef67756e6cf033241b80",
+          "report": "d1d04c4bef0abaa71300024ae0a0874ef6fa63afe80a163b5240942d31353f15",
+          "browser": "160.0.8195.19",
+          "source": "f7644c096bdcce23ddaaee4e5ed1d493b686cff1d413dbfc39eef92a2ce7abd3",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "4f0baba9c2dd2f1b8b671be5ae5b4fb0e52121571a3161eda8bedfab0a0ba146",
+          "images": "d517059b4361496e020f66851d2fab342d9c92154efb808f79849a844562333f",
+          "findings": [],
+          "target": "35b3862c0197eff3d9894f15dc612aca8712a1c91e70caade14835f3e2fcfa35"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "chart.scale",
+      "role": "magnitude",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "4d12195029b08994bdab9a5f64a860b3c225de363833ef67756e6cf033241b80",
+          "report": "d1d04c4bef0abaa71300024ae0a0874ef6fa63afe80a163b5240942d31353f15",
+          "browser": "160.0.8195.19",
+          "source": "f7644c096bdcce23ddaaee4e5ed1d493b686cff1d413dbfc39eef92a2ce7abd3",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "4f0baba9c2dd2f1b8b671be5ae5b4fb0e52121571a3161eda8bedfab0a0ba146",
+          "images": "d517059b4361496e020f66851d2fab342d9c92154efb808f79849a844562333f",
+          "findings": [],
+          "target": "35b3862c0197eff3d9894f15dc612aca8712a1c91e70caade14835f3e2fcfa35"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "cc0957a16ad3e0ccb0829e13cf134360e57540a4560b5d078e34744b6052cadc",
+          "report": "f8a7e879334ce48d20115fb16a5085eef28f06e17520ada5f9d8848e1b6cc62c",
+          "browser": "160.0.8195.19",
+          "source": "f7644c096bdcce23ddaaee4e5ed1d493b686cff1d413dbfc39eef92a2ce7abd3",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "a9c8db2e551503aa099629dc885953f809559864424e445dc1666a5b843e4efa",
+          "images": "153bc5c0b75dc4cc5c53bb4830ffa082bd184a32efaf09a2b1465ea707a2c592",
+          "findings": [
+            {
+              "id": "chart.scale",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 19.5,
+              "expected": 195.07,
+              "unit": "px",
+              "box": [
+                657.91,
+                503.05,
+                756.45,
+                522.55
+              ],
+              "message": "원고 값과 눈금에 맞게 길이 또는 좌표를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.scale",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 29.25,
+              "expected": 292.6,
+              "unit": "px",
+              "box": [
+                986.86,
+                754.58,
+                1134.69,
+                783.83
+              ],
+              "message": "원고 값과 눈금에 맞게 길이 또는 좌표를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "252151aaad4177de93b558fd289078b7099d3b997ddf426cefce42376b04ec75"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "4d12195029b08994bdab9a5f64a860b3c225de363833ef67756e6cf033241b80",
+          "report": "d1d04c4bef0abaa71300024ae0a0874ef6fa63afe80a163b5240942d31353f15",
+          "browser": "160.0.8195.19",
+          "source": "f7644c096bdcce23ddaaee4e5ed1d493b686cff1d413dbfc39eef92a2ce7abd3",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "4f0baba9c2dd2f1b8b671be5ae5b4fb0e52121571a3161eda8bedfab0a0ba146",
+          "images": "d517059b4361496e020f66851d2fab342d9c92154efb808f79849a844562333f",
+          "findings": [],
+          "target": "35b3862c0197eff3d9894f15dc612aca8712a1c91e70caade14835f3e2fcfa35"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "chart.gap",
+      "role": "trend",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "cc7ff5619e37ef5b3fd4969afb4da1615c08d9813024935b385029953577a3a5",
+          "report": "49727c1e777e52c4a4c41c89f39f07da66f9dd3dd4921b39d1d14f7f85c97472",
+          "browser": "160.0.8195.19",
+          "source": "451503d1feff03e2ef631e1d97c47241ca113cf548eceadc84853d49fda314a0",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "c0c434ce9cc235802a4e3a1b5767274a503a5a60df8e6d76e9f8b75f375f636d",
+          "images": "5bc62f8758791b2766febe65a0d4385c5f236424882dccbbb083b6dc6e973638",
+          "findings": [],
+          "target": "263bb6a3582d16f3d71b67d45b6ae260dc0fbd42f548c8762270e37d5ff093cd"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "7addb279b988511b230196d37aa880b0f0efca96a846dd4a75f7caf754a58b2b",
+          "report": "c1dbadaabaacd21cd00184be402eec5c598192416aab082804dd3c7bdf170744",
+          "browser": "160.0.8195.19",
+          "source": "451503d1feff03e2ef631e1d97c47241ca113cf548eceadc84853d49fda314a0",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "ff2a7b6858ab486a31658a4128ef684b702ac66f42d93fa95108bda168a7e91d",
+          "images": "8e6491245140f8b47bb41ecc579cde99b8b667ae91ade9f461512290ac7416cf",
+          "findings": [
+            {
+              "id": "chart.gap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "trend",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": -8.97,
+              "expected": 5.12,
+              "unit": "px 이상",
+              "box": [
+                99.2,
+                326.16,
+                122.89,
+                345.88
+              ],
+              "message": "축과 첫 값 또는 눈금 사이를 넓히세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.gap",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "trend",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": -13.44,
+              "expected": 7.68,
+              "unit": "px 이상",
+              "box": [
+                148.8,
+                489.23,
+                184.31,
+                518.8
+              ],
+              "message": "축과 첫 값 또는 눈금 사이를 넓히세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "116655672b7b35a74e523edc9aa642be3736fe7be40d845ad464bd1a95c2e2f5"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "cc7ff5619e37ef5b3fd4969afb4da1615c08d9813024935b385029953577a3a5",
+          "report": "49727c1e777e52c4a4c41c89f39f07da66f9dd3dd4921b39d1d14f7f85c97472",
+          "browser": "160.0.8195.19",
+          "source": "451503d1feff03e2ef631e1d97c47241ca113cf548eceadc84853d49fda314a0",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "c0c434ce9cc235802a4e3a1b5767274a503a5a60df8e6d76e9f8b75f375f636d",
+          "images": "5bc62f8758791b2766febe65a0d4385c5f236424882dccbbb083b6dc6e973638",
+          "findings": [],
+          "target": "263bb6a3582d16f3d71b67d45b6ae260dc0fbd42f548c8762270e37d5ff093cd"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "graph.contact",
+      "role": "process",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "1d67971cd94d155ce7693b5b619900eed4d99feef21a95338c74a59e726b32ea",
+          "report": "03fc2ce4e9ff4f23ae9b59bd81e22a44b2648926a590445a4585a2bf476191ef",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "328e92ad20121f2e925bc59bd47b1af145075fef6a105336c479836544c54252",
+          "images": "d20c82e7fcfd607fe1262dec0a057b241004ba363e85cf15309a67f46bf999b0",
+          "findings": [],
+          "target": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "4b2e46b3d0aef8ff28a57910021c76ebad83cf81e74479369aa4d7fe0ef8e80e",
+          "report": "2d274a8a277e9607e6aaaaf8cbf694093277597cf4db2f5edd8b039d6f94ef23",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "16f230fa2425e9a675e6505c439759fab4e14806072eced1302231175b11e5e6",
+          "images": "ca67ecd44c0f75fd416c0e496d6259b22a1d332fdcd833f344cc548d9a325453",
+          "findings": [
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 34.82,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                177.2,
+                339.2,
+                250.8,
+                412.8
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 47.49,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                482,
+                360,
+                514,
+                392
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 93.65,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                265.8,
+                508.8,
+                376.2,
+                619.2
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 116.31,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                723,
+                540,
+                771,
+                588
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "3d71bf5a189e4911ae3ffd979bd0367fbdb1a2c2ac3890ef366798c897102c91"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "1d67971cd94d155ce7693b5b619900eed4d99feef21a95338c74a59e726b32ea",
+          "report": "03fc2ce4e9ff4f23ae9b59bd81e22a44b2648926a590445a4585a2bf476191ef",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "328e92ad20121f2e925bc59bd47b1af145075fef6a105336c479836544c54252",
+          "images": "d20c82e7fcfd607fe1262dec0a057b241004ba363e85cf15309a67f46bf999b0",
+          "findings": [],
+          "target": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "graph.event",
+      "role": "process",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "1d67971cd94d155ce7693b5b619900eed4d99feef21a95338c74a59e726b32ea",
+          "report": "03fc2ce4e9ff4f23ae9b59bd81e22a44b2648926a590445a4585a2bf476191ef",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "328e92ad20121f2e925bc59bd47b1af145075fef6a105336c479836544c54252",
+          "images": "d20c82e7fcfd607fe1262dec0a057b241004ba363e85cf15309a67f46bf999b0",
+          "findings": [],
+          "target": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "9996a39d5290e3872459d3ef44479f505e050ecf4b90bf668eef3ee50e65db2a",
+          "report": "e17a7b3ea71d84a419d27691059731407ce826924db83bea267633f2a8a087d7",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "3dca11f3303e26734edb8be0dfde679361871ba637e99072f1eb9788f09fb250",
+          "images": "a4a9fb84e1b8c93518f998251e79a6532027cd4dddea2c082bda59aa353aa174",
+          "findings": [
+            {
+              "id": "graph.event",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 1,
+              "expected": 0.65,
+              "unit": "지름 비율 미만",
+              "box": [
+                461.2,
+                339.2,
+                534.8,
+                412.8
+              ],
+              "message": "번호가 없는 중간 사건을 단계보다 작게 표시하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.event",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 1,
+              "expected": 0.65,
+              "unit": "지름 비율 미만",
+              "box": [
+                691.8,
+                508.8,
+                802.2,
+                619.2
+              ],
+              "message": "번호가 없는 중간 사건을 단계보다 작게 표시하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "5500597589e710a97c3fc5cc121aa4ef68c056c1549f747920f4bab448ec197a"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "1d67971cd94d155ce7693b5b619900eed4d99feef21a95338c74a59e726b32ea",
+          "report": "03fc2ce4e9ff4f23ae9b59bd81e22a44b2648926a590445a4585a2bf476191ef",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "328e92ad20121f2e925bc59bd47b1af145075fef6a105336c479836544c54252",
+          "images": "d20c82e7fcfd607fe1262dec0a057b241004ba363e85cf15309a67f46bf999b0",
+          "findings": [],
+          "target": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "graph.attach",
+      "role": "process",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "1d67971cd94d155ce7693b5b619900eed4d99feef21a95338c74a59e726b32ea",
+          "report": "03fc2ce4e9ff4f23ae9b59bd81e22a44b2648926a590445a4585a2bf476191ef",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "328e92ad20121f2e925bc59bd47b1af145075fef6a105336c479836544c54252",
+          "images": "d20c82e7fcfd607fe1262dec0a057b241004ba363e85cf15309a67f46bf999b0",
+          "findings": [],
+          "target": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "52b46da817d946592399350353714ba720bb0184bf4afe1abe769835536e0e72",
+          "report": "4ef340b45e91d6645fb69701825ce393501f07dfc5a4a976b8ae28e29a45d3f5",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "39da30d76fc5f1d72668e2eafc12ce3f2f113bd074b00a7f55c91139babcf44b",
+          "images": "6c100870087edfaaf7f6fb0be1c52e12546372f9c285432b949c02922e361166",
+          "findings": [
+            {
+              "id": "graph.attach",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 81.92,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                263.12,
+                451.77,
+                328.72,
+                497.77
+              ],
+              "message": "라벨을 해당 노드 가까이 정렬하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.attach",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 184.32,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                456.11,
+                678.15,
+                554.53,
+                747.15
+              ],
+              "message": "라벨을 해당 노드 가까이 정렬하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "f7d76ec025854a62cef061de5254d0c68f297f64646f9bb33a390da58714909d"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "1d67971cd94d155ce7693b5b619900eed4d99feef21a95338c74a59e726b32ea",
+          "report": "03fc2ce4e9ff4f23ae9b59bd81e22a44b2648926a590445a4585a2bf476191ef",
+          "browser": "160.0.8195.19",
+          "source": "5bbcf647468ff07fb726ae675eba6cb9cb207ad417ca35198226eb390352c339",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "328e92ad20121f2e925bc59bd47b1af145075fef6a105336c479836544c54252",
+          "images": "d20c82e7fcfd607fe1262dec0a057b241004ba363e85cf15309a67f46bf999b0",
+          "findings": [],
+          "target": "e3ff31c585f175a0f500af8c705d84cfba87e8fb15789c71fe6b7fc0901b13a2"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "motion.phase",
+      "role": "paired",
+      "n": 1,
+      "step": "before",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "635dfca839efa774e7637b4853eaca660cb80d17d7b96525180065023cec1878",
+          "report": "8cb5ef346cee198c99e032293c2e599fcb3cad8a755fb0222e27bcc3af0cfaf2",
+          "browser": "160.0.8195.19",
+          "source": "2abb13ee060d3ffd212361eb15205a5921082926109301a9208cc1566e0d65c5",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "203dea301deb1a9a8a414a97174a7833a03143b9e5dbbaa2207206c248cb2435",
+          "images": "5509aaf668c0efa4caf24436a2e791e272073f72365dc768e3a51f59ac181d58",
+          "findings": [],
+          "target": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "511f95ad3f7d5d71c615d5bef53bbf318d9632c97c108cf61210165b3eb810e3",
+          "report": "4e60a2dcb058d351dfef2cc4f7576fb2964d9502fbe091558e3d5f4b19c3b2c5",
+          "browser": "160.0.8195.19",
+          "source": "2abb13ee060d3ffd212361eb15205a5921082926109301a9208cc1566e0d65c5",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "3f1512db85392489ce713f0fe95ffa5c9444376fd9738f5ffa29a631fca7db5e",
+          "images": "6ca6db11235ebfca0b554e1987478f72fc72d9f6229dd70cc683b8cbef105927",
+          "findings": [
+            {
+              "id": "motion.phase",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "paired",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "before",
+              "actual": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+              ],
+              "expected": [
+                true,
+                false,
+                true,
+                false,
+                true,
+                false
+              ],
+              "unit": "표시 순서",
+              "box": [
+                621.63,
+                310.62,
+                689.25,
+                349.63
+              ],
+              "message": "축, 이전 값, 두 계열 순으로 공개되는지 확인하세요.",
+              "evidence": "before-1.png"
+            }
+          ],
+          "target": "22353040fd40fa89174829a761fb764fb22c28640bd788124d63836dac55f3ca"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "635dfca839efa774e7637b4853eaca660cb80d17d7b96525180065023cec1878",
+          "report": "8cb5ef346cee198c99e032293c2e599fcb3cad8a755fb0222e27bcc3af0cfaf2",
+          "browser": "160.0.8195.19",
+          "source": "2abb13ee060d3ffd212361eb15205a5921082926109301a9208cc1566e0d65c5",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "203dea301deb1a9a8a414a97174a7833a03143b9e5dbbaa2207206c248cb2435",
+          "images": "5509aaf668c0efa4caf24436a2e791e272073f72365dc768e3a51f59ac181d58",
+          "findings": [],
+          "target": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "motion.anchor",
+      "role": "paired",
+      "n": 1,
+      "step": "before",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "635dfca839efa774e7637b4853eaca660cb80d17d7b96525180065023cec1878",
+          "report": "8cb5ef346cee198c99e032293c2e599fcb3cad8a755fb0222e27bcc3af0cfaf2",
+          "browser": "160.0.8195.19",
+          "source": "2abb13ee060d3ffd212361eb15205a5921082926109301a9208cc1566e0d65c5",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "203dea301deb1a9a8a414a97174a7833a03143b9e5dbbaa2207206c248cb2435",
+          "images": "5509aaf668c0efa4caf24436a2e791e272073f72365dc768e3a51f59ac181d58",
+          "findings": [],
+          "target": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "7bf84d2913a973ac3b90a3d0a1daf19112eb29f38a049080514d985150629fc8",
+          "report": "0cdff514eed7c8db3c31c3a042a4ef3235e58bca0146398c5a83f09f26b3b915",
+          "browser": "160.0.8195.19",
+          "source": "2abb13ee060d3ffd212361eb15205a5921082926109301a9208cc1566e0d65c5",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "86684c0fe991ed958406826ce338bd38945b67afbacc464518e579251b188a70",
+          "images": "d7b34cac76230b9f01af0f1ed0c62889a95aff246e737f9efaab97b13096c38c",
+          "findings": [
+            {
+              "id": "motion.anchor",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "paired",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "before",
+              "actual": 64,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                467.86,
+                321.3,
+                1146.25,
+                338.96000000000004
+              ],
+              "message": "단계 전환에서 기존 좌표가 움직입니다. 기준선을 고정하세요.",
+              "evidence": "before-1.png"
+            }
+          ],
+          "target": "41c32a1b6462602c170f793526e557c9f3d8d98bba4e1925d34bdb74ab5cbc4b"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "635dfca839efa774e7637b4853eaca660cb80d17d7b96525180065023cec1878",
+          "report": "8cb5ef346cee198c99e032293c2e599fcb3cad8a755fb0222e27bcc3af0cfaf2",
+          "browser": "160.0.8195.19",
+          "source": "2abb13ee060d3ffd212361eb15205a5921082926109301a9208cc1566e0d65c5",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "203dea301deb1a9a8a414a97174a7833a03143b9e5dbbaa2207206c248cb2435",
+          "images": "5509aaf668c0efa4caf24436a2e791e272073f72365dc768e3a51f59ac181d58",
+          "findings": [],
+          "target": "1c0a1af0dbd7fd797010b0cbe6e4112dcfdf3e20472c1f66896c37978f2c691b"
+        }
+      ]
+    },
+    {
+      "group": "base",
+      "id": "motion.reduced",
+      "role": "action",
+      "n": 1,
+      "step": "reduced",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "b94e23423f22c69aaaf3febd58465cdef3ca465a13f2a35dfd181f8f8c75dfa5",
+          "report": "6e68559f6cbca92108d1e15fa4f517d143c97b63e691948c9cfa386b429558b0",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "1f0ba07129c33cadb6cfb5c9807875d978b94d129e7fc3cb33d47571a577928e",
+          "images": "92ef831cd79c64d6ea50507257c3ec3f569872e119f417829f9bb6a5a18c53a2",
+          "findings": [],
+          "target": "4e808c5362ca4ac4d8040d2c180a56c632ecc5bfb311aaef7e15dd156758e686"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "9a690753220c5f1d3d0181aba559300a59eaa5eec17a212031754fbb7a40afe6",
+          "report": "65bfdc0ee3f577f4462f89ef18af44473a2ace668da53daef8e25daa72c77f87",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "5b688230e9aa6b9351dd09a8043de1669dd756637276c993b2dd552081fd4410",
+          "images": "1d142eb6597865c6e56773fd3a2e6d96baf2c28c44d2431766ceeb3d24d94ba7",
+          "findings": [
+            {
+              "id": "motion.reduced",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "reduced",
+              "actual": [
+                "오늘의첫걸음·예시",
+                0,
+                false
+              ],
+              "expected": [
+                "오늘의첫걸음·예시예약화면에서정문보관함을찾아보세요.",
+                0,
+                false
+              ],
+              "unit": "내용과 동작",
+              "box": [
+                0,
+                0,
+                1280,
+                720
+              ],
+              "message": "동작 줄이기에서도 모든 내용이 즉시 보이게 하세요.",
+              "evidence": "reduced-1.png"
+            }
+          ],
+          "target": "bf4d72b7048f8d5b5dbf5e05a415217d97a2f99f616b4b118bddb07da68be058"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "b94e23423f22c69aaaf3febd58465cdef3ca465a13f2a35dfd181f8f8c75dfa5",
+          "report": "6e68559f6cbca92108d1e15fa4f517d143c97b63e691948c9cfa386b429558b0",
+          "browser": "160.0.8195.19",
+          "source": "627bef0cf191e02da6c4d82279f986aa1fb744aa2cb633b23757c035d69eb0c7",
+          "plan": "8a6c3f57c9458017cdb8859522a338f520828eacc099ccaa36f6b3a12d08eb96",
+          "html": "1f0ba07129c33cadb6cfb5c9807875d978b94d129e7fc3cb33d47571a577928e",
+          "images": "92ef831cd79c64d6ea50507257c3ec3f569872e119f417829f9bb6a5a18c53a2",
+          "findings": [],
+          "target": "4e808c5362ca4ac4d8040d2c180a56c632ecc5bfb311aaef7e15dd156758e686"
+        }
+      ]
+    },
+    {
+      "group": "fresh",
+      "id": "type.break",
+      "role": "quote",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "07a7abc77db0e343c3ecbe120de285f2b5842ea2984e6a2ff81f21fc8630b95a",
+          "report": "b48b7cef9ab02961dce4fb6f813ec0c5377febece352a89e57c7584b99b185c8",
+          "browser": "160.0.8195.19",
+          "source": "a192eed79df979c506ef6151ebf8fef6618b11fe2979eaf2d31de15ed0c5eda2",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "fa534c151e16910fbcec55f41303f56c9be934fd116bfdf9a4b763aa03524c94",
+          "images": "a9a8bdf121e8a69633d866075f3d8a045ada61c4102844f82d86675e395eb706",
+          "findings": [],
+          "target": "0dc328907c29395f62051f2ea0e0afea0d833768a878e21d44946f51d7a80df9"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "43a4700cac91624c835d1552acb9c4157f97efa817d0d2c4f7bec6cf5cc19185",
+          "report": "80b01fa795e626249c39d3ba177443d5089c6cf9b41be7996f4913f91781d9ce",
+          "browser": "160.0.8195.19",
+          "source": "a192eed79df979c506ef6151ebf8fef6618b11fe2979eaf2d31de15ed0c5eda2",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "f7487a434778078367ce2e8de2e8b08463623216fed60232fcb5dfa3ad52b9da",
+          "images": "5dfb8961fd8d453680a55051e9631946d5dd853798c01bf7ca2204ef5a529d3e",
+          "findings": [
+            {
+              "id": "type.break",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 0,
+              "expected": 32.66,
+              "unit": "px 이상",
+              "box": [
+                912.78,
+                279.13,
+                963.22,
+                350.13
+              ],
+              "message": "지정한 줄바꿈이 실제 행에 반영되도록 하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "type.break",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "quote",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 0,
+              "expected": 49,
+              "unit": "px 이상",
+              "box": [
+                1369.13,
+                419.66,
+                1444.78,
+                525.66
+              ],
+              "message": "지정한 줄바꿈이 실제 행에 반영되도록 하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "6c3cf9677ce24364a7fc7a3f125cfd7cff4a6e716e5693d8a4cf5fd27321f19f"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "07a7abc77db0e343c3ecbe120de285f2b5842ea2984e6a2ff81f21fc8630b95a",
+          "report": "b48b7cef9ab02961dce4fb6f813ec0c5377febece352a89e57c7584b99b185c8",
+          "browser": "160.0.8195.19",
+          "source": "a192eed79df979c506ef6151ebf8fef6618b11fe2979eaf2d31de15ed0c5eda2",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "fa534c151e16910fbcec55f41303f56c9be934fd116bfdf9a4b763aa03524c94",
+          "images": "a9a8bdf121e8a69633d866075f3d8a045ada61c4102844f82d86675e395eb706",
+          "findings": [],
+          "target": "0dc328907c29395f62051f2ea0e0afea0d833768a878e21d44946f51d7a80df9"
+        }
+      ]
+    },
+    {
+      "group": "fresh",
+      "id": "layout.align",
+      "role": "topics",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "d853d76560886fcf2106091053fd95b9c1c49329913bfaa5a6a5c0179795bb01",
+          "report": "f25380568645e8ae368eba761d06ff71168f51e8c7393e2a0e4d3e20403f5588",
+          "browser": "160.0.8195.19",
+          "source": "f0a710db70fc8931b970dd8b47e38991bf89dbe56ebc89b7e8d30ddf790ae2df",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "9614ef27cc45e401fd2384f5087ea3923934ffc859daa62de801c6d90f475f15",
+          "images": "d1fa6df4d6d9eea4f1932df6f641829a5af492d5776c30cf443c50c9c09cc436",
+          "findings": [],
+          "target": "5a2b2f2b03f7ecd1458f05587c3720e7c2384d1a20ae9f6b538726eb4c023eb0"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "eefef0304d6ed3b49c2420c1539d3163c7686e09b563e93aa7e9a20a31a5f9ed",
+          "report": "9aaa44a200b72a8e0a9485b9929b1173359f31baefce88fe94738c3d3b0e118d",
+          "browser": "160.0.8195.19",
+          "source": "f0a710db70fc8931b970dd8b47e38991bf89dbe56ebc89b7e8d30ddf790ae2df",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "e91377ec9394460466bdd2c5ab2c895fffe4999fe055822d651ff3510e410e4e",
+          "images": "ae98afe1c2da33c4e61db169630884889919f44797f38dc117a5e54d4a53f139",
+          "findings": [
+            {
+              "id": "layout.align",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "topics",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 52,
+              "expected": 15.36,
+              "unit": "px 이하",
+              "box": [
+                371,
+                207,
+                805,
+                260
+              ],
+              "message": "제목의 중심을 발표면의 정렬축에 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "layout.align",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "topics",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 78,
+              "expected": 23.04,
+              "unit": "px 이하",
+              "box": [
+                557,
+                311,
+                1207,
+                391
+              ],
+              "message": "제목의 중심을 발표면의 정렬축에 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "23a4daede710610ff91ac1893904a3075397c5a5a3137e9da287546244b1a234"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "d853d76560886fcf2106091053fd95b9c1c49329913bfaa5a6a5c0179795bb01",
+          "report": "f25380568645e8ae368eba761d06ff71168f51e8c7393e2a0e4d3e20403f5588",
+          "browser": "160.0.8195.19",
+          "source": "f0a710db70fc8931b970dd8b47e38991bf89dbe56ebc89b7e8d30ddf790ae2df",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "9614ef27cc45e401fd2384f5087ea3923934ffc859daa62de801c6d90f475f15",
+          "images": "d1fa6df4d6d9eea4f1932df6f641829a5af492d5776c30cf443c50c9c09cc436",
+          "findings": [],
+          "target": "5a2b2f2b03f7ecd1458f05587c3720e7c2384d1a20ae9f6b538726eb4c023eb0"
+        }
+      ]
+    },
+    {
+      "group": "fresh",
+      "id": "color.palette",
+      "role": "action",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "6f925523416387b2937fb18ba58d1e6396dfc46921980e3ab4897df8c90a5792",
+          "report": "0fbd5c96c7484c20cba1d4588c66ea2abeea5825e05fa1ff5b0341c9c4508c5f",
+          "browser": "160.0.8195.19",
+          "source": "9edb1121f0bc0865d31733973928ce2b582ed58f98af56ffac391c7cc2162a75",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "72e2c2772723ae067c9837f12ddc52d616a6c5199a0638e041603267072d5f03",
+          "images": "42c43629d4b1ef5511a441995ad543a118dd7b01c57d09371a434d7bd22e391d",
+          "findings": [],
+          "target": "4dd524cbbcaa266ccb75a4ee4c93c9acf103512c8fb89919dfa78687a351d6da"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "e164e855a46bb01eaee2e37dc5a147b3fac35cd081492a27420c4d6a12436f32",
+          "report": "cab6546c78bf7fc3e1326e8b9c592c5ce4a819b9d7629106c5c91f14986a3f41",
+          "browser": "160.0.8195.19",
+          "source": "9edb1121f0bc0865d31733973928ce2b582ed58f98af56ffac391c7cc2162a75",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "27b286147745c6d9db30b7b8deb7df5ce9fff516ac7bdc91b63736ba8cbbec89",
+          "images": "e1a718dbd97d4a79a0828d5ff09d9879adfdd8d2ad53261774dc6bb85cd55821",
+          "findings": [
+            {
+              "id": "color.palette",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": "#df2499",
+              "expected": [
+                "#000000",
+                "#ffffff",
+                "#232326",
+                "#45454b",
+                "#0085e7",
+                "#319cff",
+                "#5eb771",
+                "#ff793c",
+                "#9066ff",
+                "#acacb1",
+                "#006aff",
+                "#262626",
+                "#924ef8",
+                "#00ab44",
+                "#e0e0e0",
+                "#f26d00"
+              ],
+              "unit": "색",
+              "box": [
+                262.39,
+                393.58,
+                553.25,
+                491.58
+              ],
+              "message": "직접 만든 요소의 색을 스타일 팔레트에 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "color.accent",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": "#df2499",
+              "expected": "#5eb771",
+              "unit": "색",
+              "box": [
+                262.39,
+                393.58,
+                553.25,
+                491.58
+              ],
+              "message": "선언한 강조색과 실제 문장의 색을 맞추세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "color.palette",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": "#df2499",
+              "expected": [
+                "#000000",
+                "#ffffff",
+                "#232326",
+                "#45454b",
+                "#0085e7",
+                "#319cff",
+                "#5eb771",
+                "#ff793c",
+                "#9066ff",
+                "#acacb1",
+                "#006aff",
+                "#262626",
+                "#924ef8",
+                "#00ab44",
+                "#e0e0e0",
+                "#f26d00"
+              ],
+              "unit": "색",
+              "box": [
+                393.55,
+                591.38,
+                829.88,
+                736.38
+              ],
+              "message": "직접 만든 요소의 색을 스타일 팔레트에 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "color.accent",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "action",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": "#df2499",
+              "expected": "#5eb771",
+              "unit": "색",
+              "box": [
+                393.55,
+                591.38,
+                829.88,
+                736.38
+              ],
+              "message": "선언한 강조색과 실제 문장의 색을 맞추세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "b5cbc429a7c8e5eecf12b2a1dfc97aea75913eb6222e1b4f456913ee8fbd98c3"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "6f925523416387b2937fb18ba58d1e6396dfc46921980e3ab4897df8c90a5792",
+          "report": "0fbd5c96c7484c20cba1d4588c66ea2abeea5825e05fa1ff5b0341c9c4508c5f",
+          "browser": "160.0.8195.19",
+          "source": "9edb1121f0bc0865d31733973928ce2b582ed58f98af56ffac391c7cc2162a75",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "72e2c2772723ae067c9837f12ddc52d616a6c5199a0638e041603267072d5f03",
+          "images": "42c43629d4b1ef5511a441995ad543a118dd7b01c57d09371a434d7bd22e391d",
+          "findings": [],
+          "target": "4dd524cbbcaa266ccb75a4ee4c93c9acf103512c8fb89919dfa78687a351d6da"
+        }
+      ]
+    },
+    {
+      "group": "fresh",
+      "id": "chart.scale",
+      "role": "magnitude",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "896622f4bba763970e4842fbb111fa994335b01f355eb4d767c58d1a4dfaffc7",
+          "report": "fee382550438d3367e9f98f3fd62a8712ac26684d020dd4ff6ca42b17c8c0ab4",
+          "browser": "160.0.8195.19",
+          "source": "357e979fa105be31a0bb9e3b6e9f59ce635a17c538157294e7f0acd070310a75",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "d324d9a6505e30078d8ff0e723c1575368fb5895eeafffc0a6a1760df37c0eaa",
+          "images": "33583ba0a0fc572c271af8df3f4ecba059bf8bd1c797a95653c9cf4686bef9a8",
+          "findings": [],
+          "target": "d657529b713ed14800635c905703029fd4d284ce4bc418c296aa1bba81d5ee86"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "93c3a1c99feefeecebad6c9072ba32612b6c86042ba997f10078d712527a0480",
+          "report": "59e9f5abcd82ddbe35419f889e8d931b074bb9d85a3b80b8aad8817a4c80f4f6",
+          "browser": "160.0.8195.19",
+          "source": "357e979fa105be31a0bb9e3b6e9f59ce635a17c538157294e7f0acd070310a75",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "671e5e06094f4bfb26cc5b24498b46b738aae75fd894009e4766af8c734e4e3b",
+          "images": "10b31bc55724d86acc730a7db9cf357264d8060701ca8b11e5a9aacb28a21e00",
+          "findings": [
+            {
+              "id": "chart.scale",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 13,
+              "expected": 151.72,
+              "unit": "px",
+              "box": [
+                1048.5,
+                509.55,
+                1163.69,
+                522.55
+              ],
+              "message": "원고 값과 눈금에 맞게 길이 또는 좌표를 조정하세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "chart.scale",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "magnitude",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 19.5,
+              "expected": 227.58,
+              "unit": "px",
+              "box": [
+                1572.78,
+                764.33,
+                1745.58,
+                783.83
+              ],
+              "message": "원고 값과 눈금에 맞게 길이 또는 좌표를 조정하세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "95b976f5fb9a0a017c5dbc4acfe359de2bcaa866a7fbcfafb46624d268c97676"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "896622f4bba763970e4842fbb111fa994335b01f355eb4d767c58d1a4dfaffc7",
+          "report": "fee382550438d3367e9f98f3fd62a8712ac26684d020dd4ff6ca42b17c8c0ab4",
+          "browser": "160.0.8195.19",
+          "source": "357e979fa105be31a0bb9e3b6e9f59ce635a17c538157294e7f0acd070310a75",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "d324d9a6505e30078d8ff0e723c1575368fb5895eeafffc0a6a1760df37c0eaa",
+          "images": "33583ba0a0fc572c271af8df3f4ecba059bf8bd1c797a95653c9cf4686bef9a8",
+          "findings": [],
+          "target": "d657529b713ed14800635c905703029fd4d284ce4bc418c296aa1bba81d5ee86"
+        }
+      ]
+    },
+    {
+      "group": "fresh",
+      "id": "graph.contact",
+      "role": "process",
+      "n": 1,
+      "step": "base",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "d1481d901898f76dd187f67660c3eb1cfa4c4b9022f79cb1177367c4f6598254",
+          "report": "669c9d7ce67e78c84e23a47d96309cebfb80859e395d07dfb6573ba2949651ac",
+          "browser": "160.0.8195.19",
+          "source": "360a43193933c470570678bc63b466e82ccb56f96da2eddf86e8e547cd9baf2f",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "1b42b80961e43f899f52bfdecb9c305803e4c27b2f54867c62342fb6e86a685b",
+          "images": "05d367b2dff251141470f96e86549d8b9af3414dd91a08db8e9d432025830277",
+          "findings": [],
+          "target": "1fe593c6c78213e3970f24b1e50d3042938ce175314e444813293ddb371543a4"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "33a313d6a969e57898e9e9aa863d2d80f8b1c454545c83ffb89805972eee476b",
+          "report": "fdeef5627db9c4baa7ead6067d86d0f488c63d5741f362f6a28834294ffb49ff",
+          "browser": "160.0.8195.19",
+          "source": "360a43193933c470570678bc63b466e82ccb56f96da2eddf86e8e547cd9baf2f",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "d53a81bc8137ddf4ff7df4b13213eb48257ebec9085fea702f765221203af211",
+          "images": "123a549cfccc50d5bff6ed737694ed66ca4abf2b3885e634ab081fdea32eb343",
+          "findings": [
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 57.44,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                766,
+                360,
+                798,
+                392
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "base",
+              "actual": 43.77,
+              "expected": 1.92,
+              "unit": "px 이하",
+              "box": [
+                1029.2,
+                339.2,
+                1102.8,
+                412.8
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1280-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 139.06,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                1149,
+                540,
+                1197,
+                588
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1920-1.png"
+            },
+            {
+              "id": "graph.contact",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "process",
+              "mode": "stage",
+              "width": 1920,
+              "height": 1080,
+              "step": "base",
+              "actual": 115.26,
+              "expected": 2.88,
+              "unit": "px 이하",
+              "box": [
+                1543.8,
+                508.8,
+                1654.2,
+                619.2
+              ],
+              "message": "화살표 양끝이 연결된 노드에 닿도록 옮기세요.",
+              "evidence": "stage-1920-1.png"
+            }
+          ],
+          "target": "06b168b8e6ea17c38f76ffa5ea97189103bb332bae086aec3bc3872443ea14a8"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "d1481d901898f76dd187f67660c3eb1cfa4c4b9022f79cb1177367c4f6598254",
+          "report": "669c9d7ce67e78c84e23a47d96309cebfb80859e395d07dfb6573ba2949651ac",
+          "browser": "160.0.8195.19",
+          "source": "360a43193933c470570678bc63b466e82ccb56f96da2eddf86e8e547cd9baf2f",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "1b42b80961e43f899f52bfdecb9c305803e4c27b2f54867c62342fb6e86a685b",
+          "images": "05d367b2dff251141470f96e86549d8b9af3414dd91a08db8e9d432025830277",
+          "findings": [],
+          "target": "1fe593c6c78213e3970f24b1e50d3042938ce175314e444813293ddb371543a4"
+        }
+      ]
+    },
+    {
+      "group": "fresh",
+      "id": "motion.phase",
+      "role": "paired",
+      "n": 1,
+      "step": "axes",
+      "hit": true,
+      "changed": true,
+      "restored": true,
+      "pass": true,
+      "results": [
+        {
+          "name": "normal",
+          "exit": 0,
+          "revision": "fbee398ed450e184c0ca050c38946c5af7b958b8399fb3bc10575e2889c8efbb",
+          "report": "a512c7355a3b86d1dc0b31dbd26fc248e531b74a8bc72c21a9c813e5ebba4fc1",
+          "browser": "160.0.8195.19",
+          "source": "073c7d87a7216809734a8b144e7811497487042c458558906b6e42a059cdf21d",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "cc1cf6316d2c54e75aca8b9cd54c1b8d025a3da7dc8cc33697a49affdcebdbc1",
+          "images": "4f444c72fb75a44e43ccc753e57ed33d209127b3399cd30341838d79e310944b",
+          "findings": [],
+          "target": "c1f137fe9933f9aee44c4b753b81a761bc477e2ea7761e7f9b3169ef5cff894d"
+        },
+        {
+          "name": "fault",
+          "exit": 1,
+          "revision": "3eef228d043b902000ba85eeb25d55b5aecbfd968e4d9e9a8098ff9089840dd2",
+          "report": "03d34edd5eda1ddce51fd3a2fc0a5b053041812ba88bf7c7d33441438eb0b5fb",
+          "browser": "160.0.8195.19",
+          "source": "073c7d87a7216809734a8b144e7811497487042c458558906b6e42a059cdf21d",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "e50373ba4257b489e3bf8a4962ef8636f4ee77fecd87ff98f4e0c0177532acec",
+          "images": "b832eecdcd6e41286160ee2fc6f2b085222a1aaefdf10dd7654b9ea121f1a74c",
+          "findings": [
+            {
+              "id": "motion.phase",
+              "severity": "error",
+              "n": 1,
+              "line": 1,
+              "role": "paired",
+              "mode": "stage",
+              "width": 1280,
+              "height": 720,
+              "step": "axes",
+              "actual": [
+                true,
+                false,
+                true,
+                false,
+                true,
+                false
+              ],
+              "expected": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+              ],
+              "unit": "표시 순서",
+              "box": [
+                1096.44,
+                310.62,
+                1163.7,
+                349.63
+              ],
+              "message": "축, 이전 값, 두 계열 순으로 공개되는지 확인하세요.",
+              "evidence": "axes-1.png"
+            }
+          ],
+          "target": "f5325c98b325c487a776a2e9500a1dc1ed55e6f6fe61ba711a5c2a1778e0bf2c"
+        },
+        {
+          "name": "repaired",
+          "exit": 0,
+          "revision": "fbee398ed450e184c0ca050c38946c5af7b958b8399fb3bc10575e2889c8efbb",
+          "report": "a512c7355a3b86d1dc0b31dbd26fc248e531b74a8bc72c21a9c813e5ebba4fc1",
+          "browser": "160.0.8195.19",
+          "source": "073c7d87a7216809734a8b144e7811497487042c458558906b6e42a059cdf21d",
+          "plan": "1be38574878953d785259393dc0ecac13bcf09e1f525fae02adeff90348c5712",
+          "html": "cc1cf6316d2c54e75aca8b9cd54c1b8d025a3da7dc8cc33697a49affdcebdbc1",
+          "images": "4f444c72fb75a44e43ccc753e57ed33d209127b3399cd30341838d79e310944b",
+          "findings": [],
+          "target": "c1f137fe9933f9aee44c4b753b81a761bc477e2ea7761e7f9b3169ef5cff894d"
+        }
+      ]
+    }
+  ]
+}

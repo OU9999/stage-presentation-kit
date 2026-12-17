@@ -1,0 +1,213 @@
+{
+  "inputs": {
+    "freeze": 146,
+    "card": 6,
+    "deck": "9b318c1b4ad33c78704e8d635470ead0791dac320c6b9ea72c2ec7adf4733a94",
+    "manuscript": "52da5f1005c5174f327fc50365a1b95dac0733c6dd6b5c518bdc91529344b467",
+    "receipt": "fcee798c859383dc993fe3dc9561d2292e3b2717c189d5d2972d24fcd2fc5bf4",
+    "show": "fea365a45464cb2ce11b517be4e9ffc862ce3ef6116660f7318a4771f75017f8",
+    "freezeList": "d6efe6d0f0d2512cc64f9fff79e3b943ee715cd42c00cf4c9eda83e159070f2b",
+    "cardList": "2370de7732d065450d22e9817f74e473ee12f759e5da6c30b6b6fe06f113ce61"
+  },
+  "errors": [],
+  "runs": [
+    {
+      "width": 390,
+      "height": 844,
+      "mode": "read",
+      "checked": 20
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "mode": "stage",
+      "checked": 24,
+      "returned": [
+        1,
+        2
+      ],
+      "count": 80,
+      "locations": [
+        36,
+        28,
+        16
+      ],
+      "delivery": [
+        48,
+        32
+      ],
+      "relations": [
+        "엽서 ↔ 보관증 · 접수 번호",
+        "엽서 ↔ 배달 대장 · 보관 칸",
+        "보관증 ↔ 배달 대장 · 수령일"
+      ],
+      "firstGraphAccessibleNameIncludesAll": true,
+      "process": [
+        [
+          "1",
+          "대조",
+          "수령일 보기"
+        ],
+        [
+          "2",
+          "찾기",
+          "보관 칸 열기"
+        ],
+        [
+          "3",
+          "확인",
+          "번호 맞추기"
+        ]
+      ],
+      "register": [
+        [
+          "기준",
+          "첫 번째 엽서",
+          "내 엽서"
+        ],
+        [
+          "접수 번호",
+          "31번",
+          "32번"
+        ],
+        [
+          "수령일",
+          "7월 8일",
+          "7월 8일"
+        ],
+        [
+          "보관 칸",
+          "가",
+          "나"
+        ]
+      ],
+      "weekly": [
+        5,
+        12,
+        7,
+        8
+      ],
+      "week2Locations": [
+        6,
+        4,
+        2
+      ]
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "mode": "read",
+      "checked": 20
+    },
+    {
+      "width": 1440,
+      "height": 1000,
+      "mode": "source",
+      "checked": 20
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "mode": "stage",
+      "checked": 24,
+      "returned": [
+        1,
+        2
+      ],
+      "count": 80,
+      "locations": [
+        36,
+        28,
+        16
+      ],
+      "delivery": [
+        48,
+        32
+      ],
+      "relations": [
+        "엽서 ↔ 보관증 · 접수 번호",
+        "엽서 ↔ 배달 대장 · 보관 칸",
+        "보관증 ↔ 배달 대장 · 수령일"
+      ],
+      "firstGraphAccessibleNameIncludesAll": true,
+      "process": [
+        [
+          "1",
+          "대조",
+          "수령일 보기"
+        ],
+        [
+          "2",
+          "찾기",
+          "보관 칸 열기"
+        ],
+        [
+          "3",
+          "확인",
+          "번호 맞추기"
+        ]
+      ],
+      "register": [
+        [
+          "기준",
+          "첫 번째 엽서",
+          "내 엽서"
+        ],
+        [
+          "접수 번호",
+          "31번",
+          "32번"
+        ],
+        [
+          "수령일",
+          "7월 8일",
+          "7월 8일"
+        ],
+        [
+          "보관 칸",
+          "가",
+          "나"
+        ]
+      ],
+      "weekly": [
+        5,
+        12,
+        7,
+        8
+      ],
+      "week2Locations": [
+        6,
+        4,
+        2
+      ]
+    }
+  ],
+  "before": {
+    "deck": "b7185ed734b4d60bd62d7842d9700aa24aa195f4b3f6df6f6096cab2e7ccd409",
+    "materials": [
+      "document",
+      "document",
+      "share",
+      "document",
+      "document"
+    ],
+    "process": [
+      2,
+      1,
+      3
+    ]
+  },
+  "materials": [
+    "metric",
+    "magnitude",
+    "share",
+    "trend",
+    "magnitude"
+  ],
+  "browser": "160.0.8195.19",
+  "sourceLink": {
+    "label": "수령 원문",
+    "destination": "receipt.md",
+    "sha256": "fcee798c859383dc993fe3dc9561d2292e3b2717c189d5d2972d24fcd2fc5bf4"
+  }
+}

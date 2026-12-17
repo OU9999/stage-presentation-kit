@@ -1,0 +1,53 @@
+{
+  "renderer": "examples/devday-markdown/2026/presenter/stage/build.cjs",
+  "lock": "d6efe6d0f0d2512cc64f9fff79e3b943ee715cd42c00cf4c9eda83e159070f2b",
+  "scope": "new",
+  "inputs": "91185b66614e6426daef0a35e1da1b54de0ace204c28ddc45c0d1873c40ab083",
+  "visualApproval": false,
+  "offline": true,
+  "boundary": "sandbox-exec",
+  "totals": {
+    "slides": 20,
+    "screens": 80,
+    "states": 30,
+    "checks": 2785,
+    "findings": 0,
+    "controls": 0,
+    "hits": 0,
+    "missed": 0,
+    "normalAlerts": 0,
+    "repairedAlerts": 0,
+    "passed": 0
+  },
+  "decks": [
+    {
+      "id": "new",
+      "path": "research/devday-stage-20261217/new/slides.md",
+      "slides": 20,
+      "screens": 80,
+      "states": 30,
+      "extra": {
+        "enter": 1,
+        "middle": 1,
+        "end": 1,
+        "intro": 7,
+        "reduced": 20
+      },
+      "print": {
+        "stages": 20,
+        "controls": 0
+      },
+      "checked": 2785,
+      "exit": 0,
+      "revision": "0a34f4e14584f0f434757f48ed3681092efdccf2cc97fc5291ce4320ea0b6e29",
+      "report": "9d601447899af4fe3410c6f32778811aead726a456967deaf23e2d0e946a848a",
+      "browser": "160.0.8195.19",
+      "source": "8ea0140da99de80dd9c47aa2bfb4f91b544c0a1b01c1f0d09d3c4f96e492c0b7",
+      "plan": "1bbf6cb226418ba0ca9eaaf216b12b4bdfdc1ab650fe6571b06ae06b89e32196",
+      "html": "4baeac3ff58868181e9cf3feb07f9baad104b61e09814666b60b2e060bad92c0",
+      "images": "d6764308cedbfcce9c8e6e8133ba7fd2625ce664db184b7c6b331efd5613c758",
+      "findings": []
+    }
+  ],
+  "trials": []
+}

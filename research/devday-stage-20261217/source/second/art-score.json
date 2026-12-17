@@ -1,0 +1,168 @@
+{
+  "reviewer": "text-art",
+  "valid": true,
+  "videoControl": true,
+  "stillControl": true,
+  "damage": [
+    4
+  ],
+  "videoRole": "title",
+  "video": {
+    "actual": 2,
+    "detected": 1,
+    "unchanged": 2,
+    "falseCalls": 1
+  },
+  "byRole": {
+    "poster": {
+      "presented": 1,
+      "excluded": 0,
+      "answered": 1,
+      "correct": 1,
+      "abstained": 0,
+      "noChoice": 0,
+      "confidentCorrect": 1
+    },
+    "title": {
+      "presented": 4,
+      "excluded": 0,
+      "answered": 4,
+      "correct": 4,
+      "abstained": 1,
+      "noChoice": 0,
+      "confidentCorrect": 3
+    }
+  },
+  "boundaries": [
+    {
+      "cut": 2,
+      "start": 2,
+      "id": "8_1418",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": true
+    },
+    {
+      "cut": 3,
+      "start": 4,
+      "id": "13_11",
+      "from": "source",
+      "to": "render",
+      "change": true,
+      "marked": false
+    },
+    {
+      "cut": 4,
+      "start": 6,
+      "id": "8_963",
+      "from": "render",
+      "to": "fault",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 5,
+      "start": 8,
+      "id": "10_1070",
+      "from": "fault",
+      "to": "render",
+      "change": true,
+      "marked": false,
+      "exclude": "control"
+    },
+    {
+      "cut": 6,
+      "start": 10,
+      "id": "12_11",
+      "from": "render",
+      "to": "source",
+      "change": true,
+      "marked": true
+    },
+    {
+      "cut": 7,
+      "start": 12,
+      "id": "15_11",
+      "from": "source",
+      "to": "source",
+      "change": false,
+      "marked": false
+    }
+  ],
+  "observations": [
+    {
+      "pair": 1,
+      "id": "13_11",
+      "role": "title",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": false,
+      "correct": true,
+      "reason": "fi 가로획이 갈라지고 g가 두툼해진다. 중상.",
+      "fault": false
+    },
+    {
+      "pair": 2,
+      "id": "8_963",
+      "role": "control",
+      "control": true,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "가운데 자홍색 가로막대. 변형에 확신 높음.",
+      "fault": true
+    },
+    {
+      "pair": 3,
+      "id": "10_1070",
+      "role": "title",
+      "control": false,
+      "answer": "R",
+      "choice": "R",
+      "abstain": true,
+      "correct": true,
+      "reason": "k 위쪽과 f의 둥근 모양. 양쪽의 fl 모두 떨어져 있음. 낮음.",
+      "fault": false
+    },
+    {
+      "pair": 4,
+      "id": "12_11",
+      "role": "title",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "fl 위에 검은 틈이 남고 O·w가 굵다. 높음.",
+      "fault": false
+    },
+    {
+      "pair": 5,
+      "id": "15_11",
+      "role": "title",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "R 다리가 대각선으로 뻗고 e·w가 두껍다. 높음.",
+      "fault": false
+    },
+    {
+      "pair": 6,
+      "id": "6_11",
+      "role": "poster",
+      "control": false,
+      "answer": "L",
+      "choice": "L",
+      "abstain": false,
+      "correct": true,
+      "reason": "ft 사이가 떨어지고 행간은 1px, 마지막 행 시작은 12px 차이. 중상.",
+      "fault": false
+    }
+  ]
+}

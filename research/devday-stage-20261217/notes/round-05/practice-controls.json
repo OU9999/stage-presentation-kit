@@ -1,0 +1,247 @@
+{
+  "input": "output/wiki-order/preview/wiki-stage/deck.html",
+  "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+  "script": "d99e2b6e6e00dcdbbc24d7da2d0e5eecc550cc0173fdcc346bbab61902d6de89",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "started": "2026-12-17T06:23:07.687Z",
+  "observations": [
+    {
+      "name": "detour-healthy",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "detour-broken",
+      "html": "9660443f95190d8da9d7757136c90e41f285369442295ac5b1881e44f95899ec",
+      "returned": [
+        14,
+        1
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [
+        "detour"
+      ],
+      "expected": [
+        "detour"
+      ]
+    },
+    {
+      "name": "detour-restored",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "touch-healthy",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "touch-broken",
+      "html": "2a5b8f0d0a38bef8d280396b3af58055d0a23197b31f19a27a6eae3a1bd93250",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        2
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [
+        "touch"
+      ],
+      "expected": [
+        "touch"
+      ]
+    },
+    {
+      "name": "touch-restored",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "escape-healthy",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "escape-broken",
+      "html": "eee7dee14b5fb63a779303121ee6b8d4c5cae4b6c18b668ef004bd10337d27c6",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": false,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [
+        "escape"
+      ],
+      "expected": [
+        "escape"
+      ]
+    },
+    {
+      "name": "escape-restored",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "note-healthy",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    },
+    {
+      "name": "note-broken",
+      "html": "7f5bc92056cb0ac7bf7f9b03e053811b6b5914e18e359326b17de67b3f4f8fcf",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "86cefb87cdd3e36a6b7646ce9649d04e95b8cee8ef7d7d8dc3941a8ae2663a6a",
+      "changed": 416,
+      "faults": [
+        "note"
+      ],
+      "expected": [
+        "note"
+      ]
+    },
+    {
+      "name": "note-restored",
+      "html": "da4bbd0fb9f4c35a5716204fd79d63cdab32ef52bab3b67dc36c1df8b8de743c",
+      "returned": [
+        13,
+        2
+      ],
+      "tapped": [
+        8,
+        3
+      ],
+      "filled": true,
+      "note": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "reduced": "0c553792823afa3083cbebaa13e05bee32966020fc2b1f0b6da27cd07e80b4dd",
+      "changed": 0,
+      "faults": [],
+      "expected": []
+    }
+  ],
+  "mismatches": [],
+  "browser": "160.0.8195.19",
+  "finished": "2026-12-17T06:24:12.640Z"
+}

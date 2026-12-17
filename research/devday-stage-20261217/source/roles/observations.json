@@ -1,0 +1,1940 @@
+{
+  "browser": "160.0.8195.19",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "dpr": 1,
+  "inputs": {
+    "research/devday-stage-20261217/source/contexts.cjs": "a65476435c5b7b0e95734b3631426e68406de325da930bf626dd54b03fcb9ab6",
+    "research/devday-stage-20261217/source/letters.json": "8d487fee3acf54614699e42a703ce3d88c3a3ae70fe32119b4f09be0f24e4866",
+    "research/devday-stage-20261217/source/fresh.json": "3e93e7b52e6236b56f22fc85f9476fa0d44ebca2f0c5cf30a29248fc403078eb",
+    "research/devday-stage-20261217/source/second/art-pairs.mp4": "57073d60209d42b1d173d8d7f3dd268e54cb0853e9bc8f23284960e030517597",
+    "research/devday-stage-20261217/source/second/art-key.json": "cc863c28b4b6455d246dd832bb3dc71aa562ebe4f6d84cc26375dd2c7cb0eccb",
+    "examples/devday-markdown/2026/presenter/stage/build.cjs": "39f0b62b523eeb4e7009386ecb8963b6ff8b02edd9526e26fec11754494ea1c8",
+    "examples/devday-markdown/2026/presenter/stage/layout.css": "bc1a513e0a01739dd88c7c8a17cc41613592b0bd5c9534d6eaa7751d02f99070",
+    "examples/devday-markdown/2026/presenter/stage/direction.js": "ef343b6411bc5653b12e5362d9cbb5f79e143ba7cce602a928e8655c9434b518",
+    "examples/devday-markdown/2026/build.cjs": "d4423df5fcff49a1e9a4c6a6bf85f9a145abcbc25afb3d44e4b5169046af253a",
+    "examples/devday-markdown/2026/style.css": "e1a7a051e9ec323d773997388f92ef3bfb672aa748e2dce2af387734f8ef4e58",
+    "examples/devday-markdown/2026/latin.css": "c62e54f165240685a8cbf54e51f9427e36b70812f704955194e2b68659d77ad4"
+  },
+  "cases": [
+    {
+      "id": "8_853",
+      "label": "final result.",
+      "sourceRole": "body",
+      "source": "dabcc8d1d76afd998831c96eb6bbdc16d50ff332f50a5fdabc3bca001a696e31",
+      "poster": {
+        "kind": "scene poster",
+        "content": "final result.",
+        "latin": true,
+        "joins": [
+          "i"
+        ],
+        "legs": 0,
+        "allMarkers": 1,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "39afea62c5918226c017ed7fff5d2ae7bef7bf478e75fe100bed7162fb1e9f97",
+        "deck": "6ab89b583e275a7413a041e720abcaee67ce87a3734a5d1a7d485c6c5feb6881",
+        "screen": "af035e53b10d47aa7e6fcce096aeb4498fc496a71020892d6e4fdfee6fb62dda",
+        "ink": {
+          "bounds": [
+            59,
+            88,
+            1104,
+            249
+          ],
+          "sha256": "3ba0c46bb60dde4c966fad126855b90fd013ed4ba3d81fe6eb57205ad197216e"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "final result.",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "9af45df10525a6d89b4b45b883818ec4387551a772d7b1aea37e8863f94e3f52",
+        "deck": "d516d9d821f99546ed238e6b1c5571fed9266f42ea03c0cbda6abc432cc6015e",
+        "screen": "d4dc4a78eadacfc8d9a258bdc1be947f851ac4ee439670c770a16f715da86d9c",
+        "ink": {
+          "bounds": [
+            59,
+            82,
+            1104,
+            249
+          ],
+          "sha256": "4aee8ea7510e851e495a40319d32da4f8a7db18498af5e968c7a7bafd96324c6"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "final result.",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "749b38500876ff074b541e5392420d8041873cf04c9e5eec9a118f9853eaf3a1",
+        "deck": "af38b022d90bb0b42c59bb0e21effba3a8dcba3a585e90facafbdef3e33d0ac0",
+        "screen": "a44c205aa79d06d8352f2d7f57403a7b5e8ea6e75f578c4ebbea674ff9ca7eda",
+        "ink": {
+          "bounds": [
+            679,
+            543,
+            1237,
+            635
+          ],
+          "sha256": "91753d0e80c0a3089708f92e6d3bffc249b06feb739900dec64e2869583d9742"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            7,
+            23
+          ],
+          [
+            25,
+            31
+          ],
+          [
+            37,
+            57
+          ],
+          [
+            62,
+            83
+          ],
+          [
+            89,
+            93
+          ],
+          [
+            111,
+            123
+          ],
+          [
+            125,
+            147
+          ],
+          [
+            150,
+            169
+          ],
+          [
+            174,
+            194
+          ],
+          [
+            201,
+            205
+          ],
+          [
+            209,
+            224
+          ],
+          [
+            228,
+            234
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            116
+          ],
+          [
+            139,
+            234
+          ],
+          [
+            255,
+            351
+          ],
+          [
+            378,
+            398
+          ],
+          [
+            477,
+            538
+          ],
+          [
+            548,
+            653
+          ],
+          [
+            669,
+            762
+          ],
+          [
+            783,
+            878
+          ],
+          [
+            905,
+            925
+          ],
+          [
+            938,
+            1011
+          ],
+          [
+            1024,
+            1053
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            75
+          ],
+          [
+            89,
+            116
+          ],
+          [
+            139,
+            234
+          ],
+          [
+            255,
+            351
+          ],
+          [
+            378,
+            398
+          ],
+          [
+            477,
+            538
+          ],
+          [
+            548,
+            653
+          ],
+          [
+            669,
+            762
+          ],
+          [
+            783,
+            878
+          ],
+          [
+            905,
+            925
+          ],
+          [
+            938,
+            1011
+          ],
+          [
+            1024,
+            1053
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            46
+          ],
+          [
+            51,
+            67
+          ],
+          [
+            78,
+            131
+          ],
+          [
+            141,
+            194
+          ],
+          [
+            207,
+            219
+          ],
+          [
+            258,
+            292
+          ],
+          [
+            294,
+            352
+          ],
+          [
+            359,
+            411
+          ],
+          [
+            420,
+            473
+          ],
+          [
+            486,
+            498
+          ],
+          [
+            505,
+            541
+          ],
+          [
+            550,
+            566
+          ]
+        ]
+      }
+    },
+    {
+      "id": "8_1090",
+      "label": "Offline first",
+      "sourceRole": "body",
+      "source": "9648ea4db26f4a180076b1bfc78a8457135a6d679dfe4605cc348aef3dcda273",
+      "poster": {
+        "kind": "scene poster",
+        "content": "Offline first",
+        "latin": true,
+        "joins": [
+          "l",
+          "i"
+        ],
+        "legs": 0,
+        "allMarkers": 3,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "d5e17e0407f662264c8a589f6badf5d16ec1e44b0d87d6380cafa364e1323460",
+        "deck": "23c03860d08a9ad30e4cbeeda4441e0c5b0e96651199e26edce1a3c25a2d4e60",
+        "screen": "87eda1dba6e9cd79171307e736d978deec022037e585b198b9c008b5e0c2cca1",
+        "ink": {
+          "bounds": [
+            66,
+            87,
+            1130,
+            248
+          ],
+          "sha256": "cd83f2cfd1f2bacc601a6db5332d87d4cd09a901d4b71ae14c622279072b250f"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "Offline first",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "8b16334b6a7662a0bc227c77bb5c4941c31de09e08d40ba56d16fb2104b09689",
+        "deck": "906dfd28c80f8121c58b6a2bcaa4ab29a77a7fd9e57b3d9b8fd1323bc8f7e89d",
+        "screen": "a19384212494392c8622997a0515842a1ea11d456cce28bdfa2aba556c837b2f",
+        "ink": {
+          "bounds": [
+            66,
+            82,
+            1130,
+            248
+          ],
+          "sha256": "bc7c236e1c0a3f04170be1f730e1f17fce8b25e1ed7a5c944f8edaa066b14938"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "Offline first",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "73011171ea429da47af94a9c57ef00a88d3fdda8659eb4509d432c83541a9f06",
+        "deck": "654d517e5e2e149c45c5945813988df1b1166273e1657f0bf155f63b722f384a",
+        "screen": "c15f93dd00fa9ec58b8cb51f7af387fdc0364f0d8d1930238147e78af0b12da6",
+        "ink": {
+          "bounds": [
+            679,
+            543,
+            1246,
+            634
+          ],
+          "sha256": "9b7909494566b7396d362b452009bdad2ed2b1526cb03fc21c7d1da25ef82f49"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            14,
+            33
+          ],
+          [
+            36,
+            56
+          ],
+          [
+            58,
+            60
+          ],
+          [
+            65,
+            67
+          ],
+          [
+            72,
+            84
+          ],
+          [
+            88,
+            101
+          ],
+          [
+            109,
+            119
+          ],
+          [
+            121,
+            123
+          ],
+          [
+            128,
+            135
+          ],
+          [
+            137,
+            148
+          ],
+          [
+            150,
+            160
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            148
+          ],
+          [
+            161,
+            228
+          ],
+          [
+            234,
+            338
+          ],
+          [
+            361,
+            388
+          ],
+          [
+            411,
+            507
+          ],
+          [
+            528,
+            633
+          ],
+          [
+            696,
+            804
+          ],
+          [
+            827,
+            888
+          ],
+          [
+            897,
+            991
+          ],
+          [
+            999,
+            1072
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            148
+          ],
+          [
+            161,
+            228
+          ],
+          [
+            234,
+            301
+          ],
+          [
+            317,
+            338
+          ],
+          [
+            361,
+            388
+          ],
+          [
+            411,
+            507
+          ],
+          [
+            528,
+            633
+          ],
+          [
+            696,
+            763
+          ],
+          [
+            777,
+            804
+          ],
+          [
+            827,
+            888
+          ],
+          [
+            897,
+            991
+          ],
+          [
+            999,
+            1072
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            85
+          ],
+          [
+            90,
+            167
+          ],
+          [
+            174,
+            186
+          ],
+          [
+            197,
+            212
+          ],
+          [
+            223,
+            276
+          ],
+          [
+            286,
+            344
+          ],
+          [
+            375,
+            413
+          ],
+          [
+            418,
+            434
+          ],
+          [
+            444,
+            479
+          ],
+          [
+            482,
+            534
+          ],
+          [
+            539,
+            575
+          ]
+        ]
+      }
+    },
+    {
+      "id": "8_1129",
+      "label": "After",
+      "sourceRole": "body",
+      "source": "410a139f76fa7afcad70d1d6edbf9402c0957673b334b8555acd4bf7bf282ae5",
+      "poster": {
+        "kind": "scene poster",
+        "content": "After",
+        "latin": true,
+        "joins": [
+          "t"
+        ],
+        "legs": 0,
+        "allMarkers": 1,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "13fc76f326fe37f1509c0b6da181557cb73c2ebac353e60c8b9c0059be90252c",
+        "deck": "bac71849705bd10a316df59e3494c3f32b7cdfe20787132233e52c26acb9973f",
+        "screen": "215ed887ec3f1570b2af126cef3b15c146292162013736f41f6eb1f0fd23ae9f",
+        "ink": {
+          "bounds": [
+            53,
+            89,
+            539,
+            248
+          ],
+          "sha256": "85f90642b97d5f85c7396b952a75a853430fd8dab3b1b1902cb6bcab75af44d6"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "After",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "55229fda7c57d4b2f9278f68c77618d46b55cf6536bdbcbd5d2124a2bb6fbfde",
+        "deck": "ec3466c4f101fb11f8c9a33a0032e9e868ba1473b993b9d7808d0d4e2c3b43ce",
+        "screen": "d9092c89d201f4edf46183d29cbfe176455b210b228cabfcbfe474942e52e226",
+        "ink": {
+          "bounds": [
+            53,
+            82,
+            539,
+            248
+          ],
+          "sha256": "aa10f386da24e4a13de7dcd230904d15a2a4b3e415a37bd0db0c749a0c1a1e2a"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "After",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "c5ba92130e5732942157b5eee295ee7bcc16da048d599ecbf61b7f4071f573d0",
+        "deck": "bdb40cd0307c59d437d6d55070b866702200572d1bcd87160b616077168cb4a5",
+        "screen": "98707511bd0b16e9957160c73f5b570ff966ad9fb1a62e80cb1b1195a270aea7",
+        "ink": {
+          "bounds": [
+            831,
+            543,
+            1091,
+            634
+          ],
+          "sha256": "b62809d380dfe7dd2fb282932d0c5d234e662598139cb3314e1287aa7e0c649d"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            9,
+            73
+          ],
+          [
+            76,
+            97
+          ],
+          [
+            102,
+            115
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            300
+          ],
+          [
+            307,
+            412
+          ],
+          [
+            433,
+            494
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            223
+          ],
+          [
+            227,
+            300
+          ],
+          [
+            307,
+            412
+          ],
+          [
+            433,
+            494
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            123
+          ],
+          [
+            125,
+            161
+          ],
+          [
+            166,
+            224
+          ],
+          [
+            234,
+            268
+          ]
+        ]
+      }
+    },
+    {
+      "id": "8_985",
+      "label": "Report",
+      "sourceRole": "body",
+      "source": "33c4500d5e536b32ba8f4fed5b9114f122e192550cf58513d100fd74a95c3791",
+      "poster": {
+        "kind": "scene poster",
+        "content": "Report",
+        "latin": true,
+        "joins": [],
+        "legs": 1,
+        "allMarkers": 1,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "a40eba214f9fc3fd31d7acb9246963a5d347823f7201463b82677ffd05c2dea4",
+        "deck": "ec88f8a01f38cba669a508d67f0e8a559e66af4ef71a294a2f7bc028825aa649",
+        "screen": "e9904102faf7ad79d547161fa53462485ebd6fd522ae4539afa90e075e6d20ce",
+        "ink": {
+          "bounds": [
+            72,
+            89,
+            711,
+            290
+          ],
+          "sha256": "7d593ecbfa8d075cf081a0a20937e4f2d19a2deefc4ff4f4fe1971845d7667d0"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "Report",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "f0ec91fe5090c904522a142edb6c9bb71426d6733355c55f34dce3feba026a2d",
+        "deck": "c25f40444132b819fb88a935c92d2dacb13bfeb0048ffbff004aba4959fabf58",
+        "screen": "4f34822bd945eccbf1742f7d4262ae1c55c442865dbb9720e4f37bf9a7d644ff",
+        "ink": {
+          "bounds": [
+            72,
+            89,
+            711,
+            290
+          ],
+          "sha256": "6370fbf45d4931097f2e4a36b5166925483e1b59c046dfe6de8ec0c6386dfaa4"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "Report",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "d1615cc39d84502c6a142c4cf7b0945b0e213742875fdd66478138ad82078f5f",
+        "deck": "3681e3f3f46ad50e7f590661005ff6a43e9280c1db75db520ec5a3d06d1fbaa3",
+        "screen": "02511778da509d620e68245cad1e074f117550c3f2024ab2c01cf47c8475e534",
+        "ink": {
+          "bounds": [
+            791,
+            547,
+            1136,
+            658
+          ],
+          "sha256": "46f2146e9099eeff3a027beceff855df9b58109340a3af35b30006d5532288bc"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            14,
+            38
+          ],
+          [
+            43,
+            64
+          ],
+          [
+            70,
+            92
+          ],
+          [
+            96,
+            119
+          ],
+          [
+            124,
+            137
+          ],
+          [
+            139,
+            154
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            116
+          ],
+          [
+            133,
+            239
+          ],
+          [
+            260,
+            365
+          ],
+          [
+            381,
+            489
+          ],
+          [
+            511,
+            572
+          ],
+          [
+            574,
+            647
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            122
+          ],
+          [
+            133,
+            239
+          ],
+          [
+            260,
+            365
+          ],
+          [
+            381,
+            489
+          ],
+          [
+            511,
+            572
+          ],
+          [
+            574,
+            647
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            71
+          ],
+          [
+            75,
+            133
+          ],
+          [
+            143,
+            202
+          ],
+          [
+            208,
+            268
+          ],
+          [
+            278,
+            312
+          ],
+          [
+            317,
+            353
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9_674",
+      "label": "first drafts",
+      "sourceRole": "ui",
+      "source": "9f896c2add2e22c00317c86a72a115dbc1fa4c1971b15569caf04c608638b839",
+      "poster": {
+        "kind": "scene poster",
+        "content": "first drafts",
+        "latin": true,
+        "joins": [
+          "i",
+          "t"
+        ],
+        "legs": 0,
+        "allMarkers": 2,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "4aa76e2278bf316a026b76b6017125b19a89928ff1205d29c59a80d2bb29eacc",
+        "deck": "7e24b13766c2614335fac53e1184348dd80476452d78596ba50b0573095601a6",
+        "screen": "22d73ccc929454cb5a6a89ffede4def8ae8acb004840b522abfe0c9231898628",
+        "ink": {
+          "bounds": [
+            59,
+            88,
+            1056,
+            249
+          ],
+          "sha256": "330ea35a5d9a04782db54ec146ebadfb64c1c92fcab5ffeed870ff5a2eeb9312"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "first drafts",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "0aa3ffba071c11aa91a4096be954e6dec57717071d3682e2d26e5dcecd90a2c6",
+        "deck": "582cb27cfb4c7a4e964bfec718bdc18c57e8d15b30ae40465f8a89d28eaef873",
+        "screen": "8b44fd957c5dfe996bf1eeff8ea5af40969eaf1207782e18684f4a47a989c316",
+        "ink": {
+          "bounds": [
+            59,
+            82,
+            1056,
+            249
+          ],
+          "sha256": "0c6d40584b4e7da17f97253c5617bfe591c421aea90dcca9c295715361f7024d"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "first drafts",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "e695bf2590eaad36dccf44657cdf9d7690d92785c5e57ba7cde0ce8eed4f9292",
+        "deck": "9e7a930c9f90e547f138be6868dc8a31776900525e12802dcc7e4837b2bfead0",
+        "screen": "578159a0fd220c020eeb16d8140afcf59e72661e0d4c0516259334932603accc",
+        "ink": {
+          "bounds": [
+            693,
+            543,
+            1227,
+            635
+          ],
+          "sha256": "989c5a978deeb65fe82568c63f81a3308fbe1a69136f5aa378da6ff9747f5b8f"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            6,
+            20
+          ],
+          [
+            25,
+            32
+          ],
+          [
+            35,
+            44
+          ],
+          [
+            47,
+            55
+          ],
+          [
+            65,
+            77
+          ],
+          [
+            82,
+            89
+          ],
+          [
+            91,
+            102
+          ],
+          [
+            105,
+            123
+          ],
+          [
+            127,
+            136
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            116
+          ],
+          [
+            139,
+            200
+          ],
+          [
+            209,
+            303
+          ],
+          [
+            311,
+            384
+          ],
+          [
+            444,
+            550
+          ],
+          [
+            578,
+            639
+          ],
+          [
+            649,
+            745
+          ],
+          [
+            761,
+            904
+          ],
+          [
+            912,
+            1005
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            75
+          ],
+          [
+            89,
+            116
+          ],
+          [
+            139,
+            200
+          ],
+          [
+            209,
+            303
+          ],
+          [
+            311,
+            384
+          ],
+          [
+            444,
+            550
+          ],
+          [
+            578,
+            639
+          ],
+          [
+            649,
+            745
+          ],
+          [
+            761,
+            828
+          ],
+          [
+            831,
+            904
+          ],
+          [
+            912,
+            1005
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            45
+          ],
+          [
+            51,
+            66
+          ],
+          [
+            77,
+            111
+          ],
+          [
+            115,
+            167
+          ],
+          [
+            171,
+            207
+          ],
+          [
+            240,
+            299
+          ],
+          [
+            312,
+            347
+          ],
+          [
+            350,
+            403
+          ],
+          [
+            410,
+            447
+          ],
+          [
+            449,
+            485
+          ],
+          [
+            489,
+            541
+          ]
+        ]
+      }
+    },
+    {
+      "id": "9_858",
+      "label": "floor-plan-to-3D",
+      "sourceRole": "ui",
+      "source": "90db30b2ffc28a3cb52540b9d6c5bb2f820a1b5634e045bc6058711606857788",
+      "poster": {
+        "kind": "scene poster",
+        "content": "floor-plan-to-3D",
+        "latin": true,
+        "joins": [
+          "l"
+        ],
+        "legs": 0,
+        "allMarkers": 1,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "153b38e39dbee3f03a33ce9abb729bde93fd1de813e206a5ec539d69f77ae2e0",
+        "deck": "15ee95c1f5dfa1d8a527316dbc78bab19945326101c1db7136f74ec015a0c665",
+        "screen": "55304b08a0496d93ee9c817b727dd451e1ff96caf7f591e4f3eddf13516d949f",
+        "ink": {
+          "bounds": [
+            59,
+            87,
+            1591,
+            290
+          ],
+          "sha256": "ee20be6c38ee58c865455ae9dee2582c26d118d2b9e13ec6b346a1dea5317c39"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "floor-plan-to-3D",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "55492a3b915e6981c85ca764c7ecf0213f057299ee6e5ce00dc9ddfa1058e72e",
+        "deck": "628ba551097589b66b7730481add0e06494c41306a0f7947986ff6bc5d17843e",
+        "screen": "3ff39bb10249e1de15c69fc96d679f810d968539afb2512555c3859b5f1dd87e",
+        "ink": {
+          "bounds": [
+            59,
+            82,
+            1591,
+            290
+          ],
+          "sha256": "60de82d7880c6842fc95cee83e851d39f66d3591e0267e3a44f13a2371425b9e"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "floor-plan-to-3D",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "6efcd2b1495da9005f00e26644997282f37157c763f9ddd0ac6406f4f6617eac",
+        "deck": "c25f3f46ec110ee5f3be04509edb5d6bfb274441071d21c40d0ad6af31270725",
+        "screen": "065ae5392790b8b333d99b8b94c957bc1c9cc80314cbd9687cb4be919198e49e",
+        "ink": {
+          "bounds": [
+            529,
+            543,
+            1389,
+            658
+          ],
+          "sha256": "3021ba8e0b2a4bec7d46bf0d8f3714f63196b7cd1663b3cc9a0d5eaa9e3e9c26"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            4,
+            14
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            29,
+            38
+          ],
+          [
+            41,
+            46
+          ],
+          [
+            48,
+            52
+          ],
+          [
+            56,
+            64
+          ],
+          [
+            68,
+            69
+          ],
+          [
+            72,
+            80
+          ],
+          [
+            84,
+            92
+          ],
+          [
+            96,
+            100
+          ],
+          [
+            102,
+            107
+          ],
+          [
+            110,
+            118
+          ],
+          [
+            122,
+            126
+          ],
+          [
+            129,
+            138
+          ],
+          [
+            142,
+            152
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            112
+          ],
+          [
+            133,
+            241
+          ],
+          [
+            257,
+            365
+          ],
+          [
+            386,
+            447
+          ],
+          [
+            453,
+            514
+          ],
+          [
+            531,
+            637
+          ],
+          [
+            658,
+            678
+          ],
+          [
+            699,
+            795
+          ],
+          [
+            821,
+            917
+          ],
+          [
+            934,
+            995
+          ],
+          [
+            999,
+            1072
+          ],
+          [
+            1079,
+            1188
+          ],
+          [
+            1199,
+            1260
+          ],
+          [
+            1277,
+            1388
+          ],
+          [
+            1415,
+            1540
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            75
+          ],
+          [
+            92,
+            112
+          ],
+          [
+            133,
+            241
+          ],
+          [
+            257,
+            365
+          ],
+          [
+            386,
+            447
+          ],
+          [
+            453,
+            514
+          ],
+          [
+            531,
+            637
+          ],
+          [
+            658,
+            678
+          ],
+          [
+            699,
+            795
+          ],
+          [
+            821,
+            917
+          ],
+          [
+            934,
+            995
+          ],
+          [
+            999,
+            1072
+          ],
+          [
+            1079,
+            1188
+          ],
+          [
+            1199,
+            1260
+          ],
+          [
+            1277,
+            1388
+          ],
+          [
+            1415,
+            1540
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            46
+          ],
+          [
+            53,
+            65
+          ],
+          [
+            75,
+            135
+          ],
+          [
+            141,
+            201
+          ],
+          [
+            211,
+            246
+          ],
+          [
+            248,
+            286
+          ],
+          [
+            298,
+            357
+          ],
+          [
+            367,
+            379
+          ],
+          [
+            388,
+            442
+          ],
+          [
+            454,
+            508
+          ],
+          [
+            520,
+            558
+          ],
+          [
+            565,
+            601
+          ],
+          [
+            606,
+            666
+          ],
+          [
+            676,
+            714
+          ],
+          [
+            724,
+            786
+          ],
+          [
+            799,
+            868
+          ]
+        ]
+      }
+    },
+    {
+      "id": "10_489",
+      "label": "confidence",
+      "sourceRole": "terminal",
+      "source": "d8decec919458d07e1b6d1a66e0853818d858d169b5335ebc6dd2e78ec46a2f7",
+      "poster": {
+        "kind": "scene poster",
+        "content": "confidence",
+        "latin": true,
+        "joins": [
+          "i"
+        ],
+        "legs": 0,
+        "allMarkers": 1,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "7dceed64d0b29b503ddbc21eda9681300b397484f8349256e7755d28e4bb027f",
+        "deck": "7272b7cb860673877c71c3c645f0bb9e37705897cde8ba32786efe1d7d1daddc",
+        "screen": "9f25eee58327d97a12ebe9ca2c1c96c8e1367ae6fddbb1bcc6b170c6bcc227f9",
+        "ink": {
+          "bounds": [
+            64,
+            88,
+            1140,
+            248
+          ],
+          "sha256": "52a6dbc695649c141947e6c9bda7794f64b8f39d9d0cbbdabceed9f0ac5495fd"
+        }
+      },
+      "mixed": {
+        "kind": "scene poster",
+        "content": "confidence",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "222.144px",
+          "440",
+          "\"cv10\""
+        ],
+        "md": "9b95ef99e2dfbff871cd12e704e82cbbb98db2837fcdde6d32abae5e404d2daf",
+        "deck": "26d799c3a01bf2559448892894f4dc1962591fdc05f70d42203ec046a1679d82",
+        "screen": "4d555015073ebe841e9e5fb59e778420fe75a8bb2210bffbea75e634a079ae69",
+        "ink": {
+          "bounds": [
+            64,
+            82,
+            1140,
+            248
+          ],
+          "sha256": "15c570b863b5f4f47ac6440a160bc6cc8262490fac6e19a01f30803428f68f79"
+        }
+      },
+      "paragraph": {
+        "kind": "scene cover action",
+        "content": "confidence",
+        "latin": false,
+        "joins": [],
+        "legs": 0,
+        "allMarkers": 0,
+        "inReading": 0,
+        "font": [
+          "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+          "122.112px",
+          "475",
+          "normal"
+        ],
+        "md": "5a27cf337764f80beb429b38152ea189babb84561c57ed225298be61964d33ba",
+        "deck": "ff441df37ad201bae9e79d2b67ea517e20969701ffe3442be2ea8edb3d721124",
+        "screen": "7ab01a3d79141d2d9ba5af86fcf4f8b46a162626c60a56b6e475ecea1c80e27f",
+        "ink": {
+          "bounds": [
+            671,
+            543,
+            1251,
+            634
+          ],
+          "sha256": "10a9d2b5056686db4b334a58e933929b5555241d53b458f47f89e3c620eab7c5"
+        }
+      },
+      "columns": {
+        "source": [
+          [
+            7,
+            17
+          ],
+          [
+            21,
+            32
+          ],
+          [
+            36,
+            46
+          ],
+          [
+            51,
+            61
+          ],
+          [
+            65,
+            75
+          ],
+          [
+            79,
+            90
+          ],
+          [
+            94,
+            104
+          ],
+          [
+            109,
+            119
+          ],
+          [
+            124,
+            133
+          ],
+          [
+            138,
+            148
+          ]
+        ],
+        "poster": [
+          [
+            8,
+            110
+          ],
+          [
+            124,
+            232
+          ],
+          [
+            254,
+            349
+          ],
+          [
+            365,
+            473
+          ],
+          [
+            490,
+            596
+          ],
+          [
+            620,
+            725
+          ],
+          [
+            746,
+            841
+          ],
+          [
+            863,
+            964
+          ],
+          [
+            978,
+            1084
+          ]
+        ],
+        "mixed": [
+          [
+            8,
+            110
+          ],
+          [
+            124,
+            232
+          ],
+          [
+            254,
+            349
+          ],
+          [
+            365,
+            432
+          ],
+          [
+            446,
+            473
+          ],
+          [
+            490,
+            596
+          ],
+          [
+            620,
+            725
+          ],
+          [
+            746,
+            841
+          ],
+          [
+            863,
+            964
+          ],
+          [
+            978,
+            1084
+          ]
+        ],
+        "paragraph": [
+          [
+            8,
+            64
+          ],
+          [
+            70,
+            130
+          ],
+          [
+            140,
+            194
+          ],
+          [
+            201,
+            238
+          ],
+          [
+            243,
+            259
+          ],
+          [
+            267,
+            326
+          ],
+          [
+            336,
+            395
+          ],
+          [
+            404,
+            458
+          ],
+          [
+            467,
+            524
+          ],
+          [
+            530,
+            588
+          ]
+        ]
+      }
+    }
+  ],
+  "cover": {
+    "kind": "scene poster short-bill",
+    "content": "Has Left",
+    "latin": true,
+    "joins": [
+      "t"
+    ],
+    "legs": 0,
+    "allMarkers": 1,
+    "inReading": 0,
+    "font": [
+      "\"Pretendard Variable\", -apple-system, \"Apple SD Gothic Neo\", sans-serif",
+      "222.144px",
+      "440",
+      "\"cv10\""
+    ],
+    "md": "0e8e974561725dd5b328c4efb8e9226e9495481e60b9a0003f6d93364f8f023f",
+    "deck": "e1d22701d5e9c82abf05e0b1f1672be293080b03e8cd98922812ac33e401814e",
+    "screen": "f61a9a2d9b35ca7d2bed495868ee7ccfff7dc2fa522e1cd128d16d0ccad0afb6",
+    "ink": {
+      "bounds": [
+        72,
+        335,
+        867,
+        495
+      ],
+      "sha256": "94dce57b2dec527f6f8020f21771c67a1e9e6b022278752d62bf4a933185a330"
+    }
+  },
+  "horizontalBars": {
+    "source": {
+      "bands": [
+        [
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264
+        ],
+        [
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264
+        ]
+      ],
+      "minimumMissingColumns": 0,
+      "continuousRows": [
+        254,
+        255,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263
+      ]
+    },
+    "before": {
+      "bands": [
+        [
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263
+        ],
+        [
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260
+        ]
+      ],
+      "minimumMissingColumns": 5,
+      "continuousRows": []
+    },
+    "after": {
+      "bands": [
+        [
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261,
+          262,
+          263,
+          264
+        ],
+        [
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260
+        ]
+      ],
+      "minimumMissingColumns": 0,
+      "continuousRows": [
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ]
+    }
+  }
+}

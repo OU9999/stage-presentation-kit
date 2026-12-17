@@ -1,0 +1,222 @@
+{
+  "browser": "160.0.8195.19",
+  "script": "d4b892131275c106c983054816a9846e71042a737c5c9abd91fad52403e65817",
+  "results": [
+    {
+      "pair": "ft",
+      "id": "6_11",
+      "phase": "normal",
+      "detected": false,
+      "joined": 17,
+      "drift": 43,
+      "ends": null,
+      "image": "f3144084ad29845b15d81ade10775f2c1787aa32c441a78edae61331f768c4be",
+      "html": "2c413c4a49d71316082283a735884a62739704b1aaf70f8ef0eb038200b8ba35"
+    },
+    {
+      "pair": "ft",
+      "id": "6_11",
+      "phase": "fault",
+      "detected": true,
+      "joined": 0,
+      "drift": 43,
+      "ends": null,
+      "image": "234d19aca5a606ac3c36538b8856812ab5f7b0b3e7954bb1c07fd77b06870312",
+      "html": "2c413c4a49d71316082283a735884a62739704b1aaf70f8ef0eb038200b8ba35"
+    },
+    {
+      "pair": "ft",
+      "id": "6_11",
+      "phase": "repaired",
+      "detected": false,
+      "joined": 17,
+      "drift": 43,
+      "ends": null,
+      "image": "f3144084ad29845b15d81ade10775f2c1787aa32c441a78edae61331f768c4be",
+      "html": "2c413c4a49d71316082283a735884a62739704b1aaf70f8ef0eb038200b8ba35"
+    },
+    {
+      "pair": "fl",
+      "id": "12_11",
+      "phase": "normal",
+      "detected": false,
+      "joined": 13,
+      "drift": 1231,
+      "ends": null,
+      "image": "fdb7d9ada2d8ad136c9a2cd17955a5422d48d74c2b2f2e809cf904772b1cd98a",
+      "html": "7e26c2584474b0f6119b02d19fb7d7521f3c53ca40e815d7776b893e2ba7d125"
+    },
+    {
+      "pair": "fl",
+      "id": "12_11",
+      "phase": "fault",
+      "detected": true,
+      "joined": 0,
+      "drift": 1231,
+      "ends": null,
+      "image": "7e67cc924906cfc7631c951e009b2efb71cc0fae469802820094b19f26938cb4",
+      "html": "7e26c2584474b0f6119b02d19fb7d7521f3c53ca40e815d7776b893e2ba7d125"
+    },
+    {
+      "pair": "fl",
+      "id": "12_11",
+      "phase": "repaired",
+      "detected": false,
+      "joined": 13,
+      "drift": 1231,
+      "ends": null,
+      "image": "fdb7d9ada2d8ad136c9a2cd17955a5422d48d74c2b2f2e809cf904772b1cd98a",
+      "html": "7e26c2584474b0f6119b02d19fb7d7521f3c53ca40e815d7776b893e2ba7d125"
+    },
+    {
+      "pair": "fi",
+      "id": "13_11",
+      "phase": "normal",
+      "detected": false,
+      "joined": 15,
+      "drift": 56,
+      "ends": null,
+      "image": "27c6cef69802c9da647a0786a5169daf3b3f47dbc87662db9358a6be8f929c75",
+      "html": "0210bd8cfbd6ab17850a28cb2f2786a60d9ece4f34e69368c1231d85b2025cd5"
+    },
+    {
+      "pair": "fi",
+      "id": "13_11",
+      "phase": "fault",
+      "detected": true,
+      "joined": 0,
+      "drift": 56,
+      "ends": null,
+      "image": "16166dc7f581c8f01ec8ab0f2b8853730dec27a53bfa0b54da5788abe3d231fd",
+      "html": "0210bd8cfbd6ab17850a28cb2f2786a60d9ece4f34e69368c1231d85b2025cd5"
+    },
+    {
+      "pair": "fi",
+      "id": "13_11",
+      "phase": "repaired",
+      "detected": false,
+      "joined": 15,
+      "drift": 56,
+      "ends": null,
+      "image": "27c6cef69802c9da647a0786a5169daf3b3f47dbc87662db9358a6be8f929c75",
+      "html": "0210bd8cfbd6ab17850a28cb2f2786a60d9ece4f34e69368c1231d85b2025cd5"
+    },
+    {
+      "pair": "R",
+      "id": "15_11",
+      "phase": "normal",
+      "detected": false,
+      "joined": 0,
+      "drift": 0,
+      "ends": null,
+      "image": "e72c25b278c48818daa46ec1894b6a778c38572aed688fca929aa63b8d7ef47f",
+      "html": "28f67fce1153d4d11da58d8318f7689fdb868f7d18578841884d4f8248dd2537"
+    },
+    {
+      "pair": "R",
+      "id": "15_11",
+      "phase": "fault",
+      "detected": true,
+      "joined": 0,
+      "drift": 11,
+      "ends": null,
+      "image": "f24140f30270e9cca5330d630a1b7135ffefb9269f1c406d131f54eb08daf2b7",
+      "html": "28f67fce1153d4d11da58d8318f7689fdb868f7d18578841884d4f8248dd2537"
+    },
+    {
+      "pair": "R",
+      "id": "15_11",
+      "phase": "repaired",
+      "detected": false,
+      "joined": 0,
+      "drift": 0,
+      "ends": null,
+      "image": "e72c25b278c48818daa46ec1894b6a778c38572aed688fca929aa63b8d7ef47f",
+      "html": "28f67fce1153d4d11da58d8318f7689fdb868f7d18578841884d4f8248dd2537"
+    },
+    {
+      "pair": "ft-step",
+      "id": "6_11",
+      "phase": "normal",
+      "detected": false,
+      "joined": 17,
+      "drift": 43,
+      "ends": [
+        6,
+        6
+      ],
+      "image": "f3144084ad29845b15d81ade10775f2c1787aa32c441a78edae61331f768c4be",
+      "html": "2c413c4a49d71316082283a735884a62739704b1aaf70f8ef0eb038200b8ba35"
+    },
+    {
+      "pair": "ft-step",
+      "id": "6_11",
+      "phase": "fault",
+      "detected": true,
+      "joined": 11,
+      "drift": 43,
+      "ends": [
+        11,
+        6
+      ],
+      "image": "74d045459d30b3c5fab0726dc62d0185c35038ed90fa51fad953c36899b0192d",
+      "html": "2c413c4a49d71316082283a735884a62739704b1aaf70f8ef0eb038200b8ba35"
+    },
+    {
+      "pair": "ft-step",
+      "id": "6_11",
+      "phase": "repaired",
+      "detected": false,
+      "joined": 17,
+      "drift": 43,
+      "ends": [
+        6,
+        6
+      ],
+      "image": "f3144084ad29845b15d81ade10775f2c1787aa32c441a78edae61331f768c4be",
+      "html": "2c413c4a49d71316082283a735884a62739704b1aaf70f8ef0eb038200b8ba35"
+    },
+    {
+      "pair": "fi-step",
+      "id": "13_11",
+      "phase": "normal",
+      "detected": false,
+      "joined": 15,
+      "drift": 56,
+      "ends": [
+        8,
+        8
+      ],
+      "image": "27c6cef69802c9da647a0786a5169daf3b3f47dbc87662db9358a6be8f929c75",
+      "html": "0210bd8cfbd6ab17850a28cb2f2786a60d9ece4f34e69368c1231d85b2025cd5"
+    },
+    {
+      "pair": "fi-step",
+      "id": "13_11",
+      "phase": "fault",
+      "detected": true,
+      "joined": 12,
+      "drift": 56,
+      "ends": [
+        14,
+        9
+      ],
+      "image": "5759b0d1a3ea15774d678ec59bdd40136c84e861a4d6398440dc74ffbd05b1d0",
+      "html": "0210bd8cfbd6ab17850a28cb2f2786a60d9ece4f34e69368c1231d85b2025cd5"
+    },
+    {
+      "pair": "fi-step",
+      "id": "13_11",
+      "phase": "repaired",
+      "detected": false,
+      "joined": 15,
+      "drift": 56,
+      "ends": [
+        8,
+        8
+      ],
+      "image": "27c6cef69802c9da647a0786a5169daf3b3f47dbc87662db9358a6be8f929c75",
+      "html": "0210bd8cfbd6ab17850a28cb2f2786a60d9ece4f34e69368c1231d85b2025cd5"
+    }
+  ]
+}

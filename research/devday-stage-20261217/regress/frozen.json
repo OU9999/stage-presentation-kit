@@ -1,0 +1,36 @@
+{
+  "commit": "32be63f093128f01a13e7cfadc15bee529d96d5d",
+  "rules": "7f063ff49ed10035f4cfcd310ce8b1660a064bcd3c9e2bf56f7a0b69590722cc",
+  "frozen": 63,
+  "browser": "160.0.8195.19",
+  "sandbox": "sandbox-exec",
+  "slides": 104,
+  "screens": 416,
+  "states": 201,
+  "findings": 0,
+  "controls": 24,
+  "passed": 24,
+  "guards": 18,
+  "checksums": {
+    "guards": {
+      "measured": "4171e30e0554adec541f314d37970faaabef5b23e35d864dd162dbaba9ce640e",
+      "sameAsArchive": true
+    },
+    "reference": {
+      "measured": "ea2391d192f652e43a2a43b4c069c40b37c9ad0ab1f893d0b378e1579a7b9842",
+      "sameAsArchive": true
+    },
+    "holdout": {
+      "measured": "dc0aa87f8dd71df4a3211ede1187836e9ab9051ce3dfcce9fe2323a000f63035",
+      "sameAsArchive": true
+    },
+    "base": {
+      "measured": "a38af62d99cdf4f54073c04c4615a576ef418cafbcd069825daec4d0db7617b0",
+      "sameAsArchive": true
+    },
+    "fresh": {
+      "measured": "11ab68b031bd35c4f401d3e557b81f3a1b87f52ea9ee8079ca3033771c0ff200",
+      "sameAsArchive": true
+    }
+  }
+}

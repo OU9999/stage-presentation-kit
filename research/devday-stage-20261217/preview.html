@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLM Wiki · DevDay 2026 비교 상영</title>
+<style>
+@font-face{font-family:Stage;src:url("PretendardVariable.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:dark;--muted:#a2a2a7;--line:#29292b;--accent:#ff803e}
+*{box-sizing:border-box}
+body{margin:0;background:#080809;color:#f5f5f6;font:420 16px/1.45 Stage,sans-serif;letter-spacing:-.013em;word-break:keep-all}
+main{max-width:2220px;padding:0 3.5vw 50px;margin:auto}
+header,.row,.controls,.identity,.downloads,footer{display:flex;align-items:center;gap:16px}
+header,footer{justify-content:space-between}
+header{padding-block:28px 40px}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(32px,3.45vw,74px);font-weight:535;line-height:1;letter-spacing:-.05em}
+h2{font-size:clamp(19px,1.5vw,32px);font-weight:540;letter-spacing:-.025em}
+a,button{font:inherit;color:inherit;text-underline-offset:4px;text-decoration:none;cursor:pointer}
+button{background:none;border:0;padding:0}
+a:hover,button:hover{color:var(--accent)}
+:focus-visible{outline:2px solid #76b6ff;outline-offset:4px}
+small,figcaption,footer,.stamp{font-size:14px;color:var(--muted)}
+.identity{gap:10px;align-items:center}
+.identity svg{width:clamp(21px,2.15vw,42px);display:block}
+.faces{display:flex;gap:4px}
+.primary,#play{background:#f4f4f4;color:#101011;border-radius:40px;padding:10px 19px;font-weight:550}
+.primary:hover,#play:hover{background:var(--accent);color:black}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2vw}
+figure .row{justify-content:space-between;margin-bottom:12px}
+figure video,figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:black;outline:1px solid #1b1b1f}
+figcaption{margin:10px 0 18px}
+figcaption a,.downloads a,footer a{ text-decoration:underline;text-decoration-color:#555 }
+#current h2,.highlight{color:var(--accent)}
+video{cursor:pointer}
+.controls{padding:12px 0 23px;gap:20px}
+#play{min-width:96px;padding-block:8px}
+#clock,.stamp{font-variant-numeric:tabular-nums;white-space:nowrap}
+#clock{font-size:15px}
+input{flex:1;min-width:0;cursor:pointer;accent-color:var(--accent);height:26px;margin:0}
+.controls button:not(#play){font-size:20px;line-height:1.1}
+.cue{padding:19px 0;display:flex;gap:22px;align-items:baseline;border-top:1px solid var(--line)}
+#where{color:var(--accent);min-width:146px;font-weight:550}
+#line{font-size:clamp(19px,1.85vw,34px);font-weight:460;letter-spacing:-.03em}
+nav{display:grid;grid-template-columns:repeat(5,1fr);gap:0 18px;margin-bottom:30px}
+nav button{display:flex;align-items:center;gap:12px;border-top:1px solid var(--line);padding:11px 0;text-align:left;line-height:1.3;color:#c6c6ca}
+nav button[aria-current=true]{border-color:var(--accent);color:var(--accent)}
+nav button[aria-current=true] small{color:inherit}
+.downloads{flex-wrap:wrap;font-size:15px;gap:8px 19px}
+.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5vw;padding-bottom:28px}
+article{border-top:1px solid #454545;padding-top:20px}
+article p{font-size:15px;color:#b9b9be;margin:10px 0 14px;line-height:1.6}
+footer{border-top:1px solid var(--line);align-items:baseline;flex-wrap:wrap;padding-top:17px}
+details{margin-bottom:25px}
+summary{cursor:pointer}
+.clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:18px}
+.clips video{width:100%;max-height:270px;aspect-ratio:16/9;background:black}
+@media(max-width:980px){
+ .figures{gap:13px}figcaption{font-size:12px}nav{grid-template-columns:repeat(4,1fr)}
+ .identity{display:block}.faces{margin-top:10px}header{padding-bottom:26px}
+}
+@media(max-width:740px){
+ main{padding-inline:18px}
+ header{padding-block:22px}.identity svg{width:17px}.faces{gap:3px}
+ .primary{font-size:14px;padding:8px 12px}
+ .figures,.resources,.clips{grid-template-columns:1fr;gap:12px}
+ .figures figure{max-width:560px;width:100%;margin:auto}
+ .figures figure .row{margin-bottom:6px}
+ .figures figcaption{margin:5px 0 7px}
+ nav{grid-template-columns:repeat(2,1fr);gap:0 13px}
+ nav button{gap:7px;font-size:14px}
+ .cue{display:block}.controls{position:sticky;bottom:0;top:0;background:#080809fa;gap:12px;padding:12px 0;z-index:2}
+ #clock{font-size:13px}#play{min-width:67px;font-size:13px;padding:8px}
+ .controls button:not(#play){font-size:16px}
+ #line{margin-top:7px}.resources{gap:24px}
+}
+</style>
+<main>
+<header>
+ <div class="identity"><h1>LLM Wiki</h1><div class="faces"><!--faces--></div></div>
+ <a class="primary" href="LLM-Wiki.html#custom/1/stage">발표 열기 ↗</a>
+</header>
+<section class="figures" aria-label="같은 역할의 행사 장면과 두 판의 발표">
+ <figure><div class="row"><h2>DevDay 2026</h2><small>행사 원본</small></div>
+ <img id="ref" alt="발표 장면 참조"><figcaption><a id="source" target="_blank" rel="noopener"></a></figcaption></figure>
+ <figure><div class="row"><h2>기준판</h2><small>32be63f</small></div>
+ <video muted playsinline preload="auto" data-url="base.mp4"></video><figcaption>기존 조판과 진행</figcaption></figure>
+ <figure id="current"><div class="row"><h2>채택판</h2><small>16장 · 20단계</small></div>
+ <video muted playsinline preload="auto" data-url="stage.mp4"></video><figcaption>같은 원고와 발화 간격</figcaption></figure>
+</section>
+<div class="controls">
+ <button id="play">재생</button>
+ <button id="prev" aria-label="이전 단계">←</button><button id="next" aria-label="다음 단계">→</button>
+ <input type="range" min="0" max="108" step="0.01" value="0" aria-label="두 영상 이동">
+ <span id="clock">0:00 / 1:48</span>
+ <button id="home" aria-label="처음부터 재생">↺</button>
+</div>
+<div class="cue"><div id="where"></div><p id="line"></p></div>
+<nav aria-label="발표 진행 순서"></nav>
+<div class="resources">
+<article><h2>LLM Wiki <small>1분 48초</small></h2>
+<p>발표 화면에서 F로 도구를 숨기고 화살표로 진행해요. 8장은 대괄호 키나 관계 이름으로 다시 짚고, 13장은 Shift + ←로 차트를 본 뒤 →로 돌아오세요. I는 오프닝, R은 단계 재시작, A는 전체 내용입니다.</p>
+<div class="downloads"><a href="LLM-Wiki.html" download>HTML 저장 ↓</a><a href="stage.mp4">채택판 영상</a><a href="base.mp4">기준판 영상</a><a href="checks/wiki/index.html">자동 검사</a></div></article>
+<article><h2>시장의 아침을 소리로 남기다 <small>2분 09초</small></h2>
+<p>같은 규칙으로 만든 20장입니다. 가상의 새봄시장에서 모은 소리 40건을 따라가 보세요. 16장에 인용한 산책 기록은 아래에서 열 수 있어요.</p>
+<div class="downloads"><a href="Saebom.html#custom/1/stage">발표 열기 ↗</a><a href="Saebom.html" download>HTML 저장 ↓</a><a href="market.mp4">전편 영상</a><a href="market.md" download>원고</a><a href="walk.md">산책 기록</a><a href="checks/market/index.html">자동 검사</a></div></article>
+<article><h2>일 년 뒤 나에게 보내는 엽서 <small>2분 10초</small></h2>
+<p>조판 규칙을 다시 고정한 뒤 처음 쓴 20장입니다. 가상의 느린 우체통에서 한 장의 엽서가 주인을 찾아가는 과정을 따라가요.</p>
+<div class="downloads"><a href="Postcard.html#custom/1/stage">발표 열기 ↗</a><a href="Postcard.html" download>HTML 저장 ↓</a><a href="postcard.mp4">전편 영상</a><a href="postcard.md" download>원고</a><a href="receipt.md">수령 원문</a><a href="checks/postcard/index.html">자동 검사</a></div></article>
+</div>
+<details>
+<summary>행사 원본의 움직임 보기</summary>
+<div class="clips">
+<figure><video controls muted playsinline preload="none" src="claw.mp4"></video><figcaption>Claw Labs · 표지가 그려지는 순서</figcaption></figure>
+<figure><video controls muted playsinline preload="none" src="arc.mp4"></video><figcaption>Codex Security · 점과 자료의 교대</figcaption></figure>
+<figure><video controls muted playsinline preload="none" src="expression.mp4"></video><figcaption>Agentic Architecture · 표정과 이름</figcaption></figure>
+</div>
+</details>
+<footer><span>행사 원본은 비슷한 역할의 정지 장면입니다. 두 한국어 영상만 같은 시각으로 재생합니다.</span><a href="https://openai.com/devday/2026/">OpenAI DevDay 2026 ↗</a></footer>
+</main>
+<script>
+const cues=/*cues*/[];
+const q=s=>document.querySelector(s), [old,now]=document.querySelectorAll('.figures video');
+const stamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const menu=q('nav'), button=q('#play'), bar=q('input');
+let index=-1,first=true,active=false,raf;
+function render(t){
+  const i=Math.max(0,cues.findLastIndex(c=>c.start<=t+.0001));
+  bar.value=t;
+  q('#clock').textContent=stamp(t)+' / 1:48';
+  if(i===index)return;
+  index=i;
+  const c=cues[i];
+  q('#ref').src=c.image;q('#ref').alt=c.session+' '+c.stamp;
+  q('#source').href=c.url;q('#source').textContent=c.session+' · '+c.stamp+' ↗';
+  q('#line').textContent=c.line;
+  q('#where').textContent=c.n+'장　'+c.label;
+  for(const [j,b] of [...menu.children].entries())b.setAttribute('aria-current',String(i===j));
+}
+function sync(){
+  if(!active)return;
+  if(!old.seeking&&!now.seeking&&Math.abs(old.currentTime-now.currentTime)>.065)old.currentTime=now.currentTime;
+  render(now.currentTime);
+  raf=requestAnimationFrame(sync);
+}
+function pause(){
+  active=false;cancelAnimationFrame(raf);old.pause();now.pause();
+  if(!old.seeking)old.currentTime=now.currentTime;
+  render(now.currentTime);button.textContent='재생';
+}
+function seek(t){
+  if(active)pause();
+  first=false;
+  old.currentTime=now.currentTime=Math.max(0,Math.min(108,t));
+  render(t);
+}
+function play(){
+  if(active)return pause();
+  if(first||now.ended||now.currentTime>=108)seek(0);
+  first=false;active=true;button.textContent='일시 정지';
+  Promise.all([now.play(),old.play()]).then(()=>{if(active)sync()}).catch(e=>{if(active){pause();q('#where').textContent='재생을 다시 눌러 주세요.'}});
+}
+for(const [i,c] of cues.entries()){
+  const b=document.createElement('button'),s=document.createElement('small');
+  s.textContent=stamp(c.start);s.className='stamp';b.append(s,c.label+(c.step>1?' '+c.step:''));
+  b.onclick=()=>seek(c.start);menu.append(b);
+}
+for(const m of [old,now])m.onclick=play;
+button.onclick=play;now.onended=pause;
+q('#prev').onclick=()=>seek(cues[Math.max(0,index-1)].start);
+q('#next').onclick=()=>seek(cues[Math.min(index+1,cues.length-1)].start);
+q('#home').onclick=()=>{seek(0);play()};
+bar.oninput=()=>seek(+bar.value);
+addEventListener('keydown',e=>{
+  if(e.target.closest('input,button,a,summary,video')||e.altKey||e.metaKey||e.ctrlKey)return;
+  if(e.key===' '){e.preventDefault();play()}
+  if(e.key==='ArrowLeft')q('#prev').click();
+  if(e.key==='ArrowRight')q('#next').click();
+});
+// A plain static server may return 200 for a Range request. Decode the
+// complete, local short films so jumps work even on that server.
+async function prepare(m){
+  let url=m.dataset.url;
+  if(location.protocol!=='file:'){
+    const res=await fetch(url);
+    if(!res.ok)throw Error(url);
+    url=URL.createObjectURL(await res.blob());
+  }
+  return new Promise((ok,fail)=>{
+    m.addEventListener('loadeddata',ok,{once:true});
+    m.addEventListener('error',fail,{once:true});
+    m.src=url;
+  });
+}
+if(cues.length){
+  render(0);
+  const controls=[...document.querySelectorAll('button,input')];
+  controls.forEach(el=>el.disabled=true);
+  Promise.all([old,now].map(prepare)).then(()=>{
+    seek(2.6);first=true;
+    controls.forEach(el=>el.disabled=false);
+  }).catch(()=>{q('#line').textContent='영상을 열 수 없습니다. 아래 전편 영상 링크를 확인해 주세요.'});
+}
+</script></html>
